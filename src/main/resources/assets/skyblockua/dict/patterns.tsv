@@ -21,8 +21,8 @@ You received loot for assisting {any}!	Ти отримав здобич за д�
 You caught a {any}!	Ти зловив: {any}!
 You caught an {any}!	Ти зловив: {any}!
 You caught x{0} {any} Shards!	Ти зловив x{0} осколків: {any}!
-A {any} has spawned!	З'явилася істота: {any}!
-An {any} has spawned!	З'явилася істота: {any}!
+A {item} has spawned!	З'явилася істота: {item}!
+An {item} has spawned!	З'явилася істота: {item}!
 A {any} fell from the Tree!	З дерева впала істота: {any}!
 An {any} fell from the Tree!	З дерева впала істота: {any}!
 - A wild {any} appeared!	- З'явилася дика істота: {any}!
@@ -188,3 +188,64 @@ Player: {any}	§7Гравець: {any}
 {known} ✖ Not Found	{known} §c✖ Не знайдено
 {known} ✔ Found	{known} §a✔ Знайдено
 {known} ✖	{known} §c✖
+{known} Power Stone	§7Камінь сили «{known}»
+■ {known}	■ {known}
+{known} in Bartender Shop	{known}§7 у крамниці Бармена
+Combat Pet, {any} Skin	§8Бойовий улюбленець, скін «{any}»
+Mining Pet, {any} Skin	§8Шахтарський улюбленець, скін «{any}»
+Farming Pet, {any} Skin	§8Фермерський улюбленець, скін «{any}»
+Fishing Pet, {any} Skin	§8Рибальський улюбленець, скін «{any}»
+Foraging Pet, {any} Skin	§8Лісорубський улюбленець, скін «{any}»
+Alchemy Pet, {any} Skin	§8Алхімічний улюбленець, скін «{any}»
+Enchanting Pet, {any} Skin	§8Зачаровувальний улюбленець, скін «{any}»
+Mining Mount, {any} Skin	§8Шахтарський скакун, скін «{any}»
+{known} Trade	{known} §7(обмін)
+{known}	{known}
+# --- 28.11.2026: досягнення рівнів навичок ---
+Achieve Farming Level {any}	§fДосягни {any} рівня фермерства
+Achieve Mining Level {any}	§fДосягни {any} рівня копання
+Achieve Combat Level {any}	§fДосягни {any} рівня бою
+Achieve Foraging Level {any}	§fДосягни {any} рівня лісорубства
+Achieve Fishing Level {any}	§fДосягни {any} рівня риболовлі
+Achieve Enchanting Level {any}	§fДосягни {any} рівня зачарування
+Achieve Alchemy Level {any}	§fДосягни {any} рівня алхімії
+Achieve Carpentry Level {any}	§fДосягни {any} рівня столярства
+Achieve Runecrafting Level {any}	§fДосягни {any} рівня рунотворення
+Achieve Taming Level {any}	§fДосягни {any} рівня приручення
+Achieve Social Level {any}	§fДосягни {any} рівня соціальної навички
+Achieve Hunting Level {any}	§fДосягни {any} рівня полювання
+Achieve Catacombs Level {any}	§fДосягни {any} рівня Катакомб
+# --- 28.11.2026: трофейна риба, аксесуари з позначкою, кількість предметів ---
+{known} BRONZE	{known} §8БРОНЗА
+{known} SILVER	{known} §7СРІБЛО
+{known} GOLD	{known} §6ЗОЛОТО
+{known} DIAMOND	{known} §bДІАМАНТ
+ {known}	 {known}
+✔ {0}/{1} {known}	✔ {0}/{1} {known}
+- {known} ✪: {0}	- {known} ✪: {0}
+- {known} ✪✪: {0}	- {known} ✪✪: {0}
+- {known} ✪✪✪: {0}	- {known} ✪✪✪: {0}
+- {known} ✪✪✪✪: {0}	- {known} ✪✪✪✪: {0}
+- {known} ✪✪✪✪✪: {0}	- {known} ✪✪✪✪✪: {0}
+# --- 28.11.2026: чат (базар, обмін, вулики, улюбленці) ---
+"{any}" Recipes	Рецепти «{any}»
+[Bazaar] Bought {0}x {known} for {1} coins!	§6[Базар] §7Куплено §a{0}x {known} §7за §6{1} монет§7!
+[Bazaar] Sold {0}x {known} for {1} coins!	§6[Базар] §7Продано §a{0}x {known} §7за §6{1} монет§7!
+{any} has sent you a trade request. Click here to accept!	{any} §aнадсилає тобі запит на обмін. Натисни тут, щоб прийняти!
+Trade completed with {any}!	§aОбмін із {any} §aзавершено!
+The /trade request from {any} expired!	§cЗапит /trade від {any} §cпрострочено!
+You lathered the {known} with Honeycomb!	§aТи намастив §e{known} §aстільником!
+HONEY TREE! A {known} has appeared by the {any}!	§6§lМЕДОВЕ ДЕРЕВО! §e{known} §7з'являється біля {any}§7!
+HIVE! You found Honeycomb x{any} and {0} Coins!	§6§lВУЛИК! §7Ти знайшов §6стільник x{any} §7і §6{0} монет§7!
+HIVE! You found Honeycomb x{any} and {known}!	§6§lВУЛИК! §7Ти знайшов §6стільник x{any} §7і {known}§7!
++ {0}x [Lvl {1}] {known}	§a+ {0}x §7[Рів. {1}] {known}
+- {0}x [Lvl {1}] {known}	§c- {0}x §7[Рів. {1}] {known}
+Successfully added {known} to your pet menu!	§aУлюбленця {known} §aдодано до меню улюбленців!
+☠ You suffocated.	☠ Ти задихнувся.
+☠ {any} suffocated.	☠ {any} задихається.
+☠ You burned to death.	☠ Ти згорів.
+☠ {any} burned to death.	☠ {any} згорає.
+☠ You drowned.	☠ Ти потонув.
+☠ {any} drowned.	☠ {any} тоне.
+Item: {known}	§7Предмет: {known}
+Selling: {known}	§7Продається: {known}

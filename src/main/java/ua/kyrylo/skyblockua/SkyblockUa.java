@@ -11,7 +11,6 @@ import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.components.ChatComponent;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
-import net.minecraft.client.multiplayer.chat.GuiMessage;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.inventory.Slot;
@@ -20,7 +19,6 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.component.ItemLore;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import ua.kyrylo.skyblockua.core.Translator;
 import ua.kyrylo.skyblockua.mixin.ChatComponentAccessor;
 
 import java.io.IOException;
@@ -29,10 +27,7 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
-import java.util.Collections;
-import java.util.IdentityHashMap;
 import java.util.List;
-import java.util.Set;
 
 /*
  * Точка входу мода.
@@ -43,12 +38,6 @@ public final class SkyblockUa implements ClientModInitializer {
     public static final Logger LOGGER = LoggerFactory.getLogger("SkyBlock UA");
 
     private static KeyMapping toggleKey;
-
-    /*
-     * Повідомлення чату, які вже перевірені. Порівнюються за посиланням (identity),
-     * бо два різні повідомлення можуть мати однаковий текст.
-     */
-    private static final Set<Component> SEEN_CHAT = Collections.newSetFromMap(new IdentityHashMap<>());
 
     @Override
     public void onInitializeClient() {
@@ -87,6 +76,7 @@ public final class SkyblockUa implements ClientModInitializer {
         Bridge.TRANSLATOR.collectMissing = c.collectMissing;
         Bridge.TRANSLATOR.translateNpcs = c.translateNpcNames;
         Bridge.clearCache();
+        refreshChat();
     }
 
     private static void onTick(Minecraft client) {
@@ -95,10 +85,10 @@ public final class SkyblockUa implements ClientModInitializer {
             c.enabled = !c.enabled;
             Config.save();
             Bridge.clearCache();
+            refreshChat();
             client.gui.hud.setOverlayMessage(Component.literal(
                     c.enabled ? "§aSkyBlock UA: переклад увімкнено" : "§cSkyBlock UA: переклад вимкнено"), false);
         }
-        if (Config.get().translateChat && Bridge.active()) translateRecentChat(client);
         autoSaveMissing();
     }
 
@@ -142,30 +132,15 @@ public final class SkyblockUa implements ClientModInitializer {
     }
 
     /*
-     * Перекладаємо повідомлення вже після того, як вони потрапили в чат.
-     * Так інші моди (SkyHanni, Skyblocker) встигають прочитати оригінальний англійський текст,
-     * а змінюється тільки те, що показано на екрані.
-     * allMessages упорядкований від найновішого до найстарішого, тому йдемо з початку
-     * й зупиняємося на першому вже перевіреному повідомленні.
+     * Чат перекладається в момент показу (див. GuiMessageMixin): у самій історії чату
+     * повідомлення лишаються англійськими. Після перемикання перекладу чи перечитування
+     * словників перебудовуємо видимі рядки, щоб зміни було видно одразу, і в обидва боки.
      */
-    private static void translateRecentChat(Minecraft client) {
+    public static void refreshChat() {
+        Minecraft client = Minecraft.getInstance();
+        if (client == null || client.gui == null || client.gui.hud == null) return;
         ChatComponent chat = client.gui.hud.getChat();
-        ChatComponentAccessor accessor = (ChatComponentAccessor) chat;
-        List<GuiMessage> all = accessor.skyblockua$allMessages();
-        boolean changed = false;
-        int limit = Math.min(all.size(), 100);
-        for (int i = 0; i < limit; i++) {
-            GuiMessage msg = all.get(i);
-            if (SEEN_CHAT.contains(msg.content())) break;
-            SEEN_CHAT.add(msg.content());
-            Component translated = Bridge.translate(msg.content(), Translator.Kind.CHAT);
-            if (translated == null) continue;
-            all.set(i, new GuiMessage(msg.addedTime(), translated, msg.signature(), msg.source(), msg.tag()));
-            SEEN_CHAT.add(translated);
-            changed = true;
-        }
-        if (SEEN_CHAT.size() > 5000) SEEN_CHAT.clear();
-        if (changed) accessor.skyblockua$refreshTrimmedMessages();
+        if (chat != null) ((ChatComponentAccessor) chat).skyblockua$refreshTrimmedMessages();
     }
 
     public static Path missingFile() {

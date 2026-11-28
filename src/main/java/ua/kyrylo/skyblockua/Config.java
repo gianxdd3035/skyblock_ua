@@ -26,6 +26,8 @@ public final class Config {
     public boolean translateLore = true;
     /* Повідомлення сервера й діалоги NPC у чаті. */
     public boolean translateChat = true;
+    /* Скорборд праворуч (і звичайний, і з мода Custom Scoreboard). */
+    public boolean translateScoreboard = true;
     /* Заголовки меню (інвентарів). */
     public boolean translateTitles = true;
     /* Збирати неперекладені рядки для /ukr dump. */

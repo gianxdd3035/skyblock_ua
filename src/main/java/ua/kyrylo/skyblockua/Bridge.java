@@ -1,5 +1,6 @@
 package ua.kyrylo.skyblockua;
 
+import com.google.common.collect.MapMaker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ServerData;
 import net.minecraft.network.chat.Component;
@@ -28,7 +29,7 @@ public final class Bridge {
 
     /*
      * Тултіп перемальовується щокадру, тому результати кешуються за текстом із кольорами.
-     * Для чату кеш не потрібен: кожне повідомлення обробляється один раз.
+     * Чат має окремий кеш (CHAT_CACHE), бо в ньому важливі дії при кліку.
      */
     private static final int CACHE_SIZE = 8192;
     private static final Map<String, Optional<Component>> CACHE = new LinkedHashMap<>(1024, 0.75f, true) {
@@ -53,6 +54,38 @@ public final class Bridge {
         CACHE.clear();
         SEQ_CACHE.clear();
         TAG_CACHE.clear();
+        CHAT_CACHE.clear();
+    }
+
+    /*
+     * Переклади повідомлень чату за самим об'єктом повідомлення (а не за текстом):
+     * два однакові на вигляд повідомлення можуть мати різні дії при кліку.
+     * Ключі слабкі — запис зникає разом із повідомленням.
+     */
+    private static final Map<Component, Component> CHAT_CACHE = new MapMaker().weakKeys().makeMap();
+    private static final Component NO_TRANSLATION = Component.empty();
+
+    /*
+     * Повідомлення чату на екрані. Викликається, коли чат розбиває повідомлення на рядки
+     * для показу. Саме повідомлення в історії чату лишається англійським, тож моди,
+     * які шукають або прибирають повідомлення (стискання повторів, фільтри), бачать оригінал.
+     */
+    public static Component translateChatForDisplay(Component content) {
+        if (content == null || !Config.get().translateChat || !active()) return content;
+        Component cached = CHAT_CACHE.get(content);
+        if (cached == null) {
+            Component t = translate(content, Translator.Kind.CHAT);
+            cached = t == null ? NO_TRANSLATION : t;
+            CHAT_CACHE.put(content, cached);
+        }
+        return cached == NO_TRANSLATION ? content : cached;
+    }
+
+    /* Рядок скорборду праворуч. Без перекладу повертає оригінал. */
+    public static Component translateSidebarLine(Component line) {
+        if (line == null || !Config.get().translateScoreboard || !active()) return line;
+        Component t = translate(line, Translator.Kind.SIDEBAR);
+        return t == null ? line : t;
     }
 
     /* Чи треба зараз перекладати взагалі. */
@@ -133,6 +166,13 @@ public final class Bridge {
         if (component == null || !Config.get().translateLore || !active()) return component;
         Component t = translate(component, kind);
         return t == null ? component : t;
+    }
+
+    /* Назва предмета над хотбаром (коли береш предмет у руку). Без перекладу повертає оригінал. */
+    public static Component translateItemName(Component name) {
+        if (name == null || !Config.get().translateNames || !active()) return name;
+        Component t = translate(name, Translator.Kind.NAME);
+        return t == null ? name : t;
     }
 
     /* Перекласти один рядок. Повертає null, якщо перекладу немає. */

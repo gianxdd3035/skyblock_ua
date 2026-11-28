@@ -183,7 +183,7 @@ the Mountain.	§5Гори§7.
 +Mining Helix Emblem ᛝ	§8+§aГірнича емблема-спіраль §7§lᛝ
 +Golden Mining Helix Emblem ᛝ	§8+§aЗолота гірнича емблема-спіраль §6§lᛝ
 Your first daily commission on each	§7Твоє перше за день доручення на кожному
-Mining Island grants {0} Powder,	§6гірничому острові §7дає §9{0} пороху§7,
+Mining Island grants {0} Powder,	§6шахтарському острові §7дає §9{0} пороху§7,
 multiplied by your HOTM level.	§7помножені на твій рівень §5СГ§7.
 Dwarven Mines: {0} Mithril Powder	§2Гномські шахти§7: {0} §2мітрилового пороху
 Crystal Hollows: {0} Gemstone Powder	§5Кришталеві печери§7: {0} §dсамоцвітного пороху
@@ -203,7 +203,7 @@ Mithril: {0} Mithril Powder	§2Мітрил§7: {0} §2мітрилового п
 Gemstone: {0} Gemstone Powder	§dСамоцвіт§7: {0} §dсамоцвітного пороху
 Glacite: {0} Glacite Powder	§bКрижаніт§7: {0} §bкрижанітового пороху
 Access to the Crystal Hollows	§dДоступ до §5Кришталевих печер
-random buff while on any Mining	§7випадковий баф на будь-якому §6гірничому
+random buff while on any Mining	§7випадковий баф на будь-якому §6шахтарському
 ■ Gain {0} more Powder while mining.	§8 ■ §7Отримуєш на {0} більше пороху під час копання.
 ■ {0} Pickaxe Ability cooldowns.	§8 ■ {0} §7до перезарядки здібностей кайла.
 ■ {0}x chance to find Golden and	§8 ■ §7У {0}x вищий шанс знайти золотих і
@@ -283,5 +283,5 @@ You will keep any Tiers and Core of	§7Ти §aзбережеш §7усі рів
 the Mountain that you have unlocked.	§cГори§7, які вже відкрив.
 Gain {0} more Powder from any	§7Отримуєш на {0} більше пороху з будь-якого
 source.	§7джерела.
-Sea Creature Chance while on Mining	§3шансу морської істоти §7на §6гірничих
+Sea Creature Chance while on Mining	§3шансу морської істоти §7на §6шахтарських
 Sea Creature Chance while on	§3шансу морської істоти §7на

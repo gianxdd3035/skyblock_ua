@@ -175,3 +175,19 @@ Putting item in escrow...	Передаємо предмет на зберіга�
 Swapping your current tool!	Міняємо твій поточний інструмент!
 You are not in a party right now.	Ти зараз не в групі.
 You are not in a party right now. ({0})	Ти зараз не в групі. ({0})
+A Honeybuzz appeared, angry at you for stealing its honey!	§eЗ'явився медодзижчик, розлючений, що ти вкрав його мед!
+You have {0} hours and {1} minutes playtime!	§aТи граєш уже §e{0} год §aі §e{1} хв§a!
+ALLOWANCE! You earned {0} coins!	§6§lКИШЕНЬКОВІ! §7Ти отримав §6{0} монет§7!
+Slow it down!	§cПовільніше!
+You don't have enough Gems!	§cУ тебе замало гемів!
+Unknown destination! Check the Fast Travel menu to view options!	§cНевідомий пункт призначення! Переглянь варіанти в меню швидкої подорожі!
+You have already lathered this tree with honey!	§cТи вже намастив це дерево медом!
+You adjusted the frequency of the Beacon!	§aТи налаштував частоту маяка!
+BEACON REWARD	§b§lНАГОРОДА МАЯКА
+STARLYN CONTEST REWARDS CLAIMED	§d§lНАГОРОДИ КОНКУРСУ СТАРЛІН ЗАБРАНО
+Missing arguments! Usage: /call <contact>	§cБракує аргументів! Використання: /call <контакт>
+Select an option: ➜ [What is the Critter Safari?] ➜ [How do I enter the Critter Safari?] ➜ [What are the rules of the Critter Safari?] ➜ [How can I get Safari Tickets?]	§eВибери варіант: §a➜ [Що таке Сафарі звірят?] §a➜ [Як потрапити на Сафарі звірят?] §a➜ [Які правила Сафарі звірят?] §a➜ [Як отримати квитки сафарі?]
+SkyBlock Party Warp ({0} player)	§eГруповий телепорт SkyBlock ({0} гравець)
+You have {0} guest on your island!	§aНа твоєму острові {0} гість!
+You cancelled the trade!	§cТи скасував обмін!
+You may only use this command after {0}s on the server!	§cЦю команду можна використати лише через {0}с на сервері!

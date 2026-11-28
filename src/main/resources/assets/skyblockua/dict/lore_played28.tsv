@@ -1,0 +1,286 @@
+# Двадцять восьма партія з гри (28.11.2026): пояснення характеристик, досягнення
+Right-click to warp home!	§8ПКМ — телепорт додому!
+Click for details!	§eНатисни, щоб дізнатися подробиці!
+Click to view achievements!	§eНатисни, щоб переглянути досягнення!
+Fishing Speed decreases the delay	§7Швидкість риболовлі скорочує час,
+before a fish will appear. Capped	§7поки з'явиться риба. Досягнувши межі,
+Fishing Speed means a fish will	§7швидкість риболовлі означає, що риба
+appear immediately after casting	§7з'явиться відразу після закидання
+your rod.	§7вудки.
+The cap changes on some islands!	§7На деяких островах межа інша!
+Backwater Bayou cap: {0}	§2Тиха затока§7: межа §b{0}
+Lotus Atoll cap: {0}	§3Лотосовий атол§7: межа §b{0}
+Crimson Isle cap: {0}	§cБагряний острів§7: межа §b{0}
+The cap is {0} everywhere else!	§7Усюди інде межа — §b{0}§7!
+Sea Creature Chance is your chance	§7Шанс морської істоти — це твій шанс
+to catch Sea Creatures while fishing.	§7виловити морську істоту під час риболовлі.
+Chance to catch two Sea Creatures	§7Шанс виловити дві морські істоти
+at once.	§7одразу.
+You have none of this stat!	§8У тебе немає цієї характеристики!
+Trophies while fishing on the Crimson	§6трофеї §7під час риболовлі на §cБагряному
+Isle and Lotus Atoll.	§cострові §7і §3Лотосовому атолі§7.
+Sweep is the ability to cut multiple	§7Розмах — це здатність рубати кілька
+logs at once.	§7колод одночасно.
+Foraging Fortune is the chance to	§7Фортуна лісорубства — це шанс
+gain multiple drops from logs	§7отримати кілька одиниць здобичі з колод
+Fig Fortune is the chance to gain	§7Фортуна інжиру — це шанс отримати
+multiple drops from Fig Trees. This	§7кілька одиниць здобичі з §aінжирних дерев§7. Цей
+chance is added on top of your 	§7шанс додається до твоєї §6
+Foraging Fortune.	§6фортуни лісорубства§7.
+Mangrove Fortune is the chance to	§7Фортуна мангрового дерева — це шанс
+gain multiple drops from Mangrove	§7отримати кілька одиниць здобичі з §aмангрових
+Trees. This chance is added on top	§aдерев§7. Цей шанс додається до
+of your  Foraging Fortune.	§7твоєї §6 фортуни лісорубства§7.
+Helix Fortune is the chance to gain	§7Фортуна гелікса — це шанс отримати
+multiple drops from Helix Trees. This	§7кілька одиниць здобичі з §aдерев гелікса§7. Цей
+Timber is the chance to fell the	§7Лісоповал — це шанс звалити
+entire tree on your first melee axe	§7ціле дерево першим ударом сокири
+cut.	§7впритул.
+Pull dictates both which fish you're	§7Тяга визначає, яку рибу ти
+able to grab and how long it takes	§7можеш схопити і скільки часу на це треба,
+using a fishing net.	§7коли користуєшся рибальською сіткою.
+Hunting Fortune is the chance to get	§7Фортуна полювання — це шанс отримати
+multiple shards from a Hunt, such as	§7кілька осколків за полювання, як-от
+charming a monster, and using	§7зачарування монстра й використання
+Hunting Tools.	§7мисливських інструментів.
+Charm Chance is the chance you	§7Шанс чарів — це шанс
+have to charm mobs you kill. Charmed	§7зачарувати вбитих мобів. Зачаровані
+mobs will drop their Attribute Shard.	§7моби скидають свій §9осколок атрибута§7.
+Combat Wisdom increases how much	§7Бойова мудрість збільшує, скільки
+Combat Skill XP that you gain.	§7досвіду навички бою ти отримуєш.
+Farming Wisdom increases how much	§7Мудрість фермерства збільшує, скільки
+Farming Skill XP that you gain.	§7досвіду навички фермерства ти отримуєш.
+Fishing Wisdom increases how much	§7Мудрість риболовлі збільшує, скільки
+Fishing Skill XP that you gain.	§7досвіду навички риболовлі ти отримуєш.
+Mining Wisdom increases how much	§7Мудрість копання збільшує, скільки
+Mining Skill XP that you gain.	§7досвіду навички копання ти отримуєш.
+Foraging Wisdom increases how much	§7Мудрість лісорубства збільшує, скільки
+Foraging Skill XP that you gain.	§7досвіду навички лісорубства ти отримуєш.
+Enchanting Wisdom increases how	§7Мудрість зачарування збільшує, скільки
+much Enchanting Skill XP that you	§7досвіду навички зачарування ти
+gain.	§7отримуєш.
+Alchemy Wisdom increases how much	§7Мудрість алхімії збільшує, скільки
+Alchemy Skill XP that you gain.	§7досвіду навички алхімії ти отримуєш.
+Carpentry Wisdom increases how	§7Мудрість столярства збільшує, скільки
+much Carpentry Skill XP that you gain.	§7досвіду навички столярства ти отримуєш.
+Runecrafting Wisdom increases how	§7Мудрість рунотворення збільшує, скільки
+much Runecrafting Skill XP that you	§7досвіду навички рунотворення ти
+Taming Wisdom increases how much	§7Мудрість приручення збільшує, скільки
+Taming Skill XP that you gain.	§7досвіду навички приручення ти отримуєш.
+Social Wisdom increases how much	§7Соціальна мудрість збільшує, скільки
+Social Skill XP that you gain.	§7досвіду соціальної навички ти отримуєш.
+Hunting Wisdom increases how much	§7Мудрість полювання збільшує, скільки
+Hunting Skill XP that you gain.	§7досвіду навички полювання ти отримуєш.
+Breaking Power allows you to mine	§7Сила руйнування дає змогу копати
+stronger blocks	§7міцніші блоки
+Increases the speed of breaking	§7Збільшує швидкість ламання
+mining blocks.	§7гірничих блоків.
+Mining Spread is the chance to	§7Поширення копання — це шанс
+automatically mine adjacent blocks	§7автоматично видобути сусідні блоки
+when mining Blocks, Ores, and	§7під час копання блоків, руд і
+Gemstone Spread is the chance to	§7Поширення самоцвітів — це шанс
+when mining Gemstones.	§7під час копання самоцвітів.
+Pristine is the chance to increase	§7Бездоганність — це шанс підвищити
+the quality of a Gemstone when it's	§7якість самоцвіту, коли він
+dropped.	§7випадає.
+Mining Fortune is the chance to get	§7Фортуна копання — це шанс отримати
+multiple drops from Blocks, Ores,	§7кілька одиниць здобичі з блоків, руд,
+Dwarven Metals, and Gemstones.	§7гномських металів і самоцвітів.
+Ore Fortune is the chance to get	§7Фортуна руд — це шанс отримати
+multiple drops from Ores. This	§7кілька одиниць здобичі з §6руд§7. Цей
+chance is added on top of your 	§7шанс додається до твоєї §6
+Block Fortune is the chance to get	§7Фортуна блоків — це шанс отримати
+multiple drops from Blocks. This	§7кілька одиниць здобичі з §9блоків§7. Цей
+Dwarven Metal Fortune is the chance	§7Фортуна гномських металів — це шанс
+to get multiple drops from Dwarven	§7отримати кілька одиниць здобичі з §8гномських
+Metals. This chance is added on top	§8металів§7. Цей шанс додається до
+of your  Mining Fortune.	§7твоєї §6 фортуни копання§7.
+Gemstone Fortune is the chance to	§7Фортуна самоцвітів — це шанс
+get multiple drops from Gemstones.	§7отримати кілька одиниць здобичі з §dсамоцвітів§7.
+Your Health stat increases your	§7Твоє здоров'я збільшує
+maximum health.	§7максимальне здоров'я.
+Your Defense stat reduces the	§7Твій захист зменшує
+damage that you take from enemies.	§7шкоду, яку ти отримуєш від ворогів.
+Effective Health: {0}❤	§7Ефективне здоров'я: {0}§c❤
+Your True Defense stat reduces the	§7Твій справжній захист зменшує
+true damage that you take from	§7справжню шкоду, яку ти отримуєш від
+Multiplicative: {0}x	§7Множник: {0}x
+Strength increases the damage you	§7Сила збільшує шкоду, яку ти
+deal.	§7завдаєш.
+Critical Chance is the percent	§7Шанс криту — це відсоток
+chance that you land a Critical Hit	§7шансу завдати критичного удару,
+when damaging an enemy.	§7коли б'єш ворога.
+Critical Damage multiplies the damage	§7Шкода криту множить шкоду,
+that you deal when you land a	§7яку ти завдаєш
+Critical Hit.	§7критичним ударом.
+Critical Chance: {0}	§7Шанс криту: {0}
+Attack Speed decreases the time	§7Швидкість атаки скорочує час
+between hits on your opponent.	§7між ударами по супротивнику.
+You now attack {0} faster!	§7Тепер ти атакуєш на {0} §7швидше!
+Ferocity grants percent chance to	§7Лютість дає відсотковий шанс
+double-strike enemies. Increments of	§7ударити ворога двічі. Кожні
+{0} increases the base number of	{0} §7збільшують базову кількість
+strikes.	§7ударів.
+Base extra strikes: {0}	§7Базові додаткові удари: {0}
+Increases your melee hit range.	§7Збільшує дальність удару в ближньому бою.
+Your swing range is increased to	§7Твою дальність удару збільшено до
+{0} blocks.	{0} §7блоків.
+Intelligence increases the damage of	§7Інтелект збільшує шкоду
+your magical items and your mana	§7магічних предметів і запас
+pool.	§7мани.
+Magic Damage: {0}	§7Магічна шкода: {0}
+Mana Pool: {0}	§7Запас мани: {0}
+Ability Damage increases the damage	§7Шкода здібностей збільшує шкоду
+applied by certain spells and item	§7від деяких заклять і здібностей
+abilities.	§7предметів.
+Health Regen increases the amount	§7Відновлення здоров'я збільшує кількість
+of health that you naturally	§7здоров'я, яке ти природно
+regenerate over time.	§7відновлюєш із часом.
+Base regen ticks: {0} of Max ❤ + {1}❤	§7Базове відновлення: {0} §7від макс. §c❤ §7+ {1}§c❤
+Regen interval: Every {0} seconds	§7Інтервал відновлення: §aкожні {0} секунд
+Avg HP/s: {0}❤	§7Сер. здоров'я/с: {0}§a❤
+Vitality is a resource, similar to Mana,	§7Життєздатність — ресурс, схожий на ману,
+but for healing abilities.	§7але для лікувальних здібностей.
+You will regenerate {0} Vitality per second.	§7Ти відновлюватимеш §4{0} життєздатності §7щосекунди.
+Mending increases your outgoing	§7Зцілення збільшує лікування,
+healing.	§7яке ти даєш.
+All heals you cast on other players	§7Усе твоє лікування інших гравців
+are multiplied by {0}x.	§7множиться на {0}x.
+Moonglade Marsh Sea Creatures and	§2морських істот Місячногаєвого болота §7і
+Torrhus Canyon Sea Creatures.	§6морських істот каньйону Торрус§7.
+Grants the following:	§7Дає таке:
+- {0} Magic Find	§8- §b{0} магічної удачі
+- {0}☯ Global Wisdom	§8- §3{0}☯ загальної мудрості
+- {0} Farming Fortune	§8- §6{0} фортуни фермерства
+- {0} Foraging Fortune	§8- §6{0} фортуни лісорубства
+- {0} Mining Fortune	§8- §6{0} фортуни копання
+Grants {0} of absorption and {1}	§7Дає {0} §7поглинання і {1}
+Grants {0}  Speed and increases	§7Дає {0} §f швидкості §7і збільшує
+the chance for mob attacks to miss	§7шанс, що атаки мобів промахнуться
+Earn {0} XP Orbs from all sources	§7Отримуєш {0} §aсфер досвіду §7з усіх джерел
+and {0}☯ Combat Wisdom.	§7і §3{0}☯ бойової мудрості§7.
+Increases your mining speed by {0}.	§7Збільшує швидкість копання на {0}.
+Increases a bunch of stats!	§7Збільшує купу характеристик!
+Increases your jump height to {0}	§7Збільшує висоту стрибка до {0}
+Grants {0}  Mana per second.	§7Дає §b{0}  мани §7щосекунди.
+Grants Jump Boost III and {0} 	§7Дає §bПідсилення стрибка III §7і {0} §f
+View challenge achievements for	§7Переглянь досягнення-виклики
+SkyBlock that are exclusive to	§7SkyBlock, доступні лише під час
+seasonal events.	§7сезонних подій.
+These achievements do not count	§8Ці досягнення не зараховуються
+towards total game completion.	§8до загального проходження гри.
+Apply a Hot or Fuming Potato	§7Застосуй гарячу або димучу картопляну
+Book to an item.	§7книгу до предмета.
+Complete {0} Shard Fusions.	§7Виконай {0} §7злиттів осколків.
+Find the mushroom dream in the	§7Знайди грибний сон у
+Brew a Tier VIII Potion.	§7Звари зілля VIII рівня.
+Survive the Blast from the	§7Переживи вибух
+Unstable Dragon.	§7Нестабільного дракона.
+Calm The Bankster in the Rift.	§7Заспокой Банкстера в Ріфті.
+Change your Barn skin in The	§7Зміни скін комори в
+Murder Special Agent Amog.	§7Убий спецагента Амога.
+Consume {0} Magma Creams using	§7Використай {0} §7магмового крему за допомогою
+the Magma Bow.	§7магмового лука.
+Beat a dungeon without anyone	§7Пройди підземелля так, щоб ніхто
+dying.	§7не загинув.
+Wear a full set of Fermento	§7Вдягни повний комплект броні Ферменто.
+Reactivate a Starborn Temple.	§7Знову активуй Зорянородний храм.
+Apply the Fortune enchantment to	§7Наклади зачарування «Фортуна» на
+an item.	§7предмет.
+Complete the Romero & Juliette	§7Пройди лінію квестів
+questline.	§7«Ромеро і Джульєтта».
+Kill a Yeti on the Jerry Island.	§7Убий Єті на острові Джеррі.
+Obtain a legendary pet.	§7Отримай легендарного улюбленця.
+Obtain a Free Will from Ubik.	§7Отримай Вільну волю від Убіка.
+Get launched into the air by the	§7Злети в повітря завдяки
+Kill a Ghost.	§7Убий привида.
+Wear the Elegant Tux.	§7Вдягни Елегантний смокінг.
+Right-click for first page!	§bПКМ — перша сторінка!
+Completion sort: No Sort	§7Сортування за виконанням: §8без сортування
+Right click to cycle!	§eПКМ — перемкнути!
+Click to view SkyBlock Tiered	§7Натисни, щоб переглянути ступеневі
+Right-click for last page!	§bПКМ — остання сторінка!
+Unlock a Secret Armor Set.	§7Відкрий таємний комплект броні.
+Kill all the mini-bosses on the	§7Убий усіх мінібосів на
+Crimson Isle.	§7Багряному острові.
+Enter the Rift.	§7Увійди в Ріфт.
+Obtain the Cheetah Talisman from	§7Отримай Талісман гепарда від
+Guildford.	§7Гілдфорда.
+Find {0} secrets in a single	§7Знайди {0} §7таємниць за один
+Kill a squid with the Ink Wand	§7Убий кальмара здібністю
+Ability.	§7Чорнильного жезла.
+Max out the Enigma Cloak	§7Прокачай Плащ загадки до максимуму
+(including extra upgrades).	§7(включно з додатковими покращеннями).
+Reach the obsidian sanctuary in	§7Дійди до обсидіанового святилища в
+the Deep Caverns.	§7Глибоких печерах.
+Kill a zombie using the zombie	§7Убий зомбі мечем
+sword.	§7зомбі.
+Retrieve a Rift-Transferrable	§7Забери предмет, який можна переносити з Ріфту,
+item in the overworld.	§7у звичайному світі.
+Complete Beth's Quest.	§7Виконай квест Бет.
+Use an Inflatable Jerry.	§7Використай Надувного Джеррі.
+Craft the Feather Artifact.	§7Скрафти Пір'яний артефакт.
+Obtain a pet score of {0} or	§7Набери {0} §7очок улюбленців або
+more.	§7більше.
+Wear the Guardian Chestplate.	§7Вдягни Нагрудник вартового.
+Equip the Textbook Item on a pet.	§7Дай улюбленцю предмет «Підручник».
+Defeat Kuudra.	§7Здолай Куудру.
+Forge a perfect Gemstone.	§7Викуй ідеальний самоцвіт.
+Fish using the Rod of Legends.	§7Порибаль Вудкою легенд.
+Complete {0} Dungeon Journals.	§7Заповни {0} §7журналів підземель.
+Obtain the Seal of the Family.	§7Отримай Печатку Сім'ї.
+Serve {0} Unique Visitors in The	§7Обслужи {0} §7унікальних відвідувачів у
+Wear a full set of Emerald Armor.	§7Вдягни повний комплект смарагдової броні.
+Kill Corleone.	§7Убий Корлеоне.
+[Co-op or you] Unlock a new	§7[Ти або кооп] Відкрий новий
+minion slot.	§7слот міньйона.
+Max out a promising tool.	§7Прокачай перспективний інструмент до максимуму.
+Complete the Villager Quest.	§7Виконай квест селянина.
+Have {0} visitors at once in The	§7Прийми {0} §7відвідувачів одночасно в
+Wear a full set of Fairy Armor.	§7Вдягни повний комплект броні феї.
+Kill a Fairy while you are a	§7Убий фею, поки ти
+Ghost.	§7привид.
+Give Rhys the materials to enter	§7Дай Рісу матеріали, щоб потрапити в
+Have your rabbit get squashed in	§7Дай свого кролика розчавити в
+the Half-Eaten Cave.	§7Напівз'їденій печері.
+Buy an Abiphone.	§7Купи Абіфон.
+Buy something from Tomioka.	§7Купи щось у Томіоки.
+Get an S+ Score in a Dungeon.	§7Отримай оцінку S+ у підземеллі.
+Salvage an item for Essence.	§7Розбери предмет на есенцію.
+[Co-op or you] Craft a saddle.	§7[Ти або кооп] Скрафти сідло.
+Obtain Stonk.	§7Отримай Стонк.
+Soul.	§7душу.
+Obtain the Sea Creature Artifact.	§7Отримай Артефакт морської істоти.
+Consume the Saving Grace.	§7Спожий Рятівну благодать.
+Craft a Titanic experience	§7Скрафти титанічну пляшку
+bottle.	§7досвіду.
+Gather {0} Heavy Pearls from the	§7Збери {0} §7важкі перлини в
+Matriarch and escape without	§7Матріарха й утечи, не
+taking damage.	§7отримавши шкоди.
+Complete Through the Campfire	§7Зіграй пісню «Through the Campfire»
+song at any score.	§7з будь-яким результатом.
+Have {0} different pets in your	§7Май {0} §7різних улюбленців у
+pet menu.	§7меню улюбленців.
+Return back from the breach.	§7Повернися з прориву.
+Secure the final Timecharm in	§7Здобудь останній хроноталісман у
+the Rift.	§7Ріфті.
+Kill a Tier {0} Revenant Boss.	§7Убий боса-мерлеця {0} §7рівня.
+Kill a pig using the Pigman	§7Убий свиню Мечем
+Sword.	§7свинолюда.
+Find the Belly of the Beast.	§7Знайди Черево звіра.
+Kill {0} monsters with one shot	§7Убий {0} §7монстрів одним пострілом
+from the Runaan's Bow.	§7з Лука Рунаана.
+[Co-op or you] Place the Pond	§7[Ти або кооп] Постав острів
+[Co-op or you] Upgrade a minion	§7[Ти або кооп] Покращ міньйона
+with the Super Compactor {0}.	§7Суперущільнювачем {0}.
+Use a launch pad on your private	§7Скористайся стартовим майданчиком на приватному
+Become Wizardman.	§7Стань Чарівником.
+Apply an Ultimate Enchantment on	§7Наклади ультимативне зачарування на
+Murder your past self.	§7Убий себе з минулого.
+Fish up a Large Treasure.	§7Злови великий скарб.
+Reach Catacombs level {0}.	§7Досягни {0} §7рівня Катакомб.
+Obtain the Potion Affinity	§7Отримай Артефакт спорідненості
+Artifact.	§7із зіллями.
+Find two pieces of Montezuma's	§7Знайди дві частини Монтесуми
+Obtain a Gilded Midas Staff or	§7Отримай Позолочений посох Мідаса або
+Midas' Sword.	§7Меч Мідаса.

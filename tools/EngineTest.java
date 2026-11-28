@@ -150,7 +150,7 @@ public class EngineTest {
         Dict ed = new Dict();
         ed.load("reforges.tsv", new StringReader("Shiny\tСяючий\tСяюча\tСяюче\tСяючі\nHeroic\tГероїчний\tГероїчна\tГероїчне\tГероїчні\n"));
         ed.load("names_t.tsv", new StringReader("Hyperion\tГіперіон\n"));
-        ed.load("lines_t.tsv", new StringReader("MYTHIC\tМІФІЧНИЙ\nSharpness\tГострота\nCritical\tКритичний удар\nBane of Arthropods\tЗагибель членистоногих\nDUNGEON SWORD\tМеч підземель\nLegion\tЛегіон\n"));
+        ed.load("lines_t.tsv", new StringReader("MYTHIC\tМІФІЧНИЙ\nSharpness\tГострота\nCritical\tКритичний удар\nBane of Arthropods\tЗагибель членистоногих\nDUNGEON SWORD\tМеч підземель\nLegion\tЛегіон\nGrants {0} more points\t§7Дає на {0} більше очок\nCosts {0} coins\t§7Коштує §6{0} монет\nCreatures.\tістот§7.\n"));
         ed.load("patterns_t.tsv", new StringReader("{item} {0} | {1}\t{item} {0} | {1}\n- {known}: {0}\t- {known}: {0}\n{0}/{1} XP\t{0}/{1} досвіду\n"));
         ed.load("names_m.tsv", new StringReader("Enchanted Sponge\tЗачарована губка\n"));
         Translator<TStyle> et = new Translator<>(OPS);
@@ -163,6 +163,12 @@ public class EngineTest {
         /* рефорж у шаблоні; дві великі літери ("XP") — ще не капс */
         expect(et, "§7- §dHeroic Hyperion: §622.9M", Translator.Kind.LORE, "§7- §dГероїчний Гіперіон§7: §622.9M");
         expect(et, "§b10§3/§b100 XP", Translator.Kind.LORE, "§b10/100 досвіду");
+        /* число без коду перед {0} лишається кольору оригіналу; з кодом ("§6{0}") — фарбується ним */
+        expect(et, "§7Grants §a+5% §7more points", Translator.Kind.LORE, "§7Дає на §a+5%§7 більше очок");
+        expect(et, "§7Costs §e500 §7coins", Translator.Kind.LORE, "§7Коштує §6500 монет");
+        /* переклад без кольору бере колір оригіналу: однаковий рядок для морських і лавових істот */
+        expect(et, "§3Creatures§7.", Translator.Kind.LORE, "§3істот§7.");
+        expect(et, "§cCreatures§7.", Translator.Kind.LORE, "§cістот§7.");
         expect(et, "§9Sharpness VI, §9Critical VI", Translator.Kind.LORE, "§9Гострота VI, Критичний удар VI");
         expect(et, "§e› Bane Of Arthropods VI→VII, Sharpness VI→VII", Translator.Kind.ANY, "§e› Загибель членистоногих VI→VII, Гострота VI→VII");
         expect(et, "§9▶ §7Enchanted Sponge §c7.2k§8 | §a10.3k", Translator.Kind.ANY, "§9▶ §7Зачарована губка§8 §c7.2k§8 | §a10.3k");
@@ -301,6 +307,17 @@ public class EngineTest {
             failures++;
             System.out.println("FAIL: player chat recorded");
         }
+        /* скорборд: значок Рифту "ф", римський рівень боса, підпис і назва після нього */
+        Dict sb = new Dict();
+        sb.load("areas.tsv", new StringReader("Wizard Tower\tВежа чарівника\nUpper Mines\tВерхні шахти\nRevenant Horror\tНевпокоєний жах\n"));
+        sb.load("labels.tsv", new StringReader("Purse\tГаманець\nZone\tЗона\n"));
+        Translator<TStyle> st = new Translator<>(OPS);
+        st.setDict(sb);
+        expect(st, "§7ф §dWizard Tower", Translator.Kind.SIDEBAR, "§7ф §dВежа чарівника");
+        expect(st, "§4Revenant Horror §4IV", Translator.Kind.SIDEBAR, "§4Невпокоєний жах IV");
+        expect(st, "Purse: §61,234 §e(+5)", Translator.Kind.SIDEBAR, "§fГаманець: §61,234 §e(+5)");
+        expect(st, "Zone: §bUpper Mines", Translator.Kind.SIDEBAR, "§fЗона: §bВерхні шахти");
+
         /* шаблон чисел */
         Template tp = Template.of("Cost: 1,250,000 Coins, 5.5k, -3%, 1-5, x64, 10s, T5");
         if (!tp.key.equals("Cost: {0} Coins, {1}, {2}, {3}-{4}, x64, {5}s, T5")) {
@@ -350,11 +367,16 @@ public class EngineTest {
         t.setDict(dict);
         for (String l : Files.readAllLines(file, StandardCharsets.UTF_8)) {
             if (l.isBlank()) { System.out.println(); continue; }
-            /* рядок із префіксом "N:" перекладається як назва предмета */
-            boolean name = l.startsWith("N:");
-            String src = name ? l.substring(2) : l;
-            String r = run(t, src, name ? Translator.Kind.NAME : Translator.Kind.LORE);
-            System.out.println((r == null ? "  -- " + src : "  ok " + r).replaceAll("§.", ""));
+            /* префікс "N:" — назва предмета, "S:" — рядок скорборду, "C:" — чат */
+            Translator.Kind kind = Translator.Kind.LORE;
+            if (l.startsWith("N:")) kind = Translator.Kind.NAME;
+            else if (l.startsWith("S:")) kind = Translator.Kind.SIDEBAR;
+            else if (l.startsWith("C:")) kind = Translator.Kind.CHAT;
+            String src = kind == Translator.Kind.LORE ? l : l.substring(2);
+            String r = run(t, src, kind);
+            String out = r == null ? "  -- " + src : "  ok " + r;
+            /* -Dcolors=true лишає коди кольорів, щоб перевірити, якого кольору вийшов рядок */
+            System.out.println(Boolean.getBoolean("colors") ? out : out.replaceAll("§.", ""));
         }
     }
 

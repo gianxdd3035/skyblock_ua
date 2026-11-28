@@ -1,0 +1,85 @@
+# Підписи рядків скорборду ("Purse: 1,234" -> "Гаманець: 1,234"). Число й кольори лишаються як є.
+# Частина підписів (Purse, Bits, Bank, Area, Profile, Cold, Score, Kills, Points, Remaining...) уже є в labels.tsv / labels_menus.tsv.
+
+# --- Валюти (і в Hypixel, і в Custom Scoreboard) ---
+Piggy	Скарбничка
+Motes	Моти
+Copper	Мідь
+Gems	Геми
+Heat	Жар
+North Stars	Полярні зірки
+Sowdust	Посівний пил
+Kernels	Зернята
+Soulflow	Потік душ
+Mithril	Мітрил
+Gemstone	Самоцвіти
+Glacite	Крижаніт
+Whispers	Шепоти
+Fossil Dust	Пил скам'янілостей
+Pelts	Шкури
+Carnival Tokens	Жетони карнавалу
+
+# --- Рядки Custom Scoreboard ---
+Power	Сила
+Tunings	Налаштування
+Cookie Buff	Бафф печива
+God Potion	Божественне зілля
+Mayor	Мер
+Minister	Міністр
+Party	Група
+SB Level	Рівень SB
+SB Lvl	Рівень SB
+IRL Time	Реальний час
+Ends In	Закінчиться через
+Starts In	Почнеться через
+
+# --- Підземелля, Куудра ---
+Keys	Ключі
+Time Elapsed	Минуло часу
+Cleared	Очищено
+Dungeon Cleared	Підземелля очищено
+Auto-closing in	Автозакриття через
+Wave	Хвиля
+Tokens	Жетони
+Submerges In	Пірнає через
+Instance Shutdown In	Закриття через
+
+# --- Події ---
+Event	Подія
+Zone	Зона
+Event Bonus	Бонус події
+Event Start	Початок події
+Time Left	Залишилося часу
+Current Item	Поточний лот
+Server closing	Сервер закривається через
+Flight Duration	Час польоту
+Nearby Players	Гравці поруч
+Tickets	Квитки
+Pool	Фонд
+Your Tasty Mithril	Твій смачний мітрил
+Your kills	Твої вбивства
+Your Damage	Твоя шкода
+Protector HP	HP Захисника
+Dragon HP	HP дракона
+Boss Health	Здоров'я боса
+Damage Soaked	Поглинуто шкоди
+Kill the Magmas	Убий магмових
+Next Wave	Наступна хвиля
+Magma Cubes Left	Магмових кубів лишилося
+Your Total Damage	Твоя загальна шкода
+Your Cube Damage	Твоя шкода кубам
+Your Candy	Твої цукерки
+Broodmother	Матка виводку
+Challenge	Випробування
+Accuracy	Точність
+Catch Streak	Серія улову
+Fruits	Фрукти
+Clues	Підказки
+Effigies	Опудала
+Eaten	З'їдено
+Protestors handled	Протестувальників заспокоєно
+Queued	У черзі
+Position	Місце
+Captured Mobs	Спіймано мобів
+Cleanup	Прибирання
+Tracker Mob Location	Де звір

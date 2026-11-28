@@ -27,7 +27,8 @@ public final class Translator<S> {
      * Звідки рядок: від цього залежить, які розділи словника дивитися.
      * ANY — рядок тултіпа, про який невідомо, назва це чи опис (так буває, коли тултіп малює інший мод).
      */
-    public enum Kind { NAME, LORE, CHAT, TITLE, ANY }
+    /* SIDEBAR — рядки скорборду праворуч (і ванільного, і Custom Scoreboard). */
+    public enum Kind { NAME, LORE, CHAT, TITLE, ANY, SIDEBAR }
 
     private static final Pattern NPC_PREFIX = Pattern.compile("^\\[NPC] [^:]{1,40}: ");
     private static final Pattern LABEL = Pattern.compile("^([A-Za-z0-9][A-Za-z0-9 '\\-.()&/]{0,40}?):(?= |$)");
@@ -55,6 +56,8 @@ public final class Translator<S> {
     private static final Pattern GLYPH_TAIL = Pattern.compile("^([^\uE000-\uF8FF]*?\\p{L})([\uE000-\uF8FF][\uE000-\uF8FF\\sIVXLCDM0-9{},./:+\\-]*)$");
     /* Підписи, після яких іде назва здібності чи бонусу: "Ability: Wither Impact  RIGHT CLICK" */
     private static final Pattern ABILITY_LABEL = Pattern.compile(".*(?:Ability|Bonus)$");
+    /* Підписи скорборду, після яких стоїть назва з наших словників: "Event: Spooky Festival", "Zone: Upper Mines" */
+    private static final Pattern NAMED_VALUE_LABEL = Pattern.compile("Event|Zone|Current Item|Broodmother|Next Wave");
     private static final Pattern ABILITY_TAIL = Pattern.compile(
             "(?:\\s+(?:(?:SNEAK|SHIFT|DOUBLE|HOLD|ON)\\s+)*(?:(?:LEFT/RIGHT|RIGHT|LEFT|MIDDLE)\\s+)?(?:CLICK|TAP JUMP|DIG|SHOOT)(?:\\s+HOLD)?)?(?:\\s+\\(\\d+/\\d+\\))?[^\\p{L}\\p{N}!?'.)]*$");
     private static final Pattern VALUE_LAST = Pattern.compile("^[^\\p{L}]*?([A-Za-z][A-Za-z ']*[A-Za-z]) [+-]?[\\d,.]+%?$");
@@ -98,6 +101,11 @@ public final class Translator<S> {
         int end = plain.length();
         while (start < end && Character.isWhitespace(plain.charAt(start))) start++;
         while (end > start && Character.isWhitespace(plain.charAt(end - 1))) end--;
+        /* У Рифті перед локацією стоїть кирилична "ф" як значок ("ф Wizard Tower") — лишаємо її як є */
+        if (kind == Kind.SIDEBAR && plain.startsWith("ф ", start)) {
+            start += 2;
+            while (start < end && Character.isWhitespace(plain.charAt(start))) start++;
+        }
         if (end - start < 2) return null;
         String core = plain.substring(start, end);
         if (!hasLatinLetter(core) || hasCyrillic(core)) return null;
@@ -206,7 +214,7 @@ public final class Translator<S> {
             return rangeLookup(line, s, e, text, kind, d);
         }
         List<Seg<S>> r = rangeLookup(line, s, e, text, kind, d);
-        if (r != null || kind != Kind.ANY) return r;
+        if (r != null || (kind != Kind.ANY && kind != Kind.SIDEBAR)) return r;
         NameHit hit = resolveName(text, d);
         return hit == null ? null : Lines.replaceRange(line, s, e, hit.text(), ops);
     }
@@ -228,6 +236,11 @@ public final class Translator<S> {
                 if (r != null) return r;
             }
         }
+        /* Переклад із §-кодами: число без власного коду перед {n} бере кольори з оригіналу */
+        if (value.indexOf('\u00A7') >= 0 && value.indexOf('{') >= 0) {
+            List<Seg<S>> r = fillKeepingNumbers(line, s, e, text, value);
+            if (r != null) return r;
+        }
         String filled = t.fill(value);
         if (filled == null) return null;
         /* Оригінал великими літерами ("LEGION", "DUNGEON SWORD") — переклад теж великими */
@@ -236,6 +249,42 @@ public final class Translator<S> {
             return Lines.replaceRange(line, s, e, filled, ops, Lines.dominantStyle(line, s, e));
         }
         return Lines.replaceRange(line, s, e, filled, ops);
+    }
+
+    /*
+     * "§7Дає на {0} більше очок" для "§7Grants §a+5% §7more points": {0} без §-коду перед ним
+     * вставляється як шматок оригіналу (+5% лишається зеленим). Якщо перед {n} стоїть код
+     * ("§c{0}"), число береться як текст і фарбується цим кодом.
+     */
+    private List<Seg<S>> fillKeepingNumbers(List<Seg<S>> line, int s, int e, String text, String value) {
+        List<int[]> nums = new ArrayList<>();
+        Matcher nm = Template.NUMBER.matcher(text);
+        while (nm.find()) nums.add(new int[]{s + nm.start(), s + nm.end()});
+        boolean caps = isAllCaps(text);
+        StringBuilder out = new StringBuilder();
+        List<List<Seg<S>>> slots = new ArrayList<>();
+        Matcher pm = Template.PLACEHOLDER.matcher(value);
+        int last = 0;
+        boolean anySlot = false;
+        while (pm.find()) {
+            int idx = Integer.parseInt(pm.group(1));
+            if (idx >= nums.size()) return null;
+            String before = value.substring(last, pm.start());
+            out.append(caps ? before.toUpperCase(Locale.ROOT) : before);
+            int ns = nums.get(idx)[0], ne = nums.get(idx)[1];
+            boolean explicit = pm.start() >= 2 && value.charAt(pm.start() - 2) == '\u00A7';
+            if (explicit) {
+                out.append(text, ns - s, ne - s);
+            } else {
+                out.append(slot(slots, Lines.slice(line, ns, ne)));
+                anySlot = true;
+            }
+            last = pm.end();
+        }
+        if (!anySlot) return null;
+        String tail = value.substring(last);
+        out.append(caps ? tail.toUpperCase(Locale.ROOT) : tail);
+        return Lines.replaceRange(line, s, e, out.toString(), ops, Lines.styleAt(line, s), slots);
     }
 
     private record Restyled<S>(String text, S base, List<List<Seg<S>>> slots) {}
@@ -525,8 +574,8 @@ public final class Translator<S> {
             mid = mid.substring(0, m.start());
             changed = true;
         }
-        /* Римський рівень у кінці назви: "Cobblestone Minion XI" -> шукаємо "Cobblestone Minion" */
-        if (nameLike) {
+        /* Римський рівень у кінці назви: "Cobblestone Minion XI" -> шукаємо "Cobblestone Minion" (і "Revenant Horror IV" у скорборді) */
+        if (nameLike || kind == Kind.SIDEBAR) {
             m = ROMAN_WORD.matcher(mid);
             if (m.find() && m.start() > 0) {
                 List<Seg<S>> r = wholeLookup(line, s, e - (mid.length() - m.start()), mid.substring(0, m.start()), kind, d);
@@ -931,7 +980,7 @@ public final class Translator<S> {
             if (ua == null) return null;
             List<Seg<S>> base = line;
             /* Назва здібності чи бонусу після підпису: шукаємо її без кнопки миші в кінці */
-            if (ABILITY_LABEL.matcher(label).matches()) {
+            if (ABILITY_LABEL.matcher(label).matches() || NAMED_VALUE_LABEL.matcher(label).matches()) {
                 String value = core.substring(m.end());
                 int lead = 0;
                 while (lead < value.length() && value.charAt(lead) == ' ') lead++;
@@ -939,8 +988,14 @@ public final class Translator<S> {
                 Matcher tail = ABILITY_TAIL.matcher(rest);
                 int nameEnd = tail.find() ? tail.start() : rest.length();
                 String name = rest.substring(0, nameEnd);
-                String uaName = name.isBlank() ? null : d.get(Dict.Section.LINES, name.strip());
-                if (uaName == null && !name.isBlank()) uaName = d.get(Dict.Section.NAMES, name.strip());
+                String uaName = null;
+                if (!name.isBlank()) {
+                    /* через шаблон, щоб знаходилися й назви з числами ("2X POWDER" -> "{0}X POWDER") */
+                    Template nt = Template.of(name.strip());
+                    String v = d.get(Dict.Section.LINES, nt.key);
+                    if (v == null) v = d.get(Dict.Section.NAMES, nt.key);
+                    if (v != null) uaName = nt.fill(v);
+                }
                 if (uaName != null) {
                     int ns = start + m.end() + lead;
                     List<Seg<S>> r = Lines.replaceRange(line, ns, ns + name.length(), uaName, ops);
