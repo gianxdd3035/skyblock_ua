@@ -25,6 +25,9 @@
 		"fabric-api": "*"
 	},
 	"suggests": {
-		"iconographic": "*"
+		"iconographic": "*",
+		"customscoreboard": "*",
+		"skyhanni": "*",
+		"better_hypixel_chat": "*"
 	}
 }

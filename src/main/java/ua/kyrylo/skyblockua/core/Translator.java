@@ -27,8 +27,13 @@ public final class Translator<S> {
      * Звідки рядок: від цього залежить, які розділи словника дивитися.
      * ANY — рядок тултіпа, про який невідомо, назва це чи опис (так буває, коли тултіп малює інший мод).
      */
-    /* SIDEBAR — рядки скорборду праворуч (і ванільного, і Custom Scoreboard). */
-    public enum Kind { NAME, LORE, CHAT, TITLE, ANY, SIDEBAR }
+    /* SIDEBAR — рядки скорборду праворуч (і ванільного, і Custom Scoreboard), TAB — рядки таб-листа. */
+    public enum Kind { NAME, LORE, CHAT, TITLE, ANY, SIDEBAR, TAB }
+
+    /* Скорборд і таб: короткі рядки-панелі, перекладаються за однаковими правилами. */
+    private static boolean panel(Kind kind) {
+        return kind == Kind.SIDEBAR || kind == Kind.TAB;
+    }
 
     private static final Pattern NPC_PREFIX = Pattern.compile("^\\[NPC] [^:]{1,40}: ");
     private static final Pattern LABEL = Pattern.compile("^([A-Za-z0-9][A-Za-z0-9 '\\-.()&/]{0,40}?):(?= |$)");
@@ -57,7 +62,7 @@ public final class Translator<S> {
     /* Підписи, після яких іде назва здібності чи бонусу: "Ability: Wither Impact  RIGHT CLICK" */
     private static final Pattern ABILITY_LABEL = Pattern.compile(".*(?:Ability|Bonus)$");
     /* Підписи скорборду, після яких стоїть назва з наших словників: "Event: Spooky Festival", "Zone: Upper Mines" */
-    private static final Pattern NAMED_VALUE_LABEL = Pattern.compile("Event|Zone|Current Item|Broodmother|Next Wave|Pet");
+    private static final Pattern NAMED_VALUE_LABEL = Pattern.compile("Event|Zone|Current Item|Broodmother|Next Wave|Pet|Area|Dungeon");
     private static final Pattern ABILITY_TAIL = Pattern.compile(
             "(?:\\s+(?:(?:SNEAK|SHIFT|DOUBLE|HOLD|ON)\\s+)*(?:(?:LEFT/RIGHT|RIGHT|LEFT|MIDDLE)\\s+)?(?:CLICK|TAP JUMP|DIG|SHOOT)(?:\\s+HOLD)?)?(?:\\s+\\(\\d+/\\d+\\))?[^\\p{L}\\p{N}!?'.)]*$");
     private static final Pattern VALUE_LAST = Pattern.compile("^[^\\p{L}]*?([A-Za-z][A-Za-z ']*[A-Za-z]) [+-]?[\\d,.]+%?$");
@@ -102,7 +107,7 @@ public final class Translator<S> {
         while (start < end && Character.isWhitespace(plain.charAt(start))) start++;
         while (end > start && Character.isWhitespace(plain.charAt(end - 1))) end--;
         /* У Рифті перед локацією стоїть кирилична "ф" як значок ("ф Wizard Tower") — лишаємо її як є */
-        if (kind == Kind.SIDEBAR && plain.startsWith("ф ", start)) {
+        if (panel(kind) && plain.startsWith("ф ", start)) {
             start += 2;
             while (start < end && Character.isWhitespace(plain.charAt(start))) start++;
         }
@@ -214,7 +219,7 @@ public final class Translator<S> {
             return rangeLookup(line, s, e, text, kind, d);
         }
         List<Seg<S>> r = rangeLookup(line, s, e, text, kind, d);
-        if (r != null || (kind != Kind.ANY && kind != Kind.SIDEBAR)) return r;
+        if (r != null || (kind != Kind.ANY && !panel(kind))) return r;
         NameHit hit = resolveName(text, d);
         return hit == null ? null : Lines.replaceRange(line, s, e, hit.text(), ops);
     }
@@ -575,7 +580,7 @@ public final class Translator<S> {
             changed = true;
         }
         /* Римський рівень у кінці назви: "Cobblestone Minion XI" -> шукаємо "Cobblestone Minion" (і "Revenant Horror IV" у скорборді) */
-        if (nameLike || kind == Kind.SIDEBAR) {
+        if (nameLike || panel(kind)) {
             m = ROMAN_WORD.matcher(mid);
             if (m.find() && m.start() > 0) {
                 List<Seg<S>> r = wholeLookup(line, s, e - (mid.length() - m.start()), mid.substring(0, m.start()), kind, d);
@@ -965,7 +970,8 @@ public final class Translator<S> {
         for (int i = 0; i < s.length(); i++) {
             char c = s.charAt(i);
             if (Character.isLowerCase(c)) return false;
-            if (Character.isUpperCase(c)) letters++;
+            /* суфікс числа ("2.5M", "10K") — не слово капсом */
+            if (Character.isUpperCase(c) && !(i > 0 && Character.isDigit(s.charAt(i - 1)))) letters++;
         }
         return letters >= 3;
     }

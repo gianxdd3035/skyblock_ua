@@ -10,7 +10,8 @@
 		"EntityRendererMixin",
 		"GuiMessageMixin",
 		"HudMixin",
-		"ItemStackMixin"
+		"ItemStackMixin",
+		"PlayerTabOverlayMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

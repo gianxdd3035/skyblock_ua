@@ -28,6 +28,8 @@ public final class Config {
     public boolean translateChat = true;
     /* Скорборд праворуч (і звичайний, і з мода Custom Scoreboard). */
     public boolean translateScoreboard = true;
+    /* Таб-лист (Tab): стати, бестіарій тощо. Ніки гравців не перекладаються. */
+    public boolean translateTab = true;
     /* Заголовки меню (інвентарів). */
     public boolean translateTitles = true;
     /* Збирати неперекладені рядки для /ukr dump. */

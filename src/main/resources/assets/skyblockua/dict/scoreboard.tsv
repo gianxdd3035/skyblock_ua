@@ -61,6 +61,35 @@ Find and talk with Barry	Знайди Баррі й поговори з ним
 Hot Dog Contest	Конкурс хот-догів
 Time spent sitting	Час, проведений сидячи
 
+# --- Мери й міністри (Custom Scoreboard, таб-лист) ---
+Aatrox	Аатрокс
+Cole	Коул
+Diana	Діана
+Diaz	Діас
+Finnegan	Фіннеган
+Foxy	Фоксі
+Marina	Марина
+Paul	Пол
+Derpy	Дерпі
+Scorpius	Скорпіус
+Aura	Аура
+Mayor Aatrox	Мер Аатрокс
+Mayor Cole	Мер Коул
+Mayor Diana	Мер Діана
+Mayor Finnegan	Мер Фіннеган
+Mayor Foxy	Мер Фоксі
+Mayor Marina	Мер Марина
+Mayor Paul	Мер Пол
+Mayor Jerry	Мер Джеррі
+Mayor Derpy	Мер Дерпі
+Mayor Scorpius	Мер Скорпіус
+Mayor Aura	Мер Аура
+
+# --- Віджет улюбленця з таб-листа (SkyHanni Tab Widget Display) ---
+Pet:	Улюбленець:
+{0}/{1} XP ({2})	{0}/{1} досвіду ({2})
+{0} XP ({1})	{0} досвіду ({1})
+
 # --- Custom Scoreboard ---
 Normal	Звичайний
 MAX	МАКС

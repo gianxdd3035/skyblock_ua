@@ -4,6 +4,10 @@
 	"compatibilityLevel": "JAVA_25",
 	"client": [
 		"CustomScoreboardLineMixin",
+		"SkyHanniTabWidgetMixin",
+		"SkyHanniCompactTabMixin",
+		"SkyHanniTabLineWidthMixin",
+		"SkyHanniItemPickupLogMixin",
 		"IconographicAbilityMixin",
 		"IconographicComponentLikeMixin",
 		"IconographicEnchantNameMixin",

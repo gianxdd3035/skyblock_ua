@@ -56,6 +56,7 @@ public final class Bridge {
         SEQ_CACHE.clear();
         TAG_CACHE.clear();
         CHAT_CACHE.clear();
+        LEGACY_NAME_CACHE.clear();
     }
 
     /*
@@ -97,6 +98,59 @@ public final class Bridge {
     public static Component chatContentWhileShown(GuiMessage message, Component content) {
         if (showing != message || message == null) return content;
         return translateChatForDisplay(content);
+    }
+
+    /*
+     * Рядки HUD інших модів, узяті з таб-листа (SkyHanni Tab Widget Display).
+     * Перекладаються так само, як скорборд, і вмикаються тим самим перемикачем.
+     */
+    public static List<Component> translateHudLines(List<Component> lines) {
+        if (lines == null || lines.isEmpty() || !Config.get().translateScoreboard || !active()) return lines;
+        List<Component> out = null;
+        for (int i = 0; i < lines.size(); i++) {
+            Component line = lines.get(i);
+            Component t = line == null ? null : translate(line, Translator.Kind.SIDEBAR);
+            if (t != null) {
+                if (out == null) out = new ArrayList<>(lines);
+                out.set(i, t);
+            }
+        }
+        return out == null ? lines : out;
+    }
+
+    /*
+     * Рядки гравців у табі ("[312] gianxdd ♲", "[MVP+] Name", "[M] Name" у підземеллі) не чіпаємо,
+     * щоб нік, схожий на слово зі словника (гравець "Forest"), не перетворився на «Ліс».
+     */
+    private static final java.util.regex.Pattern TAB_PLAYER = java.util.regex.Pattern.compile(
+            "^\\s*\\[(?:\\d{1,4}|[A-Z]|VIP\\+?|MVP\\+{0,2}|YOUTUBE|ADMIN|GM|MOD|HELPER|OWNER|PIG\\+*|INNIT|EVENTS|MCP)] ");
+
+    /* Рядок таб-листа (ванільного або компактного таба SkyHanni). Без перекладу повертає оригінал. */
+    public static Component translateTabLine(Component line) {
+        if (line == null || !Config.get().translateTab || !active()) return line;
+        if (TAB_PLAYER.matcher(line.getString()).find()) return line;
+        Component t = translate(line, Translator.Kind.TAB);
+        return t == null ? line : t;
+    }
+
+    /* Назва предмета, яку інший мод зберігає рядком із кодами кольору (журнал підбирання SkyHanni). */
+    private static final Map<String, String> LEGACY_NAME_CACHE = new LinkedHashMap<>(256, 0.75f, true) {
+        @Override
+        protected boolean removeEldestEntry(Map.Entry<String, String> eldest) {
+            return size() > 2048;
+        }
+    };
+
+    public static String translateLegacyName(String legacy) {
+        if (legacy == null || legacy.isEmpty() || !Config.get().translateNames || !active()) return legacy;
+        String cached = LEGACY_NAME_CACHE.get(legacy);
+        if (cached != null) return cached;
+        List<Seg<Style>> segs = new ArrayList<>();
+        Lines.appendLegacy(segs, legacy, Style.EMPTY, OPS);
+        List<Seg<Style>> r = segs.isEmpty() ? null : TRANSLATOR.translate(segs, Translator.Kind.NAME);
+        String out = r == null ? legacy : Lines.legacy(r, OPS);
+        LEGACY_NAME_CACHE.put(legacy, out);
+        return out;
     }
 
     /* Рядок скорборду праворуч. Без перекладу повертає оригінал. */

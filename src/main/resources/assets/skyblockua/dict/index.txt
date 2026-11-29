@@ -79,3 +79,6 @@ chat_played2.tsv
 patterns_chat2.tsv
 names_pets.tsv
 lore_played32.tsv
+labels_tab.tsv
+tab.tsv
+patterns_tab.tsv

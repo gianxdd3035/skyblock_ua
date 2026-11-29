@@ -18,7 +18,7 @@ import java.util.function.Function;
  *   /ukr            — стан мода
  *   /ukr toggle     — увімкнути/вимкнути переклад
  *   /ukr names      — перекладати назви предметів чи ні
- *   /ukr lore | chat | scoreboard | titles | hypixel — інші перемикачі
+ *   /ukr lore | chat | scoreboard | tab | titles | hypixel — інші перемикачі
  *   /ukr reload     — перечитати словники
  *   /ukr dump       — зберегти неперекладені рядки у файл
  *   /ukr clear      — очистити список неперекладених
@@ -36,6 +36,7 @@ public final class UaCommands {
                 .then(ClientCommands.literal("lore").executes(ctx -> flip(ctx, "Описи предметів", c -> c.translateLore, (c, v) -> c.translateLore = v)))
                 .then(ClientCommands.literal("chat").executes(ctx -> flip(ctx, "Чат", c -> c.translateChat, (c, v) -> c.translateChat = v)))
                 .then(ClientCommands.literal("scoreboard").executes(ctx -> flip(ctx, "Скорборд", c -> c.translateScoreboard, (c, v) -> c.translateScoreboard = v)))
+                .then(ClientCommands.literal("tab").executes(ctx -> flip(ctx, "Таб-лист", c -> c.translateTab, (c, v) -> c.translateTab = v)))
                 .then(ClientCommands.literal("titles").executes(ctx -> flip(ctx, "Заголовки меню", c -> c.translateTitles, (c, v) -> c.translateTitles = v)))
                 .then(ClientCommands.literal("npc").executes(ctx -> flip(ctx, "Імена NPC і мобів", c -> c.translateNpcNames, (c, v) -> c.translateNpcNames = v)))
                 .then(ClientCommands.literal("hypixel").executes(ctx -> flip(ctx, "Лише на Hypixel", c -> c.onlyOnHypixel, (c, v) -> c.onlyOnHypixel = v)))
@@ -83,12 +84,12 @@ public final class UaCommands {
         line.accept("§6SkyBlock UA");
         line.accept("§7Переклад: " + onOff(c.enabled) + "§7, на Hypixel зараз: " + onOff(Bridge.onHypixel(Minecraft.getInstance())));
         line.accept("§7Назви: " + onOff(c.translateNames) + "§7, описи: " + onOff(c.translateLore)
-                + "§7, чат: " + onOff(c.translateChat) + "§7, скорборд: " + onOff(c.translateScoreboard)
+                + "§7, чат: " + onOff(c.translateChat) + "§7, скорборд: " + onOff(c.translateScoreboard) + "§7, таб: " + onOff(c.translateTab)
                 + "§7, меню: " + onOff(c.translateTitles)
                 + "§7, імена NPC і мобів: " + onOff(c.translateNpcNames));
         line.accept("§7Записів у словнику: §f" + Bridge.TRANSLATOR.dict().size()
                 + "§7, неперекладених зібрано: §f" + Bridge.TRANSLATOR.missing().size());
-        line.accept("§8/ukr toggle | names | lore | chat | scoreboard | titles | npc | hypixel | collect | reload | dump | clear");
+        line.accept("§8/ukr toggle | names | lore | chat | scoreboard | tab | titles | npc | hypixel | collect | reload | dump | clear");
         return 1;
     }
 

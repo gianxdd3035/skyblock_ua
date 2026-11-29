@@ -2,10 +2,10 @@
 The Catacombs ({any})	Катакомби ({any})
 Kuudra's Hollow ({any})	Порожнина Куудри ({any})
 Plot - {any}	Ділянка {any}
-# Мер і час до кінця його терміну: "Diaz (2d, 55min)" — ім'я лишається
-{any} ({0}d, {1}h)	{any} ({0} д {1} год)
-{any} ({0}d, {1}min)	{any} ({0} д {1} хв)
-{any} ({0}h, {1}min)	{any} ({0} год {1} хв)
-{any} ({0}d)	{any} ({0} д)
-{any} ({0}h)	{any} ({0} год)
-{any} ({0}min)	{any} ({0} хв)
+# Мер і час до кінця його терміну: "Diaz (2d, 55min)" (ім'я — з scoreboard.tsv)
+{known} ({0}d, {1}h)	{known} ({0} д {1} год)
+{known} ({0}d, {1}min)	{known} ({0} д {1} хв)
+{known} ({0}h, {1}min)	{known} ({0} год {1} хв)
+{known} ({0}d)	{known} ({0} д)
+{known} ({0}h)	{known} ({0} год)
+{known} ({0}min)	{known} ({0} хв)

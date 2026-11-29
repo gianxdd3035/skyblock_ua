@@ -367,11 +367,12 @@ public class EngineTest {
         t.setDict(dict);
         for (String l : Files.readAllLines(file, StandardCharsets.UTF_8)) {
             if (l.isBlank()) { System.out.println(); continue; }
-            /* префікс "N:" — назва предмета, "S:" — рядок скорборду, "C:" — чат */
+            /* префікс "N:" — назва предмета, "S:" — рядок скорборду, "T:" — таб, "C:" — чат */
             Translator.Kind kind = Translator.Kind.LORE;
             if (l.startsWith("N:")) kind = Translator.Kind.NAME;
             else if (l.startsWith("S:")) kind = Translator.Kind.SIDEBAR;
             else if (l.startsWith("C:")) kind = Translator.Kind.CHAT;
+            else if (l.startsWith("T:")) kind = Translator.Kind.TAB;
             String src = kind == Translator.Kind.LORE ? l : l.substring(2);
             String r = run(t, src, kind);
             String out = r == null ? "  -- " + src : "  ok " + r;
