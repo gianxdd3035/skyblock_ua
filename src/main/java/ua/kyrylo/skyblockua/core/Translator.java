@@ -57,7 +57,7 @@ public final class Translator<S> {
     /* Підписи, після яких іде назва здібності чи бонусу: "Ability: Wither Impact  RIGHT CLICK" */
     private static final Pattern ABILITY_LABEL = Pattern.compile(".*(?:Ability|Bonus)$");
     /* Підписи скорборду, після яких стоїть назва з наших словників: "Event: Spooky Festival", "Zone: Upper Mines" */
-    private static final Pattern NAMED_VALUE_LABEL = Pattern.compile("Event|Zone|Current Item|Broodmother|Next Wave");
+    private static final Pattern NAMED_VALUE_LABEL = Pattern.compile("Event|Zone|Current Item|Broodmother|Next Wave|Pet");
     private static final Pattern ABILITY_TAIL = Pattern.compile(
             "(?:\\s+(?:(?:SNEAK|SHIFT|DOUBLE|HOLD|ON)\\s+)*(?:(?:LEFT/RIGHT|RIGHT|LEFT|MIDDLE)\\s+)?(?:CLICK|TAP JUMP|DIG|SHOOT)(?:\\s+HOLD)?)?(?:\\s+\\(\\d+/\\d+\\))?[^\\p{L}\\p{N}!?'.)]*$");
     private static final Pattern VALUE_LAST = Pattern.compile("^[^\\p{L}]*?([A-Za-z][A-Za-z ']*[A-Za-z]) [+-]?[\\d,.]+%?$");
@@ -628,6 +628,14 @@ public final class Translator<S> {
      * кожну частину в її власному кольорі.
      */
     private List<Seg<S>> capsPrefix(List<Seg<S>> line, int start, int end, String core, Kind kind, Dict d) {
+        /* значок перед префіксом ("\uE02A TROPHY FROG!", "♔ TROPHY FISH!") лишаємо як є */
+        int skip = 0;
+        while (skip < core.length() && skip <= 3 && !Character.isLetterOrDigit(core.charAt(skip))
+                && core.charAt(skip) != '[' && core.charAt(skip) != '(') skip++;
+        if (skip > 0 && skip <= 3 && skip < core.length()) {
+            start += skip;
+            core = core.substring(skip);
+        }
         Matcher m = CAPS_PREFIX.matcher(core);
         if (!m.matches()) return null;
         String prefix = m.group(1);

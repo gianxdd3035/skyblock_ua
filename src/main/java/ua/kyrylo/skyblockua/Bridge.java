@@ -2,6 +2,7 @@ package ua.kyrylo.skyblockua;
 
 import com.google.common.collect.MapMaker;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.multiplayer.chat.GuiMessage;
 import net.minecraft.client.multiplayer.ServerData;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
@@ -79,6 +80,23 @@ public final class Bridge {
             CHAT_CACHE.put(content, cached);
         }
         return cached == NO_TRANSLATION ? content : cached;
+    }
+
+    /* Повідомлення, яке саме зараз розбивається на рядки для показу (лише потік гри). */
+    private static GuiMessage showing;
+
+    public static void beginChatDisplay(GuiMessage message) {
+        showing = message;
+    }
+
+    public static void endChatDisplay() {
+        showing = null;
+    }
+
+    /* Текст повідомлення для content(): переклад лише для того, що зараз показується. */
+    public static Component chatContentWhileShown(GuiMessage message, Component content) {
+        if (showing != message || message == null) return content;
+        return translateChatForDisplay(content);
     }
 
     /* Рядок скорборду праворуч. Без перекладу повертає оригінал. */

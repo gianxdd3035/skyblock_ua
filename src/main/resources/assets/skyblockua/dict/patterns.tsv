@@ -18,8 +18,16 @@ You received {0} {item} for assisting {any}!	Ти отримав {0} {item} за
 You received loot for assisting {any}!	Ти отримав здобич за допомогу гравцю {any}!
 
 # --- Риболовля й полювання ---
-You caught a {any}!	Ти зловив: {any}!
-You caught an {any}!	Ти зловив: {any}!
+You caught a {item} BRONZE!	Ти зловив: {item} §8§lБРОНЗА§b!
+You caught an {item} BRONZE!	Ти зловив: {item} §8§lБРОНЗА§b!
+You caught a {item} SILVER!	Ти зловив: {item} §7§lСРІБЛО§b!
+You caught an {item} SILVER!	Ти зловив: {item} §7§lСРІБЛО§b!
+You caught a {item} GOLD!	Ти зловив: {item} §6§lЗОЛОТО§b!
+You caught an {item} GOLD!	Ти зловив: {item} §6§lЗОЛОТО§b!
+You caught a {item} DIAMOND!	Ти зловив: {item} §b§lДІАМАНТ§b!
+You caught an {item} DIAMOND!	Ти зловив: {item} §b§lДІАМАНТ§b!
+You caught a {item}!	Ти зловив: {item}!
+You caught an {item}!	Ти зловив: {item}!
 You caught x{0} {any} Shards!	Ти зловив x{0} осколків: {any}!
 A {item} has spawned!	З'явилася істота: {item}!
 An {item} has spawned!	З'явилася істота: {item}!

@@ -75,3 +75,7 @@ scoreboard.tsv
 labels_scoreboard.tsv
 patterns_scoreboard.tsv
 areas.tsv
+chat_played2.tsv
+patterns_chat2.tsv
+names_pets.tsv
+lore_played32.tsv
