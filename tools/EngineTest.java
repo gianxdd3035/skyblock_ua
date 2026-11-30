@@ -269,8 +269,10 @@ public class EngineTest {
         expect(t, "§e[NPC] Jerry§f: Hello there!", Translator.Kind.CHAT, "§e[NPC] Jerry§f: Привіт!");
         /* чат: лічильник повторів від модів і капсовий префікс у власному кольорі */
         Dict cd = new Dict();
-        cd.load("chat.tsv", new StringReader("RARE DROP!\tРІДКІСНИЙ ДРОП!\nYour inventory is full!\tТвій інвентар заповнено!\nYou dropped {0}x Bone!\tТобі випало {0}x кістки!\n"));
-        cd.load("patterns.tsv", new StringReader("You dropped {0}x {item}!\tТобі випало {0}x {item}!\nYou caught a {any}!\tТи зловив: {any}!\n"));
+        cd.load("chat.tsv", new StringReader("RARE DROP!\tРІДКІСНИЙ ДРОП!\nYour inventory is full!\tТвій інвентар заповнено!\nYou dropped {0}x Bone!\tТобі випало {0}x кістки!\n"
+                + "HOPPITY'S HUNT You found {0} eggs!\tПОЛЮВАННЯ ХОППІТІ Ти знайшов {0} яєць!\n"));
+        cd.load("patterns.tsv", new StringReader("You dropped {0}x {item}!\tТобі випало {0}x {item}!\nYou caught a {any}!\tТи зловив: {any}!\n"
+                + "HOPPITY'S HUNT You met {any}!\tПОЛЮВАННЯ ХОППІТІ Ти зустрів {any}!\n"));
         cd.load("names_x.tsv", new StringReader("Enchanted Bone\tЗачарована кістка\n"));
         Translator<TStyle> ct = new Translator<>(OPS);
         ct.setDict(cd);
@@ -278,8 +280,25 @@ public class EngineTest {
         expect(ct, "§6§lRARE DROP! §fYou dropped §a2x Bone§f!", Translator.Kind.CHAT, "§6§lРІДКІСНИЙ ДРОП! §fТобі випало §a2x§f кістки!");
         expect(ct, "§6§lRARE DROP! §fYou dropped §9Something§f!", Translator.Kind.CHAT, "§6§lРІДКІСНИЙ ДРОП! §fYou dropped §9Something§f!");
         /* шаблон: назва предмета перекладається й зберігає свій колір */
-        expect(ct, "§6§lRARE DROP! §fYou dropped §a3x §9Enchanted Bone§f!", Translator.Kind.CHAT, "§6§lРІДКІСНИЙ ДРОП! §fТобі випало §a3§fx §9Зачарована кістка§f!");
+        expect(ct, "§6§lRARE DROP! §fYou dropped §a3x §9Enchanted Bone§f!", Translator.Kind.CHAT, "§6§lРІДКІСНИЙ ДРОП! §fТобі випало §a3x §9Зачарована кістка§f!");
         expect(ct, "§7You caught a §cFrog Man§7!", Translator.Kind.CHAT, "§7Ти зловив: §cFrog Man§7!");
+        /* кролики Хоппіті: ім'я з rabbits*.tsv лише в {rabbit} і в меню, деінде — звичайна назва */
+        Dict rd = new Dict();
+        rd.load("names_r.tsv", new StringReader("Carrot\tМорква\n"));
+        rd.load("rabbits.tsv", new StringReader("Carrot\tМорквинка\n"));
+        rd.load("patterns_r.tsv", new StringReader("You found {rabbit}!\tТи знайшов кролика: {rabbit}!\n"));
+        Translator<TStyle> rt = new Translator<>(OPS);
+        rt.setDict(rd);
+        expect(rt, "§aCarrot", Translator.Kind.NAME, "§aМорква");
+        expect(rt, "§7You found §aCarrot§7!", Translator.Kind.CHAT, "§7Ти знайшов кролика: §aМорквинка§7!");
+        List<Seg<TStyle>> rabbitName = rt.translateRabbitName(parse("§aCarrot"));
+        if (rabbitName == null || !Lines.legacy(rabbitName, OPS).equals("§aМорквинка")) {
+            failures++;
+            System.out.println("FAIL: rabbit menu name -> " + (rabbitName == null ? null : Lines.legacy(rabbitName, OPS)));
+        }
+        /* короткий текст після капсового префікса: основний колір — текст, а не префікс */
+        expect(ct, "§d§lHOPPITY'S HUNT §7You found §a3 §7eggs!", Translator.Kind.CHAT, "§d§lПОЛЮВАННЯ ХОППІТІ§7 Ти знайшов §a3§7 яєць!");
+        expect(ct, "§d§lHOPPITY'S HUNT §7You met §fBilbo§7!", Translator.Kind.CHAT, "§d§lПОЛЮВАННЯ ХОППІТІ§7 Ти зустрів §fBilbo§7!");
         /* кнопки з різними подіями: перекладаються по шматках */
         List<Seg<TStyle>> buttons = List.of(
                 new Seg<>("[", new TStyle('8', "", "")),

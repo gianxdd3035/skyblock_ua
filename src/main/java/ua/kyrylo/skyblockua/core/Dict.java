@@ -17,6 +17,8 @@ import java.util.Map;
  *                        Рід (m/f/n/p) потрібен, щоб узгодити рефорж; якщо його немає,
  *                        мод визначає рід за першим словом перекладу (UaGender).
  *  - labels*.tsv       — підписи перед двокрапкою: "Strength" -> "Сила";
+ *  - rabbits*.tsv      — імена шоколадних кроликів Хоппіті: лише в меню Хоппіті й у шаблонах з {rabbit},
+ *                        бо багато імен збігаються зі словами ("Carrot", "Egg", "Copper");
  *  - tokens*.tsv       — слова, які замінюються будь-де в рядку: "RIGHT CLICK" -> "ПКМ";
  *  - reforges*.tsv     — рефоржі: "Fierce<TAB>Лютий<TAB>Люта<TAB>Люте<TAB>Люті" (ч, ж, с, мн);
  *  - armor_pieces*.tsv — частини броні: "Helmet<TAB>шолом<TAB>m";
@@ -31,7 +33,7 @@ import java.util.Map;
  */
 public final class Dict {
 
-    public enum Section { LINES, NAMES, LABELS, TOKENS, ARMOR_SETS, NPCS, STATS }
+    public enum Section { LINES, NAMES, LABELS, TOKENS, ARMOR_SETS, NPCS, STATS, RABBITS }
 
     /* Частина броні: український іменник і його рід. */
     public record Piece(String english, String ukrainian, char gender) {
@@ -61,6 +63,7 @@ public final class Dict {
         if (f.startsWith("armor_sets")) return Section.ARMOR_SETS;
         if (f.startsWith("npcs")) return Section.NPCS;
         if (f.startsWith("stats")) return Section.STATS;
+        if (f.startsWith("rabbits")) return Section.RABBITS;
         return Section.LINES;
     }
 

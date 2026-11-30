@@ -2,12 +2,16 @@ package ua.kyrylo.skyblockua;
 
 import com.google.common.collect.MapMaker;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.multiplayer.chat.GuiMessage;
 import net.minecraft.client.multiplayer.ServerData;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
 import net.minecraft.util.FormattedCharSequence;
+import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.inventory.Slot;
+import net.minecraft.world.item.ItemStack;
 import ua.kyrylo.skyblockua.core.Lines;
 import ua.kyrylo.skyblockua.core.Seg;
 import ua.kyrylo.skyblockua.core.Translator;
@@ -18,6 +22,8 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Optional;
+import java.util.Set;
+import java.util.regex.Pattern;
 
 /*
  * Міст між Minecraft і рушієм перекладу:
@@ -223,6 +229,11 @@ public final class Bridge {
         if (sequence == null || !Config.get().translateLore || !active()) return sequence;
         List<Seg<Style>> segs = flatten(sequence);
         if (segs.isEmpty()) return sequence;
+        if (kind == Translator.Kind.ANY && customLoadoutName(Lines.plain(segs))) return sequence;
+        if (kind == Translator.Kind.ANY) {
+            List<Seg<Style>> rabbit = rabbitMenuName(segs);
+            if (rabbit != null) return build(rabbit).getVisualOrderText();
+        }
         String key = kind.ordinal() + "|" + Lines.legacy(segs, OPS);
         Optional<FormattedCharSequence> cached = SEQ_CACHE.get(key);
         if (cached == null) {
@@ -231,6 +242,46 @@ public final class Bridge {
             SEQ_CACHE.put(key, cached);
         }
         return cached.orElse(sequence);
+    }
+
+    /*
+     * Комплекти (меню Loadouts) гравець може називати як завгодно: "Mining", "Slayer" тощо.
+     * Таку назву не перекладаємо, інакше вона перетвориться на «Гірництво» чи збіжиться з чимось
+     * зі словника. Перекладається лише стандартна назва "Loadout 3" (→ «Комплект №3»)
+     * і кнопки меню. Перевіряємо лише в самому меню: рядок має збігатися з назвою предмета в ньому.
+     */
+    private static final Pattern LOADOUTS_TITLE = Pattern.compile("(?:\\(\\d+/\\d+\\) )?Loadouts?");
+    private static final Pattern DEFAULT_LOADOUT = Pattern.compile("Loadout \\d+");
+    private static final Set<String> LOADOUT_BUTTONS = Set.of("Go Back", "Close", "Next Page", "Previous Page", "Loadouts");
+
+    static boolean customLoadoutName(String plain) {
+        String name = plain.strip();
+        if (name.isEmpty() || DEFAULT_LOADOUT.matcher(name).matches() || LOADOUT_BUTTONS.contains(name)) return false;
+        return isItemNameInMenu(name, title -> LOADOUTS_TITLE.matcher(title).matches());
+    }
+
+    /*
+     * Кролики Хоппіті мають імена-слова ("Carrot", "Egg", "Copper", "Magic"), тому їх перекладаємо
+     * лише як назви предметів у меню Хоппіті (колекція, крамниця): там "Carrot" — «Морквинка», а не «Морква».
+     */
+    static List<Seg<Style>> rabbitMenuName(List<Seg<Style>> segs) {
+        String name = Lines.plain(segs).strip();
+        if (name.isEmpty()) return null;
+        if (!isItemNameInMenu(name, title -> title.contains("Hoppity"))) return null;
+        return TRANSLATOR.translateRabbitName(segs);
+    }
+
+    /* Чи відкрите меню з потрібним заголовком і чи рядок — назва якогось предмета в ньому (без інвентаря гравця). */
+    private static boolean isItemNameInMenu(String name, java.util.function.Predicate<String> titleMatches) {
+        Minecraft mc = Minecraft.getInstance();
+        if (mc == null || mc.gui == null || !(mc.gui.screen() instanceof AbstractContainerScreen<?> screen)) return false;
+        if (!titleMatches.test(screen.getTitle().getString())) return false;
+        for (Slot slot : screen.getMenu().slots) {
+            if (slot.container instanceof Inventory) continue;
+            ItemStack stack = slot.getItem();
+            if (!stack.isEmpty() && stack.getHoverName().getString().strip().equals(name)) return true;
+        }
+        return false;
     }
 
     /* Як translate(), але повертає оригінал, якщо перекладу немає або переклад зараз вимкнено. */
@@ -251,17 +302,60 @@ public final class Bridge {
     public static Component translate(Component component, Translator.Kind kind) {
         List<Seg<Style>> segs = flatten(component);
         if (segs.isEmpty()) return null;
+        if ((kind == Translator.Kind.NAME || kind == Translator.Kind.ANY) && customLoadoutName(Lines.plain(segs))) {
+            return null;
+        }
+        if (kind == Translator.Kind.NAME || kind == Translator.Kind.ANY) {
+            List<Seg<Style>> rabbit = rabbitMenuName(segs);
+            if (rabbit != null) return build(rabbit);
+        }
         if (kind == Translator.Kind.CHAT) {
-            List<Seg<Style>> r = TRANSLATOR.translate(segs, kind);
+            List<Seg<Style>> r = translateLines(segs, kind);
             return r == null ? null : build(r);
         }
         String key = kind.ordinal() + "|" + Lines.legacy(segs, OPS);
         Optional<Component> cached = CACHE.get(key);
         if (cached != null) return cached.orElse(null);
-        List<Seg<Style>> r = TRANSLATOR.translate(segs, kind);
+        List<Seg<Style>> r = translateLines(segs, kind);
         Component result = r == null ? null : build(r);
         CACHE.put(key, Optional.ofNullable(result));
         return result;
+    }
+
+    /*
+     * Повідомлення з кількох рядків ("Ти мусиш двічі натиснути...\nЦе можна вимкнути...",
+     * "-----\n[MVP+] gianxdd entered Glacite Mineshafts!\n-----") перекладаємо по рядку:
+     * цілим воно не знайдеться в словнику, і раніше лишався лише переклад окремих слів.
+     */
+    private static List<Seg<Style>> translateLines(List<Seg<Style>> segs, Translator.Kind kind) {
+        if (Lines.plain(segs).indexOf('\n') < 0) return TRANSLATOR.translate(segs, kind);
+        List<List<Seg<Style>>> lines = new ArrayList<>();
+        List<Style> breaks = new ArrayList<>();
+        List<Seg<Style>> current = new ArrayList<>();
+        for (Seg<Style> seg : segs) {
+            String t = seg.text();
+            int from = 0;
+            for (int i = 0; i < t.length(); i++) {
+                if (t.charAt(i) != '\n') continue;
+                if (i > from) current.add(new Seg<>(t.substring(from, i), seg.style()));
+                lines.add(current);
+                breaks.add(seg.style());
+                current = new ArrayList<>();
+                from = i + 1;
+            }
+            if (from < t.length()) current.add(new Seg<>(t.substring(from), seg.style()));
+        }
+        lines.add(current);
+        boolean any = false;
+        List<Seg<Style>> out = new ArrayList<>();
+        for (int i = 0; i < lines.size(); i++) {
+            List<Seg<Style>> line = lines.get(i);
+            List<Seg<Style>> r = line.isEmpty() ? null : TRANSLATOR.translate(line, kind);
+            if (r != null) any = true;
+            out.addAll(r != null ? r : line);
+            if (i < breaks.size()) out.add(new Seg<>("\n", breaks.get(i)));
+        }
+        return any ? out : null;
     }
 
     /*

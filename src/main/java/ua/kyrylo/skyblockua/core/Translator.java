@@ -341,6 +341,11 @@ public final class Translator<S> {
                 j++;
             }
         }
+        /* капсовий префікс ("HOPPITY'S HUNT", "LOOT SHARE") свого кольору не визначає основний колір */
+        int lead = capsLeadLength(text);
+        boolean restHasLetters = false;
+        for (int i = lead; i < text.length(); i++) if (!excluded[i] && Character.isLetter(text.charAt(i))) restHasLetters = true;
+        if (lead > 0 && restHasLetters) for (int i = 0; i < lead; i++) excluded[i] = true;
         java.util.Map<String, Integer> letters = new java.util.LinkedHashMap<>();
         java.util.Map<String, S> styles = new java.util.HashMap<>();
         for (int i = 0; i < text.length(); i++) {
@@ -444,7 +449,158 @@ public final class Translator<S> {
             i++;
         }
         if (slots.size() > 32) return null;
-        return new Restyled(out.toString(), base, slots);
+        String colored = capsLead(line, s, text, 0, out.toString(), base, slots);
+        return new Restyled(colored, base, slots);
+    }
+
+    /*
+     * Довжина капсового початку рядка: слова без малих літер ("LOOT SHARE", "СПІЛЬНА ЗДОБИЧ")
+     * до першого слова з малими літерами. 0 — якщо такого початку нема або він займає весь рядок.
+     */
+    private static int capsLeadLength(String t) {
+        int i = 0, end = 0, letters = 0;
+        while (i < t.length()) {
+            while (i < t.length() && t.charAt(i) == ' ') i++;
+            int ws = i;
+            boolean hasLetter = false, lower = false, slotChar = false;
+            while (i < t.length() && t.charAt(i) != ' ') {
+                char c = t.charAt(i);
+                if (c >= Lines.SLOT0 && c < Lines.SLOT0 + 64) slotChar = true;
+                if (Character.isLetter(c)) {
+                    hasLetter = true;
+                    if (Character.isLowerCase(c)) lower = true;
+                }
+                i++;
+            }
+            if (ws == i) break;
+            if (slotChar || lower || !hasLetter) break;
+            for (int k = ws; k < i; k++) if (Character.isLetter(t.charAt(k))) letters++;
+            end = i;
+        }
+        if (letters < 2) return 0;
+        String rest = t.substring(end);
+        boolean restHasLower = false;
+        for (int k = 0; k < rest.length(); k++) if (Character.isLowerCase(rest.charAt(k))) restHasLower = true;
+        return restHasLower ? end : 0;
+    }
+
+    /*
+     * Hypixel часто пише капсовий префікс своїм кольором: "§e§lLOOT SHARE §fYou received ...".
+     * Якщо в оригіналі (з позиції from) такий префікс є і він іншого кольору, ніж основний текст,
+     * капсовий початок перекладу ("СПІЛЬНА ЗДОБИЧ") фарбуємо так само — через слот.
+     */
+    private String capsLead(List<Seg<S>> line, int s, String text, int from, String value, S base, List<List<Seg<S>>> slots) {
+        if (value.indexOf('\u00A7') >= 0) return value;
+        int src = capsLeadLength(text.substring(from));
+        if (src == 0) return value;
+        S lead = null;
+        String leadCodes = null;
+        for (int k = from; k < from + src; k++) {
+            if (!Character.isLetter(text.charAt(k))) continue;
+            S st = Lines.styleAt(line, s + k);
+            String codes = ops.legacy(st);
+            if (lead == null) {
+                lead = st;
+                leadCodes = codes;
+            } else if (!codes.equals(leadCodes)) {
+                return value;
+            }
+        }
+        if (lead == null || leadCodes.equals(ops.legacy(base))) return value;
+        int dst = capsLeadLength(value);
+        if (dst == 0) return value;
+        List<Seg<S>> run = new ArrayList<>();
+        run.add(new Seg<>(value.substring(0, dst), lead));
+        return slot(slots, run) + value.substring(dst);
+    }
+
+    /*
+     * Шаблон: кожен шматок тексту між підстановками фарбуємо кольором відповідного шматка
+     * оригіналу ("Ти продав {item} за {1} монет!" ← "§aYou sold ... §afor ..."), якщо підстановки
+     * стоять у тому самому порядку. Інакше лишається один основний колір.
+     */
+    private String styleLiterals(List<Seg<S>> line, int s, Matcher m, int groups, String value, S base, List<List<Seg<S>>> slots) {
+        if (value.indexOf('\u00A7') >= 0) return value;
+        String text = m.group();
+        /* шматки ключа між групами */
+        int[][] chunks = new int[groups + 1][];
+        int prev = 0;
+        for (int i = 0; i < groups; i++) {
+            chunks[i] = new int[]{prev, m.start(i + 1)};
+            prev = m.end(i + 1);
+        }
+        chunks[groups] = new int[]{prev, m.end()};
+        String baseCodes = ops.legacy(base);
+        StringBuilder out = new StringBuilder();
+        int expected = 0, litStart = 0;
+        for (int k = 0; k <= value.length(); k++) {
+            boolean end = k == value.length();
+            char c = end ? 0 : value.charAt(k);
+            boolean isSlot = !end && c >= Lines.SLOT0 && c < Lines.SLOT0 + groups;
+            if (!end && !isSlot) continue;
+            String lit = value.substring(litStart, k);
+            int chunk = Math.min(expected, groups);
+            int[] range = chunks[chunk];
+            String styledLit = lit;
+            if (chunk == 0) {
+                /* "§d§lHOPPITY'S HUNT §7You found ..." — префікс своїм кольором, решта шматка своїм */
+                String head = text.substring(0, range[1]);
+                int src = capsLeadLength(head);
+                S rest = dominantLetters(line, s, src > 0 ? new int[]{src, range[1]} : range, base);
+                styledLit = capsLead(line, s, head, 0, lit, rest, slots);
+                if (!styledLit.equals(lit) && !ops.legacy(rest).equals(baseCodes)) {
+                    String remainder = styledLit.substring(1);
+                    if (hasLetter(remainder)) {
+                        List<Seg<S>> run = new ArrayList<>();
+                        run.add(new Seg<>(remainder, rest));
+                        styledLit = styledLit.charAt(0) + String.valueOf(slot(slots, run));
+                    }
+                }
+            }
+            S st = dominantLetters(line, s, range, null);
+            if (st != null && !ops.legacy(st).equals(baseCodes) && hasLetter(lit) && styledLit.equals(lit)) {
+                List<Seg<S>> run = new ArrayList<>();
+                run.add(new Seg<>(lit, st));
+                styledLit = String.valueOf(slot(slots, run));
+            }
+            out.append(styledLit);
+            if (isSlot) {
+                if (c - Lines.SLOT0 != expected) return value;
+                expected++;
+                out.append(c);
+            }
+            litStart = k + 1;
+        }
+        return expected == groups ? out.toString() : value;
+    }
+
+    /* Стиль, яким написано найбільше літер у шматку [range) ключа; fallback — якщо літер нема. */
+    private S dominantLetters(List<Seg<S>> line, int s, int[] range, S fallback) {
+        java.util.Map<String, Integer> count = new java.util.HashMap<>();
+        java.util.Map<String, S> styles = new java.util.HashMap<>();
+        String plain = Lines.plain(line);
+        for (int k = range[0]; k < range[1]; k++) {
+            int abs = s + k;
+            if (abs >= plain.length() || !Character.isLetter(plain.charAt(abs))) continue;
+            S st = Lines.styleAt(line, abs);
+            String codes = ops.legacy(st);
+            count.merge(codes, 1, Integer::sum);
+            styles.putIfAbsent(codes, st);
+        }
+        S best = fallback;
+        int max = 0;
+        for (java.util.Map.Entry<String, Integer> en : count.entrySet()) {
+            if (en.getValue() > max) {
+                max = en.getValue();
+                best = styles.get(en.getKey());
+            }
+        }
+        return best;
+    }
+
+    private static boolean hasLetter(String t) {
+        for (int i = 0; i < t.length(); i++) if (Character.isLetter(t.charAt(i))) return true;
+        return false;
     }
 
     /* Додати слот і повернути його позначку для тексту перекладу */
@@ -713,6 +869,16 @@ public final class Translator<S> {
                         continue patterns;
                     }
                 }
+                if (name.startsWith("rabbit")) {
+                    /* ім'я кролика: шукаємо лише серед кроликів, щоб "Carrot" став «Морквинкою», а не «Морквою» */
+                    String core = captured.strip();
+                    String tr = translateNpcs ? d.get(Dict.Section.RABBITS, core) : null;
+                    if (tr != null) {
+                        int lead = captured.indexOf(core);
+                        segs = new ArrayList<>(Lines.slice(line, gs, gs + lead));
+                        Lines.appendLegacy(segs, tr, Lines.styleAt(line, gs + lead), ops);
+                    }
+                }
                 if (name.startsWith("stat")) {
                     /* "\u2741 Strength" -> значок лишається, назва — у родовому відмінку ("сили") */
                     int skip = 0;
@@ -726,10 +892,28 @@ public final class Translator<S> {
                 if (segs == null) segs = Lines.slice(line, gs, ge);
                 value = value.replace("{" + name + "}", String.valueOf(slot(slots, segs)));
             }
+            value = styleLiterals(line, s, m, p.groups.size(), value, base, slots);
             List<Seg<S>> r = Lines.replaceRange(line, s, e, value, ops, base, slots);
             if (r != null) return r;
         }
         return null;
+    }
+
+    /*
+     * Назва предмета в меню Хоппіті — ім'я кролика ("§aBilbo" -> «§aБільбо»).
+     * Викликається лише для назв предметів у цих меню, тому "Carrot" деінде лишається «Морквою».
+     */
+    public List<Seg<S>> translateRabbitName(List<Seg<S>> line) {
+        Dict d = dict;
+        if (d == null || !translateNpcs || line == null || line.isEmpty()) return null;
+        String text = Lines.plain(line);
+        int s = 0, e = text.length();
+        while (s < e && Character.isWhitespace(text.charAt(s))) s++;
+        while (e > s && Character.isWhitespace(text.charAt(e - 1))) e--;
+        if (s >= e) return null;
+        String ua = d.get(Dict.Section.RABBITS, text.substring(s, e));
+        if (ua == null) return null;
+        return Lines.replaceRange(line, s, e, ua, ops);
     }
 
     private List<Seg<S>> npcPrefixName(List<Seg<S>> line, int start, String core, Dict d) {
@@ -870,6 +1054,7 @@ public final class Translator<S> {
      */
     private S literalStyle(List<Seg<S>> line, int s, Matcher m, int groupCount) {
         java.util.Map<S, Integer> letters = new java.util.LinkedHashMap<>();
+        int lead = capsLeadLength(m.group());
         int pos = 0;
         for (Seg<S> seg : line) {
             String t = seg.text();
@@ -886,6 +1071,7 @@ public final class Translator<S> {
                     }
                 }
                 /* літера важить більше за розділовий знак: "|" враховується, лише коли літер нема */
+                if (!inGroup && rel < lead) inGroup = true;
                 if (!inGroup) letters.merge(seg.style(), Character.isLetter(ch) ? 1000 : 1, Integer::sum);
             }
             pos += t.length();

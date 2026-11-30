@@ -37,7 +37,7 @@ An {any} fell from the Tree!	З дерева впала істота: {any}!
 - A wild {any} appeared! ({0})	- З'явилася дика істота: {any}! ({0})
 
 # --- Улюбленці ---
-Autopet equipped your [Lvl {0}] {any}! VIEW RULE	Автопет екіпірував твого улюбленця [Рів. {0}] {any}! ПЕРЕГЛЯНУТИ ПРАВИЛО
+Autopet equipped your [Lvl {0}] {any}! VIEW RULE	§cАвтопет §eекіпірував твого улюбленця §7[Рів. {0}] {any}§e! §a§lПЕРЕГЛЯНУТИ ПРАВИЛО
 You summoned your {any}!	Ти викликав улюбленця: {any}!
 You despawned your {any}!	Ти прибрав улюбленця: {any}!
 Your {any} leveled up to level {0}!	Твій улюбленець {any} досяг рівня {0}!
@@ -46,8 +46,8 @@ Your {any} leveled up to level {0}!	Твій улюбленець {any} дося
 {any} placed a bid of {0} Coins!	{any} робить ставку: {0} монет!
 {any} collected an auction for {0} coins!	{any} отримує {0} монет з аукціону!
 [Bazaar] Claimed {0} coins from selling {1}x {item} at {2} each!	[Базар] Отримано {0} монет за продаж {1}x {item} по {2} за штуку!
-[Bazaar] Your Sell Offer for {0}x {item} was filled!	[Базар] Твою пропозицію продажу {0}x {item} виконано!
-[Bazaar] Your Buy Order for {0}x {item} was filled!	[Базар] Твоє замовлення на купівлю {0}x {item} виконано!
+[Bazaar] Your Sell Offer for {0}x {item} was filled!	§6[Базар] §eТвою §6пропозицію продажу §a{0}§7x {item} §eвиконано!
+[Bazaar] Your Buy Order for {0}x {item} was filled!	§6[Базар] §eТвоє §aзамовлення на купівлю §a{0}§7x {item} §eвиконано!
 
 # --- Інше ---
 {any} joined the lobby!	{any} заходить у лобі!
@@ -97,8 +97,6 @@ Enchanted Book ({item})	Зачарована книга ({item})
 {known} RNG Meter	Лічильник РНГ: {known}
 {known} Drops	Здобич: {known}
 {known} Recipes	Рецепти: {known}
-[Sacks] {0} items. (Last {1}s.)	[Мішки] {0} предметів. (За {1} с)
-[Sacks] {0} items, {1} items. (Last {2}s.)	[Мішки] {0} предметів, {1} предметів. (За {2} с)
 You Supercrafted {item} x{0}!	Створено суперкрафтом: {item} x{0}!
 [Bazaar] Buy Order Setup! {0}x {item} for {1} coins.	[Базар] Замовлення на купівлю створено! {0}x {item} за {1} монет.
 [Bazaar] Sell Offer Setup! {0}x {item} for {1} coins.	[Базар] Пропозицію продажу створено! {0}x {item} за {1} монет.
@@ -157,16 +155,21 @@ Bestiary Milestone {any}	Віха бестіарію {any}
 {0}x {known}	{0}x {known}
 Milestone {any} Reward	Нагорода віхи {any}
 {any} Bonuses	Бонуси: {any}
-Your [Lv{0}] {known} Stats:	Твої характеристики [Рів.{0}] {known}:
-Your [Lv{0}] {known} (Master) Stats:	Твої характеристики [Рів.{0}] {known} (Майстер):
-Your [Lv{0}] {any} Stats:	Твої характеристики [Рів.{0}] {any}:
+Your [Lv{0}] {known} Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {known}§7:
+Your [Lv{0}] {known} (Master) Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {known} §8(§cМайстер§8)§7:
+Your [Lv{0}] Blessed {known} Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {known} §8(благословенний)§7:
+Your [Lv{0}] Stalwart {known} Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {known} §8(стійкий)§7:
+Your [Lv{0}] Venerable {known} Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {known} §8(шанований)§7:
+Your [Lv{0}] Exalted {known} Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {known} §8(звеличений)§7:
+Your [Lv{0}] Empyrean {known} Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {known} §8(небесний)§7:
+Your [Lv{0}] {any} Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {any}§7:
 {0} {known}  Magic Find	{0} §b магічної удачі §7({known})
 {0} {known}  Strength	{0} §c сили §7({known})
 {0} {known} coins	{0} §7монет ({known})
 {0} {known}  Hunting Fortune	{0} §d фортуни полювання §7({known})
 {0} {known} Hunting XP	{0} §3досвіду полювання §7({known})
 [Bazaar] Cancelled! Refunded {0}x {item} from cancelling Sell Offer!	[Базар] Скасовано! Повернуто {0}x {item} після скасування пропозиції продажу!
-[Bazaar] Your Sell Offer for {0}x {item} was filled! [Go To Orders]	[Базар] Твою пропозицію продажу {0}x {item} виконано! [До замовлень]
+[Bazaar] Your Sell Offer for {0}x {item} was filled! [Go To Orders]	§6[Базар] §eТвою §6пропозицію продажу §a{0}§7x {item} §eвиконано! [До замовлень]
 BIN Auction started for {item}!	Аукціон «Купити зараз» для {item} розпочато!
 {any} created a BIN auction for {item} at {0} coins!	{any} створює аукціон «Купити зараз» для {item} за {0} монет!
 CAUGHT! You cocooned a {known}!	ПОПАВСЯ! Ти загорнув у кокон: {known}!
@@ -175,14 +178,14 @@ CAUGHT! You cocooned a {known}!	ПОПАВСЯ! Ти загорнув у кок�
 {0} Kill Combo {1}☯ Combat Wisdom	{0} комбо вбивств {1}☯ бойової мудрості
 You have just received {0} coins as interest in your co-op bank account!	Ти щойно отримав {0} монет відсотків на рахунок кооперативу!
 You have just received {0} coins as interest in your bank account!	Ти щойно отримав {0} монет відсотків на свій рахунок!
-You equipped {any}!	Ти вдягнув набір {any}!
-[Lv{0}] {known}	[Рів.{0}] {known}
-[Lv{0}] {known} (Master)	[Рів.{0}] {known} (Майстер)
-[Lv{0}] Blessed {known}	[Рів.{0}] {known} (благословенний)
-[Lv{0}] Stalwart {known}	[Рів.{0}] {known} (стійкий)
-[Lv{0}] Venerable {known}	[Рів.{0}] {known} (шанований)
-[Lv{0}] Exalted {known}	[Рів.{0}] {known} (звеличений)
-[Lv{0}] Empyrean {known}	[Рів.{0}] {known} (небесний)
+You equipped {any}!	Ти вдягнув комплект {any}!
+[Lv{0}] {known}	§8[§7Рів.{0}§8] {known}
+[Lv{0}] {known} (Master)	§8[§7Рів.{0}§8] {known} §8(§cМайстер§8)
+[Lv{0}] Blessed {known}	§8[§7Рів.{0}§8] {known} §8(благословенний)
+[Lv{0}] Stalwart {known}	§8[§7Рів.{0}§8] {known} §8(стійкий)
+[Lv{0}] Venerable {known}	§8[§7Рів.{0}§8] {known} §8(шанований)
+[Lv{0}] Exalted {known}	§8[§7Рів.{0}§8] {known} §8(звеличений)
+[Lv{0}] Empyrean {known}	§8[§7Рів.{0}§8] {known} §8(небесний)
 # --- 27.11.2026: колекції, нагороди босів, рецепти ---
 View all your {known}	§7Переглянь «{known}»:
 Progress to {item}: {0}	§7Прогрес до «{item}»: {0}

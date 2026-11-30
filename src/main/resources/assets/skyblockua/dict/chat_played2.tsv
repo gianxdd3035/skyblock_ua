@@ -90,9 +90,9 @@ You have already purchased this!	Ти вже це купив!
 You have already unlocked this!	Ти вже це розблокував!
 Checking escrow for recent transaction...	Перевіряємо ескроу останньої угоди...
 FEAR. You got some rewards from killing a Primal Fear!	СТРАХ. Ти отримав нагороди за вбивство Первісного страху!
-[Sacks] {0} items, {1} item. (Last {2}s.)	[Мішки] {0} предм., {1} предм. (за останні {2} с)
-[Sacks] {0} item, {1} items. (Last {2}s.)	[Мішки] {0} предм., {1} предм. (за останні {2} с)
-[Sacks] {0} item, {1} item. (Last {2}s.)	[Мішки] {0} предм., {1} предм. (за останні {2} с)
+[Sacks] {0} items, {1} item. (Last {2}s.)	§6[Мішки] §a{0}§e предм., §c{1}§e предм.§8 (за останні {2} с)
+[Sacks] {0} item, {1} items. (Last {2}s.)	§6[Мішки] §a{0}§e предм., §c{1}§e предм.§8 (за останні {2} с)
+[Sacks] {0} item, {1} item. (Last {2}s.)	§6[Мішки] §a{0}§e предм., §c{1}§e предм.§8 (за останні {2} с)
 You may only buy up to {0} of this item each day!	Цього предмета можна купити не більше {0} на день!
 Your garden time has been set to Night!	Час у Саду змінено на ніч!
 Your garden time has been set to Day!	Час у Саду змінено на день!

@@ -40,9 +40,9 @@ LILY-SPLOSION!	ЛАТАТТЄВИБУХ!
 [WATCHDOG ANNOUNCEMENT]	[ОГОЛОШЕННЯ WATCHDOG]
 
 # --- Мішки, схованка, інвентар ---
-[Sacks] {0} items. (Last {1}s.)	[Мішки] {0} предм. (за останні {1} с)
-[Sacks] {0} item. (Last {1}s.)	[Мішки] {0} предм. (за останні {1} с)
-[Sacks] {0} items, {1} items. (Last {2}s.)	[Мішки] {0} предм., {1} предм. (за останні {2} с)
+[Sacks] {0} items. (Last {1}s.)	§6[Мішки] §a{0}§e предм.§8 (за останні {1} с)
+[Sacks] {0} item. (Last {1}s.)	§6[Мішки] §a{0}§e предм.§8 (за останні {1} с)
+[Sacks] {0} items, {1} items. (Last {2}s.)	§6[Мішки] §a{0}§e предм., §c{1}§e предм.§8 (за останні {2} с)
 You have {0} materials stashed away!	У тебе {0} матеріалів у схованці!
 You have {0} items stashed away!	У тебе {0} предметів у схованці!
 (This totals {0} type of material stashed!)	(Разом {0} вид матеріалів у схованці!)
@@ -87,7 +87,7 @@ New day! Your Sky Mall buff changed!	Новий день! Твій бонус Sk
 New day! Your Lottery buff changed!	Новий день! Твій бонус Лотереї змінився!
 You can disable this messaging by toggling Sky Mall in your /hotm!	Ці повідомлення можна вимкнути, перемкнувши Sky Mall у /hotm!
 RNG Meter - {0} Stored XP	Лічильник РНГ — {0} накопиченого досвіду
-You equipped Loadout {0}!	Ти екіпірував набір {0}!
+You equipped Loadout {0}!	Ти вдягнув комплект №{0}!
 You gained {0} Raffle Ticket!	Ти отримав {0} лотерейний квиток!
 You gained {0} Raffle Tickets!	Ти отримав {0} лотерейних квитків!
 Your radio is weak. Find another enjoyer to boost it.	Твоє радіо слабке. Знайди ще одного поціновувача, щоб його підсилити.

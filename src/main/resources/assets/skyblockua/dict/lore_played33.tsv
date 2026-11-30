@@ -1,0 +1,356 @@
+# Рядки з гри, 33-тя партія (30.11.2026): скринька Пандори, погода, шокобіти, комплекти, поглинання осколків
+# Скринька Пандори
+Pandora's Box ({0}/{1})	Скринька Пандори ({0}/{1})
+Every {0} challenges you complete	§7Кожні §a{0} §7виконані випробування
+adds {0} Health and {1} Strength.	§7дають §c{0} здоров'я §7і §c{1} сили§7.
+Complete {0} challenges for the next	§bВиконай {0} випробувань для наступного
+rarity upgrade!	§bпідвищення рідкісності!
+Completed Challenges: {0}/{1}	§7Виконано випробувань: §a{0}§8/{1}
+Right-click to open Pandora's Box!	§eПКМ, щоб відкрити скриньку Пандори!
+> to open Pandora's Box!	>§e щоб відкрити скриньку Пандори!
+Click in your inventory to add!	§eКлацни в інвентарі, щоб додати!
+challenges in this tier!	§7випробування цього рівня!
+You must complete {0} challenges	§7Треба виконати §c{0} §7випробувань,
+to unlock this tier!	§7щоб відкрити цей рівень!
+This challenge requires you	§7Це випробування вимагає
+to complete {0} challenges	§7виконати §c{0}§7 випробувань,
+to unlock it!	§7щоб його відкрити!
+Common Challenge	Звичайне випробування
+Uncommon Challenge	Незвичайне випробування
+Rare Challenge	Рідкісне випробування
+Epic Challenge	Епічне випробування
+Legendary Challenge	Легендарне випробування
+NOT STARTED	НЕ РОЗПОЧАТО
+INCOMPLETE	НЕ ВИКОНАНО
+COMPLETE	ВИКОНАНО
+Complete the Crystal Nucleus twice	§7Пройди §5Кристалічне ядро §7двічі
+within {0} minutes.	§7за §a{0} хв§7.
+Place in the Top {0} during Jacob's	§7Потрап у §aтоп {0} §7на §eФермерському
+Farming Contest.	§eконкурсі Джейкоба§7.
+Get exactly {0} points from shooting	§7Набери рівно §a{0} очок§7, влучивши
+{0} Red Targets during a Test of	§7в §c{0} червоних мішеней §7під час §eВипробування
+Mastery at the Dojo. ✔	§eмайстерності §7в §eДодзьо§7.§a ✔
+Mastery at the Dojo.	§eмайстерності §7в §eДодзьо§7.
+Place {0}st in damage against an	§7Посядь §6{0}-ше §7місце за шкодою по
+Ender Dragon without using any	§5Ендер-дракону§7, §cне §7завдаючи жодної
+ranged damage. ✔	§7шкоди здалеку.§a ✔
+ranged damage.	§7шкоди здалеку.
+Kill {0} Ghosts in the Dwarven Mines in	§7Убий §c{0} привидів§7 у §2Гномських шахтах §7менш
+under {0} minutes. ✔	§7ніж за §a{0} хв§7.§a ✔
+under {0} minutes.	§7ніж за §a{0} хв§7.
+Reach {0} Intelligence outside	§7Досягни §b{0} інтелекту §7поза
+of dungeons. ✔	§7підземеллями.§a ✔
+of dungeons.	§7підземеллями.
+Blow up {0} Crypts in a single	§7Підірви §a{0} склепів §7за один забіг
+Fish up {0} unique Trophy Fish in	§7Злови §a{0} §7різних §6трофейних риб §7менш
+# Вибухова стріла
+Explosive Arrow: {0}	Вибухова стріла: {0}
+Passive: Explosive	§6Пасивна: вибух
+This arrow explodes after {0}s or on	§7Ця стріла вибухає через §a{0} с §7або при
+impact.	§7влучанні.
+The explosion deals the arrow's	§7Вибух розподіляє шкоду стріли
+damage split to mobs within {0} blocks.	§7між мобами в радіусі §e{0} §7блоків.
+Stats added when shot!	§8Стати додаються під час пострілу!
+Arrows Remaining: {0}	§7Залишилося стріл: §a{0}
+# Погода
+Weather Information	Інформація про погоду
+Weather Alerts	Погодні сповіщення
+To Weather Information	§7До інформації про погоду
+Some islands can be affected by	§7На деяких островах буває
+weather, which grants bonus stats	§bпогода§7, що дає §aбонусні стати
+and perks to everyone on the island!	§7і §dпереваги §7всім на острові!
+There are two types of weather:	§7Є два типи §bпогоди§7:
+• Mild weather occurs after {0}	§8• §6Помірна §7погода настає після §a{0}
+minutes of clear skies.	§7хвилин ясного неба.
+• EXTREME weather replaces every	§8• §cЕКСТРЕМАЛЬНА §7погода замінює кожен
+{0}rd instance of mild weather.	§a{0}-й §7випадок §6помірної §7погоди.
+{0}nd instance of mild weather.	§a{0}-й §7випадок §6помірної §7погоди.
+{0}th instance of mild weather.	§a{0}-й §7випадок §6помірної §7погоди.
+All weather conditions last for {0}	§7Будь-яка погода триває §a{0}
+minutes.	§7хвилин.
+View the various weather conditions	§7Переглянь, яка §bпогода §7буває
+that can affect the Dwarven Mines.	§7у §2Гномських шахтах§7.
+that can affect the Crystal Hollows.	§7у §5Кришталевих печерах§7.
+that can affect the Glacite Tunnels.	§7у §bКрижанітових тунелях§7.
+that can affect the Spider's Den.	§7у §cПавучому лігві§7.
+that can affect The End.	§7у §dКраю§7.
+that can affect the Crimson Isle.	§7на §cБагряному острові§7.
+that can affect the Moonglade Marsh.	§7на §2Місячній галявині§7.
+that can affect the Backwater Bayou.	§7у §2Тихій затоці§7.
+that can affect the Lotus Atoll.	§7на §3Лотосовому атолі§7.
+that can affect the Garden.	§7у §aСаду§7.
+that can affect Jerry's Workshop.	§7у §cМайстерні Джеррі§7.
+Configure which weather you want	§7Вибери, про яку §bпогоду
+Professor Wynd to notify you about.	§7тебе попереджатиме Професор Вінд.
+Click to configure!	§eНатисни, щоб налаштувати!
+^ to configure!	^§e щоб налаштувати!
+Mild Weather	Помірна погода
+EXTREME Weather	ЕКСТРЕМАЛЬНА погода
+Weather alerts are currently OFF	§7Сповіщення зараз §cВИМКНЕНО
+for this weather type!	§7для цього типу погоди!
+Weather alerts are currently ON for	§7Сповіщення зараз §aУВІМКНЕНО §7для
+this weather type!	§7цього типу погоди!
+All players on Jerry's Workshop	§7Усі гравці в §cМайстерні Джеррі
+All players on the Garden receive	§7Усі гравці в §aСаду §7отримують
+All players on the Lotus Atoll	§7Усі гравці на §3Лотосовому атолі
+All players on the Backwater Bayou	§7Усі гравці в §2Тихій затоці
+All players on the Moonglade Marsh	§7Усі гравці на §2Місячній галявині
+All players on the Crimson Isle	§7Усі гравці на §cБагряному острові
+All players on The End receive the	§7Усі гравці в §dКраю §7отримують
+All players in the Crystal Hollows	§7Усі гравці в §5Кришталевих печерах
+All players in the Dwarven Mines	§7Усі гравці в §2Гномських шахтах
+All players on the Spider's Den	§7Усі гравці в §cПавучому лігві
+All players on the Glacite Tunnels	§7Усі гравці в §bКрижанітових тунелях
+receive the following stats during a	§7отримують такі стати під час
+receive the following stats during	§7отримують такі стати під час
+the following stats during Rain:	§7такі стати під час §bдощу§7:
+the following stats during a Blooming:	§7такі стати під час §dцвітіння§7:
+following stats during Wispfall:	§7такі стати під час вогникопаду:
+following stats during a Voidstorm:	§7такі стати під час §5бурі порожнечі§7:
+Rain:	§bдощу§7:
+Blooming:	§dцвітіння§7:
+Tropical Rain:	§bтропічного дощу§7:
+Blossoming:	§dрозквіту§7:
+Smog:	§7смогу:
+Acid Rain:	§aкислотного дощу§7:
+Moonfall:	§9місяцепаду§7:
+Thunderstorm:	§eгрози§7:
+Ashfall:	§8попелопаду§7:
+Wispfall:	§7вогникопаду:
+Voidstorm:	§5бурі порожнечі§7:
+Rockfall:	§7каменепаду:
+Snowstorm:	§fхуртовини§7:
+• Gain {0} more Ice Essence.	§8• §7Отримуєш на §a{0} §7більше §bкрижаної есенції§7.
+• Gain {0} more Sowdust	§8• §7Отримуєш на §a{0} §7більше §2посівного пилу
+• Gain {0} more Forest Whispers.	§8• §7Отримуєш на §a{0} §7більше §3лісових шепотів§7.
+• Gain {0} more Gemstone Powder	§8• §7Отримуєш на §a{0} §7більше §dсамоцвітного пороху
+• Gain {0} more Mithril Powder	§8• §7Отримуєш на §a{0} §7більше §2мітрилового пороху
+• Gain {0} more Glacite Powder.	§8• §7Отримуєш на §a{0} §7більше §bкрижанітового пороху§7.
+• Trophy Frogs are {0} more likely	§8• §2Трофейні жаби §7на §a{0} §7частіше
+to be GOLD or DIAMOND	§7бувають §6§lЗОЛОТИМИ §7чи §b§lДІАМАНТОВИМИ
+• Trophy Fish are {0} more likely to	§8• §6Трофейна риба §7на §a{0} §7частіше
+be GOLD or DIAMOND	§7буває §6§lЗОЛОТОЮ §7чи §b§lДІАМАНТОВОЮ
+• Gain a {0} chance to catch {1}	§8• §7Отримуєш §a{0} §7шансу зловити §a{1}
+pieces of Junk at once!	§7шматки §2мотлоху §7за раз!
+• Superior Dragons are {0} more	§8• §eВищі Дракони §7з'являються на §a{0}
+likely to spawn	§7частіше
+• Rain Slimes spawn around the island.	§8• §aДощові слизи §7з'являються по всьому острову.
+• Toxic Rain Slimes spawn around the island	§8• §aОтруйні дощові слизи §7з'являються по всьому острову
+# Погода в табі
+Rain: for {0}	Дощ: ще {0}
+Blooming: for {0}	Цвітіння: ще {0}
+Tropical Rain: for {0}	Тропічний дощ: ще {0}
+Blossoming: for {0}	Розквіт: ще {0}
+Smog: for {0}	Смог: ще {0}
+Acid Rain: for {0}	Кислотний дощ: ще {0}
+Moonfall: for {0}	Місяцепад: ще {0}
+Thunderstorm: for {0}	Гроза: ще {0}
+Ashfall: for {0}	Попелопад: ще {0}
+Wispfall: for {0}	Вогникопад: ще {0}
+Voidstorm: for {0}	Буря порожнечі: ще {0}
+Rockfall: for {0}	Каменепад: ще {0}
+Snowstorm: for {0}	Хуртовина: ще {0}
+Trophy Frogs:	Трофейні жаби:
+{0} day, {1} hours	{0} д, {1} год
+{0} days, {1} hours	{0} д, {1} год
+{0} day, {1} hour	{0} д, {1} год
+{0} days, {1} hour	{0} д, {1} год
+{0} hours	{0} год
+{0} hour	{0} год
+{0} days	{0} д
+{0} day	{0} д
+{0} Hours ({1})	{0} год ({1})
+({0}/{1}) Combat	({0}/{1}) Бій
+({0}/{1}) Mining	({0}/{1}) Копання
+({0}/{1}) Farming	({0}/{1}) Фермерство
+({0}/{1}) Foraging	({0}/{1}) Лісорубство
+({0}/{1}) Fishing	({0}/{1}) Риболовля
+({0}/{1}) Enchanting	({0}/{1}) Зачарування
+({0}/{1}) Alchemy	({0}/{1}) Алхімія
+({0}/{1}) Taming	({0}/{1}) Приручення
+({0}/{1}) Carpentry	({0}/{1}) Теслярство
+({0}/{1}) Hunting	({0}/{1}) Полювання
+# Шокобіти й шоколадна фабрика
+{0}th Chocolate Milestone	{0}-та шоколадна віха
+{0}st Chocolate Milestone	{0}-ша шоколадна віха
+{0}nd Chocolate Milestone	{0}-га шоколадна віха
+{0}rd Chocolate Milestone	{0}-тя шоколадна віха
+Chocobit #{0}	Шокобіт #{0}
+Chocobit #{0} (NEW!)	Шокобіт #{0} (НОВИЙ!)
+Expire in: {0}d	Спливає через: {0} д
+Chocobits	Шокобіти
+Each Chocobit that you own adds	§7Кожен твій шокобіт додає
+{0}x to your Multiplier.	§6{0}x§7 до твого множника.
+WARNING: To keep your Chocobits,	§c§lУВАГА:§7 Щоб зберегти шокобітів,
+you need to pay a Coin fee every	§7треба сплачувати внесок у монетах
+SkyBlock year!	§7щороку в SkyBlock!
+You currently own {0} Chocobits.	§7Зараз у тебе шокобітів: §a{0}§7.
+Grants {0}x Production Multiplier	§7Дає §6{0}x §7до множника виробництва
+Owned since: Year {0}	§7У тебе з: §6{0} року
+If it expires, you will lose this	§7Якщо термін спливе, ти втратиш цього
+Chocobit and gain {0}	§7шокобіта й отримаєш §6{0}
+Chocolate.	§6шоколаду.
+Add {0} SkyBlock Year to the timer:	§7Додати до таймера §a{0}§7 рік SkyBlock:
+Click to pay the fee!	§eНатисни, щоб сплатити внесок!
+^ to pay the fee!	^§e щоб сплатити внесок!
+^ for more info!	^§e щоб дізнатися більше!
+Here is a list of insider information	§7Ось трохи інсайдерської інформації
+about Chocobits:	§7про шокобітів:
+Chocobits currently in the pool:	§7Шокобітів зараз у пулі:
+Chocobits released this season: {0}	§7Випущено шокобітів цього сезону: §a{0}
+Chocobits you found: {0} (#{1})	§7Ти знайшов шокобітів: §a{0} §7(#{1})
+{0}x (Chocobits)	{0}x (шокобіти)
+Reach {0} Chocolate all-time to	§7Збери §6{0} шоколаду §7за весь час, щоб
+unlock this special Chocolate Rabbit!	§7відкрити цього особливого шоколадного кролика!
+- Purchased in Chocolate Shop.	§7- Куплено в §6Шоколадній крамниці§7.
+DUPLICATE RABBIT! {0} Chocolate	ДУБЛІКАТ КРОЛИКА! {0} шоколаду
+Click to view your Chocolate Factory!	§eНатисни, щоб переглянути свою Шоколадну фабрику!
+Slot cooldown: {0} {1}s	Перезарядка слота: {0} {1}s
+All slots in: {0}h {1} {2}s	Усі слоти через: {0}h {1} {2}s
+On cooldown: {0}h {1} {2}s	Перезарядка: {0}h {1} {2}s
+# Поглинання осколків (атрибути)
+You have {0} Shards from {1} Attribute	§7У тебе §c{0} осколків §7від §a{1} §7атрибута,
+You have {0} Shard from {1} Attribute	§7У тебе §c{0} осколок §7від §a{1} §7атрибута,
+that is not maxed out yet.	§7який ще не прокачано до максимуму.
+Do you want to Syphon them all?	§7Поглинути їх усі?
+Shards to Syphon:	§7Осколки для поглинання:
+Click to confirm!	§eНатисни, щоб підтвердити!
+Requires {0} more Shards to max out	§7Потрібно ще §b{0} §7осколків до максимуму
+Click to mass Syphon!	§eНатисни, щоб поглинути все!
+^ to mass Syphon!	^§e щоб поглинути все!
+Syphon {0} more to level up!	Поглини ще {0}, щоб підвищити рівень!
+> to send to Hunting Box!	>§e щоб надіслати в мисливську скриньку!
+> to move all!	>§e щоб перемістити все!
+Harnessing the power of the End	Черпаючи силу кристалів
+Crystals, the Draconics can	Краю, драконіди здатні
+regenerate their formidable	відновлювати свою грізну
+strength, making them	міць, що робить їх
+near-unstoppable forces.	майже нестримними.
+To Draconic Shard	§7До драконячого осколка
+# Базар: скасоване замовлення
+You will be refunded {0}	§7Тобі повернуть §6{0}
+coins from {0}x missing items.	§6монет §7за §a{0}§7x відсутніх предметів.
+Click to reopen this product's Bazaar page	§7Натисни, щоб знову відкрити сторінку товару на Базарі
+# Аксесуари
+Holds Carnival Masks. Each unique	§7Містить §eкарнавальні маски§7. Кожна унікальна
+Mask within this bag grants {0}	§7маска в цій сумці дає §b{0}
+Intelligence.	§bінтелекту§7.
+Holds New Year Cakes. Each unique	§7Містить новорічні торти. Кожен унікальний
+New Year Cake within this bag grants	§7новорічний торт у цій сумці дає
+Listen, it's for real chums of Moby,	Слухай, це для справжніх друзяк Мобі,
+ok?	гаразд?
+Tracks how many secrets you have	§7Рахує, скільки секретів ти
+discovered in The Catacombs.	§7знайшов у Катакомбах.
+Grants {0} to the base stats of	§7Дає §a{0} §7до базових статів
+your dungeon items per digit on the	§7твоїх предметів підземелля за кожну цифру
+counter. (Max {0})	§7лічильника. (Макс. §a{0}§7)
+Once worn proudly, now covered in	Колись його носили з гордістю, тепер він
+filth and soot.	укритий брудом і кіптявою.
+Earn {0} Pelt from tracker quests.	§7Отримуєш §a{0} §7шкур із завдань на вистеження.
+A mystery was solved!	Загадку розгадано!
+A single strand of hair from	Одна волосина з
+Melody's head.	голови Мелоді.
+Don't hate the player, hate the game.	Не ненавидь гравця — ненавидь гру.
+Like a Rabbit's Foot, but more	Як кроляча лапка, але ще
+useless.	марніша.
+Was it all a test?	Невже це все була перевірка?
+During Jacob's Farming Contest,	§7Під час §eФермерського конкурсу Джейкоба§7,
+grants {0} Farming Fortune to a	§7дає §6{0} фортуни фермерства §7для
+random crop.	§7випадкової культури.
+While on your Garden, grants a buff	§7У твоєму §aСаду §7дає бонус
+depending on the SkyBlock season:	§7залежно від сезону SkyBlock:
+✦ Spring	✦ Весна
+✧ Spring	✧ Весна
+✦ Summer	✦ Літо
+✧ Summer	✧ Літо
+✦ Autumn	✦ Осінь
+✧ Autumn	✧ Осінь
+✦ Winter	✦ Зима
+✧ Winter	✧ Зима
+Earn {0} Copper from Visitors.	§7Отримуєш §a{0} §cміді §7від відвідувачів.
+“Within these pages lie the memories	“На цих сторінках — спогади
+of every creature you've	про кожну істоту, яку ти
+conquered... and those still waiting to	переміг... і про тих, хто досі чекає
+meet you.”	на зустріч із тобою.”
+Adds {0} Damage to the bonus of	§7Додає §c{0} шкоди §7до бонусу
+the Blazetekk™ Ham Radio.	§7рації Blazetekk™.
+Though it may not be bluer visually,	Хай на вигляд він і не синіший,
+it is in spirit.	зате душею — так.
+Can be shown to Goons in place of a	§7Можна показати громилам замість
+Happy Mask for entry into official	§7Щасливої маски, щоб увійти до офіційних
+buildings.	§7будівель.
+An official medal proving your	§7Офіційна медаль, що доводить твою
+eternal support for Dante.	§7вічну підтримку Данте.
+Right-click to activate!	§dПКМ, щоб активувати!
+Enabled: Off	§7Увімкнено: §cНі
+Enabled: On	§7Увімкнено: §aТак
+Internalized: {0}⸎ Soulflow	§7Засвоєно: §3{0}⸎ потоку душ
+# Магічна куля (відповіді)
+✦ It is certain.	✦ Безперечно.
+✧ It is certain.	✧ Безперечно.
+✦ It is decidedly so.	✦ Безумовно так.
+✧ It is decidedly so.	✧ Безумовно так.
+✦ Without a doubt.	✦ Без жодного сумніву.
+✧ Without a doubt.	✧ Без жодного сумніву.
+✦ Yes definitely.	✦ Так, однозначно.
+✧ Yes definitely.	✧ Так, однозначно.
+✦ Yes - definitely.	✦ Так, однозначно.
+✧ Yes - definitely.	✧ Так, однозначно.
+✦ You may rely on it.	✦ Можеш на це покластися.
+✧ You may rely on it.	✧ Можеш на це покластися.
+✦ As I see it, yes.	✦ Як на мене — так.
+✧ As I see it, yes.	✧ Як на мене — так.
+✦ Most likely.	✦ Найімовірніше.
+✧ Most likely.	✧ Найімовірніше.
+✦ Outlook good.	✦ Перспективи добрі.
+✧ Outlook good.	✧ Перспективи добрі.
+✦ Yes.	✦ Так.
+✧ Yes.	✧ Так.
+✦ Signs point to yes.	✦ Знаки кажуть «так».
+✧ Signs point to yes.	✧ Знаки кажуть «так».
+✦ Reply hazy, try again.	✦ Відповідь туманна, спробуй ще.
+✧ Reply hazy, try again.	✧ Відповідь туманна, спробуй ще.
+✦ Ask again later.	✦ Запитай пізніше.
+✧ Ask again later.	✧ Запитай пізніше.
+✦ Better not tell you now.	✦ Краще поки не казати.
+✧ Better not tell you now.	✧ Краще поки не казати.
+✦ Cannot predict now.	✦ Зараз не передбачити.
+✧ Cannot predict now.	✧ Зараз не передбачити.
+✦ Concentrate and ask again.	✦ Зосередься й запитай ще.
+✧ Concentrate and ask again.	✧ Зосередься й запитай ще.
+✦ Don't count on it.	✦ Не розраховуй на це.
+✧ Don't count on it.	✧ Не розраховуй на це.
+✦ My reply is no.	✦ Моя відповідь — ні.
+✧ My reply is no.	✧ Моя відповідь — ні.
+✦ My sources say no.	✦ Мої джерела кажуть «ні».
+✧ My sources say no.	✧ Мої джерела кажуть «ні».
+✦ Outlook not so good.	✦ Перспективи так собі.
+✧ Outlook not so good.	✧ Перспективи так собі.
+✦ Very doubtful.	✦ Дуже сумнівно.
+✧ Very doubtful.	✧ Дуже сумнівно.
+# Комплекти (Loadouts): перекладаємо лише стандартну назву "Loadout N"
+({0}/{1}) Loadouts	({0}/{1}) Комплекти
+Loadout {0} needs to be customized before you can equip it!	Комплект №{0} треба налаштувати, перш ніж вдягати!
+# Чат
+HOPPITY'S HUNT You found Chocobit #{0}!	§d§lПОЛЮВАННЯ ХОППІТІ §7Ти знайшов §cшокобіта #{0}§7!
+Successfully extended the life of Chocobit #{0} by {1} SkyBlock Year!	Термін шокобіта #{0} продовжено на {1} рік SkyBlock!
+Added to your Chocobit Menu!	Додано до твого меню шокобітів!
+Added to your Chocobit Menu! ({0})	Додано до твого меню шокобітів! ({0})
+you received {0} Chocolate!	§7ти отримав §6{0} шоколаду§7!
+New buff: Gain {0} more Powder while mining.	Новий бонус: отримуєш на {0} більше пороху під час копання.
+New buff: {0} Pickaxe Ability cooldowns.	Новий бонус: {0} до перезарядки здібностей кайла.
+New buff: Gain {0}x Titanium drops.	Новий бонус: отримуєш у {0}x більше титану.
+New buff: {0}x chance to find Golden and Diamond Goblins.	Новий бонус: у {0}x вищий шанс знайти золотих і діамантових гоблінів.
+New buff: Gain {0} Mining Speed.	Новий бонус: отримуєш {0} швидкості копання.
+New buff: Gain {0} ⸕ Mining Speed.	Новий бонус: отримуєш {0} ⸕ швидкості копання.
+New buff: Gain {0} Mining Fortune.	Новий бонус: отримуєш {0} фортуни копання.
+New buff: Gain {0} ☘ Mining Fortune.	Новий бонус: отримуєш {0} ☘ фортуни копання.
+# Хоппіті: де знайдено яйце
+near the entrance	біля входу
+near Jessica	біля Джессіки
+near a waterfall	біля водоспаду
+near a pond	біля ставка
+on a lily pad	на листку латаття
+Thank you for bringing me this rabbit!	Дякую, що приніс мені цього кролика!
+NEW RABBIT! {0}x Production Multiplier!	§d§lНОВИЙ КРОЛИК! §6{0}x §7до множника виробництва!
+NEW RABBIT! {0} Chocolate and {1}x Chocolate per second!	§d§lНОВИЙ КРОЛИК! §6{0} шоколаду §7і §6{1}x шоколаду §7за секунду!

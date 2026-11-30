@@ -82,3 +82,7 @@ lore_played32.tsv
 labels_tab.tsv
 tab.tsv
 patterns_tab.tsv
+lore_played33.tsv
+names_played9.tsv
+patterns_misc.tsv
+rabbits.tsv

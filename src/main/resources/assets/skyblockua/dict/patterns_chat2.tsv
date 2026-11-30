@@ -1,8 +1,10 @@
 # Шаблони повідомлень чату з назвами. {item} — назва з наших словників (або як є), {any} — будь-який текст.
-HOPPITY'S HUNT You found a {item}!	ПОЛЮВАННЯ ХОППІТІ Ти знайшов: {item}!
-HOPPITY'S HUNT You found an {item}!	ПОЛЮВАННЯ ХОППІТІ Ти знайшов: {item}!
-HOPPITY'S HUNT A {item} has appeared!	ПОЛЮВАННЯ ХОППІТІ З'явилося {item}!
-HOPPITY'S HUNT An {item} has appeared!	ПОЛЮВАННЯ ХОППІТІ З'явилося {item}!
+# яйце з місцем: "Chocolate Dinner Egg near a pond" — {known} ловить "Chocolate Dinner" (є в names_played9), місце — окремим рядком у lore_played33
+HOPPITY'S HUNT You found a {known} Egg {item}!	§d§lПОЛЮВАННЯ ХОППІТІ §7Ти знайшов: {known} §7{item}!
+HOPPITY'S HUNT You found a {item}!	§d§lПОЛЮВАННЯ ХОППІТІ §7Ти знайшов: {item}§7!
+HOPPITY'S HUNT You found an {item}!	§d§lПОЛЮВАННЯ ХОППІТІ §7Ти знайшов: {item}§7!
+HOPPITY'S HUNT A {item} has appeared!	§d§lПОЛЮВАННЯ ХОППІТІ §7З'явилося {item}§7!
+HOPPITY'S HUNT An {item} has appeared!	§d§lПОЛЮВАННЯ ХОППІТІ §7З'явилося {item}§7!
 You ran out of {item} in your Bait Sacks! [DISMISS]	У мішках для наживки скінчилося: {item}! [СХОВАТИ]
 You sold {item} x{0} for {1} Coins!	Ти продав {item} x{0} за {1} монет!
 You sold {item} x{0} for {1} Coin!	Ти продав {item} x{0} за {1} монету!
@@ -10,6 +12,7 @@ You bought {item} x{0}!	Ти купив {item} x{0}!
 You bought {item}!	Ти купив: {item}!
 You charmed the {item} and received {0} {any} Shards!	Ти зачарував істоту «{item}» і отримав осколків: {0}!
 You charmed the {item} and received {0} {any} Shard!	Ти зачарував істоту «{item}» і отримав осколків: {0}!
+The {item} has spawned!	З'являється {item}!
 The {item} spawned!	З'являється {item}!
 SLAYER MINI-BOSS {item} has spawned!	МІНІБОС ВБИВЦІ З'являється {item}!
 You threw a Critter Capsule at the {item}!	Ти кинув капсулу для звірят: {item}!
