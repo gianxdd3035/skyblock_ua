@@ -1,5 +1,5 @@
 # Двадцята партія з гри (27.11.2026): Серце Лісу, Серце Гори, порох, Кристалічне ядро, зброя Хелліона
-A soggy journal that you retrieved	§7Розмоклий щоденник, який ти виловив
+A soggy journal that you retrieved	§7Розмоклий щоденник, виловлений
 from the Great Glacite Lake.	§7з §bВеликого крижанітового озера§7.
 Swap between Spirit and Crystal mode in order	§7Перемикайся між режимами §fДуха §7і §bКристала§7, щоб
 to attack through Hellion Shields.	§7атакувати крізь щити Хелліона.
@@ -46,7 +46,7 @@ pickup.	§7їх підібрано.
 Upgrade an item with a variety of	§7Покращуй предмет усякими
 bells and whistles, all in one place!	§7наворотами — все в одному місці!
 Click to reforge!	§eНатисни, щоб перекувати!
-You have unlocked this tier. All	§7Ти відкрив цей рівень. Усі
+You have unlocked this tier. All	§7Цей рівень відкрито. Усі
 perks and abilities on this tier are	§7перки й здібності цього рівня
 the Forest.	§aЛісу§7.
 +Foraging Clover Emblem ☘	§8+§aЕмблема лісорубської конюшини §7§l☘
@@ -130,7 +130,7 @@ You will be reimbursed with:	§7Тобі повернуть:
 - {0} Glacite Powder	§8- {0} §bкрижанітового пороху
 You will keep any Tiers and Center	§7Ти §aзбережеш §7усі рівні й §cЦентр
 of the Forest that you have	§cЛісу§7, які вже
-unlocked.	§7відкрив.
+unlocked.	§7відкрито.
 WARNING: This is permanent.	§cУВАГА: це назавжди.
 You can not go back after	§cПісля скидання
 resetting your Heart of the	§cповернути не вийде. Скидання Серця
@@ -280,7 +280,7 @@ is full!	§7заповниться!
 Divan's Alloy	§6Сплав Дівана
 your Heart of the Mountain, locking	§7твого §5Серця Гори§7, блокуючи
 You will keep any Tiers and Core of	§7Ти §aзбережеш §7усі рівні й §cЯдро
-the Mountain that you have unlocked.	§cГори§7, які вже відкрив.
+the Mountain that you have unlocked.	§cГори§7, які вже відкрито.
 Gain {0} more Powder from any	§7Отримуєш на {0} більше пороху з будь-якого
 source.	§7джерела.
 Sea Creature Chance while on Mining	§3шансу морської істоти §7на §6шахтарських

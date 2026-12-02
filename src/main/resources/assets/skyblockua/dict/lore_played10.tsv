@@ -183,7 +183,7 @@ at least half of your  Max Health,	§7щонайменше половину �
 Deal {0}x damage against 	§7Завдаєш §a{0}x §7шкоди проти §4
 On coming back, burn enemies within {0} blocks	§7Повернувшись, §6підпалює §7ворогів у радіусі §b{0} §7блоків
 and set your  Health to HALF of what it was.	§7і встановлює твоє §c здоров'я §7на ПОЛОВИНУ від того, що було.
-The burn deals {0} of ALL damage you dealt	§6Підпал §7завдає §c{0} §7від УСІЄЇ шкоди, яку ти завдав
+The burn deals {0} of ALL damage you dealt	§6Підпал §7завдає §c{0} §7від УСІЄЇ твоєї шкоди
 within the {0}s, spread over {1}s.	§7за ці §a{0}с§7, розподіленої на §6{1}с§7.
 Tier IV amount: {0} to {1}	§7Кількість на IV ступені: §a{0}–{1}
 Take {0} less  Damage from 	§7Отримуєш на §c{0} §7менше §c шкоди §7від §5
@@ -315,7 +315,7 @@ minions!	§7міньйони!
 Killing mobs on Mining Islands reduces your	§7Вбивство мобів на §6шахтарських островах §7скорочує
 (+{0}s per Perfect Gemstone)	§8(+{0}с за кожен ідеальний самоцвіт)
 attracted to the Honeycomb!	§7приваблене до §6стільника§7!
-every unique visitor you've served	§7кожного унікального відвідувача, якого ти обслужив,
+every unique visitor you've served	§7кожного унікального обслуженого відвідувача
 in The Garden.	§7у §aСаду§7.
 Strength for {0}s. (Max {1}	§cсилу §7на §a{0}с§7. (Макс. {1}
 Strength).	§cсили§7).

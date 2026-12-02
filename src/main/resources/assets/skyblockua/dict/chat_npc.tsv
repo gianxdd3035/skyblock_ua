@@ -5,14 +5,14 @@
 My contest has started!	Мій конкурс розпочався!
 The Farming Contest is over!	Фермерський конкурс завершено!
 Let me count the final results eh?	Дай-но я підрахую підсумки, га?
-You collected {0} items!	Ти зібрав {0} предметів!
-You collected {0} items! PERSONAL BEST!	Ти зібрав {0} предметів! ОСОБИСТИЙ РЕКОРД!
+You collected {0} items!	Зібрано {0} предметів!
+You collected {0} items! PERSONAL BEST!	Зібрано {0} предметів! ОСОБИСТИЙ РЕКОРД!
 Your previous Personal Best was {0}.	Твій попередній особистий рекорд — {0}.
 Keep it up!	Так тримати!
 Finnegan is forcing me to be more lenient with rankings...	Фіннеган змушує мене м'якше ставитися до рейтингів...
 Howdy! Fine barn ye got there eh? Good lad, you think ye could get me some wheat, eh?	Здоровенькі були! Гарна в тебе комора, га? Молодця, може, принесеш мені трохи пшениці, га?
 Gosh darn it matey, can't believe ya do me like that, eh?	Та бодай тобі, друзяко, не віриться, що ти так зі мною, га?
-You placed in the DIAMOND bracket in the Cactus Contest!	Ти потрапив в АЛМАЗНУ лігу в Кактусовому конкурсі!
+You placed in the DIAMOND bracket in the Cactus Contest!	Результат у Кактусовому конкурсі — АЛМАЗНА ліга!
 Your Anita's Artifact is giving you {0} Wheat Fortune during the contest!	Твій Артефакт Аніти дає тобі {0} Фортуни пшениці під час конкурсу!
 Your Anita's Artifact is giving you {0} Carrot Fortune during the contest!	Твій Артефакт Аніти дає тобі {0} Фортуни моркви під час конкурсу!
 Your Anita's Artifact is giving you {0} Potato Fortune during the contest!	Твій Артефакт Аніти дає тобі {0} Фортуни картоплі під час конкурсу!
@@ -28,22 +28,22 @@ Your Anita's Artifact is giving you {0} Moonflower Fortune during the contest!	�
 Your Anita's Artifact is giving you {0} Wild Rose Fortune during the contest!	Твій Артефакт Аніти дає тобі {0} Фортуни дикої троянди під час конкурсу!
 
 # --- Агата, Мірія та інші конкурси ---
-You earned a total of {0} points!	Ти заробив загалом {0} очок!
-You earned a total of {0} points! That's a new PERSONAL BEST!	Ти заробив загалом {0} очок! Це новий ОСОБИСТИЙ РЕКОРД!
-You reached the COMMON Bracket in my contest!	Ти досяг ЗВИЧАЙНОЇ ліги в моєму конкурсі!
-You reached the UNCOMMON Bracket in my contest!	Ти досяг НЕЗВИЧАЙНОЇ ліги в моєму конкурсі!
-You reached the RARE Bracket in my contest!	Ти досяг РІДКІСНОЇ ліги в моєму конкурсі!
-You reached the EPIC Bracket in my contest!	Ти досяг ЕПІЧНОЇ ліги в моєму конкурсі!
-You reached the LEGENDARY Bracket in my contest!	Ти досяг ЛЕГЕНДАРНОЇ ліги в моєму конкурсі!
-You reached the MYTHIC Bracket in my contest!	Ти досяг МІФІЧНОЇ ліги в моєму конкурсі!
-You reached the DIVINE Bracket in my contest!	Ти досяг БОЖЕСТВЕННОЇ ліги в моєму конкурсі!
-You reached the SPECIAL Bracket in my contest!	Ти досяг ОСОБЛИВОЇ ліги в моєму конкурсі!
+You earned a total of {0} points!	Загалом зароблено {0} очок!
+You earned a total of {0} points! That's a new PERSONAL BEST!	Загалом зароблено {0} очок! Це новий ОСОБИСТИЙ РЕКОРД!
+You reached the COMMON Bracket in my contest!	Досягнуто ЗВИЧАЙНОЇ ліги в моєму конкурсі!
+You reached the UNCOMMON Bracket in my contest!	Досягнуто НЕЗВИЧАЙНОЇ ліги в моєму конкурсі!
+You reached the RARE Bracket in my contest!	Досягнуто РІДКІСНОЇ ліги в моєму конкурсі!
+You reached the EPIC Bracket in my contest!	Досягнуто ЕПІЧНОЇ ліги в моєму конкурсі!
+You reached the LEGENDARY Bracket in my contest!	Досягнуто ЛЕГЕНДАРНОЇ ліги в моєму конкурсі!
+You reached the MYTHIC Bracket in my contest!	Досягнуто МІФІЧНОЇ ліги в моєму конкурсі!
+You reached the DIVINE Bracket in my contest!	Досягнуто БОЖЕСТВЕННОЇ ліги в моєму конкурсі!
+You reached the SPECIAL Bracket in my contest!	Досягнуто ОСОБЛИВОЇ ліги в моєму конкурсі!
 Come see me at Moonglade Marsh or CLICK HERE to claim your rewards!	Приходь до мене на Місячногаєвому болоті або НАТИСНИ ТУТ, щоб забрати нагороди!
 Come see me at Moonglade Marsh or Click Here to claim your rewards!	Приходь до мене на Місячногаєвому болоті або натисни тут, щоб забрати нагороди!
 Come see me at Murkwater Loch or Click Here to claim your rewards!	Приходь до мене на Murkwater Loch або натисни тут, щоб забрати нагороди!
 Come see me at Torrhus Canyon or Click Here to claim your rewards!	Приходь до мене в Torrhus Canyon або натисни тут, щоб забрати нагороди!
 Come see me at Torrhus Canyon or CLICK HERE to claim your rewards!	Приходь до мене в Torrhus Canyon або НАТИСНИ ТУТ, щоб забрати нагороди!
-PERSONAL BEST! You've surpassed your previous record of {0} Helix logs collected in my Contest!	ОСОБИСТИЙ РЕКОРД! Ти перевершив свій попередній результат — {0} спіральних колод у моєму конкурсі!
+PERSONAL BEST! You've surpassed your previous record of {0} Helix logs collected in my Contest!	ОСОБИСТИЙ РЕКОРД! Попередній результат — {0} спіральних колод у моєму конкурсі — перевершено!
 
 # --- Сіріус і Темний аукціон ---
 ✆ Hello. This is an automated message being sent to all of my closest contacts.	✆ Вітаю. Це автоматичне повідомлення для всіх моїх найближчих контактів.
@@ -64,7 +64,7 @@ You've exchanged enough Pests with me recently. You still have {0} Pests in your
 Come back soon when I can handle more!	Повертайся згодом, коли я зможу прийняти ще!
 In exchange for {0} Pests, I've given you {1} Farming Fortune for {2}!	В обмін на {0} шкідників я дав тобі {1} Фортуни фермерства на {2}!
 Thanks for the donation! I've added a Kernel to your purse.	Дякую за пожертву! Я додав Зернятко до твого гаманця.
-You've hit a new Feast Donation Tier!	Ти досяг нового рівня пожертв на Бенкет!
+You've hit a new Feast Donation Tier!	Досягнуто нового рівня пожертв на Бенкет!
 Talk to me to claim your Donation Tier rewards!	Поговори зі мною, щоб забрати нагороди за рівень пожертв!
 You have unclaimed Donation Tier rewards!	У тебе є незабрані нагороди за рівень пожертв!
 Talk to me to claim them!	Поговори зі мною, щоб їх забрати!
@@ -116,19 +116,19 @@ Hey kid, I haven't seen you in a while. Arachne's powers are growing day by day.
 I wish peace upon you.	Бажаю тобі миру.
 Hey, you got some wheat for my pets by any chance? Gotta keep those little monsters fed, haha!	Гей, у тебе випадково не знайдеться пшениці для моїх улюбленців? Треба ж годувати цих маленьких монстрів, ха-ха!
 Oh, you're out of wheat? Alright, I'll come back later then.	О, пшениця закінчилася? Гаразд, тоді зайду пізніше.
-Did you know that there is a Garden Level? Increase it by hitting milestones or selling to customers like me!	А ти знав, що в Саду є рівень? Підвищуй його, досягаючи віх або продаючи клієнтам на кшталт мене!
+Did you know that there is a Garden Level? Increase it by hitting milestones or selling to customers like me!	А чи знаєш ти, що в Саду є рівень? Підвищуй його, досягаючи віх або продаючи клієнтам на кшталт мене!
 Hey! I am looking to make some Hot Potato Books to enhance some of my weapons, do you have any potatoes to spare?	Гей! Хочу зробити кілька Книг гарячої картоплі, щоб покращити свою зброю. Не знайдеться зайвої картоплі?
 Too bad, I guess I'll have to look for actual metal next time...	Шкода, мабуть, наступного разу шукатиму справжній метал...
 Greetings! I've been running low on paper recently for my Enchanted Books, could you bring me some Sugar Cane?	Вітаю! Останнім часом мені бракує паперу для Зачарованих книг. Принесеш трохи цукрової тростини?
 Very unfortunate, I really needed that paper...	Дуже прикро, мені справді був потрібен той папір...
-Did you know that SkyBlock has been running for {0} in-game months already? Time flies.	А ти знав, що SkyBlock працює вже {0} ігрових місяців? Час летить.
+Did you know that SkyBlock has been running for {0} in-game months already? Time flies.	А чи знаєш ти, що SkyBlock працює вже {0} ігрових місяців? Час летить.
 Operating that lift all day takes a lot outta ya, you know?	Цілий день керувати тим ліфтом — виснажує, знаєш?
 Back to the mines I go...	Повертаюся в шахти...
 Dusk needs some watermelon to quench his thirst. Dusk would appreciate it.	Даску потрібен кавун, щоб угамувати спрагу. Даск буде вдячний.
 Dusk is disappointed. Dusk goes away now.	Даск розчарований. Даск іде геть.
 Sadly you can't gather logs in the The Garden, however there are plenty of crops here!	На жаль, у Саду не можна рубати колоди, зате тут повно культур!
 If you ever get lost, you should check on the Desk on what to do next.	Якщо колись заблукаєш, зазирни до Столу — там написано, що робити далі.
-Did you know that you gain additional  Farming Fortune while on the The Garden? You can check it in your SkyBlock Profile!	А ти знав, що в Саду отримуєш додаткову Фортуну фермерства? Перевір у своєму профілі SkyBlock!
+Did you know that you gain additional  Farming Fortune while on the The Garden? You can check it in your SkyBlock Profile!	А чи знаєш ти, що в Саду отримуєш додаткову Фортуну фермерства? Перевір у своєму профілі SkyBlock!
 Exploring the whole wide world makes me hungry, I could take some fresh potatoes.	Від мандрів цілим світом я зголоднів, не відмовився б від свіжої картоплі.
 Darn it, I'll have to find another farmer then.	Дідько, доведеться шукати іншого фермера.
 I don't have a recipe for you, however I'd happily take some crops.	Рецепта для тебе в мене немає, але я охоче візьму трохи врожаю.
@@ -213,7 +213,7 @@ You should find it useful if you get lost.	Вона тобі знадобить�
 Good luck.	Щасти.
 Good luck, friend!	Щасти, друже!
 I already saw your ticket, so you're free to go.	Я вже бачив твій квиток, тож можеш іти.
-Looks like you used up your last Critter Capsule!	Схоже, ти використав свою останню Капсулу для звірят!
+Looks like you used up your last Critter Capsule!	Схоже, це була твоя остання Капсула для звірят!
 Would you like to leave the Critter Safari?	Бажаєш покинути Сафарі звірят?
 Looks good to me. Have fun out there!	Мені все підходить. Розважайся там!
 Your friends will need to show me their tickets, though.	Щоправда, твоїм друзям доведеться показати мені свої квитки.
@@ -235,8 +235,8 @@ You will have {0} minutes to find the mob from when you accept the task.	У те
 Any longer than that and the animal will run away!	Довше — і тварина втече!
 I still need to think, but I'll probably want to talk again later. Come back tomorrow.	Мені ще треба подумати, але, мабуть, я захочу поговорити пізніше. Приходь завтра.
 Before diving down again, ensure you have enough  Pressure Resistance and  Respiration.	Перед тим як знову пірнати, переконайся, що маєш достатньо Стійкості до тиску й Дихання.
-Phew, you were almost a goner there. Good thing I'm a lifeguard, huh?	Фух, ти мало не загинув. Добре, що я рятувальник, га?
-Phew, you were almost a goner there. Good thing I’m a lifeguard, huh?	Фух, ти мало не загинув. Добре, що я рятувальник, га?
+Phew, you were almost a goner there. Good thing I'm a lifeguard, huh?	Фух, ще трохи — і кінець. Добре, що я рятувальник, га?
+Phew, you were almost a goner there. Good thing I’m a lifeguard, huh?	Фух, ще трохи — і кінець. Добре, що я рятувальник, га?
 My buddy Nemo over in Murkwater Loch sells some supplies, if you need them.	Мій друзяка Немо на Murkwater Loch продає припаси, якщо треба.
 My neighbor told me to get off his property, but he doesn't even own this place!	Сусід сказав мені забиратися з його ділянки, але ж це місце навіть не його!
 You won't be able to store any items in the Garden, you should keep them on your Private Island!	У Саду не вийде зберігати предмети, тримай їх на своєму особистому острові!

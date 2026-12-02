@@ -58,6 +58,7 @@ public final class Translator<S> {
     private static final Pattern ROMAN_WORD = Pattern.compile(" (?:Mk\\. )?[IVXL]+$");
     /* "Прикраси" в кінці: зірки ✪, ➊–➎ та інші символи, що не є літерами, цифрами чи дужками. */
     /* Тег зачарування від Iconographic: назва, далі службові значки шрифту з уставленим рівнем ("VII") */
+    private static final Pattern GLYPH_AFTER_NUMBER = Pattern.compile("\\d ?[\uE000-\uF8FF]");
     private static final Pattern GLYPH_TAIL = Pattern.compile("^([^\uE000-\uF8FF]*?\\p{L})([\uE000-\uF8FF][\uE000-\uF8FF\\sIVXLCDM0-9{},./:+\\-]*)$");
     /* Підписи, після яких іде назва здібності чи бонусу: "Ability: Wither Impact  RIGHT CLICK" */
     private static final Pattern ABILITY_LABEL = Pattern.compile(".*(?:Ability|Bonus)$");
@@ -228,6 +229,17 @@ public final class Translator<S> {
     private List<Seg<S>> rangeLookup(List<Seg<S>> line, int s, int e, String text, Kind kind, Dict d) {
         Template t = Template.of(text);
         String value = lookup(kind, t.key, d);
+        Pattern numbers = Template.NUMBER;
+        if (value == null && GLYPH_AFTER_NUMBER.matcher(text).find()) {
+            /* "Reach +5,555\uE003 Intelligence outside" за записом "Reach {0} Intelligence outside": значок іде з числом */
+            Template tg = Template.of(text, Template.NUMBER_GLYPH);
+            String vg = lookup(kind, tg.key, d);
+            if (vg != null) {
+                t = tg;
+                value = vg;
+                numbers = Template.NUMBER_GLYPH;
+            }
+        }
         if (value == null) return null;
         /*
          * Переклад без §-кодів, а оригінал різнокольоровий ("Grants +5 ❣ Charm Chance."):
@@ -235,7 +247,7 @@ public final class Translator<S> {
          */
         if (value.indexOf('\u00A7') < 0 && !uniformStyle(line, s, e)) {
             String v = isAllCaps(text) ? value.toUpperCase(Locale.ROOT) : value;
-            Restyled<S> rs = restyle(line, s, e, text, v);
+            Restyled<S> rs = restyle(line, s, e, text, v, numbers);
             if (rs != null) {
                 List<Seg<S>> r = Lines.replaceRange(line, s, e, rs.text(), ops, rs.base(), rs.slots());
                 if (r != null) return r;
@@ -243,7 +255,7 @@ public final class Translator<S> {
         }
         /* Переклад із §-кодами: число без власного коду перед {n} бере кольори з оригіналу */
         if (value.indexOf('\u00A7') >= 0 && value.indexOf('{') >= 0) {
-            List<Seg<S>> r = fillKeepingNumbers(line, s, e, text, value);
+            List<Seg<S>> r = fillKeepingNumbers(line, s, e, text, value, numbers);
             if (r != null) return r;
         }
         String filled = t.fill(value);
@@ -261,9 +273,9 @@ public final class Translator<S> {
      * вставляється як шматок оригіналу (+5% лишається зеленим). Якщо перед {n} стоїть код
      * ("§c{0}"), число береться як текст і фарбується цим кодом.
      */
-    private List<Seg<S>> fillKeepingNumbers(List<Seg<S>> line, int s, int e, String text, String value) {
+    private List<Seg<S>> fillKeepingNumbers(List<Seg<S>> line, int s, int e, String text, String value, Pattern numbers) {
         List<int[]> nums = new ArrayList<>();
-        Matcher nm = Template.NUMBER.matcher(text);
+        Matcher nm = numbers.matcher(text);
         while (nm.find()) nums.add(new int[]{s + nm.start(), s + nm.end()});
         boolean caps = isAllCaps(text);
         StringBuilder out = new StringBuilder();
@@ -323,9 +335,9 @@ public final class Translator<S> {
      * - англійські слова, перенесені без перекладу (SkyBlock, імена), — своїм кольором.
      */
     @SuppressWarnings({"unchecked", "rawtypes"})
-    private Restyled<S> restyle(List<Seg<S>> line, int s, int e, String text, String value) {
+    private Restyled<S> restyle(List<Seg<S>> line, int s, int e, String text, String value, Pattern numbers) {
         List<int[]> nums = new ArrayList<>();
-        Matcher nm = Template.NUMBER.matcher(text);
+        Matcher nm = numbers.matcher(text);
         while (nm.find()) nums.add(new int[]{s + nm.start(), s + nm.end()});
 
         /* кольорові відрізки "значок + слова" в оригіналі не впливають на основний колір */
@@ -888,6 +900,18 @@ public final class Translator<S> {
                     segs = new ArrayList<>(Lines.slice(line, gs, gs + skip));
                     segs.add(new Seg<>(stat, Lines.styleAt(line, Math.min(gs + skip, ge - 1))));
                 }
+                /* множник "x2" / "2x" в оригіналі й у перекладі — "x" фарбуємо разом із числом */
+                if (segs == null && Character.isDigit(name.charAt(0))) {
+                    int rel = m.start(i + 1), relEnd = m.end(i + 1);
+                    String ph = "{" + name + "}";
+                    if (rel > 0 && text.charAt(rel - 1) == 'x' && value.contains("x" + ph)) {
+                        segs = Lines.slice(line, gs - 1, ge);
+                        value = value.replace("x" + ph, ph);
+                    } else if (relEnd < text.length() && text.charAt(relEnd) == 'x' && value.contains(ph + "x")) {
+                        segs = Lines.slice(line, gs, ge + 1);
+                        value = value.replace(ph + "x", ph);
+                    }
+                }
                 /* числа, {any} і невідомі назви — без змін, разом з усіма їхніми стилями */
                 if (segs == null) segs = Lines.slice(line, gs, ge);
                 value = value.replace("{" + name + "}", String.valueOf(slot(slots, segs)));
@@ -1033,7 +1057,16 @@ public final class Translator<S> {
         if (hit == null) return null;
         String form = d.reforgeForm(text.substring(0, sp), hit.gender());
         String head = form == null || form.isEmpty() ? text.substring(0, sp) : form;
-        return head + " " + (hit.fromArmor() ? decapitalize(hit.text()) : hit.text());
+        return head + " " + (hit.fromArmor() || commonNounPhrase(hit.text()) ? decapitalize(hit.text()) : hit.text());
+    }
+
+    /*
+     * «Сіамська рись», «Алмазний меч»: друге слово з малої — це звичайна назва, після прикметника
+     * перша літера теж мала («Шанована сіамська рись»). «Цар Мінос», «Ріг Тельця» лишаються як є.
+     */
+    private static boolean commonNounPhrase(String ua) {
+        int sp = ua.indexOf(' ');
+        return sp > 0 && sp + 1 < ua.length() && Character.isLowerCase(ua.charAt(sp + 1)) && ua.indexOf('\u00A7') < 0;
     }
 
     /*

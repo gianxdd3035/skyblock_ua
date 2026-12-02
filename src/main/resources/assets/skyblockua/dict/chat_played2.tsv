@@ -22,8 +22,8 @@ Starting in {0} seconds.	Початок через {0} с.
 Starting in {0} second.	Початок через {0} с.
 You need to kill the Broodfather's hatchlings before it can be damaged again!	Спершу вбий виводок Праотця — лише тоді його знову можна поранити!
 Your previous SOS Flare was removed!	Твою попередню сигнальну ракету SOS прибрано!
-Your flare disappeared because you were too far away!	Твоя ракета зникла, бо ти відійшов надто далеко!
-Wow! You dug out {0} coins!	Ого! Ти відкопав {0} монет!
+Your flare disappeared because you were too far away!	Твоя ракета зникла: ти надто далеко від неї!
+Wow! You dug out {0} coins!	Ого! Відкопано {0} монет!
 You are missing some ingredients to execute this Supercraft!	Тобі бракує інгредієнтів для цього суперкрафту!
 Visit SkyMart to obtain one!	Купи його в SkyMart!
 You can only damage  Pests with a Vacuum!	Шкодити  шкідникам можна лише пилососом!
@@ -44,7 +44,7 @@ Small cracks begin to form in the mound...	На насипу з'являютьс
 The mound falls apart, but nothing is inside...	Насип розвалюється, але всередині нічого немає...
 A Crypt Wither Skull exploded, hitting you for {0} damage.	Візер-череп склепу вибухнув і завдав тобі {0} шкоди.
 Queuing... (Attempt {0}/{1})	У черзі... (спроба {0}/{1})
-You haven't claimed your Spooky Rewards yet!	Ти ще не забрав нагороди Моторошного фестивалю!
+You haven't claimed your Spooky Rewards yet!	Нагороди Моторошного фестивалю ще не забрано!
 Talk to the Spooky Man in the Hub!	Поговори з Моторошним дядьком у Хабі!
 Couldn't find an appropriate burrow, try again!	Не вдалося знайти потрібну нору, спробуй ще!
 Hoppity's Hunt has begun! Help Hoppity find his Chocolate Rabbit Eggs across SkyBlock each day during the Spring!	Полювання Хоппіті почалося! Навесні щодня допомагай Хоппіті шукати шоколадні кролячі яйця по всьому SkyBlock!
@@ -53,18 +53,18 @@ BEEHEEMOTH DOWN!	БДЖОЛЕГЕМОТА ПОВАЛЕНО!
 You have {0} item stashed away!	У тебе {0} предмет у схованці!
 You have {0} material stashed away!	У тебе {0} матеріал у схованці!
 You still have {0} materials totalling {1} types of materials in there!	Там ще лежить {0} матеріалів {1} видів!
-You picked up {0} items from your material stash!	Ти забрав зі схованки {0} предметів!
+You picked up {0} items from your material stash!	Забрано зі схованки {0} предметів!
 # LEVEL UP! #	# НОВИЙ РІВЕНЬ! #
 Lotusfish can only be hunted with a Fishing Net! Talk to David Hunterborough in the Moonglade Marsh to get one!	Лотосову рибку можна впіймати лише рибальською сіткою! Поговори з Девідом Ловченборо на Місячногаєвому болоті, щоб її отримати!
-You earned {0} Event Silver!	Ти заробив {0} срібла події!
+You earned {0} Event Silver!	Зароблено {0} срібла події!
 You are now Event Level {0}!	Тепер у тебе {0}-й рівень події!
 CHARM!	ЧАРИ!
 SLAYER MINIBOSS!	МІНІБОС ВБИВЦІ!
 SLAYER BOSS!	БОС ВБИВЦІ!
 Breaking the crops with weapons is bad for their health! Visit your Garden Desk or type /desk to buy a farming tool!	Ламати врожай зброєю шкідливо для рослин! Зайди до садового столу або введи /desk, щоб купити фермерський інструмент!
-You buffed yourself for {0}  Strength	Ти підсилив себе на {0}  сили
+You buffed yourself for {0}  Strength	Ти підсилюєш себе на {0}  сили
 The toughness of this tree is way too high!	Це дерево надто міцне!
-You already found this profile name in your bowl!	Ти вже знайшов цю назву профілю у своїй мисці!
+You already found this profile name in your bowl!	Цю назву профілю вже знайдено у твоїй мисці!
 {0}/{1} Energy Crystals are now active!	Активних енергетичних кристалів: {0}/{1}!
 Spider Slayer LVL {0} - LVL MAXED OUT!	Вбивця павуків, РІВ. {0} — МАКСИМАЛЬНИЙ РІВЕНЬ!
 Zombie Slayer LVL {0} - LVL MAXED OUT!	Вбивця зомбі, РІВ. {0} — МАКСИМАЛЬНИЙ РІВЕНЬ!
@@ -74,10 +74,10 @@ Blaze Slayer LVL {0} - LVL MAXED OUT!	Вбивця іфритів, РІВ. {0} �
 Your Witherborn hit {0} enemy for {1} damage.	Твій Народжений візером влучив у ворогів ({0}) на {1} шкоди.
 Your Witherborn hit {0} enemies for {1} damage.	Твій Народжений візером влучив у ворогів ({0}) на {1} шкоди.
 Taking out your tool for use!	Дістаєш інструмент!
-You put your tool back in the toolkit!	Ти поклав інструмент назад у набір!
+You put your tool back in the toolkit!	Інструмент повернуто в набір!
 {0} Enchanting Exp	{0} досвіду зачарування
 {0} HOTF Exp	{0} досвіду Серця Лісу
-You lathered the Helix Tree with Honeycomb!	Ти намастив спіральне дерево стільником!
+You lathered the Helix Tree with Honeycomb!	Спіральне дерево намащено стільником!
 You need to equip a MYTHIC griffin pet to fight this!	Щоб битися з цим, потрібен МІФІЧНИЙ улюбленець-грифон!
 BRRR!	БРРР!
 It's getting really cold! But you've got to keep moving...	Стає дуже холодно! Але треба рухатися далі...
@@ -86,10 +86,10 @@ It's getting really cold in here! But you've got to keep moving...	Тут ста
 It's getting colder in here...	Тут холоднішає...
 Your movement slows to a crawl as the cold threatens to take over. Time to get out of here...	Холод бере гору, і ти ледве повзеш. Час вибиратися звідси...
 There is already a crop planted here.	Тут уже щось посаджено.
-You have already purchased this!	Ти вже це купив!
-You have already unlocked this!	Ти вже це розблокував!
+You have already purchased this!	Це вже куплено!
+You have already unlocked this!	Це вже розблоковано!
 Checking escrow for recent transaction...	Перевіряємо ескроу останньої угоди...
-FEAR. You got some rewards from killing a Primal Fear!	СТРАХ. Ти отримав нагороди за вбивство Первісного страху!
+FEAR. You got some rewards from killing a Primal Fear!	СТРАХ. Отримано нагороди за вбивство Первісного страху!
 [Sacks] {0} items, {1} item. (Last {2}s.)	§6[Мішки] §a{0}§e предм., §c{1}§e предм.§8 (за останні {2} с)
 [Sacks] {0} item, {1} items. (Last {2}s.)	§6[Мішки] §a{0}§e предм., §c{1}§e предм.§8 (за останні {2} с)
 [Sacks] {0} item, {1} item. (Last {2}s.)	§6[Мішки] §a{0}§e предм., §c{1}§e предм.§8 (за останні {2} с)
@@ -102,24 +102,24 @@ Click on a plot's name in chat to teleport to it!	Натисни на назву
 FARMING CONTEST REWARDS CLAIMED	НАГОРОДИ ФЕРМЕРСЬКОГО КОНКУРСУ ОТРИМАНО
 PETALFALL!	ПЕЛЮСТОПАД!
 WOODPECKER!	ДЯТЕЛ!
-You felled the entire Tree!	Ти зрубав дерево цілком!
+You felled the entire Tree!	Дерево зрубано цілком!
 You feel the Totem starting to move faintly...	Ти відчуваєш, як тотем ледь помітно ворушиться...
 You can't move your Black Hole while a monster is being captured!	Не можна рухати Чорну діру, поки ловиться монстр!
 You cannot place a Black Hole too close to an NPC!	Не можна ставити Чорну діру надто близько до NPC!
 This block is already occupied!	Цей блок уже зайнятий!
-Looks like you woke the Tiki up!	Схоже, ти розбудив Тікі!
+Looks like you woke the Tiki up!	Схоже, Тікі прокинувся!
 CLICK HERE to say gg!	НАТИСНИ ТУТ, щоб сказати gg!
 Your Guided Sheep hit {0} enemies for {1} damage.	Твоя керована вівця влучила у ворогів ({0}) на {1} шкоди.
 Your Guided Sheep hit {0} enemy for {1} damage.	Твоя керована вівця влучила у ворогів ({0}) на {1} шкоди.
 >>> CLICK HERE to claim it! <<<	>>> НАТИСНИ ТУТ, щоб забрати! <<<
-Your spawn location was obstructed so you were spawned at the highest non-obstructed point!	Твою точку появи заблоковано, тож ти з'явився в найвищій вільній точці!
+Your spawn location was obstructed so you were spawned at the highest non-obstructed point!	Твою точку появи заблоковано, тож тебе перенесено в найвищу вільну точку!
 This lever has already been used.	Цей важіль уже використано.
 This particular Scrappy doesn't seem to care for this type of food...	Цьому Брухтику, схоже, така їжа не до смаку...
 Withdrawing coins...	Знімаємо монети...
 Depositing coins...	Вносимо монети...
 Withdrew {0} coins! There's now {1} coins left in the account!	Знято {0} монет! На рахунку лишилося {1} монет!
 You are AFK. Move around to return from AFK.	Ти AFK. Поворушися, щоб повернутися.
-✦ You earned {0} Mystery Dust!	✦ Ти заробив {0} таємничого пилу!
+✦ You earned {0} Mystery Dust!	✦ Зароблено {0} таємничого пилу!
 Sending to Mineshaft...	Переносимо в шахту...
 MINESHAFT!	ШАХТА!
 A Mineshaft portal spawned nearby!	Поблизу з'явився портал у шахту!
@@ -128,10 +128,10 @@ CLICK TO CLAIM	НАТИСНИ, ЩОБ ЗАБРАТИ
 The mineshaft entrance has caved in... it doesn't look like anyone else will be able to get in here.	Вхід у шахту завалило... схоже, сюди більше ніхто не потрапить.
 Your Umberella despawned.	Твоя Умбрелла зникла.
 BYE!	БУВАЙ!
-You got a {0} Glacite Powder bonus for leaving a Mineshaft before you died!	Ти отримав бонус {0} крижанітового пороху за те, що покинув шахту живим!
+You got a {0} Glacite Powder bonus for leaving a Mineshaft before you died!	Бонус {0} крижанітового пороху за вихід із шахти живим!
 You cannot set your spawn here!	Тут не можна встановити точку появи!
 You don't have the required items!	У тебе немає потрібних предметів!
-PURE REPTILE You received double shards from the fusion!	ЧИСТА РЕПТИЛІЯ Ти отримав подвійні осколки зі злиття!
+PURE REPTILE You received double shards from the fusion!	ЧИСТА РЕПТИЛІЯ Подвійні осколки зі злиття!
 [Bazaar] Executing instant sell...	[Базар] Виконуємо миттєвий продаж...
 Warping you to your SkyBlock island...	Переносимо тебе на твій острів SkyBlock...
 LAPIS CORPSE LOOT!	ЗДОБИЧ ІЗ ЛАЗУРИТОВОГО ТРУПА!
@@ -155,8 +155,8 @@ The Energy Laser is charging up!	Енергетичний лазер заряд�
 The bell is too cold to ring...	Дзвін надто холодний, щоб дзвонити...
 Question #{0}	Запитання №{0}
 Question	Запитання
-You ran headfirst into the wall. Some more cracks appeared in it...	Ти влетів головою в стіну. На ній з'явилося ще кілька тріщин...
-You destroyed the wall! Maybe something was hiding behind it...	Ти зруйнував стіну! Може, за нею щось ховалося...
+You ran headfirst into the wall. Some more cracks appeared in it...	Удар головою об стіну! На ній з'явилося ще кілька тріщин...
+You destroyed the wall! Maybe something was hiding behind it...	Стіну зруйновано! Може, за нею щось ховалося...
 Keep running into the wall! More cracks are forming!	Бийся об стіну далі! Тріщин більшає!
 Deposited {0} coins! There's now {1} coins in the account!	Внесено {0} монет! Тепер на рахунку {1} монет!
 FUSION!	ЗЛИТТЯ!
@@ -180,13 +180,13 @@ You don't have enough Desert Whispers!	Тобі не вистачає шепот
 You don't have enough Forest Whispers!	Тобі не вистачає шепотів лісу!
 GEOMETRIC!	ГЕОМЕТРИЧНО!
 Your Geometric fished you up a bonus Trophy!	Твоє Геометричне виловило тобі бонусний трофей!
-You applied {0} experience!	Ти застосував {0} досвіду!
+You applied {0} experience!	Застосовано {0} досвіду!
 Right answer! The Sphinx is intrigued by your superior intellect.	Правильна відповідь! Сфінкса заінтригував твій неабиякий розум.
 Click your response to answer!	Натисни на відповідь, щоб відповісти!
 A Vanquisher is spawning nearby!	Поблизу з'являється Підкорювач!
 Your  Farming Fortune has been reduced by {0}!	Твою  фермерську удачу зменшено на {0}!
 You can disable this messaging by toggling Lottery in your /hotf!	Ці повідомлення можна вимкнути перемикачем «Лотерея» в /hotf!
-The animal went invisible because you got too close!	Тварина стала невидимою, бо ти підійшов надто близько!
+The animal went invisible because you got too close!	Тварина стала невидимою: ти надто близько!
 {0} Coins	{0} монет
 {0} Superpairs clicks	{0} кліків у Суперпарах
 You are currently Hunting this monster with a Huntaxe. Don't kill it!	Ти полюєш на цього монстра з мисливською сокирою. Не вбивай його!
@@ -199,7 +199,7 @@ A Blessing of Power was picked up!	Підібрано Благословення
 A Blessing of Wisdom was picked up!	Підібрано Благословення мудрості!
 A Blessing of Stone was picked up!	Підібрано Благословення каменю!
 A Blessing of Time was picked up!	Підібрано Благословення часу!
-You placed a Trap near a Shard location! ({0}/{1} Hunting Traps placed)	Ти поставив пастку біля осколка! (поставлено мисливських пасток: {0}/{1})
+You placed a Trap near a Shard location! ({0}/{1} Hunting Traps placed)	Пастку поставлено біля осколка! (мисливських пасток: {0}/{1})
 One or more items didn't fit in your inventory and were added to your item stash! Click here to pick them up!	Деякі предмети не влізли в інвентар і потрапили у схованку! Натисни тут, щоб забрати їх!
 SAFARI REWARD SUMMARY	ПІДСУМОК НАГОРІД САФАРІ
 This chest has already been searched!	Цю скриню вже обшукано!
@@ -230,7 +230,7 @@ It still counts towards your Museum progress, but not towards your total item va
 God Potion expires in {0}s	Божественне зілля закінчиться через {0} с
 Booster Cookie expires in {0}s	Печиво-підсилювач закінчиться через {0} с
 and {0} more...	і ще {0}...
-NAGA You charmed a Pest and captured {0} Shards from it.	НАГА Ти зачарував шкідника й отримав із нього {0} осколків.
+NAGA You charmed a Pest and captured {0} Shards from it.	НАГА Шкідника зачаровано — отримано {0} осколків.
 Placing your bid increase...	Підвищуємо твою ставку...
 You cannot do that in this room!	У цій кімнаті цього робити не можна!
 This Chip has already reached its max level!	Цей чип уже досяг максимального рівня!
@@ -251,12 +251,12 @@ Your Mage stats are doubled because you are the only player using this class!	Т
 Your Tank stats are doubled because you are the only player using this class!	Твої стати танка подвоєно, бо цей клас обрав лише ти!
 Your Healer stats are doubled because you are the only player using this class!	Твої стати цілителя подвоєно, бо цей клас обрав лише ти!
 You wake up suddenly...	Ти раптово прокидаєшся...
-You have already found that Fairy Soul!	Ти вже знайшов цю душу феї!
-You cleared a cobweb out the way, yuck!	Ти прибрав павутину з дороги, бр-р!
+You have already found that Fairy Soul!	Цю душу феї вже знайдено!
+You cleared a cobweb out the way, yuck!	Павутину прибрано з дороги, бр-р!
 You can only break these webs using the Recluse Fang, Tarantula Fang, Sting, or Scorpion Foil!	Цю павутину можна розірвати лише Іклом відлюдника, Іклом тарантула, Жалом або Скорпіоновою рапірою!
 Something stirs in the Haunted Biome...	У Примарному біомі щось ворушиться...
-You found {0} Desert Whispers on the ground!	Ти знайшов на землі {0} шепотів пустелі!
-You found {0} Forest Whispers on the ground!	Ти знайшов на землі {0} шепотів лісу!
+You found {0} Desert Whispers on the ground!	Знайдено на землі {0} шепотів пустелі!
+You found {0} Forest Whispers on the ground!	Знайдено на землі {0} шепотів лісу!
 You need the Cookie Buff to use this feature!	Для цього потрібен бафф печива!
 ✆ Taylor ✆	✆ Тейлор ✆
 ✆ Suus ✆	✆ Суус ✆
@@ -299,25 +299,25 @@ CENTURY CELEBRATION BUFFS	БАФФИ СВЯТА СТОЛІТТЯ
 {0} Skill XP	{0} досвіду навичок
 {0} Dungeon XP & Class XP	{0} досвіду підземель і класу
 Your Rabbit Barn capacity has been increased to {0} Rabbits!	Місткість кролячої комори збільшено до {0} кроликів!
-You picked up all items from your material stash!	Ти забрав усі предмети зі схованки матеріалів!
-You picked up all items from your item stash!	Ти забрав усі предмети зі схованки!
+You picked up all items from your material stash!	Усі предмети забрано зі схованки матеріалів!
+You picked up all items from your item stash!	Усі предмети забрано зі схованки!
 This location is too small for the panda to grow! Push the panda around!	Тут замало місця, щоб панда виросла! Посунь панду кудись!
 You do not have enough inventory/sacks space for the outputs of this Supercraft!	В інвентарі й мішках не вистачає місця для результатів цього суперкрафту!
 CAUGHT!	СПІЙМАНО!
-You placed a minion! ({0}/{1})	Ти поставив міньйона! ({0}/{1})
-You picked up a minion! You currently have {0} out of a maximum of {1} minions placed.	Ти забрав міньйона! Зараз поставлено {0} з {1} можливих.
+You placed a minion! ({0}/{1})	Міньйона поставлено! ({0}/{1})
+You picked up a minion! You currently have {0} out of a maximum of {1} minions placed.	Міньйона забрано! Зараз поставлено {0} з {1} можливих.
 Saved Tuning Points to template slot #{0}	Очки налаштування збережено в шаблон №{0}
 Loaded Tuning Points from template slot #{0}	Очки налаштування завантажено з шаблону №{0}
-You claimed the Ultrasequencer rewards!	Ти забрав нагороди Ультрасеквенсора!
-You claimed the Superpairs rewards!	Ти забрав нагороди Суперпар!
-You claimed the Chronomatron rewards!	Ти забрав нагороди Хрономатрона!
-You earned {0} Carnival Tokens!	Ти заробив {0} жетонів карнавалу!
+You claimed the Ultrasequencer rewards!	Нагороди Ультрасеквенсора отримано!
+You claimed the Superpairs rewards!	Нагороди Суперпар отримано!
+You claimed the Chronomatron rewards!	Нагороди Хрономатрона отримано!
+You earned {0} Carnival Tokens!	Зароблено {0} жетонів карнавалу!
 Your Score	Твій рахунок
 Storm's Static Field hit you for {0} damage.	Статичне поле Шторму завдало тобі {0} шкоди.
 Goldor's Frenzy hit you for {0} damage.	Шаленство Голдора завдало тобі {0} шкоди.
 MINING FIESTA is now underway! Equip your pickaxe and head to the mines!	ШАХТАРСЬКА ФІЄСТА почалася! Бери кайло й рушай у шахти!
-You already found this egg!	Ти вже знайшов це яйце!
-You have already obtained this Crystal!	Ти вже отримав цей кристал!
+You already found this egg!	Це яйце вже знайдено!
+You have already obtained this Crystal!	Цей кристал уже отримано!
 Your Ultimate is currently on cooldown for {0} more seconds.	Ульта перезаряджається ще {0} с.
 Your Regular Ability is currently on cooldown for {0} more seconds.	Звичайна здібність перезаряджається ще {0} с.
 Visitors' Gratitude	Вдячність відвідувачів
@@ -339,8 +339,8 @@ The Catacombs - Floor V	Катакомби — поверх V
 The Catacombs - Floor VI	Катакомби — поверх VI
 The Catacombs - Floor VII	Катакомби — поверх VII
 Your AquaMaster™ Hydromax is out of water!	У твоєму AquaMaster™ Hydromax скінчилася вода!
-You traded {0} Bronze for {1} Silver!	Ти обміняв {0} бронзи на {1} срібла!
-You traded {0} Silver for {1} Gold!	Ти обміняв {0} срібла на {1} золота!
+You traded {0} Bronze for {1} Silver!	Обміняно {0} бронзи на {1} срібла!
+You traded {0} Silver for {1} Gold!	Обміняно {0} срібла на {1} золота!
 You need to equip a Droplet Wisp or better to break fire pillars!	Щоб ламати вогняні стовпи, потрібен Крапельний Вісп або кращий!
 This plot was sprayed with that item recently! Try again soon!	Цю ділянку нещодавно вже обприскали цим! Спробуй трохи згодом!
 [Click here to collect them.]	[Натисни тут, щоб забрати.]
@@ -348,13 +348,13 @@ A rumbling sound can be heard, and the door at the back of the chamber opens...	
 HONEY TREE!	МЕДОВЕ ДЕРЕВО!
 You hear the sound of massive footsteps echoing through the Icy Biome... What could it be?	Крижаним біомом лунають важкі кроки... Що б це могло бути?
 Earn {0} Dungeons and Skill EXP and {1}✯ Magic Find!	Отримуй {0} досвіду підземель і навичок та {1}✯ магічної удачі!
-✦ You earned {0} Pet Consumables items!	✦ Ти заробив предметів для улюбленців: {0}!
+✦ You earned {0} Pet Consumables items!	✦ Зароблено предметів для улюбленців: {0}!
 RAFFLE!	ЛОТЕРЕЯ!
-Speed Raffle #{0} has been drawn! Check the Raffle Box or click HERE to see if you won!	Швидку лотерею №{0} розіграно! Зазирни в скриньку лотереї або натисни ТУТ, щоб дізнатися, чи ти виграв!
+Speed Raffle #{0} has been drawn! Check the Raffle Box or click HERE to see if you won!	Швидку лотерею №{0} розіграно! Зазирни в скриньку лотереї або натисни ТУТ, щоб дізнатися, чи є виграш!
 Couldn't warp you! Try again later. (PLAYER_TRANSFER_COOLDOWN)	Не вдалося перенести тебе! Спробуй пізніше. (PLAYER_TRANSFER_COOLDOWN)
 NEW AREA DISCOVERED!	ВІДКРИТО НОВУ МІСЦЕВІСТЬ!
 The darkness in the Haunted Biome fades away...	Темрява в Примарному біомі розвіюється...
-You earned {0} Event EXP from playing SkyBlock!	Ти заробив {0} досвіду події, граючи в SkyBlock!
+You earned {0} Event EXP from playing SkyBlock!	Зароблено {0} досвіду події за гру в SkyBlock!
 ⓒ {0} Fairy Souls	ⓒ {0} душ фей
 ⓑ {0} Fairy Souls	ⓑ {0} душ фей
 ⓐ {0} Fairy Souls	ⓐ {0} душ фей
@@ -362,9 +362,9 @@ MINES! There is {0} bomb hidden nearby.	МІНИ! Поблизу сховано 
 There is {0} bomb hidden nearby.	Поблизу сховано бомб: {0}.
 You only have so many fingers! You can't click any faster!	Пальців у тебе не так багато! Швидше клікати не вийде!
 A mystical force in this room prevents you from using that ability!	Містична сила в цій кімнаті не дає використати цю здібність!
-You used the Soothing Incense to light the candle! The ground beneath your feet starts to shift...	Ти запалив свічку заспокійливими пахощами! Земля під ногами починає рухатися...
+You used the Soothing Incense to light the candle! The ground beneath your feet starts to shift...	Свічку запалено заспокійливими пахощами! Земля під ногами починає рухатися...
 The cave is collapsing...	Печера обвалюється...
 Finding player...	Шукаємо гравця...
 The warmth of the campfire reduced your ❄ Cold to {0}!	Тепло багаття знизило твій ❄ холод до {0}!
 Defeat all the burrow defenders in order to dig it!	Здолай усіх захисників нори, щоб розкопати її!
-CO-OP » You unlocked the tier	КООП » Ти розблокував рівень
+CO-OP » You unlocked the tier	КООП » Розблоковано рівень

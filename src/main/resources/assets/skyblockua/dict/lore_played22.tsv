@@ -139,7 +139,7 @@ your Foraging Axe by {0}.	§2сокири лісоруба §7на {0}.
 Can be used to enable or disable	§7Дає змогу вмикати й вимикати
 your  Bonus Pest Chance stat.	§7характеристику §2 бонусного шансу шкідників§7.
 Potions you drink last {0} longer.	§7Випиті зілля діють на {0} довше.
-Chocolate Rabbits you haven't found	§aшоколадних кроликів§7, яких ти ще не знайшов,
+Chocolate Rabbits you haven't found	§aшоколадних кроликів§7, яких ще не знайдено,
 yet during Hoppity's Hunt.	§7під час §dПолювання Хоппіті§7.
 The Factory's pinnacle creation - its	§8Вершинне творіння Фабрики — його
 epic taste shatters expectations,	§8епічний смак перевершує всі очікування,
@@ -150,8 +150,8 @@ ENDANGERED and ELUSIVE mobs.	§5§lЗНИКАЮЧИХ §7і §6§lНЕВЛОВИ
 Increases the speed of your Pocket	§7Збільшує швидкість твоїх §5кишенькових
 Black Holes by {0}.	§5чорних дір §7на {0}.
 Grants {0}  Defense,  Strength,	§7Дає §a{0}  захисту§7, §c сили§7,
-and  Intelligence for each bat you	§7і §b інтелекту §7за кожного кажана, якого ти
-have summoned.	§7викликав.
+and  Intelligence for each bat you	§7і §b інтелекту §7за кожного кажана,
+have summoned.	§7викликаного тобою.
 Works with the Bat Pet, Spirit	§7Працює з §6улюбленцем-кажаном§7, §6Скіпетром
 Sceptre, and Witch Mask.	§6духа §7і §9Маскою відьми§7.
 Grants a {0} chance for a crop to	§7Дає {0} шансу, що культура
@@ -159,7 +159,7 @@ mutate in the Greenhouse.	§eмутує §7в §aтеплиці§7.
 The human body produces {0}-{1} million	§8Людське тіло виробляє {0}-{1} мільйонів
 red blood cells per SECOND.	§8еритроцитів за СЕКУНДУ.
 Tracks how many mobs you have	§7Лічильником відстежує, скільки мобів
-killed with a counter.	§7ти вбив.
+killed with a counter.	§7убито.
 Grants {0} Strength per digit on	§7Дає §c{0} сили §7за кожну цифру
 the counter. (Max: {0})	§7лічильника. §8(Макс.: {0})
 Gain {0} Health Regen while burning.	§7Отримуєш §c{0} відновлення здоров'я§7, поки гориш.

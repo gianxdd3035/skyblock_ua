@@ -2,13 +2,13 @@
 Mana Saver	§6Економія мани
 Reduces the mana cost of abilities by	§7Зменшує витрати мани на здібності на
 Overheal	§6Надлікування
-Gives a {0} shield after not taking	§7Дає щит на {0}, якщо ти не отримував
+Gives a {0} shield after not taking	§7Дає щит на {0}, якщо ти не отримуєш
 damage for {0}s	§7шкоди {0}с
 Dungeon Wizard	§6Чарівник підземель
 Increases your total mana by {0}	§7Збільшує твою загальну ману на {0}
 while in dungeons	§7у підземеллях
 number of Necron's Handles that	§7кількість §6руків'їв Некрона§7, які
-you obtain from Dungeon Chests.	§7ти отримав зі скринь підземель.
+you obtain from Dungeon Chests.	§7ти отримуєш зі скринь підземель.
 If you obtain {0} unique handles you	§7Коли збереш {0} §7унікальні руків'я,
 can consume this item to permanently	§7можеш спожити цей предмет, щоб назавжди
 gain:	§7отримати:
@@ -206,8 +206,8 @@ Grants {0} Speed while in The Park.	§7Дає §f{0} швидкості §
 Evolved Axes	§6Еволюціоновані сокири
 Grants {0} Sweep while in The Park.	§7Дає §2{0} розмаху §7у §aПарку§7.
 Increases the pet's  Intelligence	§7Збільшує §b інтелект §7улюбленця
-Tracks the number of Dyes that you	§7Відстежує, скільки §cб§6а§eр§aвників §7ти
-obtain throughout the game.	§7отримав за всю гру.
+Tracks the number of Dyes that you	§7Відстежує, скільки §cб§6а§eр§aвників
+obtain throughout the game.	§7отримано за всю гру.
 If you obtain {0} unique dyes you can	§7Коли збереш {0} §7унікальних барвників, можеш
 {0} chance to find Dyes	{0} §7шансу знайти §cб§6а§eр§aвники
 Dyes obtained: {0}/{1}	§7Отримано барвників: {0}§7/{1}

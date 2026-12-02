@@ -51,7 +51,7 @@ Obtained during the {0} Alchemist	§7Отримано під час §e{0} §5а
 Grants {0} Intelligence in combat	§7Дає §b{0} інтелекту §7в бою
 for a cost of {0}⸎ Soulflow per {1}s.	§7ціною §3{0}⸎ потоку душ §7кожні §a{1}с§7.
 Take {0} less  Damage from 	§7Отримуєш на §c{0} §7менше §c шкоди §7від §8
-unique Visitor you have served.	§7унікального §bвідвідувача§7, якого ти обслужив.
+unique Visitor you have served.	§7унікального обслуженого §bвідвідувача§7.
 (Excludes SPECIAL Visitors)	§8(Крім ОСОБЛИВИХ відвідувачів)
 Blazing Bonus	§9Палаючий бонус
 For every {0}♨ Heat, you are {1}	§7За кожен §c{0}♨ жару§7 маєш на §a{1}
@@ -151,7 +151,7 @@ This is what that guy was singing	§8Ось про що співав той ти
 about in that musical.	§8у тому §5мюзиклі§8.
 Hire this private rabbit to hunt eggs	§7Найми цього приватного кролика шукати яйця
 for you, they will collect eggs you	§7замість тебе — він збере яйця, які ти
-missed!	§7пропустив!
+missed!	§7проґавиш!
 Open the eggs collected by the	§7Відкрий яйця, зібрані
 Rabbit Hitman.	§cКроликом-кілером§7.
 Your Factory is now famous	§7Твоя фабрика тепер відома
@@ -191,7 +191,7 @@ You are in the top {0} of players!	§8Ти серед найкращих §a{0}�
 Unlock special Chocolate Rabbits by	§7Відкривай особливих §aшоколадних кроликів§7,
 reaching all-time Chocolate	§7досягаючи віх §6шоколаду
 milestones!	§7за весь час!
-You have not found this rabbit yet!	§8Ти ще не знайшов цього кролика!
+You have not found this rabbit yet!	§8Цього кролика ще не знайдено!
 Lotus Atoll Resident	§3Мешканець Атолу лотосів
 Moonglade Marsh Resident	§2Мешканець Місячної галявини
 Backwater Bayou Resident	§2Мешканець Тихої затоки

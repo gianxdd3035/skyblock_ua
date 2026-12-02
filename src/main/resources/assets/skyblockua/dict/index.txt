@@ -86,3 +86,7 @@ lore_played33.tsv
 names_played9.tsv
 patterns_misc.tsv
 rabbits.tsv
+attributes2.tsv
+names_shards.tsv
+reforges_mobs.tsv
+names_shards2.tsv

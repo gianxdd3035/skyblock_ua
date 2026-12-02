@@ -48,7 +48,7 @@ Max Rabbit Hitman Slots: {0}	§7Макс. слотів §cкроликів-кі�
 Time Tower: UNLOCKED	§7Вежа часу: §a§lВІДКРИТО
 Faction Tower: UNLOCKED	§7Вежа фракцій: §a§lВІДКРИТО
 Chocobit Tower: UNLOCKED	§7Вежа шокобітів: §a§lВІДКРИТО
-You have reached max prestige!	§aТи досяг максимального престижу!
+You have reached max prestige!	§aДосягнуто максимального престижу!
 Ambition on two feet!	§8Амбіції на двох лапах!
 Rabbit Bro is a Board Member. They	§bКролик-брат §7— §bчлен правління§7. Він
 are on the Board of Rabbits and	§7входить до Ради кроликів і
@@ -90,7 +90,7 @@ Chocolate, you can increase the	§6шоколаду §7можна збільши
 amount of Chocolate that you	§7кількість §6шоколаду§7, яку ти
 produce each time you click!	§7виробляєш за кожне натискання!
 Chocolate Per Click: {0} Chocolate	§7Шоколаду за натискання: {0} §6шоколаду
-You have reached the maximum	§aТи досяг максимального
+You have reached the maximum	§aДосягнуто максимального
 When active, this ancient building	§7Коли активна, ця стародавня будівля
 increases the production of your	§7збільшує виробництво твоєї
 Chocolate Factory by {0}x for {1}h.	§6шоколадної фабрики §7на {0}x на {1} год.
@@ -182,7 +182,7 @@ Gain {0} Pet Luck and {1}x	§7Отримуєш §d{0} удачі улюб�
 Chocolate per second.	§6шоколаду §7за секунду.
 Permanently gain {0} Cocoa Beans	§7Назавжди отримуєш §6{0} фортуни какао-бобів
 Fortune per tier.	§7за кожен ступінь.
-You have purchased the maximum	§cТи вже купив максимальну
+You have purchased the maximum	§cУже куплено максимальну
 spending Chocolate in the Chocolate	§7витрачаючи §6шоколад §7у §6Шоколадній
 Shop.	§6крамниці§7.
 Chocolate Spent: {0}	§7Витрачено шоколаду: {0}

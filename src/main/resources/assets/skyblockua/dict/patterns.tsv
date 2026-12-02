@@ -7,28 +7,31 @@
 # --- Дроп ---
 You dropped {0}x {item}!	Тобі випало {0}x {item}!
 You dropped {item}!	Тобі випало: {item}!
-You found an {item}!	Ти знайшов: {item}!
-You found a {item}!	Ти знайшов: {item}!
-You found {item} x{0}!	Ти знайшов: {item} x{0}!
-You received {0}x {item} for killing a {any}!	Ти отримав {0}x {item} за вбивство: {any}!
-You received {0}x {item} for killing an {any}!	Ти отримав {0}x {item} за вбивство: {any}!
+You found an {item}!	Знайдено: {item}!
+You found a {item}!	Знайдено: {item}!
+You found {item} x{0}!	Знайдено: {item} x{0}!
+You received {0}x {item} for killing a {any}!	Отримано {0}x {item} за вбивство: {any}!
+You received {0}x {item} for killing an {any}!	Отримано {0}x {item} за вбивство: {any}!
 {item} ({0} Magic Find)	{item} ({0} Магічної удачі)
-You dug out a {item}!	Ти відкопав: {item}!
-You received {0} {item} for assisting {any}!	Ти отримав {0} {item} за допомогу гравцю {any}!
-You received loot for assisting {any}!	Ти отримав здобич за допомогу гравцю {any}!
+You dug out a {item}!	Відкопано: {item}!
+You received {0} {item} Shards for assisting {any}!	Отримано осколки ({item}): {0} за допомогу гравцю {any}!
+You received {0} {item} Shard for assisting {any}!	Отримано осколок ({item}): {0} за допомогу гравцю {any}!
+You received {0} {item} for assisting {any}!	Отримано {0} {item} за допомогу гравцю {any}!
+You received loot for assisting {any}!	Отримано здобич за допомогу гравцю {any}!
 
 # --- Риболовля й полювання ---
-You caught a {item} BRONZE!	Ти зловив: {item} §8§lБРОНЗА§b!
-You caught an {item} BRONZE!	Ти зловив: {item} §8§lБРОНЗА§b!
-You caught a {item} SILVER!	Ти зловив: {item} §7§lСРІБЛО§b!
-You caught an {item} SILVER!	Ти зловив: {item} §7§lСРІБЛО§b!
-You caught a {item} GOLD!	Ти зловив: {item} §6§lЗОЛОТО§b!
-You caught an {item} GOLD!	Ти зловив: {item} §6§lЗОЛОТО§b!
-You caught a {item} DIAMOND!	Ти зловив: {item} §b§lДІАМАНТ§b!
-You caught an {item} DIAMOND!	Ти зловив: {item} §b§lДІАМАНТ§b!
-You caught a {item}!	Ти зловив: {item}!
-You caught an {item}!	Ти зловив: {item}!
-You caught x{0} {any} Shards!	Ти зловив x{0} осколків: {any}!
+You caught a {item} BRONZE!	Піймано: {item} §8§lБРОНЗА§b!
+You caught an {item} BRONZE!	Піймано: {item} §8§lБРОНЗА§b!
+You caught a {item} SILVER!	Піймано: {item} §7§lСРІБЛО§b!
+You caught an {item} SILVER!	Піймано: {item} §7§lСРІБЛО§b!
+You caught a {item} GOLD!	Піймано: {item} §6§lЗОЛОТО§b!
+You caught an {item} GOLD!	Піймано: {item} §6§lЗОЛОТО§b!
+You caught a {item} DIAMOND!	Піймано: {item} §b§lДІАМАНТ§b!
+You caught an {item} DIAMOND!	Піймано: {item} §b§lДІАМАНТ§b!
+You caught a {item}!	Піймано: {item}!
+You caught an {item}!	Піймано: {item}!
+You caught x{0} {item} Shards!	Піймано осколків: x{0} — {item}!
+You caught x{0} {item} Shard!	Піймано осколок: x{0} — {item}!
 A {item} has spawned!	З'явилася істота: {item}!
 An {item} has spawned!	З'явилася істота: {item}!
 A {any} fell from the Tree!	З дерева впала істота: {any}!
@@ -38,8 +41,8 @@ An {any} fell from the Tree!	З дерева впала істота: {any}!
 
 # --- Улюбленці ---
 Autopet equipped your [Lvl {0}] {any}! VIEW RULE	§cАвтопет §eекіпірував твого улюбленця §7[Рів. {0}] {any}§e! §a§lПЕРЕГЛЯНУТИ ПРАВИЛО
-You summoned your {any}!	Ти викликав улюбленця: {any}!
-You despawned your {any}!	Ти прибрав улюбленця: {any}!
+You summoned your {any}!	Викликано улюбленця: {any}!
+You despawned your {any}!	Улюбленця прибрано: {any}!
 Your {any} leveled up to level {0}!	Твій улюбленець {any} досяг рівня {0}!
 
 # --- Аукціони, базар ---
@@ -157,11 +160,6 @@ Milestone {any} Reward	Нагорода віхи {any}
 {any} Bonuses	Бонуси: {any}
 Your [Lv{0}] {known} Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {known}§7:
 Your [Lv{0}] {known} (Master) Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {known} §8(§cМайстер§8)§7:
-Your [Lv{0}] Blessed {known} Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {known} §8(благословенний)§7:
-Your [Lv{0}] Stalwart {known} Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {known} §8(стійкий)§7:
-Your [Lv{0}] Venerable {known} Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {known} §8(шанований)§7:
-Your [Lv{0}] Exalted {known} Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {known} §8(звеличений)§7:
-Your [Lv{0}] Empyrean {known} Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {known} §8(небесний)§7:
 Your [Lv{0}] {any} Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {any}§7:
 {0} {known}  Magic Find	{0} §b магічної удачі §7({known})
 {0} {known}  Strength	{0} §c сили §7({known})
@@ -172,20 +170,15 @@ Your [Lv{0}] {any} Stats:	§7Твої характеристики §8[§7Рів
 [Bazaar] Your Sell Offer for {0}x {item} was filled! [Go To Orders]	§6[Базар] §eТвою §6пропозицію продажу §a{0}§7x {item} §eвиконано! [До замовлень]
 BIN Auction started for {item}!	Аукціон «Купити зараз» для {item} розпочато!
 {any} created a BIN auction for {item} at {0} coins!	{any} створює аукціон «Купити зараз» для {item} за {0} монет!
-CAUGHT! You cocooned a {known}!	ПОПАВСЯ! Ти загорнув у кокон: {known}!
+CAUGHT! You cocooned a {known}!	ПОПАВСЯ! Загорнуто в кокон: {known}!
 {known} got scared!	{known} злякався!
 {0} Kill Combo {1} coins per kill	{0} комбо вбивств {1} монет за вбивство
 {0} Kill Combo {1}☯ Combat Wisdom	{0} комбо вбивств {1}☯ бойової мудрості
-You have just received {0} coins as interest in your co-op bank account!	Ти щойно отримав {0} монет відсотків на рахунок кооперативу!
-You have just received {0} coins as interest in your bank account!	Ти щойно отримав {0} монет відсотків на свій рахунок!
-You equipped {any}!	Ти вдягнув комплект {any}!
+You have just received {0} coins as interest in your co-op bank account!	На рахунок кооперативу нараховано {0} монет відсотків!
+You have just received {0} coins as interest in your bank account!	На твій рахунок нараховано {0} монет відсотків!
+You equipped {any}!	Вдягнено комплект {any}!
 [Lv{0}] {known}	§8[§7Рів.{0}§8] {known}
 [Lv{0}] {known} (Master)	§8[§7Рів.{0}§8] {known} §8(§cМайстер§8)
-[Lv{0}] Blessed {known}	§8[§7Рів.{0}§8] {known} §8(благословенний)
-[Lv{0}] Stalwart {known}	§8[§7Рів.{0}§8] {known} §8(стійкий)
-[Lv{0}] Venerable {known}	§8[§7Рів.{0}§8] {known} §8(шанований)
-[Lv{0}] Exalted {known}	§8[§7Рів.{0}§8] {known} §8(звеличений)
-[Lv{0}] Empyrean {known}	§8[§7Рів.{0}§8] {known} §8(небесний)
 # --- 27.11.2026: колекції, нагороди босів, рецепти ---
 View all your {known}	§7Переглянь «{known}»:
 Progress to {item}: {0}	§7Прогрес до «{item}»: {0}
@@ -245,18 +238,18 @@ Achieve Catacombs Level {any}	§fДосягни {any} рівня Катаком�
 {any} has sent you a trade request. Click here to accept!	{any} §aнадсилає тобі запит на обмін. Натисни тут, щоб прийняти!
 Trade completed with {any}!	§aОбмін із {any} §aзавершено!
 The /trade request from {any} expired!	§cЗапит /trade від {any} §cпрострочено!
-You lathered the {known} with Honeycomb!	§aТи намастив §e{known} §aстільником!
+You lathered the {known} with Honeycomb!	§aНамащено стільником: §e{known}§a!
 HONEY TREE! A {known} has appeared by the {any}!	§6§lМЕДОВЕ ДЕРЕВО! §e{known} §7з'являється біля {any}§7!
-HIVE! You found Honeycomb x{any} and {0} Coins!	§6§lВУЛИК! §7Ти знайшов §6стільник x{any} §7і §6{0} монет§7!
-HIVE! You found Honeycomb x{any} and {known}!	§6§lВУЛИК! §7Ти знайшов §6стільник x{any} §7і {known}§7!
+HIVE! You found Honeycomb x{any} and {0} Coins!	§6§lВУЛИК! §7Знайдено §6стільник x{any} §7і §6{0} монет§7!
+HIVE! You found Honeycomb x{any} and {known}!	§6§lВУЛИК! §7Знайдено §6стільник x{any} §7і {known}§7!
 + {0}x [Lvl {1}] {known}	§a+ {0}x §7[Рів. {1}] {known}
 - {0}x [Lvl {1}] {known}	§c- {0}x §7[Рів. {1}] {known}
 Successfully added {known} to your pet menu!	§aУлюбленця {known} §aдодано до меню улюбленців!
-☠ You suffocated.	☠ Ти задихнувся.
+☠ You suffocated.	☠ Тобі забракло повітря.
 ☠ {any} suffocated.	☠ {any} задихається.
-☠ You burned to death.	☠ Ти згорів.
+☠ You burned to death.	☠ Тебе спалило вогнем.
 ☠ {any} burned to death.	☠ {any} згорає.
-☠ You drowned.	☠ Ти потонув.
+☠ You drowned.	☠ Тебе затягнуло під воду.
 ☠ {any} drowned.	☠ {any} тоне.
 Item: {known}	§7Предмет: {known}
 Selling: {known}	§7Продається: {known}

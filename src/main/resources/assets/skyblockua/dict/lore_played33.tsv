@@ -198,7 +198,7 @@ Here is a list of insider information	§7Ось трохи інсайдерсь�
 about Chocobits:	§7про шокобітів:
 Chocobits currently in the pool:	§7Шокобітів зараз у пулі:
 Chocobits released this season: {0}	§7Випущено шокобітів цього сезону: §a{0}
-Chocobits you found: {0} (#{1})	§7Ти знайшов шокобітів: §a{0} §7(#{1})
+Chocobits you found: {0} (#{1})	§7Знайдено шокобітів: §a{0} §7(#{1})
 {0}x (Chocobits)	{0}x (шокобіти)
 Reach {0} Chocolate all-time to	§7Збери §6{0} шоколаду §7за весь час, щоб
 unlock this special Chocolate Rabbit!	§7відкрити цього особливого шоколадного кролика!
@@ -239,8 +239,8 @@ Holds New Year Cakes. Each unique	§7Містить новорічні торт�
 New Year Cake within this bag grants	§7новорічний торт у цій сумці дає
 Listen, it's for real chums of Moby,	Слухай, це для справжніх друзяк Мобі,
 ok?	гаразд?
-Tracks how many secrets you have	§7Рахує, скільки секретів ти
-discovered in The Catacombs.	§7знайшов у Катакомбах.
+Tracks how many secrets you have	§7Рахує, скільки секретів
+discovered in The Catacombs.	§7знайдено в Катакомбах.
 Grants {0} to the base stats of	§7Дає §a{0} §7до базових статів
 your dungeon items per digit on the	§7твоїх предметів підземелля за кожну цифру
 counter. (Max {0})	§7лічильника. (Макс. §a{0}§7)
@@ -269,8 +269,8 @@ depending on the SkyBlock season:	§7залежно від сезону SkyBlock
 ✧ Winter	✧ Зима
 Earn {0} Copper from Visitors.	§7Отримуєш §a{0} §cміді §7від відвідувачів.
 “Within these pages lie the memories	“На цих сторінках — спогади
-of every creature you've	про кожну істоту, яку ти
-conquered... and those still waiting to	переміг... і про тих, хто досі чекає
+of every creature you've	про кожну істоту, що впала
+conquered... and those still waiting to	від твоєї руки... і про тих, хто досі чекає
 meet you.”	на зустріч із тобою.”
 Adds {0} Damage to the bonus of	§7Додає §c{0} шкоди §7до бонусу
 the Blazetekk™ Ham Radio.	§7рації Blazetekk™.
@@ -332,11 +332,11 @@ Internalized: {0}⸎ Soulflow	§7Засвоєно: §3{0}⸎ потоку душ
 ({0}/{1}) Loadouts	({0}/{1}) Комплекти
 Loadout {0} needs to be customized before you can equip it!	Комплект №{0} треба налаштувати, перш ніж вдягати!
 # Чат
-HOPPITY'S HUNT You found Chocobit #{0}!	§d§lПОЛЮВАННЯ ХОППІТІ §7Ти знайшов §cшокобіта #{0}§7!
+HOPPITY'S HUNT You found Chocobit #{0}!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено §cшокобіта #{0}§7!
 Successfully extended the life of Chocobit #{0} by {1} SkyBlock Year!	Термін шокобіта #{0} продовжено на {1} рік SkyBlock!
 Added to your Chocobit Menu!	Додано до твого меню шокобітів!
 Added to your Chocobit Menu! ({0})	Додано до твого меню шокобітів! ({0})
-you received {0} Chocolate!	§7ти отримав §6{0} шоколаду§7!
+you received {0} Chocolate!	§7натомість отримано §6{0} шоколаду§7!
 New buff: Gain {0} more Powder while mining.	Новий бонус: отримуєш на {0} більше пороху під час копання.
 New buff: {0} Pickaxe Ability cooldowns.	Новий бонус: {0} до перезарядки здібностей кайла.
 New buff: Gain {0}x Titanium drops.	Новий бонус: отримуєш у {0}x більше титану.
@@ -351,6 +351,10 @@ near Jessica	біля Джессіки
 near a waterfall	біля водоспаду
 near a pond	біля ставка
 on a lily pad	на листку латаття
-Thank you for bringing me this rabbit!	Дякую, що приніс мені цього кролика!
+Thank you for bringing me this rabbit!	Дякую за цього кролика!
 NEW RABBIT! {0}x Production Multiplier!	§d§lНОВИЙ КРОЛИК! §6{0}x §7до множника виробництва!
 NEW RABBIT! {0} Chocolate and {1}x Chocolate per second!	§d§lНОВИЙ КРОЛИК! §6{0} шоколаду §7і §6{1}x шоколаду §7за секунду!
+[MOB] Hideyho: It took you {0}s to find me, so you get {1} Shards!	§e[МОБ] §dХовайко§f: Пошуки тривали §a{0} с§f, тож отримуєш §a{1} осколків§f!
+You drowned.	Тебе затягнуло під воду.
+You burned to death.	Тебе спалило вогнем.
+You suffocated.	Тобі забракло повітря.

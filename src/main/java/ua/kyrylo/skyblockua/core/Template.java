@@ -22,6 +22,12 @@ public final class Template {
     public static final Pattern NUMBER = Pattern.compile(
             "(?<![A-Za-z0-9])[+-]?(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?(?:[kKmMbB](?![A-Za-z]))?%?");
 
+    /*
+     * Те саме число разом зі значком Hypixel одразу після нього ("+5,555\uE003 Intelligence").
+     * Запасний варіант: якщо запису зі значком у ключі немає, значок їде разом із числом у {n}.
+     */
+    public static final Pattern NUMBER_GLYPH = Pattern.compile(NUMBER.pattern() + "(?: ?[\uE000-\uF8FF])?");
+
     public static final Pattern PLACEHOLDER = Pattern.compile("\\{(\\d{1,2})}");
 
     public final String key;
@@ -34,8 +40,13 @@ public final class Template {
 
     /* Зібрати шаблон із рядка. Пробіли спершу стискаються до одного. */
     public static Template of(String text) {
+        return of(text, NUMBER);
+    }
+
+    /* Те саме, але з іншим виразом для чисел (NUMBER_GLYPH). */
+    public static Template of(String text, Pattern numbers) {
         String normalized = normalizeSpaces(text);
-        Matcher m = NUMBER.matcher(normalized);
+        Matcher m = numbers.matcher(normalized);
         List<String> args = new ArrayList<>();
         StringBuilder key = new StringBuilder();
         int last = 0;

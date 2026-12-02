@@ -3,14 +3,16 @@ Reopen: {item}	Відкрити знову: {item}
 Max Level - {item}	Макс. рівень — {item}
 {rabbit} DUPLICATE	{rabbit} ДУБЛІКАТ
 You have already found {rabbit}, so	Кролик {rabbit} уже є в колекції, тож
-HOPPITY'S HUNT You found {rabbit} (COMMON)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Ти знайшов кролика: {rabbit} §7(§f§lЗВИЧАЙНИЙ§7)!
-HOPPITY'S HUNT You found {rabbit} (UNCOMMON)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Ти знайшов кролика: {rabbit} §7(§a§lНЕЗВИЧАЙНИЙ§7)!
-HOPPITY'S HUNT You found {rabbit} (RARE)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Ти знайшов кролика: {rabbit} §7(§9§lРІДКІСНИЙ§7)!
-HOPPITY'S HUNT You found {rabbit} (EPIC)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Ти знайшов кролика: {rabbit} §7(§5§lЕПІЧНИЙ§7)!
-HOPPITY'S HUNT You found {rabbit} (LEGENDARY)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Ти знайшов кролика: {rabbit} §7(§6§lЛЕГЕНДАРНИЙ§7)!
-HOPPITY'S HUNT You found {rabbit} (MYTHIC)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Ти знайшов кролика: {rabbit} §7(§d§lМІФІЧНИЙ§7)!
-HOPPITY'S HUNT You found {rabbit} (DIVINE)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Ти знайшов кролика: {rabbit} §7(§b§lБОЖЕСТВЕННИЙ§7)!
+HOPPITY'S HUNT You found {rabbit} (COMMON)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено кролика: {rabbit} §7(§f§lЗВИЧАЙНИЙ§7)!
+HOPPITY'S HUNT You found {rabbit} (UNCOMMON)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено кролика: {rabbit} §7(§a§lНЕЗВИЧАЙНИЙ§7)!
+HOPPITY'S HUNT You found {rabbit} (RARE)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено кролика: {rabbit} §7(§9§lРІДКІСНИЙ§7)!
+HOPPITY'S HUNT You found {rabbit} (EPIC)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено кролика: {rabbit} §7(§5§lЕПІЧНИЙ§7)!
+HOPPITY'S HUNT You found {rabbit} (LEGENDARY)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено кролика: {rabbit} §7(§6§lЛЕГЕНДАРНИЙ§7)!
+HOPPITY'S HUNT You found {rabbit} (MYTHIC)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено кролика: {rabbit} §7(§d§lМІФІЧНИЙ§7)!
+HOPPITY'S HUNT You found {rabbit} (DIVINE)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено кролика: {rabbit} §7(§b§lБОЖЕСТВЕННИЙ§7)!
 Sending to server {any}...	Переносимо на сервер {any}...
 Guild > {any} left.	Гільдія > {any} виходить.
 Guild > {any} joined.	Гільдія > {any} заходить.
 Hitman Rabbit! Duplicate {rabbit} ({0} Chocolate)	§cКролик-кілер! §7Дублікат: {rabbit} §7(§6{0} шоколаду§7)
+NAGA You charmed a {item} and captured {0} Shards from it.	НАГА Зачаровано: {item} — отримано {0} осколків.
+NAGA You charmed an {item} and captured {0} Shards from it.	НАГА Зачаровано: {item} — отримано {0} осколків.

@@ -1,55 +1,55 @@
 # Шаблони повідомлень чату з назвами. {item} — назва з наших словників (або як є), {any} — будь-який текст.
 # яйце з місцем: "Chocolate Dinner Egg near a pond" — {known} ловить "Chocolate Dinner" (є в names_played9), місце — окремим рядком у lore_played33
-HOPPITY'S HUNT You found a {known} Egg {item}!	§d§lПОЛЮВАННЯ ХОППІТІ §7Ти знайшов: {known} §7{item}!
-HOPPITY'S HUNT You found a {item}!	§d§lПОЛЮВАННЯ ХОППІТІ §7Ти знайшов: {item}§7!
-HOPPITY'S HUNT You found an {item}!	§d§lПОЛЮВАННЯ ХОППІТІ §7Ти знайшов: {item}§7!
+HOPPITY'S HUNT You found a {known} Egg {item}!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено: {known} §7{item}!
+HOPPITY'S HUNT You found a {item}!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено: {item}§7!
+HOPPITY'S HUNT You found an {item}!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено: {item}§7!
 HOPPITY'S HUNT A {item} has appeared!	§d§lПОЛЮВАННЯ ХОППІТІ §7З'явилося {item}§7!
 HOPPITY'S HUNT An {item} has appeared!	§d§lПОЛЮВАННЯ ХОППІТІ §7З'явилося {item}§7!
 You ran out of {item} in your Bait Sacks! [DISMISS]	У мішках для наживки скінчилося: {item}! [СХОВАТИ]
-You sold {item} x{0} for {1} Coins!	Ти продав {item} x{0} за {1} монет!
-You sold {item} x{0} for {1} Coin!	Ти продав {item} x{0} за {1} монету!
-You bought {item} x{0}!	Ти купив {item} x{0}!
-You bought {item}!	Ти купив: {item}!
-You charmed the {item} and received {0} {any} Shards!	Ти зачарував істоту «{item}» і отримав осколків: {0}!
-You charmed the {item} and received {0} {any} Shard!	Ти зачарував істоту «{item}» і отримав осколків: {0}!
+You sold {item} x{0} for {1} Coins!	Продано {item} x{0} за {1} монет!
+You sold {item} x{0} for {1} Coin!	Продано {item} x{0} за {1} монету!
+You bought {item} x{0}!	Куплено {item} x{0}!
+You bought {item}!	Куплено: {item}!
+You charmed the {item} and received {0} {any} Shards!	Зачаровано істоту «{item}» — отримано осколків: {0}!
+You charmed the {item} and received {0} {any} Shard!	Зачаровано істоту «{item}» — отримано осколків: {0}!
 The {item} has spawned!	З'являється {item}!
 The {item} spawned!	З'являється {item}!
 SLAYER MINI-BOSS {item} has spawned!	МІНІБОС ВБИВЦІ З'являється {item}!
-You threw a Critter Capsule at the {item}!	Ти кинув капсулу для звірят: {item}!
+You threw a Critter Capsule at the {item}!	Капсулу для звірят кинуто: {item}!
 The {item} escaped your Critter Capsule!	{item} вислизає з твоєї капсули для звірят!
 The {item} didn't notice your presence thanks to your Stealth enchantment!	{item} не помічає тебе завдяки зачаруванню Скритність!
-Uh oh! You dug out a {item}!	Ой-ой! Ти відкопав: {item}!
-Uh oh! You dug out an {item}!	Ой-ой! Ти відкопав: {item}!
-Uh oh! You dug out {item}!	Ой-ой! Ти відкопав: {item}!
-Woah! You dug out a {item}!	Ого! Ти відкопав: {item}!
-Woah! You dug out an {item}!	Ого! Ти відкопав: {item}!
-Woah! You dug out {item}!	Ого! Ти відкопав: {item}!
-Oi! You dug out a {item}!	Гей! Ти відкопав: {item}!
-Oi! You dug out an {item}!	Гей! Ти відкопав: {item}!
-Oi! You dug out {item}!	Гей! Ти відкопав: {item}!
-Yikes! You dug out a {item}!	Йой! Ти відкопав: {item}!
-Yikes! You dug out an {item}!	Йой! Ти відкопав: {item}!
-Yikes! You dug out {item}!	Йой! Ти відкопав: {item}!
-Danger! You dug out a {item}!	Небезпека! Ти відкопав: {item}!
-Danger! You dug out an {item}!	Небезпека! Ти відкопав: {item}!
-Danger! You dug out {item}!	Небезпека! Ти відкопав: {item}!
-Good Grief! You dug out a {item}!	Лишенько! Ти відкопав: {item}!
-Good Grief! You dug out an {item}!	Лишенько! Ти відкопав: {item}!
-Good Grief! You dug out {item}!	Лишенько! Ти відкопав: {item}!
-You sprayed Plot - {0} with {1} {any}!	Ти обприскав ділянку {0}: {any} ×{1}!
-LOOT SHARE You received loot for assisting {any}!	СПІЛЬНА ЗДОБИЧ Ти отримав здобич за допомогу гравцю {any}!
+Uh oh! You dug out a {item}!	Ой-ой! Відкопано: {item}!
+Uh oh! You dug out an {item}!	Ой-ой! Відкопано: {item}!
+Uh oh! You dug out {item}!	Ой-ой! Відкопано: {item}!
+Woah! You dug out a {item}!	Ого! Відкопано: {item}!
+Woah! You dug out an {item}!	Ого! Відкопано: {item}!
+Woah! You dug out {item}!	Ого! Відкопано: {item}!
+Oi! You dug out a {item}!	Гей! Відкопано: {item}!
+Oi! You dug out an {item}!	Гей! Відкопано: {item}!
+Oi! You dug out {item}!	Гей! Відкопано: {item}!
+Yikes! You dug out a {item}!	Йой! Відкопано: {item}!
+Yikes! You dug out an {item}!	Йой! Відкопано: {item}!
+Yikes! You dug out {item}!	Йой! Відкопано: {item}!
+Danger! You dug out a {item}!	Небезпека! Відкопано: {item}!
+Danger! You dug out an {item}!	Небезпека! Відкопано: {item}!
+Danger! You dug out {item}!	Небезпека! Відкопано: {item}!
+Good Grief! You dug out a {item}!	Лишенько! Відкопано: {item}!
+Good Grief! You dug out an {item}!	Лишенько! Відкопано: {item}!
+Good Grief! You dug out {item}!	Лишенько! Відкопано: {item}!
+You sprayed Plot - {0} with {1} {any}!	Ділянку {0} обприскано: {any} ×{1}!
+LOOT SHARE You received loot for assisting {any}!	СПІЛЬНА ЗДОБИЧ Отримано здобич за допомогу гравцю {any}!
 You've leveled your {item} to level {0}!	{item}: досягнуто {0}-го рівня!
-You Supercrafted {item}!	Ти суперскрафтив: {item}!
+You Supercrafted {item}!	Суперскрафт: {item}!
 You were thrown by the {item}!	Тебе підкинула істота «{item}»!
-You obtained {item} x{0}!	Ти отримав {item} x{0}!
-You obtained a {item}!	Ти отримав: {item}!
+You obtained {item} x{0}!	Отримано {item} x{0}!
+You obtained a {item}!	Отримано: {item}!
 {item} is ready to use! Press DROP to activate it!	{item}: можна використати! Натисни «Викинути», щоб активувати!
 The {item} surfaced nearby! Don't let it see you!	Поблизу виринає {item}! Не дай себе помітити!
-You bought {item} for {0} Coins!	Ти купив {item} за {0} монет!
+You bought {item} for {0} Coins!	Куплено {item} за {0} монет!
 {item} is weakening...	{item} слабшає...
 The smell of {any} on Plot - {0} ran out!	Запах «{any}» на ділянці {0} вивітрився!
-You used your {item} Axe Ability!	Ти використав здібність сокири: {item}!
-You used your {item} Pickaxe Ability!	Ти використав здібність кайла: {item}!
+You used your {item} Axe Ability!	Використано здібність сокири: {item}!
+You used your {item} Pickaxe Ability!	Використано здібність кайла: {item}!
 Your {item} has expired!	{item}: дія закінчилася!
 {item} is now available!	{item}: знову доступно!
 The {item} broke free from your lasso!	{item} виривається з твого ласо!
@@ -61,10 +61,10 @@ The {item} is exhausted...	{item} знесилюється...
 {any} Commission Complete! Visit the King to claim your rewards!	Доручення {any} виконано! Зайди до Короля по нагороду!
 Moved {0} {item} from your Sacks to your inventory.	Перенесено з мішків в інвентар: {item} ×{0}.
 A {item} was attracted to the Birdfeeder!	Годівничка приманила: {item}!
-You have teleported to {any}!	Ти телепортувався до {any}!
+You have teleported to {any}!	Телепорт до {any}!
 You have gained {any}! Press TAB or type /effects to view your active effects!	Отримано: {any}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
 A Gimmiegold appeared out of nowhere and gobbled up your {item}!	Нізвідки з'явився Ґіммеґолд і проковтнув твою {item}!
-You felled the entire {item}!	Ти зрубав цілком: {item}!
+You felled the entire {item}!	Зрубано цілком: {item}!
 A {any} was found! ({0} {1}s)	Знайдено: {any}! ({0} {1}s)
 The mound fell apart, revealing a {item} hidden inside!	Насип розвалився — всередині ховалася істота «{item}»!
 The {item} is cornered! Catch it!	{item} у пастці! Лови!
@@ -72,13 +72,13 @@ The {item} dodged your critter capsule and started running away!	{item} ухил
 ☠ {any} was killed by {item}.	☠ {any}: вбивця — {item}.
 The Scrappy happily eats the {item}.	Брухтик радо з'їдає: {item}.
 A {item} has appeared!	З'являється {item}!
-You looked away! {item} escaped!	Ти відвернувся! {item} втікає!
+You looked away! {item} escaped!	Погляд убік — і {item} втікає!
 [Bazaar] Couldn't find any buyers for {item}!	[Базар] Не знайшлося покупців на {item}!
 {any} opened a WITHER door!	{any} відчинив ДВЕРІ ВІЗЕРА!
 You are playing on profile: {any} (Co-op)	Ти граєш у профілі: {any} (кооп)
-Oh! You dug out a {item}!	О! Ти відкопав: {item}!
-Oh! You dug out an {item}!	О! Ти відкопав: {item}!
-Oh! You dug out {item}!	О! Ти відкопав: {item}!
+Oh! You dug out a {item}!	О! Відкопано: {item}!
+Oh! You dug out an {item}!	О! Відкопано: {item}!
+Oh! You dug out {item}!	О! Відкопано: {item}!
 The {item} destroyed your Lasso! Guess you'll have to fight it!	{item} знищує твоє ласо! Схоже, доведеться битися!
 ⚠ {item} is enraged! ⚠	⚠ {item} в люті! ⚠
 [Bazaar] Bought {0}x {item} for {1} coins!	[Базар] Куплено {item} ×{0} за {1} монет!
@@ -87,12 +87,12 @@ The {item} destroyed your Lasso! Guess you'll have to fight it!	{item} знищ�
 ☠ Defeated {any} in {0}s	☠ {any}: перемога за {0}s
 The {item} hid back into the ground.	{item} знову ховається в землю.
 The {item} fled because it was startled!	{item} злякано втікає!
-You startled the {item}!	Ти налякав: {item}!
+You startled the {item}!	Налякано: {item}!
 Yum! Your pet ate {item} for {0} Exp!	Смакота! Твій улюбленець з'їв {item} і отримав {0} досвіду!
 Your Critter Capsule can't get through {item}'s armor!	Твоя капсула для звірят не пробиває броню: {item}!
-You cocooned a {item}!	Ти замотав у кокон: {item}!
+You cocooned a {item}!	Замотано в кокон: {item}!
 The {item} is exhausted!	{item} знесилюється!
-You used your Icebreaker to shatter the ice and free the {item} trapped within!	Ти розбив лід криголамом і звільнив ув'язнене звіря: {item}!
+You used your Icebreaker to shatter the ice and free the {item} trapped within!	Лід розбито криголамом — звільнено ув'язнене звіря: {item}!
 You set your selected arrow type to {item}!	Обраний тип стріл: {item}!
 The Scrappy cautiously started eating the {item}.	Брухтик обережно почав їсти: {item}.
 ☠ You were killed by {item}.	☠ Тебе вбив {item}.
@@ -101,17 +101,17 @@ Your Mage ULTIMATE {item} is now available!	УЛЬТА мага «{item}» зн�
 Your Berserk ULTIMATE {item} is now available!	УЛЬТА берсерка «{item}» знову доступна!
 Your Tank ULTIMATE {item} is now available!	УЛЬТА танка «{item}» знову доступна!
 Your Healer ULTIMATE {item} is now available!	УЛЬТА цілителя «{item}» знову доступна!
-You caught {item} BRONZE x{0}!	Ти зловив: {item} §8§lБРОНЗА§b ×{0}!
-You caught {item} SILVER x{0}!	Ти зловив: {item} §7§lСРІБЛО§b ×{0}!
-You caught {item} GOLD x{0}!	Ти зловив: {item} §6§lЗОЛОТО§b ×{0}!
-You caught {item} DIAMOND x{0}!	Ти зловив: {item} §b§lДІАМАНТ§b ×{0}!
-{0} {any} Attribute (Level {1}) - {2} more to upgrade!	{0} атрибут «{any}» (рівень {1}) — ще {2} до покращення!
-You found a {any}! ({0}s)	Ти знайшов: {any}! ({0}s)
-You found a {any}! ({0} {1}s)	Ти знайшов: {any}! ({0} {1}s)
+You caught {item} BRONZE x{0}!	Піймано: {item} §8§lБРОНЗА§b ×{0}!
+You caught {item} SILVER x{0}!	Піймано: {item} §7§lСРІБЛО§b ×{0}!
+You caught {item} GOLD x{0}!	Піймано: {item} §6§lЗОЛОТО§b ×{0}!
+You caught {item} DIAMOND x{0}!	Піймано: {item} §b§lДІАМАНТ§b ×{0}!
+{0} {item} Attribute (Level {1}) - {2} more to upgrade!	{0} атрибут «{item}» (рівень {1}) — ще {2} до покращення!
+You found a {any}! ({0}s)	Знайдено: {any}! ({0}s)
+You found a {any}! ({0} {1}s)	Знайдено: {any}! ({0} {1}s)
 {item} has appeared!	З'являється {item}!
 Your previous {item} was removed!	Попередній {item} прибрано!
 Welcome to Hypixel SkyBlock! {0}TH ANNIVERSARY!	Вітаємо в Hypixel SkyBlock! {0}-Та РІЧНИЦЯ!
-You used Syphon on {item}!	Ти використав Сифон на {item}!
+You used Syphon on {item}!	Сифон використано на {item}!
 The Pocket Black Hole isn't effective against {item}!	Кишенькова чорна діра не діє на {item}!
 Your ritual summoned a {item} into this world. Stay still.	Твій ритуал викликав у цей світ: {item}. Не рухайся.
 The {item} has awoken.	{item} прокидається.

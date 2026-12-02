@@ -280,7 +280,7 @@ public class EngineTest {
         expect(ct, "§6§lRARE DROP! §fYou dropped §a2x Bone§f!", Translator.Kind.CHAT, "§6§lРІДКІСНИЙ ДРОП! §fТобі випало §a2x§f кістки!");
         expect(ct, "§6§lRARE DROP! §fYou dropped §9Something§f!", Translator.Kind.CHAT, "§6§lРІДКІСНИЙ ДРОП! §fYou dropped §9Something§f!");
         /* шаблон: назва предмета перекладається й зберігає свій колір */
-        expect(ct, "§6§lRARE DROP! §fYou dropped §a3x §9Enchanted Bone§f!", Translator.Kind.CHAT, "§6§lРІДКІСНИЙ ДРОП! §fТобі випало §a3x §9Зачарована кістка§f!");
+        expect(ct, "§6§lRARE DROP! §fYou dropped §a3x §9Enchanted Bone§f!", Translator.Kind.CHAT, "§6§lРІДКІСНИЙ ДРОП! §fТобі випало §a3x§f §9Зачарована кістка§f!");
         expect(ct, "§7You caught a §cFrog Man§7!", Translator.Kind.CHAT, "§7Ти зловив: §cFrog Man§7!");
         /* кролики Хоппіті: ім'я з rabbits*.tsv лише в {rabbit} і в меню, деінде — звичайна назва */
         Dict rd = new Dict();
@@ -296,6 +296,21 @@ public class EngineTest {
             failures++;
             System.out.println("FAIL: rabbit menu name -> " + (rabbitName == null ? null : Lines.legacy(rabbitName, OPS)));
         }
+        /* ступінь істоти як прикметник у роді назви; друге слово з малої — і перше з малої після прикметника */
+        Dict pd = new Dict();
+        pd.load("names_p.tsv", new StringReader("Siamese Lynx\tСіамська рись\tf\nKing Minos\tЦар Мінос\tm\n"));
+        pd.load("reforges_p.tsv", new StringReader("Venerable\tШанований\tШанована\tШановане\tШановані\nEmpyrean\tНебесний\tНебесна\tНебесне\tНебесні\n"));
+        pd.load("patterns_p.tsv", new StringReader("You charmed the {item}!\tТи зачарував: {item}!\n"));
+        Translator<TStyle> pt = new Translator<>(OPS);
+        pt.setDict(pd);
+        expect(pt, "§7You charmed the §2Venerable Siamese Lynx§7!", Translator.Kind.CHAT, "§7Ти зачарував: §2Шанована сіамська рись§7!");
+        expect(pt, "§7You charmed the §2Empyrean King Minos§7!", Translator.Kind.CHAT, "§7Ти зачарував: §2Небесний Цар Мінос§7!");
+        /* значок Hypixel одразу після числа: запис без значка, значок їде разом із числом */
+        Dict gd = new Dict();
+        gd.load("lore_g.tsv", new StringReader("Reach {0} Intelligence outside\t§7Досягни §b{0} інтелекту §7поза\n"));
+        Translator<TStyle> gt = new Translator<>(OPS);
+        gt.setDict(gd);
+        expect(gt, "§7Reach §b+5,555\uE003 Intelligence §7outside", Translator.Kind.LORE, "§7Досягни §b+5,555\uE003 інтелекту §7поза");
         /* короткий текст після капсового префікса: основний колір — текст, а не префікс */
         expect(ct, "§d§lHOPPITY'S HUNT §7You found §a3 §7eggs!", Translator.Kind.CHAT, "§d§lПОЛЮВАННЯ ХОППІТІ§7 Ти знайшов §a3§7 яєць!");
         expect(ct, "§d§lHOPPITY'S HUNT §7You met §fBilbo§7!", Translator.Kind.CHAT, "§d§lПОЛЮВАННЯ ХОППІТІ§7 Ти зустрів §fBilbo§7!");
