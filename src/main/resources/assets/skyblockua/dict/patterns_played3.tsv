@@ -1,0 +1,110 @@
+# Шаблони з 3-ї партії чату (02.12.2026): колекції, рівні Саду, крафт міньйонів, перековування
+You claimed {item}!	Отримано: {item}!
+You claimed a {item}!	Отримано: {item}!
+You claimed an {item}!	Отримано: {item}!
+You enchanted your {item} with {item2}!	Зачаровано {item}: {item2}!
+You reforged your {item} into a {item2}!	Перековано: {item} → {item2}!
+You reforged your {item} into an {item2}!	Перековано: {item} → {item2}!
+You crafted a Tier {any} {known}! That's a new one!	Скрафчено нового міньйона: {known} {any}!
+☠ {any} fell to their death.	☠ {any} розбивається на смерть.
+COLLECTION UNLOCKED {item}	§6§lКОЛЕКЦІЮ ВІДКРИТО §e{item}
+COLLECTION LEVEL UP {item} I	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} I
+COLLECTION LEVEL UP {item} I➜II	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8I➜§eII
+GARDEN MILESTONE {item} I➜II	ВІХА САДУ {item} I➜II
+COLLECTION LEVEL UP {item} II➜III	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8II➜§eIII
+GARDEN MILESTONE {item} II➜III	ВІХА САДУ {item} II➜III
+COLLECTION LEVEL UP {item} III➜IV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8III➜§eIV
+GARDEN MILESTONE {item} III➜IV	ВІХА САДУ {item} III➜IV
+COLLECTION LEVEL UP {item} IV➜V	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8IV➜§eV
+GARDEN MILESTONE {item} IV➜V	ВІХА САДУ {item} IV➜V
+COLLECTION LEVEL UP {item} V➜VI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8V➜§eVI
+GARDEN MILESTONE {item} V➜VI	ВІХА САДУ {item} V➜VI
+COLLECTION LEVEL UP {item} VI➜VII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8VI➜§eVII
+GARDEN MILESTONE {item} VI➜VII	ВІХА САДУ {item} VI➜VII
+COLLECTION LEVEL UP {item} VII➜VIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8VII➜§eVIII
+GARDEN MILESTONE {item} VII➜VIII	ВІХА САДУ {item} VII➜VIII
+COLLECTION LEVEL UP {item} VIII➜IX	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8VIII➜§eIX
+GARDEN MILESTONE {item} VIII➜IX	ВІХА САДУ {item} VIII➜IX
+COLLECTION LEVEL UP {item} IX➜X	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8IX➜§eX
+GARDEN MILESTONE {item} IX➜X	ВІХА САДУ {item} IX➜X
+COLLECTION LEVEL UP {item} X➜XI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8X➜§eXI
+GARDEN MILESTONE {item} X➜XI	ВІХА САДУ {item} X➜XI
+COLLECTION LEVEL UP {item} XI➜XII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XI➜§eXII
+GARDEN MILESTONE {item} XI➜XII	ВІХА САДУ {item} XI➜XII
+COLLECTION LEVEL UP {item} XII➜XIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XII➜§eXIII
+GARDEN MILESTONE {item} XII➜XIII	ВІХА САДУ {item} XII➜XIII
+COLLECTION LEVEL UP {item} XIII➜XIV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XIII➜§eXIV
+GARDEN MILESTONE {item} XIII➜XIV	ВІХА САДУ {item} XIII➜XIV
+COLLECTION LEVEL UP {item} XIV➜XV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XIV➜§eXV
+GARDEN MILESTONE {item} XIV➜XV	ВІХА САДУ {item} XIV➜XV
+COLLECTION LEVEL UP {item} XV➜XVI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XV➜§eXVI
+GARDEN MILESTONE {item} XV➜XVI	ВІХА САДУ {item} XV➜XVI
+COLLECTION LEVEL UP {item} XVI➜XVII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XVI➜§eXVII
+GARDEN MILESTONE {item} XVI➜XVII	ВІХА САДУ {item} XVI➜XVII
+COLLECTION LEVEL UP {item} XVII➜XVIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XVII➜§eXVIII
+GARDEN MILESTONE {item} XVII➜XVIII	ВІХА САДУ {item} XVII➜XVIII
+COLLECTION LEVEL UP {item} XVIII➜XIX	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XVIII➜§eXIX
+GARDEN MILESTONE {item} XVIII➜XIX	ВІХА САДУ {item} XVIII➜XIX
+COLLECTION LEVEL UP {item} XIX➜XX	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XIX➜§eXX
+GARDEN MILESTONE {item} XIX➜XX	ВІХА САДУ {item} XIX➜XX
+COLLECTION LEVEL UP {item} XX➜XXI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XX➜§eXXI
+GARDEN MILESTONE {item} XX➜XXI	ВІХА САДУ {item} XX➜XXI
+COLLECTION LEVEL UP {item} XXI➜XXII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXI➜§eXXII
+GARDEN MILESTONE {item} XXI➜XXII	ВІХА САДУ {item} XXI➜XXII
+COLLECTION LEVEL UP {item} XXII➜XXIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXII➜§eXXIII
+GARDEN MILESTONE {item} XXII➜XXIII	ВІХА САДУ {item} XXII➜XXIII
+COLLECTION LEVEL UP {item} XXIII➜XXIV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXIII➜§eXXIV
+GARDEN MILESTONE {item} XXIII➜XXIV	ВІХА САДУ {item} XXIII➜XXIV
+COLLECTION LEVEL UP {item} XXIV➜XXV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXIV➜§eXXV
+GARDEN MILESTONE {item} XXIV➜XXV	ВІХА САДУ {item} XXIV➜XXV
+COLLECTION LEVEL UP {item} XXV➜XXVI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXV➜§eXXVI
+GARDEN MILESTONE {item} XXV➜XXVI	ВІХА САДУ {item} XXV➜XXVI
+COLLECTION LEVEL UP {item} XXVI➜XXVII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXVI➜§eXXVII
+GARDEN MILESTONE {item} XXVI➜XXVII	ВІХА САДУ {item} XXVI➜XXVII
+COLLECTION LEVEL UP {item} XXVII➜XXVIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXVII➜§eXXVIII
+GARDEN MILESTONE {item} XXVII➜XXVIII	ВІХА САДУ {item} XXVII➜XXVIII
+COLLECTION LEVEL UP {item} XXVIII➜XXIX	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXVIII➜§eXXIX
+GARDEN MILESTONE {item} XXVIII➜XXIX	ВІХА САДУ {item} XXVIII➜XXIX
+COLLECTION LEVEL UP {item} XXIX➜XXX	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXIX➜§eXXX
+GARDEN MILESTONE {item} XXIX➜XXX	ВІХА САДУ {item} XXIX➜XXX
+COLLECTION LEVEL UP {item} XXX➜XXXI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXX➜§eXXXI
+GARDEN MILESTONE {item} XXX➜XXXI	ВІХА САДУ {item} XXX➜XXXI
+COLLECTION LEVEL UP {item} XXXI➜XXXII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXI➜§eXXXII
+GARDEN MILESTONE {item} XXXI➜XXXII	ВІХА САДУ {item} XXXI➜XXXII
+COLLECTION LEVEL UP {item} XXXII➜XXXIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXII➜§eXXXIII
+GARDEN MILESTONE {item} XXXII➜XXXIII	ВІХА САДУ {item} XXXII➜XXXIII
+COLLECTION LEVEL UP {item} XXXIII➜XXXIV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXIII➜§eXXXIV
+GARDEN MILESTONE {item} XXXIII➜XXXIV	ВІХА САДУ {item} XXXIII➜XXXIV
+COLLECTION LEVEL UP {item} XXXIV➜XXXV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXIV➜§eXXXV
+GARDEN MILESTONE {item} XXXIV➜XXXV	ВІХА САДУ {item} XXXIV➜XXXV
+COLLECTION LEVEL UP {item} XXXV➜XXXVI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXV➜§eXXXVI
+GARDEN MILESTONE {item} XXXV➜XXXVI	ВІХА САДУ {item} XXXV➜XXXVI
+COLLECTION LEVEL UP {item} XXXVI➜XXXVII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXVI➜§eXXXVII
+GARDEN MILESTONE {item} XXXVI➜XXXVII	ВІХА САДУ {item} XXXVI➜XXXVII
+COLLECTION LEVEL UP {item} XXXVII➜XXXVIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXVII➜§eXXXVIII
+GARDEN MILESTONE {item} XXXVII➜XXXVIII	ВІХА САДУ {item} XXXVII➜XXXVIII
+COLLECTION LEVEL UP {item} XXXVIII➜XXXIX	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXVIII➜§eXXXIX
+GARDEN MILESTONE {item} XXXVIII➜XXXIX	ВІХА САДУ {item} XXXVIII➜XXXIX
+COLLECTION LEVEL UP {item} XXXIX➜XL	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXIX➜§eXL
+GARDEN MILESTONE {item} XXXIX➜XL	ВІХА САДУ {item} XXXIX➜XL
+COLLECTION LEVEL UP {item} XL➜XLI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XL➜§eXLI
+GARDEN MILESTONE {item} XL➜XLI	ВІХА САДУ {item} XL➜XLI
+COLLECTION LEVEL UP {item} XLI➜XLII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLI➜§eXLII
+GARDEN MILESTONE {item} XLI➜XLII	ВІХА САДУ {item} XLI➜XLII
+COLLECTION LEVEL UP {item} XLII➜XLIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLII➜§eXLIII
+GARDEN MILESTONE {item} XLII➜XLIII	ВІХА САДУ {item} XLII➜XLIII
+COLLECTION LEVEL UP {item} XLIII➜XLIV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLIII➜§eXLIV
+GARDEN MILESTONE {item} XLIII➜XLIV	ВІХА САДУ {item} XLIII➜XLIV
+COLLECTION LEVEL UP {item} XLIV➜XLV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLIV➜§eXLV
+GARDEN MILESTONE {item} XLIV➜XLV	ВІХА САДУ {item} XLIV➜XLV
+COLLECTION LEVEL UP {item} XLV➜XLVI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLV➜§eXLVI
+GARDEN MILESTONE {item} XLV➜XLVI	ВІХА САДУ {item} XLV➜XLVI
+COLLECTION LEVEL UP {item} XLVI➜XLVII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLVI➜§eXLVII
+GARDEN MILESTONE {item} XLVI➜XLVII	ВІХА САДУ {item} XLVI➜XLVII
+COLLECTION LEVEL UP {item} XLVII➜XLVIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLVII➜§eXLVIII
+GARDEN MILESTONE {item} XLVII➜XLVIII	ВІХА САДУ {item} XLVII➜XLVIII
+COLLECTION LEVEL UP {item} XLVIII➜XLIX	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLVIII➜§eXLIX
+GARDEN MILESTONE {item} XLVIII➜XLIX	ВІХА САДУ {item} XLVIII➜XLIX
+COLLECTION LEVEL UP {item} XLIX➜L	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLIX➜§eL
+GARDEN MILESTONE {item} XLIX➜L	ВІХА САДУ {item} XLIX➜L
+GARDEN MILESTONE {item} I	ВІХА САДУ {item} I

@@ -28,6 +28,8 @@ You caught a {item} GOLD!	Піймано: {item} §6§lЗОЛОТО§b!
 You caught an {item} GOLD!	Піймано: {item} §6§lЗОЛОТО§b!
 You caught a {item} DIAMOND!	Піймано: {item} §b§lДІАМАНТ§b!
 You caught an {item} DIAMOND!	Піймано: {item} §b§lДІАМАНТ§b!
+You caught a {item} x{any}!	Піймано: {item} x{any}!
+You caught an {item} x{any}!	Піймано: {item} x{any}!
 You caught a {item}!	Піймано: {item}!
 You caught an {item}!	Піймано: {item}!
 You caught x{0} {item} Shards!	Піймано осколків: x{0} — {item}!
@@ -107,7 +109,7 @@ You Supercrafted {item} x{0}!	Створено суперкрафтом: {item} 
 [Bazaar] Cancelled! Refunded {0} coins from cancelling Buy Order!	[Базар] Скасовано! Повернуто {0} монет за скасоване замовлення!
 Tier {any} amount: {0}	Кількість ступеня {any}: {0}
 {0}x {item} for {1} coins	{0}x {item} за {1} монет
-Powder {any}/{any2} ({0})	Порох {any}/{any2} ({0})
+Powder {any}/{any2} ({0})	Пил {any}/{any2} ({0})
 Whispers {any}/{any2} ({0})	Шепіт {any}/{any2} ({0})
 {any} ago Claimed Buy Offer of {0}x {item}	§8{any} тому §7забрано §6пропозицію купівлі §7{0}x {item}
 {item} Collection	Колекція: {item}
@@ -213,7 +215,7 @@ Achieve Foraging Level {any}	§fДосягни {any} рівня лісорубс
 Achieve Fishing Level {any}	§fДосягни {any} рівня риболовлі
 Achieve Enchanting Level {any}	§fДосягни {any} рівня зачарування
 Achieve Alchemy Level {any}	§fДосягни {any} рівня алхімії
-Achieve Carpentry Level {any}	§fДосягни {any} рівня столярства
+Achieve Carpentry Level {any}	§fДосягни {any} рівня теслярства
 Achieve Runecrafting Level {any}	§fДосягни {any} рівня рунотворення
 Achieve Taming Level {any}	§fДосягни {any} рівня приручення
 Achieve Social Level {any}	§fДосягни {any} рівня соціальної навички
@@ -245,11 +247,8 @@ HIVE! You found Honeycomb x{any} and {known}!	§6§lВУЛИК! §7Знайде�
 + {0}x [Lvl {1}] {known}	§a+ {0}x §7[Рів. {1}] {known}
 - {0}x [Lvl {1}] {known}	§c- {0}x §7[Рів. {1}] {known}
 Successfully added {known} to your pet menu!	§aУлюбленця {known} §aдодано до меню улюбленців!
-☠ You suffocated.	☠ Тобі забракло повітря.
 ☠ {any} suffocated.	☠ {any} задихається.
-☠ You burned to death.	☠ Тебе спалило вогнем.
 ☠ {any} burned to death.	☠ {any} згорає.
-☠ You drowned.	☠ Тебе затягнуло під воду.
 ☠ {any} drowned.	☠ {any} тоне.
 Item: {known}	§7Предмет: {known}
 Selling: {known}	§7Продається: {known}

@@ -12,11 +12,13 @@ import java.util.regex.Pattern;
  * {0}...{9} — число, {item}/{item2} і {any}/{any2} — будь-який текст,
  * {known}/{known2} — як {item}, але шаблон спрацьовує лише тоді, коли назва є в словнику;
  * {stat}/{stat2} — назва стату (зі значком), перекладається в родовому відмінку з stats*.tsv;
- * {rabbit}/{rabbit2} — ім'я кролика Хоппіті з rabbits*.tsv (невідоме лишається як є).
+ * {rabbit}/{rabbit2} — ім'я кролика Хоппіті з rabbits*.tsv (невідоме лишається як є);
+ * {npc}/{npc2} — ім'я NPC з npcs*.tsv (невідоме лишається як є);
+ * {roman}/{roman2} — римське число (I, VI, XIV), лишається як є.
  */
 public final class PatternEntry {
 
-    private static final Pattern PLACEHOLDER = Pattern.compile("\\{(\\d|item2?|any2?|stat2?|known2?|rabbit2?)}");
+    private static final Pattern PLACEHOLDER = Pattern.compile("\\{(\\d|item2?|any2?|stat2?|known2?|rabbit2?|npc2?|roman2?)}");
     private static final String NUMBER = "([+-]?(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?(?:[kKmMbB])?%?)";
 
     public final Pattern regex;
@@ -38,7 +40,7 @@ public final class PatternEntry {
         while (m.find()) {
             re.append(literal(key.substring(last, m.start())));
             String name = m.group(1);
-            re.append(Character.isDigit(name.charAt(0)) ? NUMBER : "(.+?)");
+            re.append(Character.isDigit(name.charAt(0)) ? NUMBER : name.startsWith("roman") ? "([IVXLCDM]+)" : "(.+?)");
             groups.add(name);
             last = m.end();
         }

@@ -16,7 +16,7 @@ import java.util.regex.Pattern;
  *  2. Рядок без "прикрас": зірок апгрейду, "a ... a" рекомбобулятора, "[Lvl 100]" пета, римського рівня,
  *     а для назв — без рефоржу на початку. Рефорж тоді перекладається в роді предмета:
  *     "Ancient Superior Dragon Boots" -> "Стародавні чоботи Вищого Дракона".
- *  3. Діалог NPC: "[NPC] Ім'я: текст" — перекладається тільки текст.
+ *  3. Діалог NPC/боса: "[NPC] Ім'я: текст", "[BOSS] Ім'я: текст" — перекладається текст, ім'я — за списком NPC.
  *  4. Підпис перед двокрапкою ("Strength: +50 (+10)" -> "Сила: +50 (+10)") і окремі слова-токени ("RIGHT CLICK").
  *  5. Шматок за шматком, якщо рядок складається з кількох частин зі своїми кліками (кнопки в чаті).
  * Якщо нічого не спрацювало — рядок записується в список неперекладених.
@@ -35,7 +35,12 @@ public final class Translator<S> {
         return kind == Kind.SIDEBAR || kind == Kind.TAB;
     }
 
-    private static final Pattern NPC_PREFIX = Pattern.compile("^\\[NPC] [^:]{1,40}: ");
+    /* "[NPC] Jacob: ", "[BOSS] Bonzo: ", "[GUARD] Goblak: " */
+    private static final Pattern NPC_PREFIX = Pattern.compile("^\\[(?:NPC|BOSS|GUARD)] [^:]{1,40}: ");
+    /* перед шматком стоїть англійське слово з пробілом — шматок посеред речення */
+    private static final Pattern ENGLISH_TAIL = Pattern.compile("[A-Za-z']{2,} +$");
+    /* два англійські слова поспіль — залишок речення, а не кнопка чи ім'я гравця */
+    private static final Pattern ENGLISH_PHRASE = Pattern.compile("[A-Za-z']{2,} +[A-Za-z']{2,}");
     private static final Pattern LABEL = Pattern.compile("^([A-Za-z0-9][A-Za-z0-9 '\\-.()&/]{0,40}?):(?= |$)");
     private static final Pattern VALUE_FIRST = Pattern.compile("^[+-]?\\d[\\d,.]*[%x]?[^A-Za-z]{0,3}?\\s*([A-Za-z][A-Za-z ']*[A-Za-z])$");
     /* Номер сторінки меню: "(2/5) Pets" */
@@ -45,8 +50,8 @@ public final class Translator<S> {
     private static final Pattern RECOMB = Pattern.compile("^a (.+) a$");
     private static final Pattern BULLET = Pattern.compile("^(?:- |• |▶ )");
     private static final Pattern ROMAN_SUFFIX = Pattern.compile(" \\([IVX]+(?:-[IVX]+)?\\)$");
-    /* Лічильник повторів, який дописують моди на стискання чату: "(2)", "(×3)" */
-    private static final Pattern CHAT_COUNTER = Pattern.compile(" \\((?:\u00D7|x)?\\d+\\)$");
+    /* Лічильник повторів від модів на стискання чату ("(2)", "(×3)") або прогрес Hypixel ("(1/4)") */
+    private static final Pattern CHAT_COUNTER = Pattern.compile(" \\((?:(?:\u00D7|x)?\\d+|\\d+/\\d+)\\)$");
     /* Капсовий префікс повідомлення: "RARE DROP! ...", "TROPHY FROG! ...", "SLAYER QUEST STARTED!" */
     private static final Pattern CAPS_PREFIX = Pattern.compile("^([A-Z0-9][A-Z0-9'\u2019\\- ]{1,30}[!:]) (.+)$");
     /* "Прикраси" на початку, без пробілу після них: "✦MYTHIC✦" */
@@ -58,7 +63,9 @@ public final class Translator<S> {
     private static final Pattern ROMAN_WORD = Pattern.compile(" (?:Mk\\. )?[IVXL]+$");
     /* "Прикраси" в кінці: зірки ✪, ➊–➎ та інші символи, що не є літерами, цифрами чи дужками. */
     /* Тег зачарування від Iconographic: назва, далі службові значки шрифту з уставленим рівнем ("VII") */
-    private static final Pattern GLYPH_AFTER_NUMBER = Pattern.compile("\\d ?[\uE000-\uF8FF]");
+    private static final Pattern GLYPH_AFTER_NUMBER = Pattern.compile("[\\d%] ?[\uE000-\uF8FF]");
+    /* Iconographic замінює "Click"/"Right-click"/"Left-click" значками миші: "^ to view!", "> to equip!", "< to consume!" */
+    private static final Pattern MOUSE_GLYPH = Pattern.compile("^([\uE000-\uF8FF] )?([\\^<>]) to (.+)$");
     private static final Pattern GLYPH_TAIL = Pattern.compile("^([^\uE000-\uF8FF]*?\\p{L})([\uE000-\uF8FF][\uE000-\uF8FF\\sIVXLCDM0-9{},./:+\\-]*)$");
     /* Підписи, після яких іде назва здібності чи бонусу: "Ability: Wither Impact  RIGHT CLICK" */
     private static final Pattern ABILITY_LABEL = Pattern.compile(".*(?:Ability|Bonus)$");
@@ -240,7 +247,7 @@ public final class Translator<S> {
                 numbers = Template.NUMBER_GLYPH;
             }
         }
-        if (value == null) return null;
+        if (value == null) return kind == Kind.LORE || kind == Kind.ANY ? mouseGlyph(line, s, e, text, kind, d) : null;
         /*
          * Переклад без §-кодів, а оригінал різнокольоровий ("Grants +5 ❣ Charm Chance."):
          * числа, значки статів і перенесені англійські слова зберігають свої кольори.
@@ -266,6 +273,40 @@ public final class Translator<S> {
             return Lines.replaceRange(line, s, e, filled, ops, Lines.dominantStyle(line, s, e));
         }
         return Lines.replaceRange(line, s, e, filled, ops);
+    }
+
+    /*
+     * "^ to view!" (Iconographic) за записом "Click to view!" → "^ щоб переглянути!":
+     * значок лишається своїм кольором, "Натисни, щоб" / "ПКМ, щоб" з перекладу замінюється на "щоб".
+     */
+    private List<Seg<S>> mouseGlyph(List<Seg<S>> line, int s, int e, String text, Kind kind, Dict d) {
+        Matcher m = MOUSE_GLYPH.matcher(text);
+        if (!m.matches()) return null;
+        String rest = m.group(3);
+        Template t = Template.of(rest);
+        /* значок Shift перед значком миші: "<значок> < to syphon all!" = "Shift Left-click to syphon all!" */
+        String shift = m.group(1) != null ? "Shift " : "";
+        String[] verbs = switch (m.group(2)) {
+            case ">" -> new String[]{shift + "Right-click to ", shift + "Click to "};
+            case "<" -> new String[]{shift + "Left-click to ", shift + "Click to "};
+            default -> new String[]{shift + "Click to "};
+        };
+        String value = null;
+        for (String v : verbs) {
+            value = lookup(kind, v + t.key, d);
+            if (value != null) break;
+        }
+        if (value == null) return null;
+        int lead = 0;
+        while (lead + 1 < value.length() && value.charAt(lead) == '\u00A7') lead += 2;
+        /* "Натисни, щоб переглянути!" -> "щоб переглянути!"; "ПКМ — керувати!" -> "— керувати!" */
+        int so = value.indexOf("щоб ");
+        int cut = so >= 0 ? so : value.indexOf("— ");
+        if (cut < lead) return null;
+        String filled = t.fill(value.substring(0, lead) + value.substring(cut));
+        if (filled == null) return null;
+        int glyphEnd = s + m.end(2);
+        return Lines.replaceRange(line, glyphEnd, e, " " + filled, ops);
     }
 
     /*
@@ -891,6 +932,16 @@ public final class Translator<S> {
                         Lines.appendLegacy(segs, tr, Lines.styleAt(line, gs + lead), ops);
                     }
                 }
+                if (name.startsWith("npc")) {
+                    /* ім'я NPC ("OFFER ACCEPTED w/Lynn!"): шукаємо серед NPC, невідоме лишається як є */
+                    String core = captured.strip();
+                    String tr = translateNpcs ? d.get(Dict.Section.NPCS, core) : null;
+                    if (tr != null) {
+                        int lead = captured.indexOf(core);
+                        segs = new ArrayList<>(Lines.slice(line, gs, gs + lead));
+                        Lines.appendLegacy(segs, tr, Lines.styleAt(line, gs + lead), ops);
+                    }
+                }
                 if (name.startsWith("stat")) {
                     /* "\u2741 Strength" -> значок лишається, назва — у родовому відмінку ("сили") */
                     int skip = 0;
@@ -942,7 +993,8 @@ public final class Translator<S> {
 
     private List<Seg<S>> npcPrefixName(List<Seg<S>> line, int start, String core, Dict d) {
         if (!translateNpcs) return null;
-        int nameStart = "[NPC] ".length();
+        int nameStart = core.indexOf("] ") + 2;
+        if (nameStart < 2) return null;
         int colon = core.indexOf(": ", nameStart);
         if (colon <= nameStart) return null;
         String ua = d.get(Dict.Section.NPCS, core.substring(nameStart, colon).strip());
@@ -1300,6 +1352,11 @@ public final class Translator<S> {
 
         List<Seg<S>> out = new ArrayList<>(line.size());
         boolean changed = false;
+        StringBuilder before = new StringBuilder();
+        StringBuilder untouched = new StringBuilder();
+        boolean midSentence = false;
+        /* перший непорожній шматок перекладено — це заголовок або кнопка на початку ("Potion Effect! Archery III") */
+        Boolean headerFirst = null;
         for (Seg<S> seg : line) {
             String t = seg.text();
             String trimmed = t.strip();
@@ -1309,15 +1366,28 @@ public final class Translator<S> {
                 String v = lookup(kind, tp.key, d);
                 if (v != null) filled = tp.fill(v);
             }
+            if (headerFirst == null && !t.isBlank()) headerFirst = filled != null;
             if (filled == null) {
                 out.add(seg);
+                before.append(t);
+                untouched.append(t).append(' ');
                 continue;
             }
             int lead = t.indexOf(trimmed);
+            /* шматок продовжує англійське речення: "...here to |Fish|?", "is traveling to |Hub|" */
+            if (ENGLISH_TAIL.matcher(before.toString() + t.substring(0, lead)).find()) midSentence = true;
+            before.setLength(0);
             String text = t.substring(0, lead) + filled + t.substring(lead + trimmed.length());
             Lines.appendLegacy(out, text, seg.style(), ops);
             changed = true;
         }
+        /*
+         * Виділене слово посеред англійського речення ("Are you here to §bFish§f?") окремо не перекладаємо:
+         * "Are you here to Риба?" гірше за оригінал. Заголовки й кнопки на початку рядка перекладаються, як і раніше.
+         */
+        if (midSentence) return null;
+        /* перекладено щось у кінці чи посередині, а решта — англійське речення ("Yum! You gain +2 Strength for 48 hours!") */
+        if (changed && !Boolean.TRUE.equals(headerFirst) && ENGLISH_PHRASE.matcher(untouched).find()) return null;
         return changed ? out : null;
     }
 

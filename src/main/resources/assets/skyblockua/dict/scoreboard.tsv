@@ -51,7 +51,7 @@ Wind Compass	Компас вітру
 Better Together	Разом краще
 # Події в шахтах (після "Event:")
 GONE WITH THE WIND	ЗВІЯНІ ВІТРОМ
-{0}X POWDER	{0}X ПОРОХ
+{0}X POWDER	{0}X ПИЛ
 GOBLIN RAID	НАБІГ ГОБЛІНІВ
 BETTER TOGETHER	РАЗОМ КРАЩЕ
 RAFFLE	ЛОТЕРЕЯ
@@ -93,8 +93,8 @@ Pet:	Улюбленець:
 # --- Custom Scoreboard ---
 Normal	Звичайний
 MAX	МАКС
-Powder	Порох
-Powder / Whispers	Порох / шепоти
+Powder	Пил
+Powder / Whispers	Пил / шепоти
 Unknown Name	Невідоме ім'я
 Cookie Buff: Expired	Бафф печива: закінчився
 God Potion: Expired	Божественне зілля: закінчилось

@@ -1,0 +1,71 @@
+# Рядки з оновлення 0.28 «Mining Remastered» (грудень 2026)
+# Локації
+Golemforge	Кузня големів
+Copper Mine	Мідна шахта
+Iron Mine	Залізна шахта
+Golemheart Mine	Шахта големових сердець
+Redstone Caverns	Редстоунові печери
+Piglin's Den	Лігво піглінів
+Slimehold	Слизова твердиня
+Enchanted Cult	Зачарований культ
+Enchanted Cultgrounds	Землі Зачарованого культу
+Hidden Caverns	Приховані печери
+Mining District	Шахтарський квартал
+Golemforge Bank	Банк Кузні големів
+Piglin's Den Bank	Банк Лігва піглінів
+Park Cave	Печера Парку
+Soul Cave	Печера душ
+# Механіки
+Frenzied Growth	Шалене зростання
+Hunker Down	Окопатися
+Hub Fishing Challenge	Риболовне випробування Хабу
+Golemforge Chapters	Розділи Кузні големів
+Deep Caverns Chapters	Розділи Глибоких печер
+Chapters	Розділи
+Chapter I	Розділ I
+Chapter II	Розділ II
+Chapter III	Розділ III
+Unlock Chapter II	Відкрий розділ II
+Unlock Chapter III	Відкрий розділ III
+Access to the Iron Mine	Доступ до Залізної шахти
+Access to the Gold Mine	Доступ до Золотої шахти
+Access to the Deep Caverns	Доступ до Глибоких печер
+# Повідомлення при першому вході в Кузню големів
+■ Talk to Golemsmith Gabriel.	■ Поговори з Големаром Габріелем.
+■ Explore the town.	■ Досліди місто.
+# Коваль міді
+The Copper Ingot Collection has a bunch of useful items within it.	У колекції мідних злитків купа корисних предметів.
+I would prioritize getting the Golemheart Ripper as soon as possible!	Раджу якнайшвидше роздобути виривач големових сердець!
+It helped me get this Copper Golem Pet super quickly!	Завдяки йому цей мідний голем у мене з'явився дуже швидко!
+# Завдання розділів (за вікі; у грі рядки можуть бути перенесені інакше)
+Begin your journey into the mines.	Почни свою подорож у шахти.
+Gear up by equipping some armor, summoning a Pet, and learning about Reforges.	Спорядися: вдягни броню, виклич улюбленця й дізнайся про перековки.
+Enter the Copper Mine	Увійди в Мідну шахту
+You can mine the veins here to increase your Copper Collection.	Тут можна видобувати жили, щоб розвивати колекцію міді.
+Reach Copper Ingot Collection I	Досягни колекції мідних злитків I
+You can find a variety of useful mining items in this collection.	У цій колекції є багато корисних шахтарських предметів.
+Hold a Copper Pickaxe	Візьми в руку мідну кирку
+A merchant in the Village sells Sticks (and Copper Ingots).	Торговець у Селі продає палиці (і мідні злитки).
+Hold a Golemheart Ripper	Візьми в руку виривач големових сердець
+Used to harvest Golemhearts if handled carefully. Unlocked at Copper Ingot Collection II.	Ним можна добувати големові серця, якщо діяти обережно. Відкривається на колекції мідних злитків II.
+Extract a Golemheart	Добудь големове серце
+You can find the Golemheart Mine at the back of the village.	Шахта големових сердець — у глибині села.
+Forge a Copper Golem Pet	Викуй улюбленця «Мідний голем»
+Visit Golemsmith Gertrude in the village to learn how.	Як це зробити — підкаже Големарка Гертруда в селі.
+Hold a Golemheart Extractor	Візьми в руку екстрактор големових сердець
+Great for extracting even more Golemheart Chambers.	Чудово підходить, щоб добувати ще більше камер големових сердець.
+Reforge a Pickaxe	Перекуй кирку
+Blacksmith William can help you apply a basic Reforge to your Pickaxe.	Коваль Вільям допоможе накласти на кирку базову перековку.
+Forge an Iron Golem Pet	Викуй улюбленця «Залізний голем»
+You'll need to visit Golemsmith Gertrude again for help.	Знову доведеться звернутися по допомогу до Големарки Гертруди.
+# Латунь у Саду (колишня мідь)
+Visitor Brass	Латунь від відвідувачів
+Hey hey hey again! I'll trade you some brass for some carrots!	Знову привіт-привіт! Обміняю тобі трохи латуні на моркву!
+You don't have enough Brass!	Недостатньо латуні!
+{0} Brass	{0} латуні
+Gain {0} more Brass from Garden	§7Отримуєш на §a{0}§7 більше §cлатуні §7із §aСаду
+Visitors give {0} Brass.	§bВідвідувачі §7дають §c{0} латуні§7.
+Brass in.	§cлатунь§7.
+Earn {0} Brass from Visitors.	§7Отримуєш §a{0} §cлатуні §7від відвідувачів.
+{0} Brass (paying {1} per)	§c{0} латуні §7(по §6{1} §7за штуку)
+Welcome to our humble forge!	Ласкаво просимо до нашої скромної кузні!

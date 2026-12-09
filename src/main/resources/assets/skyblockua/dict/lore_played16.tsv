@@ -25,8 +25,8 @@ Combat items that are in your Sacks.	§cбойові §7предмети у тв
 Keeps {0} of Sack capacity uncompacted!	§8Лишає {0} місткості мішка неущільненими!
 Does not grant Carpentry XP!	§8Не дає досвіду теслярства!
 You hold your breath as you enter	§7Ти затамовуєш подих, входячи в
-the Rift Dimension, allowing you to	§dвимір Ріфту§7, що дає змогу
-delay the loss of  Rift Time by {0}s.	§7відтягнути втрату §a часу Ріфту §7на §a{0}с§7.
+the Rift Dimension, allowing you to	§dвимір Рифту§7, що дає змогу
+delay the loss of  Rift Time by {0}s.	§7відтягнути втрату §a часу Рифту §7на §a{0}с§7.
 You can expand your Accessory Bag	§7Сумку аксесуарів можна розширити
 by doing any of the following:	§7будь-яким із цих способів:
 • Increasing your Redstone Collection.	§8 • §7Збільшуючи §bколекцію редстоуну§7.
@@ -193,7 +193,7 @@ reaching all-time Chocolate	§7досягаючи віх §6шоколаду
 milestones!	§7за весь час!
 You have not found this rabbit yet!	§8Цього кролика ще не знайдено!
 Lotus Atoll Resident	§3Мешканець Атолу лотосів
-Moonglade Marsh Resident	§2Мешканець Місячної галявини
+Moonglade Marsh Resident	§2Мешканець Місячногаєвого болота
 Backwater Bayou Resident	§2Мешканець Тихої затоки
 Each Spring, most rabbits hop to	§7Щовесни більшість кроликів скачуть
 another island, just for fun.	§7на інший острів — просто для розваги.

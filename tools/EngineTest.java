@@ -205,6 +205,13 @@ public class EngineTest {
                 "§e[NPC] §bАдміністраторка сафарі§f: Ласкаво просимо на сафарі звірят!");
         expect(ct2, "§e[NPC] Jacob§f: Something new", Translator.Kind.CHAT, "§e[NPC] Джейкоб§f: Something new");
         expect(ct2, "§9Jacob", Translator.Kind.NAME, "§9Джейкоб");
+        /* репліки босів і вартових: "[BOSS] Ім'я: текст", "[GUARD] Ім'я: текст" — як у NPC */
+        cd2.load("npcs_b.tsv", new StringReader("Bonzo\tБонзо\nGoblak\tГоблак\n"));
+        cd2.load("chat_b.tsv", new StringReader("You fools!\tДурні!\nGET BACK HERE!\tА НУ НАЗАД!\nWelcome back!\tЗ поверненням!\n"));
+        expect(ct2, "§4[BOSS] Bonzo§f: You fools!", Translator.Kind.CHAT, "§4[BOSS] Бонзо§f: Дурні!");
+        expect(ct2, "§c[GUARD] Goblak§f: GET BACK HERE!", Translator.Kind.CHAT, "§c[GUARD] Гоблак§f: А НУ НАЗАД!");
+        /* прогрес Hypixel у кінці рядка ("(1/4)") відкидається, як лічильник повторів */
+        expect(ct2, "§aWelcome back! §7(1/4)", Translator.Kind.CHAT, "§aЗ поверненням! §7(1/4)");
         /* стиль, якого не передати §-кодами (шрифт іншого мода, як у Feesh), має лишитися на захопленому імені */
         cd2.load("patterns_f.tsv", new StringReader("A {any} has spawned!\tЗ'явилася істота: {any}!\n"));
         List<Seg<TStyle>> feesh = new ArrayList<>();
@@ -311,6 +318,17 @@ public class EngineTest {
         Translator<TStyle> gt = new Translator<>(OPS);
         gt.setDict(gd);
         expect(gt, "§7Reach §b+5,555\uE003 Intelligence §7outside", Translator.Kind.LORE, "§7Досягни §b+5,555\uE003 інтелекту §7поза");
+        /* виділене слово посеред англійського речення NPC не перекладаємо окремо */
+        gd.load("names_seg.tsv", new StringReader("Fish\tРиба\tf\n"));
+        expect(gt, "§e[NPC] Enid§f: Are you here to §bFish§f?", Translator.Kind.CHAT, null);
+        /* значки миші Iconographic: "^ to X!" за записом "Click to X!" */
+        gd.load("lore_m.tsv", new StringReader("Click to buyback!\t§eНатисни, щоб викупити!\nRight-click to manage!\t§8ПКМ — керувати!\n"
+                + "Shift Left-click to syphon all!\tShift + ЛКМ, щоб поглинути все!\ndeal {0} Damage when hitting\t§7завдати {0} §cшкоди §7при ударі по\n"));
+        expect(gt, "§e^ to buyback!", Translator.Kind.LORE, "§e^ щоб викупити!");
+        expect(gt, "§8> to manage!", Translator.Kind.ANY, "§8> — керувати!");
+        expect(gt, "§e\uE05A < to syphon all!", Translator.Kind.LORE, "§e\uE05A < щоб поглинути все!");
+        /* значок після "%" теж їде разом із числом */
+        expect(gt, "§7deal §c+100% \uE006 Damage §7when hitting", Translator.Kind.LORE, "§7завдати §c+100% \uE006§7 §cшкоди §7при ударі по");
         /* короткий текст після капсового префікса: основний колір — текст, а не префікс */
         expect(ct, "§d§lHOPPITY'S HUNT §7You found §a3 §7eggs!", Translator.Kind.CHAT, "§d§lПОЛЮВАННЯ ХОППІТІ§7 Ти знайшов §a3§7 яєць!");
         expect(ct, "§d§lHOPPITY'S HUNT §7You met §fBilbo§7!", Translator.Kind.CHAT, "§d§lПОЛЮВАННЯ ХОППІТІ§7 Ти зустрів §fBilbo§7!");

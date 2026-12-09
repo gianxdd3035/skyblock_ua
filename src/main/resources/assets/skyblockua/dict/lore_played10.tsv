@@ -75,7 +75,7 @@ by {0} {1}.	§7на {0} {1}§7.
 You have a {0} {1} chance to	§7У тебе {0} {1} §7шансу
 Grants {0} Crop Growth while in The	§7Дає §a{0} §2росту врожаю§7, коли ти в
 Grants a {0} {1} chance to obtain	§7Дає {0} {1} §7шансу отримати
-Grants {0} {1}  Sweep towards Fig	§7Дає {0} §2{1}  розмаху §7для інжирних
+Grants {0} {1}  Sweep towards Fig	§7Дає {0} §2{1}  розмаху §7для інжирових
 Garden Visitors have a {0} chance	§aВідвідувачі Саду§7 мають §a{0} §7шансу
 Grants {0} {1} more  Damage	§7Дає на {0} {1} §7більше §c шкоди
 Grants {0}  Timber on Helix Trees.	§7Дає §4{0}  лісоповалу §7на §6деревах гелікса§7.
@@ -139,11 +139,11 @@ an Agarimoo Sea Creature.	§cАгарімуу§7, §3морську істоту
 Up to {0} from buckets!	§8До {0} з відер!
 {0} Mining Speed. Stops after {1}s	§6{0} швидкості копання§7. Зникає через §a{1}с
 of not mining and caps at {0} blocks.	§7без копання, максимум §a{0} §7блоків.
-Grants {0} Gemstone Powder, and	§7Дає §d{0} самоцвітного пороху§7 і
+Grants {0} Gemstone Powder, and	§7Дає §d{0} самоцвітного пилу§7 і
 {0} Mining Speed when mining	§6{0} швидкості копання§7 під час видобутку
 Mithril-Infused Fuel Tank	§aМітрилований паливний бак
 Spicy Goblin Omelette Module	§aМодуль «Гострий гоблінський омлет»
-Earn {0} Powder from all sources.	§7Отримуєш §9{0} пороху §7з усіх джерел.
+Earn {0} Powder from all sources.	§7Отримуєш §9{0} пилу §7з усіх джерел.
 Materializes Ice in your inventory	§7Створює §fлід §7у твоєму інвентарі,
 whenever you catch something.	§7щоразу, коли щось ловиш.
 Bayou to apply this Sinker to a	§2затоці§7, щоб поставити це §9грузило §7на
@@ -294,7 +294,7 @@ Shift Left-click to toggle as favorite!	§eShift+ЛКМ, щоб додати в 
 Grants {0} Fishing Speed for {1}s	§7Дає §b{0} швидкості риболовлі §7на §a{1}с
 Grants {0} Treasure Chance for	§7Дає §6{0} шансу скарбу §7на
 Grants {0} Mining Speed when	§7Дає §6{0} швидкості копання§7, коли
-Grants {0} ᠅ Mithril Powder from	§7Дає §2{0} ᠅ мітрилового пороху §7з
+Grants {0} ᠅ Mithril Powder from	§7Дає §2{0} ᠅ мітрилового пилу §7з
 One With The Spider	§6Єдиний з павуком
 Deal {0} damage to  Arthropod	§7Завдаєш на §a{0} §7більше шкоди проти §4 членистоногих
 Web-weaver	§6Ткач павутини

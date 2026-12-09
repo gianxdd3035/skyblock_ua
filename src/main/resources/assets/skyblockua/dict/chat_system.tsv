@@ -118,15 +118,15 @@ Your Wormhole closed up...	Твоя кротова нора закрилася..
 
 # --- Лісорубство (Galatea) ---
 Sweep Details: {0} Sweep	Деталі розмаху: {0} розмаху
-Helix Tree Toughness: {0} {1} Logs	Міцність Спірального дерева: {0} {1} колод
-Mangrove Tree Toughness: {0} {1} Logs	Міцність Мангрового дерева: {0} {1} колод
-Fig Tree Toughness: {0} {1} Logs	Міцність Інжирового дерева: {0} {1} колод
-You helped cut {0} of the Helix Tree.	Ти допоміг зрубати {0} Спірального дерева.
-You helped cut {0} of the Mangrove Tree.	Ти допоміг зрубати {0} Мангрового дерева.
-You helped cut {0} of the Fig Tree.	Ти допоміг зрубати {0} Інжирового дерева.
-Helix Tree Gift. You helped cut {0} and gained {1} rewards!	Дарунок Спірального дерева. Зрубано разом: {0}, отримано нагород: {1}!
-Mangrove Tree Gift. You helped cut {0} and gained {1} rewards!	Дарунок Мангрового дерева. Зрубано разом: {0}, отримано нагород: {1}!
-Fig Tree Gift. You helped cut {0} and gained {1} rewards!	Дарунок Інжирового дерева. Зрубано разом: {0}, отримано нагород: {1}!
+Helix Tree Toughness: {0} {1} Logs	Міцність дерева гелікса: {0} {1} колод
+Mangrove Tree Toughness: {0} {1} Logs	Міцність мангрового дерева: {0} {1} колод
+Fig Tree Toughness: {0} {1} Logs	Міцність інжирового дерева: {0} {1} колод
+You helped cut {0} of the Helix Tree.	Твій внесок у зрубування дерева гелікса: {0}.
+You helped cut {0} of the Mangrove Tree.	Твій внесок у зрубування мангрового дерева: {0}.
+You helped cut {0} of the Fig Tree.	Твій внесок у зрубування інжирового дерева: {0}.
+Helix Tree Gift. You helped cut {0} and gained {1} rewards!	Дарунок дерева гелікса. Твій внесок: {0}, отримано нагород: {1}!
+Mangrove Tree Gift. You helped cut {0} and gained {1} rewards!	Дарунок мангрового дерева. Твій внесок: {0}, отримано нагород: {1}!
+Fig Tree Gift. You helped cut {0} and gained {1} rewards!	Дарунок інжирового дерева. Твій внесок: {0}, отримано нагород: {1}!
 Wrong Style: {0} Sweep {1} Logs Cut the beige logs first!!	Неправильний стиль: {0} розмаху, {1} колод. Спершу рубай бежеві колоди!!
 Wrong Style: {0} Sweep {1} Logs Cut the branches first!!	Неправильний стиль: {0} розмаху, {1} колод. Спершу рубай гілки!!
 Wrong Style: {0} Sweep {1} Logs Cut branches and trunk first!!	Неправильний стиль: {0} розмаху, {1} колод. Спершу рубай гілки й стовбур!!

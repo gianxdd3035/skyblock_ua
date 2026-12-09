@@ -101,7 +101,7 @@ Dexterity	Спритність рук
 Stomp	Тупіт
 Walking Fortress	Ходяча фортеця
 Trunk Efficiency	Ефективність хобота
-Powder-powered	На пороховій тязі
+Powder-powered	Працює на пилу
 Iceborn	Народжений у кризі
 Frozen Perfection	Крижана досконалість
 Comfort Zone	Зона комфорту
@@ -110,7 +110,7 @@ Crab Rave	Крабовий рейв
 Hotspot Hazard	Небезпека гарячої точки
 Mithril Affinity	Спорідненість з мітрилом
 Subterranean Battler	Підземний боєць
-The Smell Of Powder	Запах пороху
+The Smell Of Powder	Запах пилу
 Ghost Buster	Мисливець за привидами
 Heart of the Sea	Серце моря
 Expert Cave Fisher	Досвідчений печерний рибалка
@@ -150,7 +150,7 @@ permanent Haste III.	§7постійний §eПоспіх III§7.
 which increases your chance for	що збільшує твій шанс на
 multiple drops.	кілька предметів здобичі.
 mining Mithril.	§7копаєш §2мітрил§7.
-Gain {0} more Glacite Powder from	§7Отримуєш на §a{0} §7більше §bкрижанітового пороху §7з
+Gain {0} more Glacite Powder from	§7Отримуєш на §a{0} §7більше §bкрижанітового пилу §7з
 most sources.	більшості джерел.
 Corpse you've looted in the current	§bтруп§7, обшуканий у поточній
 upon catching Treasure.	§7коли виловлюєш §6скарб§7.
@@ -161,7 +161,7 @@ Hotspot Sea Creatures by {0}.	§dморських істот гарячих то
 Increases Combat Stats by {0}	§7Збільшує §cбойові характеристики §7на §a{0}
 all sources.	усіх джерел.
 Killing a Ghost has a {0} chance to	§7Вбивство §fпривида §7має §a{0} §7шансу
-drop some Mithril Powder.	§7дати трохи §2мітрилового пороху§7.
+drop some Mithril Powder.	§7дати трохи §2мітрилового пилу§7.
 your pet for each Heart of the	твоєму улюбленцю за кожен рівень §5Серця
 Mountain level.	§5гори§7.
 for each Heart of the Mountain level	§7за кожен рівень §5Серця гори

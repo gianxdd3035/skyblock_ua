@@ -8,8 +8,8 @@ HOPPITY'S HUNT An {item} has appeared!	§d§lПОЛЮВАННЯ ХОППІТІ �
 You ran out of {item} in your Bait Sacks! [DISMISS]	У мішках для наживки скінчилося: {item}! [СХОВАТИ]
 You sold {item} x{0} for {1} Coins!	Продано {item} x{0} за {1} монет!
 You sold {item} x{0} for {1} Coin!	Продано {item} x{0} за {1} монету!
+You bought {item} x{0} for {1} Coins!	Куплено {item} x{0} за {1} монет!
 You bought {item} x{0}!	Куплено {item} x{0}!
-You bought {item}!	Куплено: {item}!
 You charmed the {item} and received {0} {any} Shards!	Зачаровано істоту «{item}» — отримано осколків: {0}!
 You charmed the {item} and received {0} {any} Shard!	Зачаровано істоту «{item}» — отримано осколків: {0}!
 The {item} has spawned!	З'являється {item}!
@@ -36,7 +36,7 @@ Danger! You dug out {item}!	Небезпека! Відкопано: {item}!
 Good Grief! You dug out a {item}!	Лишенько! Відкопано: {item}!
 Good Grief! You dug out an {item}!	Лишенько! Відкопано: {item}!
 Good Grief! You dug out {item}!	Лишенько! Відкопано: {item}!
-You sprayed Plot - {0} with {1} {any}!	Ділянку {0} обприскано: {any} ×{1}!
+You sprayed Plot - {0} with {1} {item}!	Ділянку {0} обприскано: {item} ×{1}!
 LOOT SHARE You received loot for assisting {any}!	СПІЛЬНА ЗДОБИЧ Отримано здобич за допомогу гравцю {any}!
 You've leveled your {item} to level {0}!	{item}: досягнуто {0}-го рівня!
 You Supercrafted {item}!	Суперскрафт: {item}!
@@ -47,7 +47,7 @@ You obtained a {item}!	Отримано: {item}!
 The {item} surfaced nearby! Don't let it see you!	Поблизу виринає {item}! Не дай себе помітити!
 You bought {item} for {0} Coins!	Куплено {item} за {0} монет!
 {item} is weakening...	{item} слабшає...
-The smell of {any} on Plot - {0} ran out!	Запах «{any}» на ділянці {0} вивітрився!
+The smell of {item} on Plot - {0} ran out!	§7Запах «{item}§7» на ділянці {0}§7 вивітрився!
 You used your {item} Axe Ability!	Використано здібність сокири: {item}!
 You used your {item} Pickaxe Ability!	Використано здібність кайла: {item}!
 Your {item} has expired!	{item}: дія закінчилася!
@@ -62,6 +62,37 @@ The {item} is exhausted...	{item} знесилюється...
 Moved {0} {item} from your Sacks to your inventory.	Перенесено з мішків в інвентар: {item} ×{0}.
 A {item} was attracted to the Birdfeeder!	Годівничка приманила: {item}!
 You have teleported to {any}!	Телепорт до {any}!
+You have gained Strength {roman}! Press TAB or type /effects to view your active effects!	Отримано: Сила {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Speed {roman}! Press TAB or type /effects to view your active effects!	Отримано: Швидкість {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Critical {roman}! Press TAB or type /effects to view your active effects!	Отримано: Критичний удар {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Night Vision {roman}! Press TAB or type /effects to view your active effects!	Отримано: Нічне бачення {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Absorption {roman}! Press TAB or type /effects to view your active effects!	Отримано: Поглинання {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Dodge {roman}! Press TAB or type /effects to view your active effects!	Отримано: Ухилення {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Experience {roman}! Press TAB or type /effects to view your active effects!	Отримано: Досвід {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Mana {roman}! Press TAB or type /effects to view your active effects!	Отримано: Мана {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Water Breathing {roman}! Press TAB or type /effects to view your active effects!	Отримано: Підводне дихання {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Rabbit {roman}! Press TAB or type /effects to view your active effects!	Отримано: Кролик {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Resistance {roman}! Press TAB or type /effects to view your active effects!	Отримано: Спротив {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Archery {roman}! Press TAB or type /effects to view your active effects!	Отримано: Влучність {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Magic Find {roman}! Press TAB or type /effects to view your active effects!	Отримано: Магічна удача {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Pet Luck {roman}! Press TAB or type /effects to view your active effects!	Отримано: Везіння улюбленців {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Spirit {roman}! Press TAB or type /effects to view your active effects!	Отримано: Дух {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Adrenaline {roman}! Press TAB or type /effects to view your active effects!	Отримано: Адреналін {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Fire Resistance {roman}! Press TAB or type /effects to view your active effects!	Отримано: Спротив вогню {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Haste {roman}! Press TAB or type /effects to view your active effects!	Отримано: Поспіх {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Regeneration {roman}! Press TAB or type /effects to view your active effects!	Отримано: Регенерація {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Jump Boost {roman}! Press TAB or type /effects to view your active effects!	Отримано: Підсилення стрибка {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Invisibility {roman}! Press TAB or type /effects to view your active effects!	Отримано: Невидимість {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Stun {roman}! Press TAB or type /effects to view your active effects!	Отримано: Оглушення {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained True Resistance {roman}! Press TAB or type /effects to view your active effects!	Отримано: Справжній спротив {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Agility {roman}! Press TAB or type /effects to view your active effects!	Отримано: Спритність {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Burning {roman}! Press TAB or type /effects to view your active effects!	Отримано: Горіння {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Cold Resistance {roman}! Press TAB or type /effects to view your active effects!	Отримано: Спротив холоду {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Venomous {roman}! Press TAB or type /effects to view your active effects!	Отримано: Отруйність {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Poison {roman}! Press TAB or type /effects to view your active effects!	Отримано: Отрута {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Blindness {roman}! Press TAB or type /effects to view your active effects!	Отримано: Сліпота {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Slowness {roman}! Press TAB or type /effects to view your active effects!	Отримано: Повільність {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Weakness {roman}! Press TAB or type /effects to view your active effects!	Отримано: Слабкість {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
 You have gained {any}! Press TAB or type /effects to view your active effects!	Отримано: {any}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
 A Gimmiegold appeared out of nowhere and gobbled up your {item}!	Нізвідки з'явився Ґіммеґолд і проковтнув твою {item}!
 You felled the entire {item}!	Зрубано цілком: {item}!
@@ -95,7 +126,7 @@ The {item} is exhausted!	{item} знесилюється!
 You used your Icebreaker to shatter the ice and free the {item} trapped within!	Лід розбито криголамом — звільнено ув'язнене звіря: {item}!
 You set your selected arrow type to {item}!	Обраний тип стріл: {item}!
 The Scrappy cautiously started eating the {item}.	Брухтик обережно почав їсти: {item}.
-☠ You were killed by {item}.	☠ Тебе вбив {item}.
+☠ You were killed by {item}.	☠ Тебе вбито: {item}.
 Your Archer ULTIMATE {item} is now available!	УЛЬТА лучника «{item}» знову доступна!
 Your Mage ULTIMATE {item} is now available!	УЛЬТА мага «{item}» знову доступна!
 Your Berserk ULTIMATE {item} is now available!	УЛЬТА берсерка «{item}» знову доступна!
@@ -117,3 +148,4 @@ Your ritual summoned a {item} into this world. Stay still.	Твій ритуал
 The {item} has awoken.	{item} прокидається.
 {item} has arrived on your Garden!	До твого Саду прибуває {item}!
 {item} fainted!	{item} непритомніє!
+You bought {item}!	Куплено: {item}!

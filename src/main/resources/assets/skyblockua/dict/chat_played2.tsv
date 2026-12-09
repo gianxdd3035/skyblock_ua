@@ -33,9 +33,9 @@ You can only damage  Pests with a Vacuum!	Шкодити  шкідника
 » Slay {0} Combat XP worth of Wolves.	» Набий {0} бойового досвіду на вовках.
 » Slay {0} Combat XP worth of Endermen.	» Набий {0} бойового досвіду на ендерменах.
 » Slay {0} Combat XP worth of Vampires.	» Набий {0} бойового досвіду на вампірах.
-Your Garden is no longer infested and your  Farming Fortune has returned to normal!	Сад більше не заражений, і  фермерська удача повернулася до норми!
-Your Garden is no longer infested and your ☘ Farming Fortune has returned to normal!	Сад більше не заражений, і ☘ фермерська удача повернулася до норми!
-ൠ ☘ Farming Fortune has been reduced by {0}!	ൠ ☘ фермерську удачу зменшено на {0}!
+Your Garden is no longer infested and your  Farming Fortune has returned to normal!	Сад більше не заражений, і  фортуна фермерства повернулася до норми!
+Your Garden is no longer infested and your ☘ Farming Fortune has returned to normal!	Сад більше не заражений, і ☘ фортуна фермерства повернулася до норми!
+ൠ ☘ Farming Fortune has been reduced by {0}!	ൠ ☘ фортуну фермерства знижено на {0}!
 The water prevents you from teleporting!	Вода не дає тобі телепортуватися!
 The mound is about to fall to pieces! Keep going!	Насип ось-ось розвалиться! Не зупиняйся!
 The cracks seem to be getting larger, keep hitting it!	Тріщини більшають, бий далі!
@@ -77,7 +77,7 @@ Taking out your tool for use!	Дістаєш інструмент!
 You put your tool back in the toolkit!	Інструмент повернуто в набір!
 {0} Enchanting Exp	{0} досвіду зачарування
 {0} HOTF Exp	{0} досвіду Серця Лісу
-You lathered the Helix Tree with Honeycomb!	Спіральне дерево намащено стільником!
+You lathered the Helix Tree with Honeycomb!	Дерево гелікса намащено стільником!
 You need to equip a MYTHIC griffin pet to fight this!	Щоб битися з цим, потрібен МІФІЧНИЙ улюбленець-грифон!
 BRRR!	БРРР!
 It's getting really cold! But you've got to keep moving...	Стає дуже холодно! Але треба рухатися далі...
@@ -128,7 +128,7 @@ CLICK TO CLAIM	НАТИСНИ, ЩОБ ЗАБРАТИ
 The mineshaft entrance has caved in... it doesn't look like anyone else will be able to get in here.	Вхід у шахту завалило... схоже, сюди більше ніхто не потрапить.
 Your Umberella despawned.	Твоя Умбрелла зникла.
 BYE!	БУВАЙ!
-You got a {0} Glacite Powder bonus for leaving a Mineshaft before you died!	Бонус {0} крижанітового пороху за вихід із шахти живим!
+You got a {0} Glacite Powder bonus for leaving a Mineshaft before you died!	Бонус {0} крижанітового пилу за вихід із шахти живим!
 You cannot set your spawn here!	Тут не можна встановити точку появи!
 You don't have the required items!	У тебе немає потрібних предметів!
 PURE REPTILE You received double shards from the fusion!	ЧИСТА РЕПТИЛІЯ Подвійні осколки зі злиття!
@@ -184,7 +184,7 @@ You applied {0} experience!	Застосовано {0} досвіду!
 Right answer! The Sphinx is intrigued by your superior intellect.	Правильна відповідь! Сфінкса заінтригував твій неабиякий розум.
 Click your response to answer!	Натисни на відповідь, щоб відповісти!
 A Vanquisher is spawning nearby!	Поблизу з'являється Підкорювач!
-Your  Farming Fortune has been reduced by {0}!	Твою  фермерську удачу зменшено на {0}!
+Your  Farming Fortune has been reduced by {0}!	Твою  фортуну фермерства знижено на {0}!
 You can disable this messaging by toggling Lottery in your /hotf!	Ці повідомлення можна вимкнути перемикачем «Лотерея» в /hotf!
 The animal went invisible because you got too close!	Тварина стала невидимою: ти надто близько!
 {0} Coins	{0} монет
@@ -201,10 +201,10 @@ A Blessing of Stone was picked up!	Підібрано Благословення
 A Blessing of Time was picked up!	Підібрано Благословення часу!
 You placed a Trap near a Shard location! ({0}/{1} Hunting Traps placed)	Пастку поставлено біля осколка! (мисливських пасток: {0}/{1})
 One or more items didn't fit in your inventory and were added to your item stash! Click here to pick them up!	Деякі предмети не влізли в інвентар і потрапили у схованку! Натисни тут, щоб забрати їх!
-SAFARI REWARD SUMMARY	ПІДСУМОК НАГОРІД САФАРІ
+SAFARI REWARD SUMMARY	ПІДСУМОК НАГОРОД САФАРІ
 This chest has already been searched!	Цю скриню вже обшукано!
 You may not edit the number of crafts for this recipe!	Для цього рецепта не можна змінювати кількість крафтів!
-YOU COCOONED YOUR SLAYER BOSS	ТИ ЗАМОТАВ БОСА ВБИВЦІ В КОКОН
+YOU COCOONED YOUR SLAYER BOSS	БОСА ВБИВЦІ ЗАМОТАНО В КОКОН
 Obtain a Booster Cookie from the community shop in the hub!	Візьми печиво-підсилювач у громадській крамниці в Хабі!
 Used Rapid Fire!	Використано «Швидкий вогонь»!
 Used Explosive Shot!	Використано «Вибуховий постріл»!
@@ -272,7 +272,7 @@ You need the Cookie Buff to use this feature!	Для цього потрібен
 This server is too laggy to use the Bazaar, sorry!	Цей сервер надто лагає для Базару, вибач!
 QUEEN BEE!	БДЖОЛИНА МАТКА!
 The Honeyhive instantly refilled with loot!	Вулик миттєво знову наповнився здобиччю!
-The sound of pickaxes clashing against the rock has attracted the attention of the POWDER GHAST!	Стукіт кайл об камінь привернув увагу ПОРОХОВОГО ГАСТА!
+The sound of pickaxes clashing against the rock has attracted the attention of the POWDER GHAST!	Стукіт кайл об камінь привернув увагу ПИЛОВОГО ГАСТА!
 You hear the sound of something approaching...	Чути, як щось наближається...
 NEW CRITTER DISCOVERED	ВІДКРИТО НОВЕ ЗВІРЯ
 [Bazaar] Executing instant buy...	[Базар] Виконуємо миттєву покупку...
@@ -321,9 +321,9 @@ You have already obtained this Crystal!	Цей кристал уже отрим�
 Your Ultimate is currently on cooldown for {0} more seconds.	Ульта перезаряджається ще {0} с.
 Your Regular Ability is currently on cooldown for {0} more seconds.	Звичайна здібність перезаряджається ще {0} с.
 Visitors' Gratitude	Вдячність відвідувачів
-You don't have enough Gemstone Powder!	Тобі не вистачає самоцвітного пороху!
-You don't have enough Mithril Powder!	Тобі не вистачає мітрилового пороху!
-You don't have enough Glacite Powder!	Тобі не вистачає крижанітового пороху!
+You don't have enough Gemstone Powder!	Тобі не вистачає самоцвітного пилу!
+You don't have enough Mithril Powder!	Тобі не вистачає мітрилового пилу!
+You don't have enough Glacite Powder!	Тобі не вистачає крижанітового пилу!
 Master Mode The Catacombs - Floor VI	Катакомби, режим майстра — поверх VI
 Master Mode The Catacombs - Floor VII	Катакомби, режим майстра — поверх VII
 Master Mode The Catacombs - Floor I	Катакомби, режим майстра — поверх I

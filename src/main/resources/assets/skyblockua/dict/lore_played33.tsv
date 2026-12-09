@@ -75,7 +75,7 @@ that can affect the Glacite Tunnels.	§7у §bКрижанітових туне�
 that can affect the Spider's Den.	§7у §cПавучому лігві§7.
 that can affect The End.	§7у §dКраю§7.
 that can affect the Crimson Isle.	§7на §cБагряному острові§7.
-that can affect the Moonglade Marsh.	§7на §2Місячній галявині§7.
+that can affect the Moonglade Marsh.	§7на §2Місячногаєвому болоті§7.
 that can affect the Backwater Bayou.	§7у §2Тихій затоці§7.
 that can affect the Lotus Atoll.	§7на §3Лотосовому атолі§7.
 that can affect the Garden.	§7у §aСаду§7.
@@ -94,7 +94,7 @@ All players on Jerry's Workshop	§7Усі гравці в §cМайстерні 
 All players on the Garden receive	§7Усі гравці в §aСаду §7отримують
 All players on the Lotus Atoll	§7Усі гравці на §3Лотосовому атолі
 All players on the Backwater Bayou	§7Усі гравці в §2Тихій затоці
-All players on the Moonglade Marsh	§7Усі гравці на §2Місячній галявині
+All players on the Moonglade Marsh	§7Усі гравці на §2Місячногаєвому болоті
 All players on the Crimson Isle	§7Усі гравці на §cБагряному острові
 All players on The End receive the	§7Усі гравці в §dКраю §7отримують
 All players in the Crystal Hollows	§7Усі гравці в §5Кришталевих печерах
@@ -123,9 +123,9 @@ Snowstorm:	§fхуртовини§7:
 • Gain {0} more Ice Essence.	§8• §7Отримуєш на §a{0} §7більше §bкрижаної есенції§7.
 • Gain {0} more Sowdust	§8• §7Отримуєш на §a{0} §7більше §2посівного пилу
 • Gain {0} more Forest Whispers.	§8• §7Отримуєш на §a{0} §7більше §3лісових шепотів§7.
-• Gain {0} more Gemstone Powder	§8• §7Отримуєш на §a{0} §7більше §dсамоцвітного пороху
-• Gain {0} more Mithril Powder	§8• §7Отримуєш на §a{0} §7більше §2мітрилового пороху
-• Gain {0} more Glacite Powder.	§8• §7Отримуєш на §a{0} §7більше §bкрижанітового пороху§7.
+• Gain {0} more Gemstone Powder	§8• §7Отримуєш на §a{0} §7більше §dсамоцвітного пилу
+• Gain {0} more Mithril Powder	§8• §7Отримуєш на §a{0} §7більше §2мітрилового пилу
+• Gain {0} more Glacite Powder.	§8• §7Отримуєш на §a{0} §7більше §bкрижанітового пилу§7.
 • Trophy Frogs are {0} more likely	§8• §2Трофейні жаби §7на §a{0} §7частіше
 to be GOLD or DIAMOND	§7бувають §6§lЗОЛОТИМИ §7чи §b§lДІАМАНТОВИМИ
 • Trophy Fish are {0} more likely to	§8• §6Трофейна риба §7на §a{0} §7частіше
@@ -337,7 +337,7 @@ Successfully extended the life of Chocobit #{0} by {1} SkyBlock Year!	Термі
 Added to your Chocobit Menu!	Додано до твого меню шокобітів!
 Added to your Chocobit Menu! ({0})	Додано до твого меню шокобітів! ({0})
 you received {0} Chocolate!	§7натомість отримано §6{0} шоколаду§7!
-New buff: Gain {0} more Powder while mining.	Новий бонус: отримуєш на {0} більше пороху під час копання.
+New buff: Gain {0} more Powder while mining.	Новий бонус: отримуєш на {0} більше пилу під час копання.
 New buff: {0} Pickaxe Ability cooldowns.	Новий бонус: {0} до перезарядки здібностей кайла.
 New buff: Gain {0}x Titanium drops.	Новий бонус: отримуєш у {0}x більше титану.
 New buff: {0}x chance to find Golden and Diamond Goblins.	Новий бонус: у {0}x вищий шанс знайти золотих і діамантових гоблінів.

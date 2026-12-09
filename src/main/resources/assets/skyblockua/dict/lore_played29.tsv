@@ -19,7 +19,7 @@ Drink an Adrenaline Potion.	§7Випий зілля адреналіну.
 Complete a trade with another	§7Заверши обмін з іншим
 player.	§7гравцем.
 Unlock all of Neuroscientist	§7Відкрий усі нагороди нейронауковиці
-Kat's rewards in the Rift.	§7Кет у Ріфті.
+Kat's rewards in the Rift.	§7Кет у Рифті.
 Kill a Grinch on the Jerry	§7Убий Грінча на острові
 Finish clearing a plot in The	§7Повністю розчисть ділянку в
 Start a co-op.	§7Розпочни кооп.
@@ -43,7 +43,7 @@ Kill a Headless Horseman.	§7Убий Вершника без голови.
 Get a score on exploration of {0}	§7Отримай {0} §7очок за дослідження
 or more in a dungeon.	§7або більше в підземеллі.
 Face your demise with the	§7Зустрінь свою смерть біля
-Temporal Pillar in the Rift.	§7Часового стовпа в Ріфті.
+Temporal Pillar in the Rift.	§7Часового стовпа в Рифті.
 Get {0} points during the Goblin	§7Набери {0} §7очок під час
 Raid event.	§7Гоблінського набігу.
 Use the Hex for the first time.	§7Уперше скористайся Гексом.
@@ -55,7 +55,7 @@ Collect all {0} White Gifts on	§7Збери всі {0} §7білих подар
 the Jerry Island.	§7острові Джеррі.
 Obtain a New Year's Cake from	§7Отримай новорічний торт від
 the Baker.	§7Пекаря.
-Kill Bacte in the Rift.	§7Убий Бакте в Ріфті.
+Kill Bacte in the Rift.	§7Убий Бакте в Рифті.
 Reach the Dragon's Nest in the	§7Дійди до Драконячого гнізда в
 End.	§7Краю.
 Give Fetchur the item he asks	§7Дай Фетчуру предмет, який він
@@ -165,7 +165,7 @@ against  Frozen mobs.	§7проти §f заморожених §7мобі
 Your Frog Pet gains {0}  Foraging	§7Твій улюбленець-жаба отримує §6{0}  фортуни
 Your Composter works {0}→{1}	§7Твій §2компостер §7працює на {0}→{1}
 Your Spider Pet and Tarantula Pet	§7Твої улюбленці павук і тарантул
-against  Airborne mobs.	§7проти §f літаючих §7мобів.
+against  Airborne mobs.	§7проти §f летючих §7мобів.
 Flexbones by {0}→{1} while in	§aГнучкокісток §7на {0}→{1}, поки ти в
 the Tomb Floodway.	§cЗатопленому проході гробниці§7.
 against  Arcane mobs.	§7проти §5 таємничих §7мобів.
@@ -211,14 +211,14 @@ These things take time. Go cut some	§7На це потрібен час. Під
 Trees, hunt some  Critters, catch	§aдерев§7, вполюй кількох §a звірят§7, злови
 some Torrhus Sea Creatures, I don't	§7кількох §6морських істот Торрусу§7, я не
 know, I'm not your babysitter!	§7знаю, я тобі не нянька!
-Entertain yourself!	§7Розважай себе сам!
+Entertain yourself!	§7Розважайся самотужки!
 Keep an eye on your chat and you'll	§7Стеж за чатом — тобі
 be notified when a  Critter takes	§7повідомлять, коли §a звіря §7клюне
 the bait, then go and Hunt it!	§7на приманку, тоді йди й §eвполюй §7його!
 The type of  Critter that shows up	§7Який §a звір §7з'явиться,
 depends upon the type of Protected	§7залежить від типу §cзахищеного
 Tree you smeared:	§cдерева§7, намащеного тобою:
-Fig Tree: Honeyhog, Honeymite, or Hewver	§aІнжирне дерево§7: §fМедовий кабан§7, §aМедокліщ §7або §9Г'ювер
+Fig Tree: Honeyhog, Honeymite, or Hewver	§aІнжирове дерево§7: §fМедовий кабан§7, §aМедокліщ §7або §9Г'ювер
 Mangrove Tree: Stag Beetle, Woodlouse, or Murkbat	§2Мангрове дерево§7: §fЖук-олень§7, §aМокриця §7або §9Мороккажан
 Helix Tree: Pollendart, Parched, or Hivethief	§6Дерево гелікса§7: §fПилкострілка§7, §aВисохлий §7або §9Вуликозлодій
 Once you've caught the  Critter	§7Коли зловиш §a звіря§7,

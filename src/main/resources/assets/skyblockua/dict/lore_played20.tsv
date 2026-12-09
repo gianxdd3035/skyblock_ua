@@ -1,4 +1,4 @@
-# Двадцята партія з гри (27.11.2026): Серце Лісу, Серце Гори, порох, Кристалічне ядро, зброя Хелліона
+# Двадцята партія з гри (27.11.2026): Серце Лісу, Серце Гори, пил, Кристалічне ядро, зброя Хелліона
 A soggy journal that you retrieved	§7Розмоклий щоденник, виловлений
 from the Great Glacite Lake.	§7з §bВеликого крижанітового озера§7.
 Swap between Spirit and Crystal mode in order	§7Перемикайся між режимами §fДуха §7і §bКристала§7, щоб
@@ -15,7 +15,7 @@ Begin a channel.	§7Починає трансляцію.
 After not taking damage for {0}s, gain {1}x this	§7Якщо §a{0}с §7не отримуєш шкоди, отримуєш {1}x
 weapon's  Strength for {0}s.	§c сили §7цієї зброї на §a{0}с§7.
 Throw a hook to grab and pull blazes and	§7Кидає гак, що хапає й притягує іфритів і
-certain other  Airborne mobs.	§7деяких інших §f літаючих мобів§7.
+certain other  Airborne mobs.	§7деяких інших §f летючих мобів§7.
 Pulling a mob multiplies its damage taken by {0}x	§7Притягнутий моб отримує в {0}x більше шкоди
 and stops it from flying.	§7і не може літати.
 You and {0} nearby players gain:	§7Ти й {0} гравців поблизу отримуєте:
@@ -50,7 +50,7 @@ You have unlocked this tier. All	§7Цей рівень відкрито. Усі
 perks and abilities on this tier are	§7перки й здібності цього рівня
 the Forest.	§aЛісу§7.
 +Foraging Clover Emblem ☘	§8+§aЕмблема лісорубської конюшини §7§l☘
-Fig and Mangrove Tree Gifts give	§aІнжирні §7і §2мангрові дари дерев §7дають
+Fig and Mangrove Tree Gifts give	§aІнжирові §7і §2мангрові дари дерев §7дають
 {0} Forest Whispers and Helix Tree	{0} §3лісових шепотів§7, а §6дари дерев
 Gifts give {0} Desert Whispers.	§6гелікса §7— {0} §6пустельних шепотів§7.
 Right-click to disable!	§eПКМ, щоб §cвимкнути§e!
@@ -102,7 +102,7 @@ Tokens of the Forest: {0}	§7Жетони лісу: {0}
 Gain Tokens of the Forest by	§7Отримуй §aжетони лісу§7, підвищуючи
 leveling up your Heart of the Forest	§7рівень свого §aСерця Лісу
 Forest Whispers are dropped from	§3Лісові шепоти §7випадають з
-Fig and Mangrove Tree Gifts on the	§aінжирних §7і §2мангрових дарів дерев §7на
+Fig and Mangrove Tree Gifts on the	§aінжирових §7і §2мангрових дарів дерев §7на
 Moonglade Marsh.	§2Місячногаєвому болоті§7.
 Desert Whispers are dropped from	§6Пустельні шепоти §7випадають з
 Helix Tree Gifts on Torrhus Canyon.	§6дарів дерев гелікса §7в §6каньйоні Торрус§7.
@@ -125,9 +125,9 @@ them and resetting their levels.	§7їх і обнуляючи їхні рівн
 You will be reimbursed with:	§7Тобі повернуть:
 - {0} Forest Whispers	§8- {0} §3лісових шепотів
 - {0} Desert Whispers	§8- {0} §6пустельних шепотів
-- {0} Mithril Powder	§8- {0} §2мітрилового пороху
-- {0} Gemstone Powder	§8- {0} §dсамоцвітного пороху
-- {0} Glacite Powder	§8- {0} §bкрижанітового пороху
+- {0} Mithril Powder	§8- {0} §2мітрилового пилу
+- {0} Gemstone Powder	§8- {0} §dсамоцвітного пилу
+- {0} Glacite Powder	§8- {0} §bкрижанітового пилу
 You will keep any Tiers and Center	§7Ти §aзбережеш §7усі рівні й §cЦентр
 of the Forest that you have	§cЛісу§7, які вже
 unlocked.	§7відкрито.
@@ -183,40 +183,40 @@ the Mountain.	§5Гори§7.
 +Mining Helix Emblem ᛝ	§8+§aГірнича емблема-спіраль §7§lᛝ
 +Golden Mining Helix Emblem ᛝ	§8+§aЗолота гірнича емблема-спіраль §6§lᛝ
 Your first daily commission on each	§7Твоє перше за день доручення на кожному
-Mining Island grants {0} Powder,	§6шахтарському острові §7дає §9{0} пороху§7,
+Mining Island grants {0} Powder,	§6шахтарському острові §7дає §9{0} пилу§7,
 multiplied by your HOTM level.	§7помножені на твій рівень §5СГ§7.
-Dwarven Mines: {0} Mithril Powder	§2Гномські шахти§7: {0} §2мітрилового пороху
-Crystal Hollows: {0} Gemstone Powder	§5Кришталеві печери§7: {0} §dсамоцвітного пороху
-Glacite Tunnels: {0} Glacite Powder	§bКрижанітові тунелі§7: {0} §bкрижанітового пороху
-{0} Base Mithril Powder when mining	{0} §2базового мітрилового пороху §7під час копання
+Dwarven Mines: {0} Mithril Powder	§2Гномські шахти§7: {0} §2мітрилового пилу
+Crystal Hollows: {0} Gemstone Powder	§5Кришталеві печери§7: {0} §dсамоцвітного пилу
+Glacite Tunnels: {0} Glacite Powder	§bКрижанітові тунелі§7: {0} §bкрижанітового пилу
+{0} Base Mithril Powder when mining	{0} §2базового мітрилового пилу §7під час копання
 Mithril	§2мітрилу
-{0} Base Gemstone Powder when	{0} §dбазового самоцвітного пороху §7під час
+{0} Base Gemstone Powder when	{0} §dбазового самоцвітного пилу §7під час
 mining Gemstones	§7копання §dсамоцвітів
-{0} Base Glacite Powder when mining	{0} §bбазового крижанітового пороху §7під час копання
+{0} Base Glacite Powder when mining	{0} §bбазового крижанітового пилу §7під час копання
 Glacite	§bкрижаніту
 {0} chance for Glacite Mineshafts	{0} §7шансу, що §bкрижанітові шахти
 to spawn.	§7з'являться.
 The first ore you mine each day	§7Перша руда, яку ти видобуваєш щодня,
-grants {0} Powder, multiplied by	§7дає §9{0} пороху§7, помножені на
+grants {0} Powder, multiplied by	§7дає §9{0} пилу§7, помножені на
 your HOTM level.	§7твій рівень §5СГ§7.
-Mithril: {0} Mithril Powder	§2Мітрил§7: {0} §2мітрилового пороху
-Gemstone: {0} Gemstone Powder	§dСамоцвіт§7: {0} §dсамоцвітного пороху
-Glacite: {0} Glacite Powder	§bКрижаніт§7: {0} §bкрижанітового пороху
+Mithril: {0} Mithril Powder	§2Мітрил§7: {0} §2мітрилового пилу
+Gemstone: {0} Gemstone Powder	§dСамоцвіт§7: {0} §dсамоцвітного пилу
+Glacite: {0} Glacite Powder	§bКрижаніт§7: {0} §bкрижанітового пилу
 Access to the Crystal Hollows	§dДоступ до §5Кришталевих печер
 random buff while on any Mining	§7випадковий баф на будь-якому §6шахтарському
-■ Gain {0} more Powder while mining.	§8 ■ §7Отримуєш на {0} більше пороху під час копання.
+■ Gain {0} more Powder while mining.	§8 ■ §7Отримуєш на {0} більше пилу під час копання.
 ■ {0} Pickaxe Ability cooldowns.	§8 ■ {0} §7до перезарядки здібностей кайла.
 ■ {0}x chance to find Golden and	§8 ■ §7У {0}x вищий шанс знайти золотих і
 Diamond Goblins.	§7діамантових гоблінів.
 ■ Gain {0}x Titanium drops.	§8 ■ §7Отримуєш у {0}x більше §9титану§7.
 Your Current Effect	§aТвій поточний ефект
 You don't have enough Gemstone	§cУ тебе замало самоцвітного
-Powder!	§cпороху!
+Powder!	§cпилу!
 DISABLED	§cВИМКНЕНО
 Grants the following buffs for the	§7Дає такі бафи на
 first {0} Gemstones you mine each	§7перші {0} §dсамоцвітів§7, які видобуваєш
 day.	§7щодня.
-■ {0}x Gemstone Powder	§8■ §d{0}x самоцвітного пороху
+■ {0}x Gemstone Powder	§8■ §d{0}x самоцвітного пилу
 ■ {0} Gemstone Fortune	§8■ §6{0} фортуни самоцвітів
 ■ {0} Mining Speed	§8■ §6{0} швидкості копання
 Blocks remaining: {0}	§7Залишилося блоків: {0}
@@ -248,19 +248,19 @@ Token of the Mountain: {0}	§7Жетони гори: {0}
 Unlock more Token of the Mountain	§8Отримуй більше §5жетонів гори§8,
 by leveling up your Heart of the	§8підвищуючи рівні свого Серця
 Mountain tiers.	§8Гори.
-Mithril Powder: {0}	§7Мітриловий порох: {0}
-Gemstone Powder: {0}	§7Самоцвітний порох: {0}
-Glacite Powder: {0}	§7Крижанітовий порох: {0}
-Obtain Mithril Powder by mining and	§7Отримуй §2мітриловий порох§7, копаючи й
+Mithril Powder: {0}	§7Мітриловий пил: {0}
+Gemstone Powder: {0}	§7Самоцвітний пил: {0}
+Glacite Powder: {0}	§7Крижанітовий пил: {0}
+Obtain Mithril Powder by mining and	§7Отримуй §2мітриловий пил§7, копаючи й
 taking part in events in the Dwarven	§7беручи участь у подіях у §2Гномських
-Obtain Gemstone Powder by mining	§7Отримуй §dсамоцвітний порох§7, копаючи
+Obtain Gemstone Powder by mining	§7Отримуй §dсамоцвітний пил§7, копаючи
 Gemstones and opening Treasure	§dсамоцвіти §7й відкриваючи §6скрині
 Chests in the Crystal Hollows.	§6скарбів §7у §5Кришталевих печерах§7.
-Obtain Glacite Powder by mining	§7Отримуй §bкрижанітовий порох§7, копаючи
+Obtain Glacite Powder by mining	§7Отримуй §bкрижанітовий пил§7, копаючи
 Glacite and looting Frozen Corpses	§bкрижаніт §7і обшукуючи §bзамерзлі трупи
 in the Glacite Tunnels.	§7у §bКрижанітових тунелях§7.
 Increase your chance to gain extra	§8Збільшуй шанс отримати додатковий
-Powder by unlocking perks, equipping	§8порох: відкривай перки, бери
+Powder by unlocking perks, equipping	§8пил: відкривай перки, бери
 the Mithril Golem Pet, and more!	§8улюбленця §2Мітриловий голем §8тощо!
 Crystals are used to forge Gems	§8Кристали потрібні, щоб кувати з самоцвітів
 into Perfect Gems. They can be	§dідеальні §8самоцвіти. Їх можна
@@ -281,7 +281,7 @@ Divan's Alloy	§6Сплав Дівана
 your Heart of the Mountain, locking	§7твого §5Серця Гори§7, блокуючи
 You will keep any Tiers and Core of	§7Ти §aзбережеш §7усі рівні й §cЯдро
 the Mountain that you have unlocked.	§cГори§7, які вже відкрито.
-Gain {0} more Powder from any	§7Отримуєш на {0} більше пороху з будь-якого
+Gain {0} more Powder from any	§7Отримуєш на {0} більше пилу з будь-якого
 source.	§7джерела.
 Sea Creature Chance while on Mining	§3шансу морської істоти §7на §6шахтарських
 Sea Creature Chance while on	§3шансу морської істоти §7на

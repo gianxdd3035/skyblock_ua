@@ -1,0 +1,130 @@
+# Шаблони 35-ї партії (02.12.2026): Бінго, компактори, джерела предметів, колекції
+Recipe unlocked from {item}	Рецепт відкривається за: {item}
+Upgrade unlocked from {item}	Покращення відкривається за: {item}
+Veilshroom Collection {any}.	вуалегриб, рівень колекції {any}.
+{known} Collection {any}.	{known}, рівень колекції {any}.
+Collection {any}.	рівень колекції {any}.
+Slayer Level {any}.	вбивця, рівень {any}.
+Level {any}.	рівень {any}.
+Milestone {any}.	віха {any}.
+Tier {any}.	рівень {any}.
+- Floor {any}.	— поверх {any}.
+Floor {any} or above.	поверх {any} або вище.
+Catacombs - Floor {any} or above.	Катакомбах — поверх {any} або вище.
+Catacombs - Floor {any}.	Катакомбах — поверх {any}.
+Heart of the Mountain Tier {any}.	рівні {any} Серця гори.
+Flames {any}.	полум'ям {any}.
+Trial of Fire {any}	Випробування вогнем {any}
+Ⓑ Bingo Rank {any}	Ⓑ Ранг Бінго {any}
+✖ {0}/{1} ({2}) {item}	✖ {0}/{1} ({2}) {item}
+From Bazaar: {0}x {item}	З базару: {0}x {item}
+You need {0} more {known}.	Потрібно ще {0}: {known}.
+Reach {0} {known} Collection.	Досягни {0} у колекції «{known}».
+❣ Requires {known} Collection {any}!	§4❣ §cПотрібна колекція §6«{known}» {any}§c!
+❣ Requires {known} Collection {any}.	§4❣ §cПотрібна колекція §a«{known}» {any}§c.
+❣ Requires {known} Collection {0}.	§4❣ §cПотрібна колекція «{known}» {0}.
+Automatically compacts {0}x {known}	Автоматично стискає {0}x {known}
+{known} from your sacks into {0}x	{known} з мішків у {0}x
+{known} from your sacks into	{known} з мішків у
+{known} from your sacks	{known} з мішків
+{known} from your	{known} з
+{known} from	{known} з
+from your sacks into {0}x {known}.	з мішків у {0}x {known}.
+into {0}x {known}.	у {0}x {known}.
+sacks into {0}x {known}.	мішків у {0}x {known}.
+your sacks into {0}x {known}.	мішків у {0}x {known}.
+{0}x {known}.	{0}x {known}.
+{known}.	{known}.
+{0}x {item} worth {1} Organic Matter	{0}x {item} — {1} органіки
+{0}/{1} {known}	{0}/{1} {known}
+or {0}/{1} {known}	або {0}/{1} {known}
+Harvest {item} on your Garden to	Збирай урожай «{item}» у Саду, щоб
+increase your {item} tier!	підвищити свій рівень «{item}»!
+{known} Crop	Культура: {known}
+{known} Pest	Шкідник: {known}
+Click to view your {item} Collection!	Натисни, щоб переглянути колекцію «{item}»!
+Collect more {item} to progress through your	Збирай ще «{item}», щоб розвивати
+Click to view the {known} recipe!	Натисни, щоб переглянути рецепт: {known}!
+To {known} Recipes	До рецептів: {known}
+To "{any}" Recipes	До рецептів «{any}»
+matching the query '{any}'.	за запитом «{any}».
+You are pasting the {item} preset	Вставляється шаблон «{item}»
+Requires Crop Analyzer Milestone {any}.	Потрібна віха аналізатора врожаю {any}.
+Your cap: Farming {any}	Твоя межа: Фермерство {any}
+Farmhand {any}	Наймит {any}
+Reach Combat Level {any}	Досягни рівня бою {any}
+{known} I Rewards	Нагороди: {known} I
+To {known} I Rewards	До нагород: {known} I
+Requirement: {known} I	Вимога: {known} I
+{known} II Rewards	Нагороди: {known} II
+To {known} II Rewards	До нагород: {known} II
+Requirement: {known} II	Вимога: {known} II
+{known} III Rewards	Нагороди: {known} III
+To {known} III Rewards	До нагород: {known} III
+Requirement: {known} III	Вимога: {known} III
+{known} IV Rewards	Нагороди: {known} IV
+To {known} IV Rewards	До нагород: {known} IV
+Requirement: {known} IV	Вимога: {known} IV
+{known} V Rewards	Нагороди: {known} V
+To {known} V Rewards	До нагород: {known} V
+Requirement: {known} V	Вимога: {known} V
+{known} VI Rewards	Нагороди: {known} VI
+To {known} VI Rewards	До нагород: {known} VI
+Requirement: {known} VI	Вимога: {known} VI
+{known} VII Rewards	Нагороди: {known} VII
+To {known} VII Rewards	До нагород: {known} VII
+Requirement: {known} VII	Вимога: {known} VII
+{known} VIII Rewards	Нагороди: {known} VIII
+To {known} VIII Rewards	До нагород: {known} VIII
+Requirement: {known} VIII	Вимога: {known} VIII
+{known} IX Rewards	Нагороди: {known} IX
+To {known} IX Rewards	До нагород: {known} IX
+Requirement: {known} IX	Вимога: {known} IX
+{known} X Rewards	Нагороди: {known} X
+To {known} X Rewards	До нагород: {known} X
+Requirement: {known} X	Вимога: {known} X
+{known} XI Rewards	Нагороди: {known} XI
+To {known} XI Rewards	До нагород: {known} XI
+Requirement: {known} XI	Вимога: {known} XI
+{known} XII Rewards	Нагороди: {known} XII
+To {known} XII Rewards	До нагород: {known} XII
+Requirement: {known} XII	Вимога: {known} XII
+{known} XIII Rewards	Нагороди: {known} XIII
+To {known} XIII Rewards	До нагород: {known} XIII
+Requirement: {known} XIII	Вимога: {known} XIII
+{known} XIV Rewards	Нагороди: {known} XIV
+To {known} XIV Rewards	До нагород: {known} XIV
+Requirement: {known} XIV	Вимога: {known} XIV
+{known} XV Rewards	Нагороди: {known} XV
+To {known} XV Rewards	До нагород: {known} XV
+Requirement: {known} XV	Вимога: {known} XV
+{known} XVI Rewards	Нагороди: {known} XVI
+To {known} XVI Rewards	До нагород: {known} XVI
+Requirement: {known} XVI	Вимога: {known} XVI
+{known} XVII Rewards	Нагороди: {known} XVII
+To {known} XVII Rewards	До нагород: {known} XVII
+Requirement: {known} XVII	Вимога: {known} XVII
+{known} XVIII Rewards	Нагороди: {known} XVIII
+To {known} XVIII Rewards	До нагород: {known} XVIII
+Requirement: {known} XVIII	Вимога: {known} XVIII
+{known} XIX Rewards	Нагороди: {known} XIX
+To {known} XIX Rewards	До нагород: {known} XIX
+Requirement: {known} XIX	Вимога: {known} XIX
+{known} XX Rewards	Нагороди: {known} XX
+To {known} XX Rewards	До нагород: {known} XX
+Requirement: {known} XX	Вимога: {known} XX
+{known} XXI Rewards	Нагороди: {known} XXI
+To {known} XXI Rewards	До нагород: {known} XXI
+Requirement: {known} XXI	Вимога: {known} XXI
+{known} XXII Rewards	Нагороди: {known} XXII
+To {known} XXII Rewards	До нагород: {known} XXII
+Requirement: {known} XXII	Вимога: {known} XXII
+{known} XXIII Rewards	Нагороди: {known} XXIII
+To {known} XXIII Rewards	До нагород: {known} XXIII
+Requirement: {known} XXIII	Вимога: {known} XXIII
+{known} XXIV Rewards	Нагороди: {known} XXIV
+To {known} XXIV Rewards	До нагород: {known} XXIV
+Requirement: {known} XXIV	Вимога: {known} XXIV
+{known} XXV Rewards	Нагороди: {known} XXV
+To {known} XXV Rewards	До нагород: {known} XXV
+Requirement: {known} XXV	Вимога: {known} XXV
