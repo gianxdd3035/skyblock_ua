@@ -113,6 +113,12 @@ Click to view the {known}	Натисни, щоб переглянути: {known}
 {known} ({0}s)	{known} ({0} с)
 EWW! {0} {any} Pest have spawned in Plot - {1}!	§6§lФУ! §7Шкідники (§2{0} {any}§7) з'явилися на §aділянці §7- {1}§7!
 EWW! {0} {any} Pests have spawned in Plot - {1}!	§6§lФУ! §7Шкідники (§2{0} {any}§7) з'явилися на §aділянці §7- {1}§7!
+YUCK! {0} {any} Pest have spawned in Plot - {1}!	§6§lФУ! §7Шкідники (§2{0} {any}§7) з'явилися на §aділянці §7- {1}§7!
+YUCK! {0} {any} Pests have spawned in Plot - {1}!	§6§lФУ! §7Шкідники (§2{0} {any}§7) з'явилися на §aділянці §7- {1}§7!
+GROSS! {0} {any} Pest have spawned in Plot - {1}!	§6§lГИДОТА! §7Шкідники (§2{0} {any}§7) з'явилися на §aділянці §7- {1}§7!
+GROSS! {0} {any} Pests have spawned in Plot - {1}!	§6§lГИДОТА! §7Шкідники (§2{0} {any}§7) з'явилися на §aділянці §7- {1}§7!
+EWW! A {any} Pest has appeared in Plot - {0}!	§6§lФУ! §7На §aділянці §7- {0} §7з'явився §2{any} шкідник§7!
+YUCK! A {any} Pest has appeared in Plot - {0}!	§6§lФУ! §7На §aділянці §7- {0} §7з'явився §2{any} шкідник§7!
 GROSS! While you were offline, {any} Pests spawned in Plots {any2}!	§6§lГИДОТА! §7Поки тебе не було, §2{any} §7шкідники з'явилися на §aділянках {any2}§7!
 Your {any} Farming Fortune has been reduced by {0}!	Твою {any} фортуну фермерства знижено на {0}!
 Your {any} strayed too far from it's burrow and has returned...	{any}: надто далеко від нори, тож довелося повернутися...

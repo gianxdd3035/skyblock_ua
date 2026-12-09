@@ -35,6 +35,10 @@ public final class Config {
     /* Збирати неперекладені рядки для /ukr dump. */
     public boolean collectMissing = true;
     public boolean translateNpcNames = true;
+    /* Під час запуску гри перевіряти, чи вийшла нова версія мода на GitHub. */
+    public boolean checkUpdates = true;
+    /* Нову версію одразу завантажувати; вона встановиться, коли гра закриється. */
+    public boolean autoUpdate = false;
 
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
     private static Config instance = new Config();

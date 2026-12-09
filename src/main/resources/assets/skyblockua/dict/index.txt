@@ -108,3 +108,7 @@ chat_played5.tsv
 patterns_chat4.tsv
 names_update028.tsv
 chat_update028.tsv
+names_played13.tsv
+chat_played6.tsv
+patterns_chat5.tsv
+lore_played37.tsv

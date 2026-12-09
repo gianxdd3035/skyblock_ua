@@ -7,11 +7,19 @@
 	"authors": [
 		"Kyrylo"
 	],
+	"contact": {
+		"homepage": "https://github.com/gianxdd3035/skyblock_ua",
+		"sources": "https://github.com/gianxdd3035/skyblock_ua",
+		"issues": "https://github.com/gianxdd3035/skyblock_ua/issues"
+	},
 	"license": "MIT",
 	"environment": "client",
 	"entrypoints": {
 		"client": [
 			"ua.kyrylo.skyblockua.SkyblockUa"
+		],
+		"modmenu": [
+			"ua.kyrylo.skyblockua.ModMenuCompat"
 		]
 	},
 	"mixins": [
@@ -28,6 +36,7 @@
 		"iconographic": "*",
 		"customscoreboard": "*",
 		"skyhanni": "*",
-		"better_hypixel_chat": "*"
+		"better_hypixel_chat": "*",
+		"modmenu": "*"
 	}
 }

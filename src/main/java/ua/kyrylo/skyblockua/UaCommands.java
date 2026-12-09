@@ -14,8 +14,10 @@ import java.util.function.Consumer;
 import java.util.function.Function;
 
 /*
- * Клієнтські команди /ukr (на сервер не надсилаються).
+ * Клієнтські команди (на сервер не надсилаються).
+ *   /skyblockua     — меню налаштувань
  *   /ukr            — стан мода
+ *   /ukr update     — перевірити й завантажити оновлення мода
  *   /ukr toggle     — увімкнути/вимкнути переклад
  *   /ukr names      — перекладати назви предметів чи ні
  *   /ukr lore | chat | scoreboard | tab | titles | hypixel — інші перемикачі
@@ -29,8 +31,13 @@ public final class UaCommands {
     }
 
     public static void register(CommandDispatcher<FabricClientCommandSource> dispatcher) {
+        dispatcher.register(ClientCommands.literal("skyblockua").executes(ctx -> {
+            SkyblockUa.openMenu();
+            return 1;
+        }));
         dispatcher.register(ClientCommands.literal("ukr")
                 .executes(UaCommands::status)
+                .then(ClientCommands.literal("update").executes(UaCommands::update))
                 .then(ClientCommands.literal("toggle").executes(ctx -> flip(ctx, "Переклад", c -> c.enabled, (c, v) -> c.enabled = v)))
                 .then(ClientCommands.literal("names").executes(ctx -> flip(ctx, "Назви предметів", c -> c.translateNames, (c, v) -> c.translateNames = v)))
                 .then(ClientCommands.literal("lore").executes(ctx -> flip(ctx, "Описи предметів", c -> c.translateLore, (c, v) -> c.translateLore = v)))
@@ -63,6 +70,35 @@ public final class UaCommands {
                 })));
     }
 
+    /*
+     * /ukr update: якщо нова версія вже знайдена, завантажити її; інакше перевірити.
+     * Прогрес і результат видно в меню (/skyblockua).
+     */
+    private static int update(CommandContext<FabricClientCommandSource> ctx) {
+        switch (Updater.state()) {
+            case AVAILABLE -> {
+                if (Updater.canSelfUpdate()) {
+                    Updater.downloadAsync();
+                    say(ctx, "§eЗавантажую версію " + Updater.latest() + "… Вона встановиться, коли закриєш гру.");
+                } else {
+                    say(ctx, "§eВийшла версія " + Updater.latest() + ", але тут мод не може оновитися сам. Завантаж її з GitHub:");
+                    ctx.getSource().sendFeedback(Component.literal("[Сторінка релізу]").setStyle(Style.EMPTY
+                            .withColor(net.minecraft.ChatFormatting.AQUA).withUnderlined(true)
+                            .withClickEvent(new ClickEvent.OpenUrl(java.net.URI.create(Updater.releaseUrl())))));
+                }
+            }
+            case DOWNLOADING -> say(ctx, "§eОновлення вже завантажується: " + Updater.progress() + "%.");
+            case READY -> say(ctx, "§aВерсію " + Updater.latest() + " завантажено. Закрий гру, і вона встановиться.");
+            case CHECKING -> say(ctx, "§7Перевірка вже триває, спробуй за кілька секунд.");
+            default -> {
+                Updater.checkAsync(true);
+                say(ctx, "§7Перевіряю оновлення… Результат буде в /skyblockua, а нова версія з'явиться в чаті.");
+                Updater.reportResultInChat();
+            }
+        }
+        return 1;
+    }
+
     private interface Setter {
         void set(Config c, boolean value);
     }
@@ -89,8 +125,20 @@ public final class UaCommands {
                 + "§7, імена NPC і мобів: " + onOff(c.translateNpcNames));
         line.accept("§7Записів у словнику: §f" + Bridge.TRANSLATOR.dict().size()
                 + "§7, неперекладених зібрано: §f" + Bridge.TRANSLATOR.missing().size());
-        line.accept("§8/ukr toggle | names | lore | chat | scoreboard | tab | titles | npc | hypixel | collect | reload | dump | clear");
+        line.accept("§7Версія мода: §f" + Updater.currentPlain() + updateNote());
+        line.accept("§7Меню налаштувань: §f/skyblockua");
+        line.accept("§8/ukr toggle | names | lore | chat | scoreboard | tab | titles | npc | hypixel | collect | reload | dump | clear | update");
         return 1;
+    }
+
+    private static String updateNote() {
+        return switch (Updater.state()) {
+            case AVAILABLE -> "§e (вийшла " + Updater.latest() + ", /ukr update)";
+            case DOWNLOADING -> "§e (завантажую " + Updater.latest() + ")";
+            case READY -> "§a (" + Updater.latest() + " встановиться після виходу з гри)";
+            case UP_TO_DATE -> "§a (остання)";
+            default -> "";
+        };
     }
 
     private static Component link(String text, Path target) {

@@ -830,7 +830,8 @@ public final class Translator<S> {
                     String form2 = d.reforgeForm(second, hit.gender());
                     value.append(' ').append(form2 == null || form2.isEmpty() ? second : decapitalize(form2));
                 }
-                value.append(' ').append(hit.fromArmor() ? decapitalize(hit.text()) : hit.text());
+                /* як у reforgedName: «Фритюрна морквяна лопата Гаусса», але «Лютий Гіперіон» */
+                value.append(' ').append(hit.fromArmor() || commonNounPhrase(hit.text()) ? decapitalize(hit.text()) : hit.text());
                 return Lines.replaceRange(line, s, e, value.toString(), ops);
             }
         }

@@ -38,6 +38,8 @@ public final class SkyblockUa implements ClientModInitializer {
     public static final Logger LOGGER = LoggerFactory.getLogger("SkyBlock UA");
 
     private static KeyMapping toggleKey;
+    /* Меню, яке треба відкрити на наступному тіку (команда з чату: спершу має закритися чат). */
+    private static boolean openMenuNextTick;
 
     @Override
     public void onInitializeClient() {
@@ -50,7 +52,11 @@ public final class SkyblockUa implements ClientModInitializer {
 
         ClientTickEvents.END_CLIENT_TICK.register(SkyblockUa::onTick);
         ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) -> UaCommands.register(dispatcher));
-        ClientLifecycleEvents.CLIENT_STOPPING.register(client -> saveMissing());
+        ClientLifecycleEvents.CLIENT_STOPPING.register(client -> {
+            saveMissing();
+            Updater.onClientStopping();
+        });
+        Updater.init();
 
         /*
          * Сканування меню: поки відкрите будь-яке меню з предметами, раз на секунду
@@ -89,7 +95,17 @@ public final class SkyblockUa implements ClientModInitializer {
             client.gui.hud.setOverlayMessage(Component.literal(
                     c.enabled ? "§aSkyBlock UA: переклад увімкнено" : "§cSkyBlock UA: переклад вимкнено"), false);
         }
+        if (openMenuNextTick) {
+            openMenuNextTick = false;
+            client.gui.setScreen(new ConfigScreen(client.gui.screen()));
+        }
+        Updater.tick(client);
         autoSaveMissing();
+    }
+
+    /* Відкрити меню налаштувань (з команди /skyblockua). */
+    public static void openMenu() {
+        openMenuNextTick = true;
     }
 
     private static int scanCooldown;

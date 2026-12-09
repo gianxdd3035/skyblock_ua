@@ -1,0 +1,141 @@
+# Чат з логів 6–9.12
+# --- капсові префікси (перекладаються окремо, колір зберігається) ---
+FIRE SALE	ГАРЯЧИЙ РОЗПРОДАЖ
+LAST CHANCE	ОСТАННІЙ ШАНС
+ABOUT TIME!	НАРЕШТІ!
+LARVA!	ЛИЧИНКА!
+SACRIFICE!	ЖЕРТВА!
+BONUS LOOT!	БОНУСНА ЗДОБИЧ!
+QUIVER!	САГАЙДАК!
+MAYHEM!	ХАОС!
+GULP!	КОВТОК!
+CHALLENGE COMPLETE	ВИКЛИК ВИКОНАНО
+COMPOSTER UPGRADED	КОМПОСТЕР ПОКРАЩЕНО
+NEW STAT DISCOVERED!	ВІДКРИТО НОВИЙ СТАТ!
+GARDEN LEVEL UP	НОВИЙ РІВЕНЬ САДУ
+TRIAL OF SCORPIUS	СУД НАД СКОРПІУСОМ
+END STONE PROTECTOR DOWN!	ЕНДЕРНЯКОВОГО ЗАХИСНИКА ПЕРЕМОЖЕНО!
+# --- платівки в саду (для "You are now playing ...") ---
+Pray For Me	Молися за мене
+Wings of Harmony	Крила гармонії
+Buzzin' Beats	Дзижчачі біти
+Cicada Symphony	Симфонія цикад
+Not Just a Pest	Не просто шкідник
+Firefly in the Hole	Світлячок у норі
+Earthworm Ensemble	Ансамбль дощових черв'яків
+Cricket Choir	Хор цвіркунів
+# --- повідомлення ---
+Selling an item for a limited time!	Предмет у продажу лише обмежений час!
+[Important] This server will restart soon: Scheduled Reboot	[Важливо] Сервер скоро перезапуститься: планове перезавантаження
+[Important] This server will restart soon: Game Update	[Важливо] Сервер скоро перезапуститься: оновлення гри
+Evacuating to Your Island...	Евакуація на твій острів...
+You cannot say the same message twice!	Не можна надсилати те саме повідомлення двічі!
+You cannot invite that player since they're not online.	Цього гравця не можна запросити: його немає в мережі.
+You need to wait before you can use this again.	Зачекай, перш ніж використати це знову.
+You have already collected this Chocolate Dinner Egg! Try again when it respawns!	Це шоколадне яйце до вечері вже зібрано! Спробуй знову, коли воно з'явиться!
+You have already collected this Chocolate Lunch Egg! Try again when it respawns!	Це шоколадне яйце до обіду вже зібрано! Спробуй знову, коли воно з'явиться!
+You have already collected this Chocolate Breakfast Egg! Try again when it respawns!	Це шоколадне яйце до сніданку вже зібрано! Спробуй знову, коли воно з'явиться!
+You don't have enough space in your inventory to pick up this item!	В інвентарі не вистачає місця, щоб підняти цей предмет!
+You have already unlocked the highest Bingo Rank!	Найвищий ранг Бінго вже відкрито!
+You have 1 unclaimed delivery!	У тебе 1 незабрана доставка!
+This only works during Hoppity's Hunt!	Це працює лише під час Полювання Хоппіті!
+You need the Cookie Buff to use this command!	Для цієї команди потрібен бафф печива!
+You consumed a Booster Cookie! Savory!	Печиво-підсилювач з'їдено! Смакота!
+You cannot spray a Barn plot!	Ділянку з коморою обприскувати не можна!
+Something went wrong! (Warp timeout)	Щось пішло не так! (телепортація не вклалася в час)
+A kick occurred in your connection, so you were put in the SkyBlock lobby!	З'єднання розірвалося, тож тебе перенесено в лобі SkyBlock!
+A disconnect occurred in your connection, so you were put in the SkyBlock Lobby!	З'єднання обірвалося, тож тебе перенесено в лобі SkyBlock!
+You have not added this Contact to your Abiphone!	Цього контакту немає в твоєму Абіфоні!
+Unknown Abiphone Contact!	Невідомий контакт Абіфона!
+You don't have enough Dragon Essence!	Недостатньо драконячої есенції!
+You received kill credit for assisting on a slayer miniboss!	Тобі зараховано вбивство за допомогу проти мінібоса слеєра!
+» You died! Maybe learn to play the game before fighting this!	» Тебе вбито! Може, спершу навчишся грати, а тоді вже битимешся з цим?
+» You died! Death is not permitted!	» Тебе вбито! Смерть заборонена!
+» You died! Wait, if you're dead, how are you reading this?	» Тебе вбито! Стривай, якщо тебе вбито, то як ти це читаєш?
+The ground begins to shake as an End Stone Protector rises from below!	Земля здригається: з-під неї піднімається Ендерняковий захисник!
+BEWARE - An Endstone Protector has risen!	ОБЕРЕЖНО! Ендерняковий захисник піднявся!
+Couldn't warp you!	Не вдалося тебе телепортувати!
+This island doesn't allow everyone to guest!	Цей острів не пускає всіх охочих у гості!
+You are not in a party.	Ти не в групі.
+You can't afford this upgrade!	Тобі не по кишені це покращення!
+A flyer agreeing with your vote. What a good opinion!	Листівка на підтримку твого вибору. Яка слушна думка!
+You have morphed into a Rat! Use your hotbar keys to move faster or slower!	Тепер ти щур! Клавішами панелі швидкого доступу рухайся швидше чи повільніше!
+The chat is silenced while you're in the Security Hall!	Поки ти в Залі охорони, чат вимкнено!
+Exit the Security Hall to resume chatting.	Вийди із Зали охорони, щоб знову писати в чат.
+The trial has concluded!	Суд завершено!
+Scorpius has been found GUILTY!	Скорпіуса визнано ВИННИМ!
+Visit Maddox in the Hub's tavern to complete Slayer quests!	Завітай до Меддокса в таверну Хабу, щоб виконувати квести слеєра!
+You cannot deal ranged damage to this enemy!	Цьому ворогу не можна завдати шкоди здалеку!
+Your quiver is now completely empty!	Твій сагайдак тепер зовсім порожній!
+The server will reboot once the Jacob Contest is over.	Сервер перезавантажиться, щойно закінчиться конкурс Джейкоба.
+God Potion has expired!	Дія божественного зілля закінчилася!
+[Bazaar] You have goods to claim on this order!	[Базар] У цьому замовленні є товар, який можна забрати!
+[Bazaar] Somehow, there was nothing to claim!	[Базар] Якось так вийшло, що забирати нічого!
+You are not in a party!	Ти не в групі!
+NEW STAT DISCOVERED!  Pet Growth	ВІДКРИТО НОВИЙ СТАТ!  Зростання улюбленців
+ Pet Growth increases how much XP your Pets gain. The more XP they gain, the faster they level up! For every {0} Pet Growth, your Pets gain {1} more XP.	 Зростання улюбленців збільшує досвід, який отримують твої улюбленці. Що більше досвіду, то швидше вони підвищують рівень! За кожне {0} зростання улюбленців вони отримують на {1} більше досвіду.
+Respect from Elite Farmers and SkyHanni members :)	Повага від елітних фермерів і користувачів SkyHanni :)
+# --- NPC (текст після "[NPC] Ім'я: ") ---
+Ah, The Garden. Where dreams wither and weeds thrive. What do you have for me today?	А, Сад. Тут мрії в'януть, а бур'яни буяють. Що в тебе сьогодні для мене?
+Squash? Not the sport, darling. The vegetable. I'll make it worth your while.	Сквош? Не спорт, серденько. Кабачок. Я не залишуся в боргу.
+Good deal. Here, this potion isn't found on any old store shelf. Don't waste it.	Вигідна угода. Ось, такого зілля не знайдеш на звичайній полиці. Не змарнуй його.
+There's pests everywhere. I can smell 'em in the walls!	Шкідники всюди. Я чую їхній запах у стінах!
+Thanks mate, this should help me catch 'em!	Дякую, це допоможе мені їх переловити!
+Hey man, I just need one more vinyl to complete the full Pest Vinyl collection.	Слухай, мені бракує лише однієї платівки, щоб зібрати повну колекцію платівок шкідників.
+Finally! Thanks man, now I have another complete set!	Нарешті! Дякую, тепер у мене ще один повний набір!
+Darn humans, you don't understand how to use things...	Кляті людиська, ви не розумієте, як користуватися речами...
+Horror stories are better when you have something to snack on y'know? If you help us gather some ingredients, we could roast some tasty marshmallows.	Страшні історії краще слухати, коли є що пожувати, розумієш? Допоможеш зібрати інгредієнти, і ми підсмажимо смачний маршмелоу.
+Thanks Pal! Why don't you sit around the campfire with us and enjoy these tasty treats?	Дякую, друзяко! Може, посидиш із нами біля багаття й поласуєш смаколиками?
+I'm very hungry. Give me the Enchanted Bread!	Я дуже голодний. Дай мені зачарований хліб!
+You know, that wasn't too bad.	Знаєш, це було зовсім непогано.
+Hi! I want to reforge my Peony Necklace to Rooted. Would you happen to have a Burrowing Spores?	Привіт! Хочу перекувати своє намисто півонії на вкорінене. У тебе часом не знайдеться риючих спор?
+I guess I'll just have to find one myself then...	Що ж, доведеться шукати самій...
+You seem new here. You should probably try to get some Compacted Wild Rose for me.	Бачу, ти тут уперше. Спробуй-но роздобути для мене ущільнену дику троянду.
+See ya next time!	До наступного разу!
+Until next time!	До наступної зустрічі!
+Good choice!	Гарний вибір!
+A guilty verdict.	Обвинувальний вирок.
+I see.	Ясно.
+What I ponder most is why?	Найбільше мене цікавить: чому?
+We helped you revolt against the tyrant Dante.	Ми допомогли тобі повстати проти тирана Данте.
+I helped you with trillions out of my own pocket!	Я допоміг тобі трильйонами з власної кишені!
+This isn't my end.	Це ще не кінець для мене.
+I'll recruit more, and I'll escape!	Я наберу ще людей і втечу!
+Heed these words.	Запам'ятай мої слова.
+I'll come back with more vengeance than ever.	Я повернуся, і помста моя буде страшнішою, ніж будь-коли.
+Thank you!	Дякуємо!
+You have freed the Darker Auction items from Scorpius' torment.	Лоти Темнішого аукціону звільнено від мук Скорпіуса.
+As punishment, Scorpius has permanently lost his mayorship.	У покарання Скорпіус назавжди втратив посаду мера.
+And now, unburdened by the chains of the Darker Auction,	І тепер, звільнені від кайданів Темнішого аукціону,
+We shall scatter ourselves through SkyBlock!	ми розійдемося по всьому SkyBlock!
+They put me in here because I wouldn't sell them a Hegemony Artifact for cheap.	Мене запроторили сюди, бо я не продав їм артефакт гегемонії задешево.
+I see they have given you two choices. I can make one of them a little more... appealing.	Бачу, тобі дали два варіанти. Я можу зробити один із них трохи... привабливішим.
+The Family will continue to prosper, even if I'm stuck in here. I'm just the fall guy!	Сім'я процвітатиме й далі, навіть якщо я тут застряг. Я лише цап-відбувайло!
+They may have won the battle, but The Family will win the war.	Може, вони й виграли битву, але війну виграє Сім'я.
+I failed; Scorpius has been found GUILTY, despite my best efforts.	Нічого не вийшло: попри всі мої зусилля, Скорпіуса визнано ВИННИМ.
+The majority of his assets have now been seized and redistributed throughout SkyBlock.	Більшість його статків конфісковано й розподілено по всьому SkyBlock.
+Take a look, if it interests you.	Поглянь, якщо цікаво.
+Security Hall	Зала охорони
+produce an extra one.	отримати ще один.
+Increase the maximum machine fuel the composter can	Збільшує максимальний запас палива, який може
+Increase the maximum amount of organic matter that	Збільшує максимальну кількість органіки, яку
+for contributing to Community Goals!	за внесок у спільні цілі!
+A commemorative Bingo Card has been delivered to your Player Deliveries! Check with Jerry on your private island to claim it on any of your profiles!	Пам'ятну картку Бінго відправлено в доставки гравця! Забери її в Джеррі на своєму острові на будь-якому профілі!
+Community Goals	Спільні цілі
+# покращення компостера
+Multi Drop	Мультидроп
+Composter Speed	Швидкість компостера
+Fuel Cap	Ліміт палива
+Organic Matter Cap	Ліміт органіки
+Cost Reduction	Зниження вартості
+# перки мерів (скорборд: "- Mining Fiesta")
+Mining Fiesta	Шахтарська фієста
+Pest Eradicator	Винищувач шкідників
+Grand Feast	Великий бенкет
+GOATed	Козирний
+Blooming Business	Квітучий бізнес
+◆ Fire Spiral Rune I	◆ Руна вогняної спіралі I
+◆ Gem Rune I	◆ Самоцвітна руна I
+Don Expresso wants some Tasty Mithril from the Rampart's	Дон Експресо хоче трохи смачного мітрилу з Кар'єру
+Peridot Gemstone Slot	слот перидотового самоцвіта
+ Peridot Gemstone Slot	§2 Слот перидотового самоцвіта

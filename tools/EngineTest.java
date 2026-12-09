@@ -136,9 +136,9 @@ public class EngineTest {
         expect(t, "§5Fierce Molten Necklace", Translator.Kind.NAME, "§5Люте розплавлене намисто");
         expect(t, "§5Molten Gauntlet", Translator.Kind.NAME, "§5Розплавлена латна рукавиця");
         /* рід із перекладу назви (вгадується) або з третього стовпця */
-        expect(t, "§9Green Thumb Golden Axe", Translator.Kind.NAME, "§9Садівнича Золота сокира");
+        expect(t, "§9Green Thumb Golden Axe", Translator.Kind.NAME, "§9Садівнича золота сокира");
         expect(t, "§6Fierce Giant's Sword", Translator.Kind.NAME, "§6Лютий Меч Велетня");
-        expect(t, "§6Wise Rancher's Boots", Translator.Kind.NAME, "§6Мудрі Чоботи скотаря");
+        expect(t, "§6Wise Rancher's Boots", Translator.Kind.NAME, "§6Мудрі чоботи скотаря");
         /* невідома база: рефорж лишається англійською разом із назвою */
         expect(t, "§6Fierce Unknownium", Translator.Kind.NAME, null);
         /* ANY: тултіп, який малює інший мод — рядок опису і назва */

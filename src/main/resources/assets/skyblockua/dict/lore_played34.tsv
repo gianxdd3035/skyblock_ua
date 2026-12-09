@@ -200,75 +200,75 @@ Voidstorm: in {0}	Буря порожнечі: через {0}
 Rockfall: in {0}	Каменепад: через {0}
 Snowstorm: in {0}	Хуртовина: через {0}
 # Ліги конкурсів Джейкоба й Агати
-Bronze has {0}	Бронза: {0}
-Bronze with {0}	Бронза: {0}
-Bronze requires {0}	Бронза: потрібно {0}
-BRONZE has {0}	БРОНЗА: {0}
-BRONZE with {0}	БРОНЗА: {0}
-BRONZE requires {0}	БРОНЗА: потрібно {0}
-Silver has {0}	Срібло: {0}
-Silver with {0}	Срібло: {0}
-Silver requires {0}	Срібло: потрібно {0}
-SILVER has {0}	СРІБЛО: {0}
-SILVER with {0}	СРІБЛО: {0}
-SILVER requires {0}	СРІБЛО: потрібно {0}
-Gold has {0}	Золото: {0}
-Gold with {0}	Золото: {0}
-Gold requires {0}	Золото: потрібно {0}
-GOLD has {0}	ЗОЛОТО: {0}
-GOLD with {0}	ЗОЛОТО: {0}
-GOLD requires {0}	ЗОЛОТО: потрібно {0}
-Platinum has {0}	Платина: {0}
-Platinum with {0}	Платина: {0}
-Platinum requires {0}	Платина: потрібно {0}
-PLATINUM has {0}	ПЛАТИНА: {0}
-PLATINUM with {0}	ПЛАТИНА: {0}
-PLATINUM requires {0}	ПЛАТИНА: потрібно {0}
-Diamond has {0}	Діамант: {0}
-Diamond with {0}	Діамант: {0}
-Diamond requires {0}	Діамант: потрібно {0}
-DIAMOND has {0}	ДІАМАНТ: {0}
-DIAMOND with {0}	ДІАМАНТ: {0}
-DIAMOND requires {0}	ДІАМАНТ: потрібно {0}
-Common has {0}	Звичайна: {0}
-Common with {0}	Звичайна: {0}
-Common requires {0}	Звичайна: потрібно {0}
-COMMON has {0}	ЗВИЧАЙНА: {0}
-COMMON with {0}	ЗВИЧАЙНА: {0}
-COMMON requires {0}	ЗВИЧАЙНА: потрібно {0}
-Uncommon has {0}	Незвичайна: {0}
-Uncommon with {0}	Незвичайна: {0}
-Uncommon requires {0}	Незвичайна: потрібно {0}
-UNCOMMON has {0}	НЕЗВИЧАЙНА: {0}
-UNCOMMON with {0}	НЕЗВИЧАЙНА: {0}
-UNCOMMON requires {0}	НЕЗВИЧАЙНА: потрібно {0}
-Rare has {0}	Рідкісна: {0}
-Rare with {0}	Рідкісна: {0}
-Rare requires {0}	Рідкісна: потрібно {0}
-RARE has {0}	РІДКІСНА: {0}
-RARE with {0}	РІДКІСНА: {0}
-RARE requires {0}	РІДКІСНА: потрібно {0}
-Epic has {0}	Епічна: {0}
-Epic with {0}	Епічна: {0}
-Epic requires {0}	Епічна: потрібно {0}
-EPIC has {0}	ЕПІЧНА: {0}
-EPIC with {0}	ЕПІЧНА: {0}
-EPIC requires {0}	ЕПІЧНА: потрібно {0}
-Legendary has {0}	Легендарна: {0}
-Legendary with {0}	Легендарна: {0}
-Legendary requires {0}	Легендарна: потрібно {0}
-LEGENDARY has {0}	ЛЕГЕНДАРНА: {0}
-LEGENDARY with {0}	ЛЕГЕНДАРНА: {0}
-LEGENDARY requires {0}	ЛЕГЕНДАРНА: потрібно {0}
-Mythic has {0}	Міфічна: {0}
-Mythic with {0}	Міфічна: {0}
-Mythic requires {0}	Міфічна: потрібно {0}
-MYTHIC has {0}	МІФІЧНА: {0}
-MYTHIC with {0}	МІФІЧНА: {0}
-MYTHIC requires {0}	МІФІЧНА: потрібно {0}
-Divine has {0}	Божественна: {0}
-Divine with {0}	Божественна: {0}
-Divine requires {0}	Божественна: потрібно {0}
-DIVINE has {0}	БОЖЕСТВЕННА: {0}
-DIVINE with {0}	БОЖЕСТВЕННА: {0}
-DIVINE requires {0}	БОЖЕСТВЕННА: потрібно {0}
+Bronze has {0}	§7§lБронза§7: {0}
+Bronze with {0}	§7§lБронза§7: {0}
+Bronze requires {0}	§7§lБронза§7: потрібно {0}
+BRONZE has {0}	§c§lБРОНЗА§f: {0}
+BRONZE with {0}	§c§lБРОНЗА§f: {0}
+BRONZE requires {0}	§c§lБРОНЗА§f: потрібно {0}
+Silver has {0}	§7§lСрібло§7: {0}
+Silver with {0}	§7§lСрібло§7: {0}
+Silver requires {0}	§7§lСрібло§7: потрібно {0}
+SILVER has {0}	§f§lСРІБЛО§f: {0}
+SILVER with {0}	§f§lСРІБЛО§f: {0}
+SILVER requires {0}	§f§lСРІБЛО§f: потрібно {0}
+Gold has {0}	§7§lЗолото§7: {0}
+Gold with {0}	§7§lЗолото§7: {0}
+Gold requires {0}	§7§lЗолото§7: потрібно {0}
+GOLD has {0}	§6§lЗОЛОТО§f: {0}
+GOLD with {0}	§6§lЗОЛОТО§f: {0}
+GOLD requires {0}	§6§lЗОЛОТО§f: потрібно {0}
+Platinum has {0}	§7§lПлатина§7: {0}
+Platinum with {0}	§7§lПлатина§7: {0}
+Platinum requires {0}	§7§lПлатина§7: потрібно {0}
+PLATINUM has {0}	§3§lПЛАТИНА§f: {0}
+PLATINUM with {0}	§3§lПЛАТИНА§f: {0}
+PLATINUM requires {0}	§3§lПЛАТИНА§f: потрібно {0}
+Diamond has {0}	§7§lДіамант§7: {0}
+Diamond with {0}	§7§lДіамант§7: {0}
+Diamond requires {0}	§7§lДіамант§7: потрібно {0}
+DIAMOND has {0}	§b§lДІАМАНТ§f: {0}
+DIAMOND with {0}	§b§lДІАМАНТ§f: {0}
+DIAMOND requires {0}	§b§lДІАМАНТ§f: потрібно {0}
+Common has {0}	§7§lЗвичайна§7: {0}
+Common with {0}	§7§lЗвичайна§7: {0}
+Common requires {0}	§7§lЗвичайна§7: потрібно {0}
+COMMON has {0}	§f§lЗВИЧАЙНА§f: {0}
+COMMON with {0}	§f§lЗВИЧАЙНА§f: {0}
+COMMON requires {0}	§f§lЗВИЧАЙНА§f: потрібно {0}
+Uncommon has {0}	§7§lНезвичайна§7: {0}
+Uncommon with {0}	§7§lНезвичайна§7: {0}
+Uncommon requires {0}	§7§lНезвичайна§7: потрібно {0}
+UNCOMMON has {0}	§a§lНЕЗВИЧАЙНА§f: {0}
+UNCOMMON with {0}	§a§lНЕЗВИЧАЙНА§f: {0}
+UNCOMMON requires {0}	§a§lНЕЗВИЧАЙНА§f: потрібно {0}
+Rare has {0}	§7§lРідкісна§7: {0}
+Rare with {0}	§7§lРідкісна§7: {0}
+Rare requires {0}	§7§lРідкісна§7: потрібно {0}
+RARE has {0}	§9§lРІДКІСНА§f: {0}
+RARE with {0}	§9§lРІДКІСНА§f: {0}
+RARE requires {0}	§9§lРІДКІСНА§f: потрібно {0}
+Epic has {0}	§7§lЕпічна§7: {0}
+Epic with {0}	§7§lЕпічна§7: {0}
+Epic requires {0}	§7§lЕпічна§7: потрібно {0}
+EPIC has {0}	§5§lЕПІЧНА§f: {0}
+EPIC with {0}	§5§lЕПІЧНА§f: {0}
+EPIC requires {0}	§5§lЕПІЧНА§f: потрібно {0}
+Legendary has {0}	§7§lЛегендарна§7: {0}
+Legendary with {0}	§7§lЛегендарна§7: {0}
+Legendary requires {0}	§7§lЛегендарна§7: потрібно {0}
+LEGENDARY has {0}	§6§lЛЕГЕНДАРНА§f: {0}
+LEGENDARY with {0}	§6§lЛЕГЕНДАРНА§f: {0}
+LEGENDARY requires {0}	§6§lЛЕГЕНДАРНА§f: потрібно {0}
+Mythic has {0}	§7§lМіфічна§7: {0}
+Mythic with {0}	§7§lМіфічна§7: {0}
+Mythic requires {0}	§7§lМіфічна§7: потрібно {0}
+MYTHIC has {0}	§d§lМІФІЧНА§f: {0}
+MYTHIC with {0}	§d§lМІФІЧНА§f: {0}
+MYTHIC requires {0}	§d§lМІФІЧНА§f: потрібно {0}
+Divine has {0}	§7§lБожественна§7: {0}
+Divine with {0}	§7§lБожественна§7: {0}
+Divine requires {0}	§7§lБожественна§7: потрібно {0}
+DIVINE has {0}	§b§lБОЖЕСТВЕННА§f: {0}
+DIVINE with {0}	§b§lБОЖЕСТВЕННА§f: {0}
+DIVINE requires {0}	§b§lБОЖЕСТВЕННА§f: потрібно {0}
