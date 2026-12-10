@@ -1,0 +1,643 @@
+# Шаблони для чату.
+
+{known} RNG Meter	Лічильник РНГ: {known}
+You Supercrafted {item} x{0}!	Створено суперкрафтом: {item} x{0}!
+{known} Recipe	Рецепт: {known}
+{known} Shard	Осколок: {known}
+{known} Rewards:	Нагороди «{known}»:
+To {known}	Назад: {known}
+{known} x{any}	{known} §8x{any}
+{known} ✖	{known} §c✖
+■ {known}	■ {known}
+{known}	{known}
+[Bazaar] Bought {0}x {known} for {1} coins!	§6[Базар] §7Куплено §a{0}x {known} §7за §6{1} монет§7!
+[Bazaar] Sold {0}x {known} for {1} coins!	§6[Базар] §7Продано §a{0}x {known} §7за §6{1} монет§7!
+HOPPITY'S HUNT You found a {known} Egg {item}!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено: {known} §7{item}!
+HOPPITY'S HUNT You found a {item}!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено: {item}§7!
+HOPPITY'S HUNT You found an {item}!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено: {item}§7!
+HOPPITY'S HUNT A {item} has appeared!	§d§lПОЛЮВАННЯ ХОППІТІ §7З'явилося {item}§7!
+HOPPITY'S HUNT An {item} has appeared!	§d§lПОЛЮВАННЯ ХОППІТІ §7З'явилося {item}§7!
+You ran out of {item} in your Bait Sacks! [DISMISS]	У мішках для наживки скінчилося: {item}! [СХОВАТИ]
+You sold {item} x{0} for {1} Coins!	Продано {item} x{0} за {1} монет!
+You sold {item} x{0} for {1} Coin!	Продано {item} x{0} за {1} монету!
+You bought {item} x{0} for {1} Coins!	Куплено {item} x{0} за {1} монет!
+You bought {item} x{0}!	Куплено {item} x{0}!
+You charmed the {item} and received {0} {any} Shards!	Зачаровано істоту «{item}» — отримано осколків: {0}!
+You charmed the {item} and received {0} {any} Shard!	Зачаровано істоту «{item}» — отримано осколків: {0}!
+The {item} has spawned!	З'являється {item}!
+The {item} spawned!	З'являється {item}!
+SLAYER MINI-BOSS {item} has spawned!	МІНІБОС ВБИВЦІ З'являється {item}!
+You threw a Critter Capsule at the {item}!	Капсулу для звірят кинуто: {item}!
+The {item} escaped your Critter Capsule!	{item} вислизає з твоєї капсули для звірят!
+The {item} didn't notice your presence thanks to your Stealth enchantment!	{item} не помічає тебе завдяки зачаруванню Скритність!
+Uh oh! You dug out a {item}!	Ой-ой! Відкопано: {item}!
+Uh oh! You dug out an {item}!	Ой-ой! Відкопано: {item}!
+Uh oh! You dug out {item}!	Ой-ой! Відкопано: {item}!
+Woah! You dug out a {item}!	Ого! Відкопано: {item}!
+Woah! You dug out an {item}!	Ого! Відкопано: {item}!
+Woah! You dug out {item}!	Ого! Відкопано: {item}!
+Oi! You dug out a {item}!	Гей! Відкопано: {item}!
+Oi! You dug out an {item}!	Гей! Відкопано: {item}!
+Oi! You dug out {item}!	Гей! Відкопано: {item}!
+Yikes! You dug out a {item}!	Йой! Відкопано: {item}!
+Yikes! You dug out an {item}!	Йой! Відкопано: {item}!
+Yikes! You dug out {item}!	Йой! Відкопано: {item}!
+Danger! You dug out a {item}!	Небезпека! Відкопано: {item}!
+Danger! You dug out an {item}!	Небезпека! Відкопано: {item}!
+Danger! You dug out {item}!	Небезпека! Відкопано: {item}!
+Good Grief! You dug out a {item}!	Лишенько! Відкопано: {item}!
+Good Grief! You dug out an {item}!	Лишенько! Відкопано: {item}!
+Good Grief! You dug out {item}!	Лишенько! Відкопано: {item}!
+You sprayed Plot - {0} with {1} {item}!	Ділянку {0} обприскано: {item} ×{1}!
+LOOT SHARE You received loot for assisting {any}!	СПІЛЬНА ЗДОБИЧ Отримано здобич за допомогу гравцю {any}!
+You've leveled your {item} to level {0}!	{item}: досягнуто {0}-го рівня!
+You Supercrafted {item}!	Суперскрафт: {item}!
+You were thrown by the {item}!	Тебе підкинула істота «{item}»!
+You obtained {item} x{0}!	Отримано {item} x{0}!
+You obtained a {item}!	Отримано: {item}!
+{item} is ready to use! Press DROP to activate it!	{item}: можна використати! Натисни «Викинути», щоб активувати!
+The {item} surfaced nearby! Don't let it see you!	Поблизу виринає {item}! Не дай себе помітити!
+You bought {item} for {0} Coins!	Куплено {item} за {0} монет!
+{item} is weakening...	{item} слабшає...
+The smell of {item} on Plot - {0} ran out!	§7Запах «{item}§7» на ділянці {0}§7 вивітрився!
+You used your {item} Axe Ability!	Використано здібність сокири: {item}!
+You used your {item} Pickaxe Ability!	Використано здібність кайла: {item}!
+Your {item} has expired!	{item}: дія закінчилася!
+{item} is now available!	{item}: знову доступно!
+The {item} broke free from your lasso!	{item} виривається з твого ласо!
+{any} activated a terminal! ({0}/{1})	{any} активував термінал! ({0}/{1})
+{any} activated a lever! ({0}/{1})	{any} смикнув важіль! ({0}/{1})
+{any} completed a device! ({0}/{1})	{any} завершив пристрій! ({0}/{1})
+The {item} was more visible than it thought...	{item} виявилася помітнішою, ніж думала...
+The {item} is exhausted...	{item} знесилюється...
+{any} Commission Complete! Visit the King to claim your rewards!	Доручення {any} виконано! Зайди до Короля по нагороду!
+Moved {0} {item} from your Sacks to your inventory.	Перенесено з мішків в інвентар: {item} ×{0}.
+A {item} was attracted to the Birdfeeder!	Годівничка приманила: {item}!
+You have teleported to {any}!	Телепорт до {any}!
+You have gained Strength {roman}! Press TAB or type /effects to view your active effects!	Отримано: Сила {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Speed {roman}! Press TAB or type /effects to view your active effects!	Отримано: Швидкість {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Critical {roman}! Press TAB or type /effects to view your active effects!	Отримано: Критичний удар {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Night Vision {roman}! Press TAB or type /effects to view your active effects!	Отримано: Нічне бачення {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Absorption {roman}! Press TAB or type /effects to view your active effects!	Отримано: Поглинання {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Dodge {roman}! Press TAB or type /effects to view your active effects!	Отримано: Ухилення {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Experience {roman}! Press TAB or type /effects to view your active effects!	Отримано: Досвід {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Mana {roman}! Press TAB or type /effects to view your active effects!	Отримано: Мана {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Water Breathing {roman}! Press TAB or type /effects to view your active effects!	Отримано: Підводне дихання {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Rabbit {roman}! Press TAB or type /effects to view your active effects!	Отримано: Кролик {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Resistance {roman}! Press TAB or type /effects to view your active effects!	Отримано: Спротив {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Archery {roman}! Press TAB or type /effects to view your active effects!	Отримано: Влучність {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Magic Find {roman}! Press TAB or type /effects to view your active effects!	Отримано: Магічна удача {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Pet Luck {roman}! Press TAB or type /effects to view your active effects!	Отримано: Везіння улюбленців {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Spirit {roman}! Press TAB or type /effects to view your active effects!	Отримано: Дух {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Adrenaline {roman}! Press TAB or type /effects to view your active effects!	Отримано: Адреналін {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Fire Resistance {roman}! Press TAB or type /effects to view your active effects!	Отримано: Спротив вогню {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Haste {roman}! Press TAB or type /effects to view your active effects!	Отримано: Поспіх {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Regeneration {roman}! Press TAB or type /effects to view your active effects!	Отримано: Регенерація {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Jump Boost {roman}! Press TAB or type /effects to view your active effects!	Отримано: Підсилення стрибка {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Invisibility {roman}! Press TAB or type /effects to view your active effects!	Отримано: Невидимість {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Stun {roman}! Press TAB or type /effects to view your active effects!	Отримано: Оглушення {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained True Resistance {roman}! Press TAB or type /effects to view your active effects!	Отримано: Справжній спротив {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Agility {roman}! Press TAB or type /effects to view your active effects!	Отримано: Спритність {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Burning {roman}! Press TAB or type /effects to view your active effects!	Отримано: Горіння {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Cold Resistance {roman}! Press TAB or type /effects to view your active effects!	Отримано: Спротив холоду {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Venomous {roman}! Press TAB or type /effects to view your active effects!	Отримано: Отруйність {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Poison {roman}! Press TAB or type /effects to view your active effects!	Отримано: Отрута {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Blindness {roman}! Press TAB or type /effects to view your active effects!	Отримано: Сліпота {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Slowness {roman}! Press TAB or type /effects to view your active effects!	Отримано: Повільність {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained Weakness {roman}! Press TAB or type /effects to view your active effects!	Отримано: Слабкість {roman}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+You have gained {any}! Press TAB or type /effects to view your active effects!	Отримано: {any}! Натисни TAB або введи /effects, щоб побачити активні ефекти!
+A Gimmiegold appeared out of nowhere and gobbled up your {item}!	Нізвідки з'явився Ґіммеґолд і проковтнув твою {item}!
+You felled the entire {item}!	Зрубано цілком: {item}!
+A {any} was found! ({0} {1}s)	Знайдено: {any}! ({0} {1}s)
+The mound fell apart, revealing a {item} hidden inside!	Насип розвалився — всередині ховалася істота «{item}»!
+The {item} is cornered! Catch it!	{item} у пастці! Лови!
+The {item} dodged your critter capsule and started running away!	{item} ухиляється від капсули й тікає!
+☠ {any} was killed by {item}.	☠ {any}: вбивця — {item}.
+The Scrappy happily eats the {item}.	Брухтик радо з'їдає: {item}.
+A {item} has appeared!	З'являється {item}!
+You looked away! {item} escaped!	Погляд убік — і {item} втікає!
+[Bazaar] Couldn't find any buyers for {item}!	[Базар] Не знайшлося покупців на {item}!
+{any} opened a WITHER door!	{any} відчинив ДВЕРІ ВІЗЕРА!
+You are playing on profile: {any} (Co-op)	Ти граєш у профілі: {any} (кооп)
+Oh! You dug out a {item}!	О! Відкопано: {item}!
+Oh! You dug out an {item}!	О! Відкопано: {item}!
+Oh! You dug out {item}!	О! Відкопано: {item}!
+The {item} destroyed your Lasso! Guess you'll have to fight it!	{item} знищує твоє ласо! Схоже, доведеться битися!
+⚠ {item} is enraged! ⚠	⚠ {item} в люті! ⚠
+[Bazaar] Bought {0}x {item} for {1} coins!	[Базар] Куплено {item} ×{0} за {1} монет!
+[Bazaar] Sold {0}x {item} for {1} coins!	[Базар] Продано {item} ×{0} за {1} монет!
+☠ Defeated {any} in {0} {1}s	☠ {any}: перемога за {0} {1}s
+☠ Defeated {any} in {0}s	☠ {any}: перемога за {0}s
+The {item} hid back into the ground.	{item} знову ховається в землю.
+The {item} fled because it was startled!	{item} злякано втікає!
+You startled the {item}!	Налякано: {item}!
+Yum! Your pet ate {item} for {0} Exp!	Смакота! Твій улюбленець з'їв {item} і отримав {0} досвіду!
+Your Critter Capsule can't get through {item}'s armor!	Твоя капсула для звірят не пробиває броню: {item}!
+You cocooned a {item}!	Замотано в кокон: {item}!
+The {item} is exhausted!	{item} знесилюється!
+You used your Icebreaker to shatter the ice and free the {item} trapped within!	Лід розбито криголамом — звільнено ув'язнене звіря: {item}!
+You set your selected arrow type to {item}!	Обраний тип стріл: {item}!
+The Scrappy cautiously started eating the {item}.	Брухтик обережно почав їсти: {item}.
+☠ You were killed by {item}.	☠ Тебе вбито: {item}.
+Your Archer ULTIMATE {item} is now available!	УЛЬТА лучника «{item}» знову доступна!
+Your Mage ULTIMATE {item} is now available!	УЛЬТА мага «{item}» знову доступна!
+Your Berserk ULTIMATE {item} is now available!	УЛЬТА берсерка «{item}» знову доступна!
+Your Tank ULTIMATE {item} is now available!	УЛЬТА танка «{item}» знову доступна!
+Your Healer ULTIMATE {item} is now available!	УЛЬТА цілителя «{item}» знову доступна!
+You caught {item} BRONZE x{0}!	Піймано: {item} §8§lБРОНЗА§b ×{0}!
+You caught {item} SILVER x{0}!	Піймано: {item} §7§lСРІБЛО§b ×{0}!
+You caught {item} GOLD x{0}!	Піймано: {item} §6§lЗОЛОТО§b ×{0}!
+You caught {item} DIAMOND x{0}!	Піймано: {item} §b§lДІАМАНТ§b ×{0}!
+{0} {item} Attribute (Level {1}) - {2} more to upgrade!	{0} атрибут «{item}» (рівень {1}) — ще {2} до покращення!
+You found a {any}! ({0}s)	Знайдено: {any}! ({0}s)
+You found a {any}! ({0} {1}s)	Знайдено: {any}! ({0} {1}s)
+{item} has appeared!	З'являється {item}!
+Your previous {item} was removed!	Попередній {item} прибрано!
+Welcome to Hypixel SkyBlock! {0}TH ANNIVERSARY!	Вітаємо в Hypixel SkyBlock! {0}-Та РІЧНИЦЯ!
+You used Syphon on {item}!	Сифон використано на {item}!
+The Pocket Black Hole isn't effective against {item}!	Кишенькова чорна діра не діє на {item}!
+Your ritual summoned a {item} into this world. Stay still.	Твій ритуал викликав у цей світ: {item}. Не рухайся.
+The {item} has awoken.	{item} прокидається.
+{item} has arrived on your Garden!	До твого Саду прибуває {item}!
+{item} fainted!	{item} непритомніє!
+You bought {item}!	Куплено: {item}!
+COLLECTION LEVEL UP {item} I	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} I
+COLLECTION LEVEL UP {item} I➜II	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8I➜§eII
+GARDEN MILESTONE {item} I➜II	ВІХА САДУ {item} I➜II
+COLLECTION LEVEL UP {item} II➜III	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8II➜§eIII
+GARDEN MILESTONE {item} II➜III	ВІХА САДУ {item} II➜III
+COLLECTION LEVEL UP {item} III➜IV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8III➜§eIV
+GARDEN MILESTONE {item} III➜IV	ВІХА САДУ {item} III➜IV
+COLLECTION LEVEL UP {item} IV➜V	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8IV➜§eV
+GARDEN MILESTONE {item} IV➜V	ВІХА САДУ {item} IV➜V
+COLLECTION LEVEL UP {item} V➜VI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8V➜§eVI
+GARDEN MILESTONE {item} V➜VI	ВІХА САДУ {item} V➜VI
+COLLECTION LEVEL UP {item} VI➜VII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8VI➜§eVII
+GARDEN MILESTONE {item} VI➜VII	ВІХА САДУ {item} VI➜VII
+COLLECTION LEVEL UP {item} VII➜VIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8VII➜§eVIII
+GARDEN MILESTONE {item} VII➜VIII	ВІХА САДУ {item} VII➜VIII
+COLLECTION LEVEL UP {item} VIII➜IX	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8VIII➜§eIX
+GARDEN MILESTONE {item} VIII➜IX	ВІХА САДУ {item} VIII➜IX
+COLLECTION LEVEL UP {item} IX➜X	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8IX➜§eX
+GARDEN MILESTONE {item} IX➜X	ВІХА САДУ {item} IX➜X
+COLLECTION LEVEL UP {item} X➜XI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8X➜§eXI
+GARDEN MILESTONE {item} X➜XI	ВІХА САДУ {item} X➜XI
+COLLECTION LEVEL UP {item} XI➜XII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XI➜§eXII
+GARDEN MILESTONE {item} XI➜XII	ВІХА САДУ {item} XI➜XII
+COLLECTION LEVEL UP {item} XII➜XIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XII➜§eXIII
+GARDEN MILESTONE {item} XII➜XIII	ВІХА САДУ {item} XII➜XIII
+COLLECTION LEVEL UP {item} XIII➜XIV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XIII➜§eXIV
+GARDEN MILESTONE {item} XIII➜XIV	ВІХА САДУ {item} XIII➜XIV
+COLLECTION LEVEL UP {item} XIV➜XV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XIV➜§eXV
+GARDEN MILESTONE {item} XIV➜XV	ВІХА САДУ {item} XIV➜XV
+COLLECTION LEVEL UP {item} XV➜XVI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XV➜§eXVI
+GARDEN MILESTONE {item} XV➜XVI	ВІХА САДУ {item} XV➜XVI
+COLLECTION LEVEL UP {item} XVI➜XVII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XVI➜§eXVII
+GARDEN MILESTONE {item} XVI➜XVII	ВІХА САДУ {item} XVI➜XVII
+COLLECTION LEVEL UP {item} XVII➜XVIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XVII➜§eXVIII
+GARDEN MILESTONE {item} XVII➜XVIII	ВІХА САДУ {item} XVII➜XVIII
+COLLECTION LEVEL UP {item} XVIII➜XIX	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XVIII➜§eXIX
+GARDEN MILESTONE {item} XVIII➜XIX	ВІХА САДУ {item} XVIII➜XIX
+COLLECTION LEVEL UP {item} XIX➜XX	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XIX➜§eXX
+GARDEN MILESTONE {item} XIX➜XX	ВІХА САДУ {item} XIX➜XX
+COLLECTION LEVEL UP {item} XX➜XXI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XX➜§eXXI
+GARDEN MILESTONE {item} XX➜XXI	ВІХА САДУ {item} XX➜XXI
+COLLECTION LEVEL UP {item} XXI➜XXII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXI➜§eXXII
+GARDEN MILESTONE {item} XXI➜XXII	ВІХА САДУ {item} XXI➜XXII
+COLLECTION LEVEL UP {item} XXII➜XXIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXII➜§eXXIII
+GARDEN MILESTONE {item} XXII➜XXIII	ВІХА САДУ {item} XXII➜XXIII
+COLLECTION LEVEL UP {item} XXIII➜XXIV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXIII➜§eXXIV
+GARDEN MILESTONE {item} XXIII➜XXIV	ВІХА САДУ {item} XXIII➜XXIV
+COLLECTION LEVEL UP {item} XXIV➜XXV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXIV➜§eXXV
+GARDEN MILESTONE {item} XXIV➜XXV	ВІХА САДУ {item} XXIV➜XXV
+COLLECTION LEVEL UP {item} XXV➜XXVI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXV➜§eXXVI
+GARDEN MILESTONE {item} XXV➜XXVI	ВІХА САДУ {item} XXV➜XXVI
+COLLECTION LEVEL UP {item} XXVI➜XXVII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXVI➜§eXXVII
+GARDEN MILESTONE {item} XXVI➜XXVII	ВІХА САДУ {item} XXVI➜XXVII
+COLLECTION LEVEL UP {item} XXVII➜XXVIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXVII➜§eXXVIII
+GARDEN MILESTONE {item} XXVII➜XXVIII	ВІХА САДУ {item} XXVII➜XXVIII
+COLLECTION LEVEL UP {item} XXVIII➜XXIX	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXVIII➜§eXXIX
+GARDEN MILESTONE {item} XXVIII➜XXIX	ВІХА САДУ {item} XXVIII➜XXIX
+COLLECTION LEVEL UP {item} XXIX➜XXX	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXIX➜§eXXX
+GARDEN MILESTONE {item} XXIX➜XXX	ВІХА САДУ {item} XXIX➜XXX
+COLLECTION LEVEL UP {item} XXX➜XXXI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXX➜§eXXXI
+GARDEN MILESTONE {item} XXX➜XXXI	ВІХА САДУ {item} XXX➜XXXI
+COLLECTION LEVEL UP {item} XXXI➜XXXII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXI➜§eXXXII
+GARDEN MILESTONE {item} XXXI➜XXXII	ВІХА САДУ {item} XXXI➜XXXII
+COLLECTION LEVEL UP {item} XXXII➜XXXIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXII➜§eXXXIII
+GARDEN MILESTONE {item} XXXII➜XXXIII	ВІХА САДУ {item} XXXII➜XXXIII
+COLLECTION LEVEL UP {item} XXXIII➜XXXIV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXIII➜§eXXXIV
+GARDEN MILESTONE {item} XXXIII➜XXXIV	ВІХА САДУ {item} XXXIII➜XXXIV
+COLLECTION LEVEL UP {item} XXXIV➜XXXV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXIV➜§eXXXV
+GARDEN MILESTONE {item} XXXIV➜XXXV	ВІХА САДУ {item} XXXIV➜XXXV
+COLLECTION LEVEL UP {item} XXXV➜XXXVI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXV➜§eXXXVI
+GARDEN MILESTONE {item} XXXV➜XXXVI	ВІХА САДУ {item} XXXV➜XXXVI
+COLLECTION LEVEL UP {item} XXXVI➜XXXVII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXVI➜§eXXXVII
+GARDEN MILESTONE {item} XXXVI➜XXXVII	ВІХА САДУ {item} XXXVI➜XXXVII
+COLLECTION LEVEL UP {item} XXXVII➜XXXVIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXVII➜§eXXXVIII
+GARDEN MILESTONE {item} XXXVII➜XXXVIII	ВІХА САДУ {item} XXXVII➜XXXVIII
+COLLECTION LEVEL UP {item} XXXVIII➜XXXIX	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXVIII➜§eXXXIX
+GARDEN MILESTONE {item} XXXVIII➜XXXIX	ВІХА САДУ {item} XXXVIII➜XXXIX
+COLLECTION LEVEL UP {item} XXXIX➜XL	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XXXIX➜§eXL
+GARDEN MILESTONE {item} XXXIX➜XL	ВІХА САДУ {item} XXXIX➜XL
+COLLECTION LEVEL UP {item} XL➜XLI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XL➜§eXLI
+GARDEN MILESTONE {item} XL➜XLI	ВІХА САДУ {item} XL➜XLI
+COLLECTION LEVEL UP {item} XLI➜XLII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLI➜§eXLII
+GARDEN MILESTONE {item} XLI➜XLII	ВІХА САДУ {item} XLI➜XLII
+COLLECTION LEVEL UP {item} XLII➜XLIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLII➜§eXLIII
+GARDEN MILESTONE {item} XLII➜XLIII	ВІХА САДУ {item} XLII➜XLIII
+COLLECTION LEVEL UP {item} XLIII➜XLIV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLIII➜§eXLIV
+GARDEN MILESTONE {item} XLIII➜XLIV	ВІХА САДУ {item} XLIII➜XLIV
+COLLECTION LEVEL UP {item} XLIV➜XLV	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLIV➜§eXLV
+GARDEN MILESTONE {item} XLIV➜XLV	ВІХА САДУ {item} XLIV➜XLV
+COLLECTION LEVEL UP {item} XLV➜XLVI	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLV➜§eXLVI
+GARDEN MILESTONE {item} XLV➜XLVI	ВІХА САДУ {item} XLV➜XLVI
+COLLECTION LEVEL UP {item} XLVI➜XLVII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLVI➜§eXLVII
+GARDEN MILESTONE {item} XLVI➜XLVII	ВІХА САДУ {item} XLVI➜XLVII
+COLLECTION LEVEL UP {item} XLVII➜XLVIII	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLVII➜§eXLVIII
+GARDEN MILESTONE {item} XLVII➜XLVIII	ВІХА САДУ {item} XLVII➜XLVIII
+COLLECTION LEVEL UP {item} XLVIII➜XLIX	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLVIII➜§eXLIX
+GARDEN MILESTONE {item} XLVIII➜XLIX	ВІХА САДУ {item} XLVIII➜XLIX
+COLLECTION LEVEL UP {item} XLIX➜L	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{item} §8XLIX➜§eL
+GARDEN MILESTONE {item} XLIX➜L	ВІХА САДУ {item} XLIX➜L
+GARDEN MILESTONE {item} I	ВІХА САДУ {item} I
+» {any} is traveling to {known} FOLLOW	» {any} §eвирушає: §a{known} §e§lПІТИ СЛІДОМ
+You have {0} pending {known} to be claimed!	§7Можна забрати: §3{known} §7({0})!
+Click HERE to re-queue into MM {known}!	§7Натисни §e§lТУТ§7, щоб знову стати в чергу: §c§lMM §c{known}§7!
+Click HERE to re-queue into {known}!	§7Натисни §e§lТУТ§7, щоб знову стати в чергу: §c{known}§7!
+Latest update: {any} CLICK	§eОстаннє оновлення: §b{any} §e§lНАТИСНИ
+You sent {0} {known} Shards to your Hunting Box.	§7До §aмисливської скриньки §7надіслано осколків «{known}»: {0}§7.
+You sent a {known} to your Hunting Box.	§7{known} §7надіслано до §aмисливської скриньки§7.
+You have {0} item in your {known} stash!	§7Предметів у схованці «§2{known}§7»: {0}§7!
+You have {0} items in your {known} stash!	§7Предметів у схованці «§2{known}§7»: {0}§7!
+RNG METER! Reselected the {known} for {known2}! CLICK HERE to select a new drop!	§d§lЛІЧИЛЬНИК RNG! §aЗнову вибрано §6{known} §aдля: §c{known2}§a! §e§lНАТИСНИ ТУТ§a, щоб вибрати інший дроп!
+RAFFLE TASK! You completed the {item} raffle task and earned {0} Raffle Ticket and a slice of cake!	§6§lЗАВДАННЯ РОЗІГРАШУ! §eВиконано завдання §a{item}§e — отримано §b{0} квиток розіграшу §eі шматок торта!
+HUNT - Your trap on {known} caught a {known2}!	§6ПОЛЮВАННЯ §e- Пастка на локації §b{known} §eспіймала: §f{known2}§e!
+You donated {0} Trophy Frogs and received Silver Lotus x{any} and Lotus x{any2}!	Подаровано трофейних жаб: {0}. Отримано: Срібний лотос x{any} і Лотос x{any2}!
+You donated {0} Trophy Frogs and received Silver Lotus and Lotus x{any}!	Подаровано трофейних жаб: {0}. Отримано: Срібний лотос і Лотос x{any}!
+You donated {0} Trophy Frogs and received Lotus x{any}!	Подаровано трофейних жаб: {0}. Отримано: Лотос x{any}!
+You donated {0} Trophy Frog and received Lotus x{any}!	Подаровано трофейну жабу ({0}). Отримано: Лотос x{any}!
+You gained {0}{stat}	Отримано {0}{stat}
+GARDEN MILESTONE {known} {roman}➜{roman2}	§b§lВІХА САДУ §3{known} §8{roman}➜§3{roman2}
+GARDEN MILESTONE {known} {roman}	§b§lВІХА САДУ §3{known} {roman}
+COLLECTION LEVEL UP {known} {roman}➜{roman2}	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{known} §8{roman}➜§e{roman2}
+COLLECTION LEVEL UP {known} {roman}	§6§lНОВИЙ РІВЕНЬ КОЛЕКЦІЇ §e{known} {roman}
+Milestone {roman} in {0} Wheat	§6Віха {roman} — ще §a{0} пшениці
+Milestone {roman} in {0} Carrots	§6Віха {roman} — ще §a{0} моркви
+Milestone {roman} in {0} Potatoes	§6Віха {roman} — ще §a{0} картоплі
+Milestone {roman} in {0} Pumpkins	§6Віха {roman} — ще §a{0} гарбузів
+Milestone {roman} in {0} Melon Slices	§6Віха {roman} — ще §a{0} скибок кавуна
+Milestone {roman} in {0} Sugar Cane	§6Віха {roman} — ще §a{0} цукрової тростини
+Milestone {roman} in {0} Cocoa Beans	§6Віха {roman} — ще §a{0} какао-бобів
+Milestone {roman} in {0} Cactus	§6Віха {roman} — ще §a{0} кактусів
+Milestone {roman} in {0} Mushrooms	§6Віха {roman} — ще §a{0} грибів
+Milestone {roman} in {0} Nether Wart	§6Віха {roman} — ще §a{0} пекельного наросту
+Milestone {roman} in {0} Sunflowers	§6Віха {roman} — ще §a{0} соняшників
+Milestone {roman} in {0} Moonflowers	§6Віха {roman} — ще §a{0} місячних квіток
+Milestone {roman} in {0} Wild Roses	§6Віха {roman} — ще §a{0} диких троянд
+OFFER ACCEPTED w/{npc}! {0}, {1}, {2}, {item}	ПРОПОЗИЦІЮ ПРИЙНЯТО: {npc}! {0}, {1}, {2}, {item}
+OFFER ACCEPTED w/{npc}! {0}, {1}, {2}	ПРОПОЗИЦІЮ ПРИЙНЯТО: {npc}! {0}, {1}, {2}
+{known} Enchantment	§aЗачарування «{known}»
+You need to complete {npc}'s Quest first!	§cСпершу треба виконати квест: {npc}!
+Friends (Page {0} of {1}) >>	§6Друзі (сторінка {0} з {1}) §e§l>>
+{any} is in SkyBlock - {known}	{any} §eзараз у SkyBlock — {known}
+{any} is in SkyBlock - {any2}	{any} §eзараз у SkyBlock — {any2}
+{any} is currently Busy	{any} §e— статус: §5зайнято
+{any} is currently offline	{any} §cзараз не в мережі
+[NPC] Pesthunter Phillip: Thanks for the  Pests, {any}!	§e[NPC] §6Ловець шкідників Філіп§f: Дякую за §2 шкідників§f, {any}!
+[NPC] Pesthunter Phillip: Howdy, {any}!	§e[NPC] §6Ловець шкідників Філіп§f: Здоров, {any}!
+[NPC] Jacob: You placed in the BRONZE bracket in the {known} Contest!	§e[NPC] Джейкоб§f: Ти потрапляєш у §cБРОНЗОВУ §fкатегорію на конкурсі «{known}»!
+[NPC] Jacob: You placed in the SILVER bracket in the {known} Contest!	§e[NPC] Джейкоб§f: Ти потрапляєш у §fСРІБНУ §fкатегорію на конкурсі «{known}»!
+[NPC] Jacob: You placed in the GOLD bracket in the {known} Contest!	§e[NPC] Джейкоб§f: Ти потрапляєш у §6ЗОЛОТУ §fкатегорію на конкурсі «{known}»!
+[NPC] Jacob: You placed in the PLATINUM bracket in the {known} Contest!	§e[NPC] Джейкоб§f: Ти потрапляєш у §3ПЛАТИНОВУ §fкатегорію на конкурсі «{known}»!
+[NPC] Jacob: You placed in the DIAMOND bracket in the {known} Contest!	§e[NPC] Джейкоб§f: Ти потрапляєш у §bАЛМАЗНУ §fкатегорію на конкурсі «{known}»!
+[Bazaar] Your Buy Order for {0}x {item} was filled! [Go To Orders]	§6[Базар] §eТвоє §aзамовлення на купівлю §a{0}§7x {item} §eвиконано!§6 [До замовлень]
+[SkyBlock] {any} is visiting Your Island!	§b[SkyBlock] {any} §eвідвідує §aтвій острів§e!
+SKILL LEVEL UP {known} {roman}➜{roman2}	§3§lНОВИЙ РІВЕНЬ НАВИЧКИ §b{known} §8{roman}➜§3{roman2}
+SKILL LEVEL UP {known} {roman}	§3§lНОВИЙ РІВЕНЬ НАВИЧКИ §b{known} §3{roman}
+Grants {0}➜{1}{stat}, which increases your	§7Дає §8{0}➜§a{1}{stat}§7, що підвищує твій
+Earn {0}➜{1} XP Orbs from all sources.	§7Отримуєш §8{0}➜§a{1} §7більше сфер досвіду з усіх джерел.
+Gain {0}➜{1} extra pet exp.	§7Улюбленці отримують §8{0}➜§a{1} §7більше досвіду.
++Gain {0}➜{1} Exp Share rate.	§8+§7Частка §6розподілу досвіду §8{0}➜§a{1}§7.
+Yum! You gain {0}{stat} for {1} hours!	§6§lСмакота! §eОтримано {0}{stat} §eна §a{1} §eгод!
+DAVID: You reached Milestone {0} in Combat Hunts!	§bДЕВІД§f: Досягнуто віхи §a{0} §fу §cбойових полюваннях§f!
+DAVID: You reached Milestone {0} in Forest Hunts!	§bДЕВІД§f: Досягнуто віхи §a{0} §fу §2лісових полюваннях§f!
+DAVID: You reached Milestone {0} in Attribute Menu!	§bДЕВІД§f: Досягнуто віхи §a{0} §fу §dменю атрибутів§f!
+From stash: {known}	§7Зі схованки: {known}
+You have withdrawn {0} coins! You now have {1} coins in your account!	§aЗнято §6{0} монет§a! Тепер на рахунку §6{1} монет§a!
+You have deposited {0} coins! You now have {1} coins in your account!	§aВнесено §6{0} монет§a! Тепер на рахунку §6{1} монет§a!
+You have met {0}/{1} Kings. A reward may follow.	§eЗустрінуто королів: {0}/{1}. Можливо, буде нагорода.
+{known} Sea Creature	§aМорська істота: {known}
+{known} Reforge	§aПерекування «{known}»
+{known} {roman}	{known} {roman}
+{0} Experience Attribute (Level {1}) MAXED	{0} §bатрибут «Досвід» §7(рівень {1}) §a§lМАКСИМУМ
+{0} HOTF Exp (Daily Bonus)	{0} §aдосвіду СЛ §e(щоденний бонус)
+Your ☘ Farming Fortune has been reduced by {0}!	Твою ☘ фортуну фермерства знижено на {0}!
+{any} ☘ Farming Fortune has been reduced by {0}!	{any} §6☘ Фортуну фермерства §7знижено на {0}§7!
+[NPC] Rosetta: Hey {any}!!!	§e[NPC] Розетта§f: Привіт, {any}!!!
+[NPC] Rhys: - {known}	§e[NPC] Ріс§f: - {known}
+Breakfast Egg! Duplicate {rabbit} ({0} Chocolate)	§aЯйце до сніданку! §7Дублікат: {rabbit} §7(§6{0} шоколаду§7)
+Brunch Egg! Duplicate {rabbit} ({0} Chocolate)	§aЯйце до бранчу! §7Дублікат: {rabbit} §7(§6{0} шоколаду§7)
+Déjeuner Egg! Duplicate {rabbit} ({0} Chocolate)	§aЯйце до ланчу! §7Дублікат: {rabbit} §7(§6{0} шоколаду§7)
+Lunch Egg! Duplicate {rabbit} ({0} Chocolate)	§aЯйце до обіду! §7Дублікат: {rabbit} §7(§6{0} шоколаду§7)
+Dinner Egg! Duplicate {rabbit} ({0} Chocolate)	§aЯйце до вечері! §7Дублікат: {rabbit} §7(§6{0} шоколаду§7)
+Supper Egg! Duplicate {rabbit} ({0} Chocolate)	§aЯйце до пізньої вечері! §7Дублікат: {rabbit} §7(§6{0} шоколаду§7)
+Stray Rabbit! Duplicate {rabbit} ({0} Chocolate)	§aБлукаючий кролик! §7Дублікат: {rabbit} §7(§6{0} шоколаду§7)
+PET DROP! COMMON {known} ({0})	§6§lДРОП УЛЮБЛЕНЦЯ! §f§lЗВИЧАЙНИЙ §f{known} §e({0})
+PET DROP! COMMON {known}	§6§lДРОП УЛЮБЛЕНЦЯ! §f§lЗВИЧАЙНИЙ §f{known}
+OFFER ACCEPTED with {npc} (COMMON)	ПРОПОЗИЦІЮ ПРИЙНЯТО: {npc} (ЗВИЧАЙНИЙ)
+PET DROP! UNCOMMON {known} ({0})	§6§lДРОП УЛЮБЛЕНЦЯ! §a§lНЕЗВИЧАЙНИЙ §a{known} §e({0})
+PET DROP! UNCOMMON {known}	§6§lДРОП УЛЮБЛЕНЦЯ! §a§lНЕЗВИЧАЙНИЙ §a{known}
+OFFER ACCEPTED with {npc} (UNCOMMON)	ПРОПОЗИЦІЮ ПРИЙНЯТО: {npc} (НЕЗВИЧАЙНИЙ)
+PET DROP! RARE {known} ({0})	§6§lДРОП УЛЮБЛЕНЦЯ! §9§lРІДКІСНИЙ §9{known} §e({0})
+PET DROP! RARE {known}	§6§lДРОП УЛЮБЛЕНЦЯ! §9§lРІДКІСНИЙ §9{known}
+OFFER ACCEPTED with {npc} (RARE)	ПРОПОЗИЦІЮ ПРИЙНЯТО: {npc} (РІДКІСНИЙ)
+PET DROP! EPIC {known} ({0})	§6§lДРОП УЛЮБЛЕНЦЯ! §5§lЕПІЧНИЙ §5{known} §e({0})
+PET DROP! EPIC {known}	§6§lДРОП УЛЮБЛЕНЦЯ! §5§lЕПІЧНИЙ §5{known}
+OFFER ACCEPTED with {npc} (EPIC)	ПРОПОЗИЦІЮ ПРИЙНЯТО: {npc} (ЕПІЧНИЙ)
+PET DROP! LEGENDARY {known} ({0})	§6§lДРОП УЛЮБЛЕНЦЯ! §6§lЛЕГЕНДАРНИЙ §6{known} §e({0})
+PET DROP! LEGENDARY {known}	§6§lДРОП УЛЮБЛЕНЦЯ! §6§lЛЕГЕНДАРНИЙ §6{known}
+OFFER ACCEPTED with {npc} (LEGENDARY)	ПРОПОЗИЦІЮ ПРИЙНЯТО: {npc} (ЛЕГЕНДАРНИЙ)
+PET DROP! MYTHIC {known} ({0})	§6§lДРОП УЛЮБЛЕНЦЯ! §d§lМІФІЧНИЙ §d{known} §e({0})
+PET DROP! MYTHIC {known}	§6§lДРОП УЛЮБЛЕНЦЯ! §d§lМІФІЧНИЙ §d{known}
+OFFER ACCEPTED with {npc} (MYTHIC)	ПРОПОЗИЦІЮ ПРИЙНЯТО: {npc} (МІФІЧНИЙ)
+Potion Effect! Strength {roman}	Ефект зілля! Сила {roman}
+Potion Effect! Speed {roman}	Ефект зілля! Швидкість {roman}
+Potion Effect! Critical {roman}	Ефект зілля! Критичний удар {roman}
+Potion Effect! Night Vision {roman}	Ефект зілля! Нічне бачення {roman}
+Potion Effect! Absorption {roman}	Ефект зілля! Поглинання {roman}
+Potion Effect! Dodge {roman}	Ефект зілля! Ухилення {roman}
+Potion Effect! Experience {roman}	Ефект зілля! Досвід {roman}
+Potion Effect! Mana {roman}	Ефект зілля! Мана {roman}
+Potion Effect! Water Breathing {roman}	Ефект зілля! Підводне дихання {roman}
+Potion Effect! Rabbit {roman}	Ефект зілля! Кролик {roman}
+Potion Effect! Resistance {roman}	Ефект зілля! Спротив {roman}
+Potion Effect! Archery {roman}	Ефект зілля! Влучність {roman}
+Potion Effect! Magic Find {roman}	Ефект зілля! Магічна удача {roman}
+Potion Effect! Pet Luck {roman}	Ефект зілля! Везіння улюбленців {roman}
+Potion Effect! Spirit {roman}	Ефект зілля! Дух {roman}
+Potion Effect! Adrenaline {roman}	Ефект зілля! Адреналін {roman}
+Potion Effect! Fire Resistance {roman}	Ефект зілля! Спротив вогню {roman}
+Potion Effect! Haste {roman}	Ефект зілля! Поспіх {roman}
+Potion Effect! Regeneration {roman}	Ефект зілля! Регенерація {roman}
+Potion Effect! Jump Boost {roman}	Ефект зілля! Підсилення стрибка {roman}
+Potion Effect! Invisibility {roman}	Ефект зілля! Невидимість {roman}
+Potion Effect! Stun {roman}	Ефект зілля! Оглушення {roman}
+Potion Effect! True Resistance {roman}	Ефект зілля! Справжній спротив {roman}
+Potion Effect! Agility {roman}	Ефект зілля! Спритність {roman}
+Potion Effect! Burning {roman}	Ефект зілля! Горіння {roman}
+Potion Effect! Cold Resistance {roman}	Ефект зілля! Спротив холоду {roman}
+Potion Effect! Venomous {roman}	Ефект зілля! Отруйність {roman}
+Potion Effect! Poison {roman}	Ефект зілля! Отрута {roman}
+Potion Effect! Blindness {roman}	Ефект зілля! Сліпота {roman}
+Potion Effect! Slowness {roman}	Ефект зілля! Повільність {roman}
+Potion Effect! Weakness {roman}	Ефект зілля! Слабкість {roman}
+RARE DROP! {item} ({0} Magic Find)	§6§lРІДКІСНИЙ ДРОП! §9{item} §b({0} Магічної удачі)
+{known} ({0} Magic Find)	{known} ({0} Магічної удачі)
+PET DROP! COMMON {known} ({any})	§6§lДРОП УЛЮБЛЕНЦЯ! §f§lЗВИЧАЙНИЙ §f{known} §e({any})
+PET DROP! UNCOMMON {known} ({any})	§6§lДРОП УЛЮБЛЕНЦЯ! §a§lНЕЗВИЧАЙНИЙ §a{known} §e({any})
+PET DROP! RARE {known} ({any})	§6§lДРОП УЛЮБЛЕНЦЯ! §9§lРІДКІСНИЙ §9{known} §e({any})
+PET DROP! EPIC {known} ({any})	§6§lДРОП УЛЮБЛЕНЦЯ! §5§lЕПІЧНИЙ §5{known} §e({any})
+PET DROP! LEGENDARY {known} ({any})	§6§lДРОП УЛЮБЛЕНЦЯ! §6§lЛЕГЕНДАРНИЙ §6{known} §e({any})
+PET DROP! MYTHIC {known} ({any})	§6§lДРОП УЛЮБЛЕНЦЯ! §d§lМІФІЧНИЙ §d{known} §e({any})
+Side Dish Rabbit! Duplicate {rabbit} ({0} Chocolate)	§aКролик-гарнір! §7Дублікат: {rabbit} §7(§6{0} шоколаду§7)
+>> Achievement Unlocked: {item} <<	>>   Досягнення відкрито: {item}   <<
+STAT ALERT! {any} stats don't work on your Private Island! Try farming in Public Islands or The Garden instead! [I GET IT]	§6§lУВАГА, СТАТ! §6{any} §fне діє на особистому острові! Фарм краще на публічних островах або в Саду! §2§l[ЗРОЗУМІЛО]
+You have {0} seconds to warp out! CLICK to warp now!	§eУ тебе §a{0} секунд§e, щоб вийти! §a§l§nНАТИСНИ§e, щоб перенестися зараз!
+{any} The {known} event starts in {0} seconds!	{any} §eПодія {known} §eпочнеться за {0} §eсекунд!
+✯ A Fallen Star has crashed at {known}! Nearby ore and Powder drops are amplified!	✯ Впала зірка приземлилася тут: {known}! Руди й пилу поблизу випадає більше!
+{any} has obtained {item} x{0}!	{any} отримує: {item} x{0}!
+{any} has obtained {item}!	{any} отримує: {item}!
+{any} is now ready!	{any}: готово!
+☄ {any} placed an Arachne's Calling! Something is awakening!	☄ {any} ставить Поклик Арахни! Щось прокидається!
+☄ {any} placed an Arachne's Calling!	☄ {any} ставить Поклик Арахни!
+☬ {any} placed a Summoning Eye! Brace yourselves!	☬ {any} ставить Око призову! Тримайтеся!
+☬ {any} placed a Summoning Eye!	☬ {any} ставить Око призову!
+☬ {any} destroyed an Ender Crystal!	☬ {any} знищує кристал Енду!
+{any} entered The Catacombs, Entrance!	{any} входить у Катакомби: Вхід!
+{any} entered The Catacombs, Floor {roman}!	{any} входить у Катакомби: поверх {roman}!
+ENDER NODE! You found {0}x {item}!	§5§lЕНДЕР-НОДА! §fЗнайдено: {0}x {item}§f!
+ENDER NODE! You found {item}!	§5§lЕНДЕР-НОДА! §fЗнайдено: {item}§f!
+You have upgraded your Minion to Tier {roman}	Міньйона покращено до рівня {roman}
+BESTIARY FAMILY UNLOCKED {item}	§3§lСІМ'Ю БЕСТІАРІЮ ВІДКРИТО §b{item}
+{known} {roman} ➡ {roman2}	{known} {roman} ➡ {roman2}
+BOSS COLLECTION UNLOCKED {known}	§6§lКОЛЕКЦІЮ БОСА ВІДКРИТО §e{known}
+CLASS LEVEL UP {known} {roman}➜{roman2}	§3§lНОВИЙ РІВЕНЬ КЛАСУ §b{known} §8{roman}➜§3{roman2}
+CLASS LEVEL UP {known} {roman}	§3§lНОВИЙ РІВЕНЬ КЛАСУ §b{known} §3{roman}
+DUNGEON LEVEL UP The Catacombs {roman}➜{roman2}	§3§lНОВИЙ РІВЕНЬ ПІДЗЕМЕЛЛЯ §bКатакомби §8{roman}➜§3{roman2}
+DUNGEON LEVEL UP The Catacombs {0}➜{roman}	§3§lНОВИЙ РІВЕНЬ ПІДЗЕМЕЛЛЯ §bКатакомби §8{0}➜§3{roman}
+CLASS LEVEL UP {known} {0}➜{roman}	§3§lНОВИЙ РІВЕНЬ КЛАСУ §b{known} §8{0}➜§3{roman}
+{known} Milestone {any}: You have dealt {0} Total Damage so far! {any2}	Етап «{known}» {any}: загалом завдано {0} шкоди! {any2}
+Team Score: {0} ({any}) (NEW RECORD!)	Рахунок команди: {0} ({any}) (НОВИЙ РЕКОРД!)
+[{known}] {known2} {0} -> {1}	[{known}] {known2}: {0} -> {1}
+RARE REWARD! {any} found a {item} in their Bedrock Chest!	§6§lРІДКІСНА НАГОРОДА! §f{any} знаходить у скрині з корінної породи: {item}§f!
+RARE REWARD! {any} found a {item} in their Obsidian Chest!	§6§lРІДКІСНА НАГОРОДА! §f{any} знаходить в обсидіановій скрині: {item}§f!
+{any} granted you {0} strength for {1} seconds!	{any} дає тобі {0} сили на {1} с!
+You hit {any} with your Buff Potion!	Зілля підсилення влучило в: {any}!
+Your Throwing Axe hit {0} enemy for {1} damage.	Метальна сокира влучила у ворогів ({0}) на {1} шкоди.
+Your Throwing Axe hit {0} enemies for {1} damage.	Метальна сокира влучила у ворогів ({0}) на {1} шкоди.
+{0}st Damager - {any} - {1}	{0}-е місце за шкодою — {any} — {1}
+{0}nd Damager - {any} - {1}	{0}-е місце за шкодою — {any} — {1}
+{0}rd Damager - {any} - {1}	{0}-є місце за шкодою — {any} — {1}
+{0}th Damager - {any} - {1}	{0}-е місце за шкодою — {any} — {1}
+Successfully claimed your delivery of {item}!	Доставку отримано: {item}!
+You found {item} x{0} with your Metal Detector!	Металошукач знайшов: {item} x{0}!
+You found {item} with your Metal Detector!	Металошукач знайшов: {item}!
+[NPC] {npc}: Excellent! You have returned the {item} to its rightful place!	[NPC] {npc}: Чудово! {item} повернуто на законне місце!
+[NPC] King Yolkar: Did ya hear that, {any}? That's the sound of an empty stomach.	[NPC] Король Йолкар: Чуєш, {any}? Це бурчить порожній шлунок.
+[NPC] King Yolkar: Well done, {any}!	[NPC] Король Йолкар: Молодець, {any}!
+[BOSS] The Watcher: Welcome back to the realm of the living {any}.	[BOSS] Спостерігач: З поверненням у світ живих, {any}.
+❣ {any} was revived by {npc}!	❣ {npc} воскрешає: {any}!
+☠ {any} froze to death.	☠ {any} замерзає на смерть.
+{any} has invited you to join their party!	{any} запрошує тебе в групу!
+You have joined {any}'s party!	Ти приєднуєшся до групи {any}!
+{any} joined the party.	{any} приєднується до групи.
+{any} has disconnected, they have {0} minutes to rejoin before they are removed from the party.	{any} від'єднується; на повернення є {0} хв, інакше — виключення з групи.
+The party leader, {any} has disconnected, they have {0} minutes to rejoin before the party is disbanded.	Лідер групи {any} від'єднується; якщо не повернеться за {0} хв, групу розпустять.
+The party leader {any} has rejoined.	Лідер групи {any} повертається.
+{any} has rejoined.	{any} повертається.
+{any} was removed from your party because they disconnected.	{any}: виключено з групи через від'єднання.
+The party invite from {any} has expired.	Запрошення в групу від {any} минуло.
+You'll be partying with: {any}	У групі з тобою: {any}
+Party Leader, {any}, summoned you to their server.	Лідер групи {any} кличе тебе на свій сервер.
+The party was transferred to {any} by {any2}	{any2} передає лідерство в групі: {any}
+{any} is in Limbo	{any} у Лімбо
+✔ {any} warped to your server	✔ {any} переноситься на твій сервер
+You have sent a trade request to {any}	Запит на обмін надіслано: {any}
+{any} has spawned the Headless Horseman boss in the Wilderness!	{any} викликає боса Вершника без голови в Диких землях!
+Switching to profile {any}...	Перемикання на профіль {any}...
+Your profile was changed to: {any}	Профіль змінено на: {any}
+You applied a {item} to your {item2}!	{item} застосовано до: {item2}!
+You removed {known} from your {item}!	{known} знято з: {item}!
+You collected {0} coins from selling {item} to {any} in an auction!	Отримано {0} монет: {item} продано на аукціоні гравцеві {any}!
+Started pasting {known} preset on Garden Plot - {0}!	Розпочато вставку пресету «{known}» на ділянці Саду - {0}!
+You received {0}x {item} that were left over from a previous paste!	Отримано {0}x {item} — залишок від попередньої вставки!
+Your {any} Minion has been updated to a new system with the same functionality. Click HERE to report any issues.	Міньйона «{any}» переведено на нову систему з тією самою функціональністю. Натисни ТУТ, щоб повідомити про проблеми.
+Rabbit {any} has been promoted to [{0}] {any2}!	Кролика {any} підвищено до [{0}] {any2}!
+Rabbit {any} does not work at your Chocolate Factory yet!	Кролик {any} ще не працює на твоїй Шоколадній фабриці!
+Big Yum! You refresh {0}{any}Hunting Fortune for {1} hours!	Смакота! {0}{any}фортуни полювання на {1} год!
+HOPPITY'S HUNT {known} can now be found in eggs!	§d§lПОЛЮВАННЯ ХОППІТІ §f{known} тепер трапляється в яйцях!
+You set your {known} RNG Meter to drop {item}!	Лічильник удачі ({known}) налаштовано на: {item}!
+CROP UPGRADE {known} #{0}	§6§lПОКРАЩЕННЯ КУЛЬТУРИ §e{known} #{0}
+{item} upgraded to {0}!	{item}: покращено до {0}!
+{item} upgraded to {0}{any}!	{item}: покращено до {0}{any}!
+LVL UP! ➜ {known} LVL {0}!	НОВИЙ РІВЕНЬ! ➜ {known}, рівень {0}!
+You have been given a {item}!	Отримано: {item}!
+Your {item} was upgraded to {item2}!	{item} покращено до: {item2}!
+Selected race: {known}	Обрано перегони: {known}
+Selected race setting: {known}	Налаштування перегонів: {known}
+CRYSTAL CORE RACE Race finished in {0}:{1}! PERSONAL BEST!	§d§lПЕРЕГОНИ КРИСТАЛІЧНОГО ЯДРА §fФініш за {0}:{1}! §e§lОСОБИСТИЙ РЕКОРД!
+CRYSTAL CORE RACE Race finished in {0}:{1}!	§d§lПЕРЕГОНИ КРИСТАЛІЧНОГО ЯДРА §fФініш за {0}:{1}!
+SHINING! {any} caught their first DIAMOND {item}!	§b§lСЯЙВО! §f{any} уперше ловить АЛМАЗНУ рибу: {item}!
+You deposited {0} Chums in {any}'s bucket!	Покладено {0} принади у відро гравця {any}!
+You deposited {0} Chum in {any}'s bucket!	Покладено {0} принади у відро гравця {any}!
+COMMUNITY GOAL COMPLETE! {item}	§6§lСПІЛЬНУ ЦІЛЬ ВИКОНАНО! §e{item}
+You need a tool with a Breaking Power of {0} to mine {item}! Speak to Fragilis by the entrance to the Crystal Hollows to learn more!	Щоб видобути {item}, потрібен інструмент із силою руйнування {0}! Детальніше — у розмові з Фрагіліс біля входу в Кришталеві печери!
+Find the Powder Ghast near the {known}!	Знайди Пилового гаста поблизу: {known}!
+You have no {item} in your Sacks!	У мішках немає: {item}!
+Your {item} is full of {item2}!	{item} заповнено: {item2}!
+Congratulations! You unlocked {item}!	Вітаємо! Відкрито: {item}!
+You may now Fast Travel to {known}!	Тепер доступне швидке переміщення: {known}!
+✦ You placed the {item}!	✦ Встановлено: {item}!
+The {any} project is {0} funded!	Проєкт «{any}» профінансовано на {0}!
+{any} NEW RABBIT!	{any} §d§lНОВИЙ КРОЛИК!
+Profile: {any}	Профіль: {any}
+Ironman Profile: {any}	Профіль Ironman: {any}
+♲ Ironman Profile: {any}	♲ Профіль Ironman: {any}
+Ⓑ Bingo Profile: {any}	Ⓑ Профіль Бінго: {any}
+Profile Slot #{0}	Слот профілю #{0}
+Advent Calendar {0}	Адвент-календар {0}
+Time to spawn: {any}	Час до появи: {any}
+Time to kill: {any}	Час на вбивство: {any}
+{known}: Level {roman}	{known}: рівень {roman}
+Co-op with {any}	Кооператив із {any}
+Switching to: {any}	Перемикання на: {any}
+Transfers this item to your {any}	Передає цей предмет у профіль {any}
+transfer it to your {any} profile!	передати його в профіль {any}!
+Click to view the {known}	Натисни, щоб переглянути: {known}
+{known} ({0}h, {1}s)	{known} ({0} год {1} с)
+{known} ({0}min, {1}s)	{known} ({0} хв {1} с)
+{known} ({0}s)	{known} ({0} с)
+EWW! {0} {any} Pest have spawned in Plot - {1}!	§6§lФУ! §7Шкідники (§2{0} {any}§7) з'явилися на §aділянці §7- {1}§7!
+EWW! {0} {any} Pests have spawned in Plot - {1}!	§6§lФУ! §7Шкідники (§2{0} {any}§7) з'явилися на §aділянці §7- {1}§7!
+YUCK! {0} {any} Pest have spawned in Plot - {1}!	§6§lФУ! §7Шкідники (§2{0} {any}§7) з'явилися на §aділянці §7- {1}§7!
+YUCK! {0} {any} Pests have spawned in Plot - {1}!	§6§lФУ! §7Шкідники (§2{0} {any}§7) з'явилися на §aділянці §7- {1}§7!
+GROSS! {0} {any} Pest have spawned in Plot - {1}!	§6§lГИДОТА! §7Шкідники (§2{0} {any}§7) з'явилися на §aділянці §7- {1}§7!
+GROSS! {0} {any} Pests have spawned in Plot - {1}!	§6§lГИДОТА! §7Шкідники (§2{0} {any}§7) з'явилися на §aділянці §7- {1}§7!
+EWW! A {any} Pest has appeared in Plot - {0}!	§6§lФУ! §7На §aділянці §7- {0} §7з'явився §2{any} шкідник§7!
+YUCK! A {any} Pest has appeared in Plot - {0}!	§6§lФУ! §7На §aділянці §7- {0} §7з'явився §2{any} шкідник§7!
+GROSS! While you were offline, {any} Pests spawned in Plots {any2}!	§6§lГИДОТА! §7Поки тебе не було, §2{any} §7шкідники з'явилися на §aділянках {any2}§7!
+Your {any} Farming Fortune has been reduced by {0}!	Твою {any} фортуну фермерства знижено на {0}!
+Your {any} strayed too far from it's burrow and has returned...	{any}: надто далеко від нори, тож довелося повернутися...
+RARE CROP! {item} ({0}) (automatically donated)	§6§lРІДКІСНИЙ ВРОЖАЙ! {item} §b({0}) §7(передано автоматично)
+RARE CROP! {item} ({0}) (automatically donated)	§6§lРІДКІСНИЙ ВРОЖАЙ! {item} §b({0}) §7(передано автоматично)
+RARE CROP! {item} ({0})	§6§lРІДКІСНИЙ ВРОЖАЙ! {item} §b({0})
+RARE CROP! {item} ({0})	§6§lРІДКІСНИЙ ВРОЖАЙ! {item} §b({0})
+ABOUT TIME! You find an {item} ({0})!	§6§lНАРЕШТІ! §7Знайдено: {item} §b({0})§7!
+ABOUT TIME! You find a {item} ({0})!	§6§lНАРЕШТІ! §7Знайдено: {item} §b({0})§7!
+ABOUT TIME! You find an {item} ({0})!	§6§lНАРЕШТІ! §7Знайдено: {item} §b({0})§7!
+ABOUT TIME! You find a {item} ({0})!	§6§lНАРЕШТІ! §7Знайдено: {item} §b({0})§7!
+LARVA! A {any} Pest was added to your vacuum bag.	§6§lЛИЧИНКА! §7До мішка пилососа додано §2{any} шкідника§7.
+   ♨ {item} ({0} left)	§c♨ {item} §e(залишилося {0})
+   ♨ {item} ({0} left) A LAST CHANCE A	§c♨ {item} §e(залишилося {0}) §c§lОСТАННІЙ ШАНС
+♨ [WARP] To Elizabeth in the next {any} to grab yours!	§c♨ §a§l[ВАРП] §eДо §dЕлізабет§e: встигни забрати свій протягом §c{any}§e!
+GARDEN LEVEL UP {0} ➜ {1}	§b§lНОВИЙ РІВЕНЬ САДУ §8{0} ➜ §b{1}
+Milestone {roman} in {0} Nether Warts	§6Віха {roman} — ще §a{0} пекельного наросту
+Yaw set to: {0}	Кут повороту: {0}
+Pitch set to: {0}	Кут нахилу: {0}
+You are now playing {known}!	Тепер грає «{known}»!
+You are no longer playing {known}!	Більше не грає «{known}»!
+    Farming Fortune has been reduced by {0}!	  §4§l §6 Фортуну фермерства §7знижено на §4{0}§7!
+Farming Fortune has been reduced by {0}!	Фортуну фермерства знижено на {0}!
+[Auction] {any} bought {item} for {0} coins CLICK	§6[Аукціон] {any} §eкупує §f{item} §eза §6{0} монет §lНАТИСНИ
+You purchased {item} for {0} coins!	Куплено: {item} за {0} монет!
+Your pet is now holding {item}.	Твій улюбленець тепер тримає: {item}.
+You ate a {item}!	З'їдено: {item}!
+You ate an {item}!	З'їдено: {item}!
+You healed yourself for {0} health!	Ти відновлюєш собі {0} здоров'я!
+{any} healed you for {0} health!	{any} відновлює тобі {0} здоров'я!
+SACRIFICE! {any} turned {item} into {0} Dragon Essence!	§c§lЖЕРТВА! §7{any} перетворює {item} на §d{0} драконячої есенції§7!
+BONUS LOOT! They also received {0}x {item} from their sacrifice!	§6§lБОНУСНА ЗДОБИЧ! §7За жертву також отримано {0}x {item}§7!
+Zealots Contributed: {0}/100	Внесок зелотів: {0}/100
+You sold your [Lvl {0}] {known} to George for {1} Coins!	Улюбленця [Рів. {0}] {known} продано Джорджу за {1} монет!
+You sold your [Lvl {0}] {any} to George for {1} Coins!	Улюбленця [Рів. {0}] {any} продано Джорджу за {1} монет!
+The Goblin was carrying a bag of coins! {0} Coins!	Гоблін ніс мішок монет! {0} монет!
+COMPOSTER UPGRADED {known} {roman}➜{roman2}	§a§lКОМПОСТЕР ПОКРАЩЕНО §e{known} §8{roman}➜§a{roman2}
+COMPOSTER UPGRADED {any} {roman}➜{roman2}	§a§lКОМПОСТЕР ПОКРАЩЕНО §e{any} §8{roman}➜§a{roman2}
+When compost is produced, grants a {0} chance to	Коли компост готовий, дає {0} шансу
+Increases composter production speed by {0}.	Збільшує швидкість роботи компостера на {0}.
+hold to {0}.	вмістити компостер, до {0}.
+can be stored to {0}.	можна зберігати, до {0}.
+QUIVER! You only have {0} {item} left!	§c§lСАГАЙДАК! §7Залишилося лише {0} шт.: {item}§7!
+QUIVER! You have run out of {item}!	§c§lСАГАЙДАК! §7Закінчилися: {item}§7!
+You need to kill {known} to damage this!	Щоб завдати цьому шкоди, треба вбити: {known}!
+You need to kill {known} {roman} to damage this!	Щоб завдати цьому шкоди, треба вбити: {known} {roman}!
+God Potion expires in {0} Minutes	Божественне зілля закінчиться через {0} хв
+GULP! The God Potion grants you powers for {any}!	§d§lКОВТОК! §7Божественне зілля дає тобі сили на §a{any}§7!
+MAYHEM! Your {known} chance was buffed by your Mineshaft Mayhem perk!	§5§lХАОС! §7Шанс на {known} §7посилено перком §5«Хаос у шахті»§7!
+CHALLENGE COMPLETE {any}	§6§lВИКЛИК ВИКОНАНО §a{any}
+You have now completed {0}/{1} ({2}/{3} Rare) Pandora's Box challenges.	Виконано викликів Скриньки Пандори: {0}/{1} (рідкісних: {2}/{3}).
+Warped to {known}!	Телепортовано: {known}!
+You cast {0} votes for {npc} in the Year {1} Elections!	Голосів за кандидата {npc} на виборах {1} року: {0}!
+{npc} now has {0} of votes with {1} votes!	{npc}: тепер {0} голосів ({1})!
+Elite Voter's Badge {0} votes	Значок елітного виборця: {0} голосів
+Supreme Voter's Badge {0} votes	Значок верховного виборця: {0} голосів
+{any} Fame Rank {0} votes	Ранг слави «{any}»: {0} голосів
+{any} launched a Bat Firework in the Village. It's dropping candies for everyone!	{any} запускає феєрверк-кажана в Селі. З нього сиплються цукерки для всіх!
+The Guild has reached Level {0}!	Гільдія досягла {0} рівня!
+✆ Bought Rabbit! NEW COMMON {rabbit} ({0} and {1}x c/s!)	§a✆ Кролика куплено! §d§lНОВИЙ §f§lЗВИЧАЙНИЙ §f{rabbit} §7(§6{0} §7і §6{1}x шок./с!§7)
+✆ Bought Rabbit! NEW UNCOMMON {rabbit} ({0} and {1}x c/s!)	§a✆ Кролика куплено! §d§lНОВИЙ §a§lНЕЗВИЧАЙНИЙ §a{rabbit} §7(§6{0} §7і §6{1}x шок./с!§7)
+✆ Bought Rabbit! NEW RARE {rabbit} ({0} and {1}x c/s!)	§a✆ Кролика куплено! §d§lНОВИЙ §9§lРІДКІСНИЙ §9{rabbit} §7(§6{0} §7і §6{1}x шок./с!§7)
+✆ Bought Rabbit! NEW EPIC {rabbit} ({0} and {1}x c/s!)	§a✆ Кролика куплено! §d§lНОВИЙ §5§lЕПІЧНИЙ §5{rabbit} §7(§6{0} §7і §6{1}x шок./с!§7)
+✆ Bought Rabbit! NEW LEGENDARY {rabbit} ({0} and {1}x c/s!)	§a✆ Кролика куплено! §d§lНОВИЙ §6§lЛЕГЕНДАРНИЙ §6{rabbit} §7(§6{0} §7і §6{1}x шок./с!§7)
+✆ Bought Rabbit! NEW MYTHIC {rabbit} ({0} and {1}x c/s!)	§a✆ Кролика куплено! §d§lНОВИЙ §d§lМІФІЧНИЙ §d{rabbit} §7(§6{0} §7і §6{1}x шок./с!§7)
+✆ Bought Rabbit! NEW DIVINE {rabbit} ({0} and {1}x c/s!)	§a✆ Кролика куплено! §d§lНОВИЙ §b§lБОЖЕСТВЕННИЙ §b{rabbit} §7(§6{0} §7і §6{1}x шок./с!§7)
+Now Playing: {known} ({known2})	Зараз грає: §a{known} §8({known2})
+Now Playing: {known} ({any})	Зараз грає: §a{known} §8({any})
+Selected Yaw: {0}	Вибраний поворот: {0}
+Selected Pitch: {0}	Вибраний нахил: {0}
+{any} slid into the lobby!	{any} §6залітає в лобі!
+>>> {any} slid into the lobby! <<<	§b>§c>§a> {any} §6залітає в лобі! §a<§c<§b<
+Unknown command. Type "/help" for help. ({any})	Невідома команда. Введи "/help", щоб отримати допомогу. ({any})
+You sent a friend request to {any}! They have 5 minutes to accept it!	Запит у друзі надіслано: {any}! На прийняття є 5 хвилин!
+You are now friends with {any}	Тепер ви друзі з гравцем {any}
+{0} kills (Top {1})	{0} вбивств (топ {1})
+{0} contributions (Top {1})	{0} внесків (топ {1})
+You were awarded {0} Bingo Points as a bonus	Тобі нараховано {0} очок Бінго як бонус
+You completed all {0} goals for the {any} Bingo Event!	Виконано всі {0} цілей Бінго ({any})!
+SkyBlock Bingo - {any} {0}	Бінго SkyBlock — {any} {0}
+Hoppity's Hunt #{0} Stats	Статистика Полювання Хоппіті #{0}
+You found {0}/{1} Chocolate Meal Eggs.	Знайдено шоколадних яєць: {0}/{1}.
+Unique Rabbits: {0}	Унікальні кролики: {0}
+Duplicate Rabbits: {0}	Дублікати кроликів: {0}
+You spent {any} in the Chocolate Factory.	Час у Шоколадній фабриці: {any}.
+{0} gold medals	{0} золотих медалей
+{0} silver medals	{0} срібних медалей
+{0} bronze medals	{0} бронзових медалей
+RARE CROP! {item} (automatically donated)	§6§lРІДКІСНИЙ ВРОЖАЙ! {item} §7(передано автоматично)
+Attracts: {known}, {known2}	§7Приваблює: §6{known}§7, §6{known2}
+ {0} Bonus Pests spawned!	§7З'явилося бонусних шкідників: §2 {0}§7!
+Click to teleport to Plot - {0}!	§eНатисни, щоб телепортуватися на §aділянку §7- §b{0}§e!
+ The Garden {any}	 Сад {any}
+Coop ({0})	§b§lКооп §f({0})
+{any} (Offline {0}d)	{any} §7(не в мережі {0} дн.)
+{any} (Offline {0}d+)	{any} §7(не в мережі {0}+ дн.)
+Quarry. Bring {0} Tasty Mithril to him at the Dwarven Village!	Бастіону. Принеси йому {0} смачного мітрилу в Гномське село!
+Bring {0} personally and you'll receive extra rewards.	Принеси {0} особисто, і отримаєш додаткові нагороди.
+✔ {any} - {0} kills	✔ {any} — {0} вбивств
+✔ {any} - {0} contributions	✔ {any} — {0} внесків
+{npc} will leave your Garden and	{npc} §7покине твій §aСад §7і
+{npc} will leave your Garden	{npc} §7покине твій §aСад
+{npc} will leave your	{npc} §7покине твій
+You unlocked a  {known} on your {item}!	§aВідкрито §2 {known} §aна предметі {item}§a!
+Analyzer gives {0} more Brass per	§eврожаю §7дає на §a{0} §7більше §cлатуні §7за
+Blooming: in {any} 	Цвітіння§f: §dчерез {any} 
+Blooming: for {any} 	Цвітіння§f: §dще {any} 
+[Bazaar] You don't have enough inventory space to fit all of those items! ({0})	§6[Базар] §cВ інвентарі не вистачає місця для всіх цих предметів!§7 ({0})
+Hitman Rabbit! NEW COMMON {rabbit} ({0} and {1}x c/s!)	§cКролик-кілер! §d§lНОВИЙ §f§lЗВИЧАЙНИЙ §f{rabbit} §7(§6{0} §7і §6{1}x шок./с!§7)
+Hitman Rabbit! NEW UNCOMMON {rabbit} ({0} and {1}x c/s!)	§cКролик-кілер! §d§lНОВИЙ §a§lНЕЗВИЧАЙНИЙ §a{rabbit} §7(§6{0} §7і §6{1}x шок./с!§7)
+Hitman Rabbit! NEW RARE {rabbit} ({0} and {1}x c/s!)	§cКролик-кілер! §d§lНОВИЙ §9§lРІДКІСНИЙ §9{rabbit} §7(§6{0} §7і §6{1}x шок./с!§7)
+Hitman Rabbit! NEW EPIC {rabbit} ({0} and {1}x c/s!)	§cКролик-кілер! §d§lНОВИЙ §5§lЕПІЧНИЙ §5{rabbit} §7(§6{0} §7і §6{1}x шок./с!§7)
+Hitman Rabbit! NEW LEGENDARY {rabbit} ({0} and {1}x c/s!)	§cКролик-кілер! §d§lНОВИЙ §6§lЛЕГЕНДАРНИЙ §6{rabbit} §7(§6{0} §7і §6{1}x шок./с!§7)
+Hitman Rabbit! NEW MYTHIC {rabbit} ({0} and {1}x c/s!)	§cКролик-кілер! §d§lНОВИЙ §d§lМІФІЧНИЙ §d{rabbit} §7(§6{0} §7і §6{1}x шок./с!§7)
+Hitman Rabbit! NEW DIVINE {rabbit} ({0} and {1}x c/s!)	§cКролик-кілер! §d§lНОВИЙ §b§lБОЖЕСТВЕННИЙ §b{rabbit} §7(§6{0} §7і §6{1}x шок./с!§7)

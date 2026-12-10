@@ -1,0 +1,2549 @@
+# Описи предметів без окремої теми: здібності, бонуси, стати.
+
+* Soulbound *	§8§l* §8Прив'язаний до душі §8§l*
+* Co-op Soulbound *	§8§l* §8Прив'язаний до душі (кооп) §8§l*
+Reforge Stone	Камінь перекування
+Brewing Ingredient	Інгредієнт для зілля
+Basic Brew	Базове зілля
+Only one deployable buff applies.	Діє лише один розгортаний бонус.
+Multiple sacks sum their capacity!	Місткість кількох мішків додається!
+Boots	Чоботи
+Leggings	Поножі
+Sword	Меч
+Bow	Лук
+Armor	Броня
+Helmet	Шолом
+Breaking Power {0}	Сила руйнування {0}
+This skin can only be applied to	Цей скін можна застосувати лише до
+Item skins give your gear a fresh	Скіни предметів надають спорядженню
+new look! Apply them just like an	свіжого вигляду! Застосовуються так само, як
+enchant book using the anvil.	книга зачарувань, через ковадло.
+This skin can be applied to Backpacks.	§7Цей скін можна застосувати до §aРюкзаків§7.
+This skin will allow you to swap	Цей скін дозволяє перемикати
+This skin is swappable between {0}	§7Цей скін можна перемикати між §a{0}
+▶ This skin is swappable between {0}	§8▶ §7Цей скін можна перемикати між {0}
+This skin adapts to the day-night	Цей скін змінюється разом із циклом
+Changes the color of an armor piece	Змінює колір частини броні
+Animates the color of an armor piece	Анімує колір частини броні
+Furniture can be placed on your	Меблі можна ставити на своєму
+world. Some furniture is interactable	світі. З деякими меблями можна взаємодіяти,
+while some are purely cosmetic.	а деякі суто декоративні.
+Decorate your island with this	Прикрась свій острів цією
+Apply this rune to bows or fuse two	Застосуй цю руну до луків або сплав дві
+Apply this rune to boots or fuse two	Застосуй цю руну до чобіт або сплав дві
+Apply this rune to weapons or fuse	Застосуй цю руну до зброї або сплав
+two together at the Runic Pedestal!	дві разом на Рунічному постаменті!
+together at the Runic Pedestal!	разом на Рунічному постаменті!
+Grants the following stats that scale	Дає такі стати, що залежать
+Consume this item to add its	Спожий цей предмет, щоб додати його
+destination to your Fast Travel	пункт призначення до Швидкого переміщення
+options.	варіантів.
+Placing this item on your private	Якщо поставити цей предмет на своєму
+island will create a portal to the	острові, з'явиться портал до
+The portal will spawn facing you on	Портал з'явиться обличчям до тебе на
+the block you click on.	блоці, по якому ти натиснеш.
+Holds various items obtained from	Вміщує різні предмети, отримані з
+directly into your sacks.	одразу у твої мішки.
+Obtained very rarely from slaying	Дуже рідко випадає з
+mobs.	мобів.
+blocks.	блоків.
+seconds.	секунд.
+stronger.	сильнішим.
+against them.	проти них.
+spells.	заклинання.
+installed.	встановлено.
+joined.	приєднався.
+This item will vanish from your	Цей предмет зникне з твого
+Can be applied once.	Можна застосувати один раз.
+Increase the damage you deal with	Збільшує шкоду, яку ти завдаєш
+Reduces the damage you take from	Зменшує шкоду, яку ти отримуєш від
+Increases melee damage dealt by	Збільшує шкоду ближнього бою на
+Increases damage dealt by {0}	§7Збільшує завдану шкоду на §a{0}
+Increases bow damage by {0}.	§7Збільшує шкоду з лука на §a{0}§7.
+Obtained in Year {0}.	§7Отримано в §fРоці {0}§7.
+Invite your friends to share a slice	Запроси друзів розділити шматочок
+Mixins provide a buff that can be	§7Мікстури дають бонус, який можна
+added to God Potions in a brewing	§7додати до §cБожественного зілля §7у варильній
+stand and lasts for the full duration.	§7стійці; він діє весь час.
+The duration of Mixins can be stacked!	Тривалість мікстур підсумовується!
+Use this item in place of an	Використовуй цей предмет замість
+Awkward Potion for certain	Незграбного зілля для деяких
+potions.	зіль.
+A device that can be used to contact	Пристрій, яким можна зв'язуватися
+Potion Bag	Сумка для зілля
+Reforge Item	Перекувати предмет
+Reforge Anvil	Ковадло перекування
+Enchant Item	Зачарувати предмет
+Enchantment Table	Стіл зачарувань
+Upgrade Item	Покращити предмет
+Deals {0} damage to  Wither mobs.	§7Завдає на §c{0} §7більше шкоди мобам типу §8 Візер§7.
+Teleport {0} blocks ahead of you	§7Телепортує на §a{0} блоків§7 вперед,
+dealing {0} damage to nearby	§7завдаючи §c{0} §7шкоди ворогам
+enemies. Also reduces your damage	§7поблизу. Також зменшує отримувану
+taken and grants an absorption	§7шкоду й дає щит поглинання
+shield for {0} seconds.	§7на §e{0} секунд§7.
+This weapon lets you absorb {0} of	§7Ця зброя дозволяє поглинути §c{0} §7від
+the basic combat stats of any	§7базових бойових статів будь-якої
+weapon.	§7зброї.
+Each strike of this weapon has its	§7Шкода від кожного удару цієї зброї
+enemy's max Health. This weapon	§7макс. здоров'я ворога. Ця зброя
+cannot cause a fatal blow.	§7не може завдати смертельного удару.
+Can be thrown at Enemies to tag	§7Можна кинути у §cворогів§7, щоб позначити
+them. Grants {0} Magic Find when a	§7їх. Дає §b{0} Магічної удачі§7, коли
+tagged Enemy is killed.	§7позначеного §cворога §7вбито.
+Cocooned enemies will quickly hatch, and can be	§7Вороги в коконі швидко вилуплюються, і їх можна
+killed again.	§7вбити знову.
+An eye torn from the Primordial Brood sits dead	Око, вирване з Первісного Виводку, сидить у самому
+center, patiently observing. Are you truly the	центрі й терпляче спостерігає. Чи справді
+Creatures is reduced by {0} and	§cістот§7 зменшується на §a{0}§7, а
+damage dealt is increased by {0}x.	§7завдана їм шкода збільшується в §c{0}x§7.
+ Critters lose stamina {0} faster.	§a Звірята §7втрачають витривалість на §2{0} §7швидше.
+ > to switch tools!	 >§8 щоб змінити інструмент!
+You can have multiple SkyBlock	У тебе може бути кілька профілів
+profiles at the same time.	SkyBlock одночасно.
+Each profile has its own island,	Кожен профіль має свій острів,
+inventory, quest log...	інвентар, журнал завдань...
+Play with friends using /coopadd <name>!	Грай із друзями через /coopadd <нік>!
+SkyBlock. Collect more of an item to	SkyBlock. Збирай більше предмета, щоб
+unlock rewards on your way to	відкривати нагороди на шляху до
+becoming a master of SkyBlock!	звання майстра SkyBlock!
+Fight mobs and special bosses to	Бийся з мобами й особливими босами, щоб
+Find items for sale by players	§7Знаходь предмети, які продають гравці,
+You don't have any ongoing orders.	У тебе немає активних замовлень.
+◆ Missing enchantments:	◆ Відсутні зачарування:
+◆ Not maxed enchantments:	◆ Зачарування не на максимумі:
+Music Rune	Руна музики
+Join a random game.	Приєднатися до випадкової гри.
+Crazy fun minigames to play with	Шалено веселі мініігри, щоб грати з
+SkyBlock has finally arrived on	SkyBlock нарешті з'явився на
+Hypixel! Play with friends (or solo!),	Hypixel! Грай із друзями (або соло!),
+build your private islands and	будуй власні острови та
+This is a true hardcore experience,	Це справжній хардкор,
+not recommended for new players.	новачкам не радимо.
+Power of the Resistance	Сила Спротиву
+Efficient training	Ефективне тренування
+Static Charge	Статичний заряд
+Absolute Unit	Справжній здоровань
+Bat Powers Activate!	Сили кажана, активуйтеся!
+Starpower	Зоряна сила
+Armor of the Pack	Броня зграї
+Overflow Mana	Надлишок мани
+Friendship is Power	Дружба — це сила
+Block Damage	Блокування шкоди
+Bad Health	Погане здоров'я
+Speed Boost	Прискорення
+Stun Potion	Зілля оглушення
+Absorption Potion	Зілля поглинання
+Stats	Характеристики
+Soulward	Захист душі
+Brute Force	Груба сила
+Damage Boost	Посилення шкоди
+Sheer Force	Чиста сила
+Item Upgrades	Покращення предметів
+Reforges	Рефоржі
+Enchantments	Зачарування
+Reforge Stones	Камені рефоржу
+Power Stones	Камені сили
+Upgrade Fragments	Фрагменти покращень
+Ability Scrolls	Сувої здібностей
+Master Stars	Майстер-зірки
+Unlocked by {0} of SkyBlock players!	Відкрили {0} гравців SkyBlock!
+You have {0} items to claim!	У тебе {0} предметів, які можна забрати!
+Animal mobs.	§aтварин§7.
+Arthropod mobs.	§4членистоногих§7.
+Ender mobs.	§5ендер-мобів§7.
+Magmatic mobs.	§cмагматичних мобів§7.
+Skeletal mobs.	§fскелетів§7.
+Undead mobs.	§2нежиті§7.
+Critter mobs.	§aзвірят§7.
+Cubic mobs.	§aкубічних мобів§7.
+Construct mobs.	конструктів.
+Speed IV ({0}:{1})	§9Швидкість IV §f({0}:{1})
+Strength IV ({0}:{1})	§4Сила IV §f({0}:{1})
+Wisp's Ice-Flavored Water I ({0}:{1})	§bКрижана вода Віспа I §f({0}:{1})
+Your Salts last {0} longer.	Твої солі діють на {0} довше.
+Heals for {0} every second.	Лікує на {0} щосекунди.
+Critter Safari.	§2сафарі звірят§7.
+Special Zealots.	§dособливих фанатиків§7.
+Queen Ants.	§5королев мурах§7.
+Ender Nodes.	§5ендер-нод§7.
+Crit Damage.	§9шкоди криту§7.
+Defense.	§aзахисту§7.
+True Defense.	§fсправжнього захисту§7.
+Speed.	§fшвидкості§7.
+Fortune.	§6фортуни§7.
+Grants a {0} chance to find an	Дає {0} шансу знайти
+Grants a {0} chance to get a	Дає {0} шансу отримати
+Grants a {0} chance to instantly	Дає {0} шансу миттєво
+Grants a {0} chance to obtain a	Дає {0} шансу отримати
+Grants a {0} chance to spawn an	Дає {0} шансу викликати
+Grants a {0} discount on starting	Дає знижку {0} на початок
+Grants {0} of absorption.	Дає {0} поглинання.
+Has a {0} chance not to consume	Має {0} шансу не витратити
+Mob attacks have a {0} chance to	Атаки мобів мають {0} шансу
+Mobs are {0} more likely to drop	З мобів на {0} частіше випадає
+When hit, your next hit deals {0}	Коли тебе вдарили, наступний твій удар завдає {0}
+When you haven't been damaged in	Коли тебе не били протягом
+by {0}.	§7на §a{0}§7.
+Bite Rune	Руна укусу
+Couture Rune	Руна кутюр
+Darkness Within Rune	Руна внутрішньої темряви
+Explosifall Rune	Руна вибухопаду
+Fiery Burst Rune	Руна вогняного вибуху
+Flowing Fall Rune	Руна плинного падіння
+Grand Leaf-ing Rune	Руна великого листопаду
+Lavatears Rune	Руна лавових сліз
+Pestilence Rune	Руна мору
+Snake Rune	Руна змії
+Spirit Rune	Руна духу
+Deal {0}➜{1} more damage to mobs.	Завдаєш на {0}➜{1} більше шкоди мобам.
+Grants a {0} chance to find	Дає {0} шансу знайти
+{0} weapon damage for {1}s on use	{0} шкоди зброї на {1}с при використанні
+special Zealot by {0}.	особливого фанатика на {0}.
+Take {0} less damage from	Отримуєш на {0} менше шкоди від
+Gain {0} damage for every	Отримуєш {0} шкоди за кожні
+• Grants {0} base mana regen.	• Дає {0} базового відновлення мани.
+• Heal others for {0}❤ per second.	• Лікуєш інших на {0}❤ за секунду.
+players within {0} blocks.	гравців у радіусі {0} блоків.
+Place an orb for {0}m buffing up to {1}	Постав сферу на {0}хв, яка посилює до {1}
+This backpack has {0} slots.	Цей рюкзак має {0} слотів.
+Increases all Combat Stats by {0}.	§7Збільшує всі §cбойові §7характеристики на §a{0}§7.
+attract mobs {0} faster.	приваблює мобів на {0} швидше.
+Heal {0}❤ per second for {1}s.	Лікує на {0}❤ за секунду протягом {1}с.
+Starting at {0} HP	Починаючи з {0} здоров'я
+Deal {0} damage to Endermen.	Завдаєш {0} шкоди ендерменам.
+Endermen.	ендерменів.
+for {0}s.	на {0}с.
+Heal {0}❤ every {1}s while worn.	Лікує на {0}❤ кожні {1}с, поки вдягнено.
+Mana Pool	Запас мани
+Enchanted Agronomy Sack	Зачарований агрономічний мішок
+Runes Sack	Мішок рун
+Enchanted Combat Sack	Зачарований бойовий мішок
+Skin Preview Swapper	Перемикач перегляду скінів
+Armor Sets	Сети броні
+Active Effects	Активні ефекти
+Stats & Equipment	Характеристики й спорядження
+Your Stats Breakdown	Розбивка твоїх характеристик
+Loading...	Завантаження...
+Are you that interested in this	Тебе настільки цікавить цей
+product, you want to see a bunch of	товар, що хочеш побачити купу
+You don't have any ongoing orders	У тебе немає активних замовлень
+for these products.	на ці товари.
+transactions and graphs for each	угоди й графіки для кожного
+product.	товару.
+enchanted recipes.	зачаровані рецепти.
+This spritely creature flutters	Ця жвава істота пурхає
+unseen, its delicate touch leaves a	непомітно, а її ніжний дотик лишає
+trace of frost on leaves and skin	слід інею і на листі, і на шкірі
+alike.	однаково.
+Increases damage dealt to	Збільшує шкоду по
+{0} stronger.	{0} сильніші.
+{0} Armor	{0} броні
+Their streamlined bodies allow them	Обтічне тіло дозволяє їм
+to make quick, agile turns, escaping	швидко й спритно розвертатися, легко
+threats with ease.	тікаючи від небезпек.
+treasures.	скарби.
+What else is the ocean if not the	Чим є океан, як не
+largest, deepest, most bountiful	найбільшим, найглибшим і найщедрішим
+Earn {0} XP Orbs from killing mobs.	Отримуєш {0} сфер досвіду за вбивство мобів.
+arrows through the water with	стріли крізь воду зі
+deadly precision, their attacks swift	смертельною точністю, а їхні атаки швидкі
+and silent.	й безшумні.
+These undead creatures are known	Ці неживі істоти відомі
+for their resilience, shrugging off	своєю витривалістю: вони не помічають
+attacks that would fell lesser	ударів, які звалили б слабших
+Once enough of them amass, they	Коли їх збирається досить, вони
+can cause widespread destruction	можуть спричинити масові руйнування
+and famine.	й голод.
+Known for their agile movements,	Відомі своїми спритними рухами,
+they dart between submerged roots	вони шмигають між затопленим корінням
+and plants with ease.	і рослинами.
+Tepids can only survive in waters of	Тепидики виживають лише у воді
+a very specific temperature, hence	дуже певної температури, тому
+them being exclusive to the Critter	водяться тільки в озері
+Safari's lake.	сафарі звірят.
+Ants are incredibly strong, being	Мурахи неймовірно сильні:
+able to carry around {0}x their own	вони можуть нести вагу, що в {0} разів
+body weight.	більша за їхню власну.
+items.	предмети.
+◼ Potions	◼ Зілля
+◼ Skins	◼ Скіни
+◼ Runes	◼ Руни
+Consume this potion to receive an	Випий це зілля, щоб отримати
+assortment of positive potion effects!	§7набір корисних §dефектів зілля§7!
+The duration of God Potions can be stacked!	Тривалість Божественних зілль сумується!
+Increases the chances of triggering	Збільшує шанс спрацювання
+Glacial Bonus	Льодовиковий бонус
+Lustrous Bonus	Блискучий бонус
+Auspicious Bonus	Сприятливий бонус
+Refined Bonus	Вишуканий бонус
+Fleet Bonus	Швидкісний бонус
+Fabled Bonus	Легендарний бонус
+Find items by name, type, lore, or	Шукай предмети за назвою, типом, описом чи
+enchants.	зачаруваннями.
+machine.	машини.
+If you obtain {0} unique books you can	§7Коли збереш §a{0} різних §7книг,
+consume this item to permanently gain:	§7можеш використати цей предмет і назавжди отримати:
+You may only gain this bonus once!	Цей бонус можна отримати лише раз!
+This item can be reclaimed! Use	Цей предмет можна повернути! Введи
+/reclaim to take back what's	§e/reclaim§c, щоб забрати те, що
+damage.	шкоди.
+Place it down next to water.	Постав біля води.
+Automatically smelts broken blocks	Автоматично переплавляє зламані блоки
+into their smelted form.	у переплавлену форму.
+reduced by {0}.	зменшено на {0}.
+multiply it by x{0}.	помнож на x{0}.
+Witch by {0}.	§5відьми§7 на §a{0}§7.
+to {0} blocks away.	на відстань до {0} блоків.
+Holds most commonly dropped Runes	§7Містить найчастіші §5руни
+{0} seconds.	{0} секунд.
+second.	секунду.
+enemies.	ворогів.
+often.	частіше.
+Fruitful Bonus	Плідний бонус
+Heated Bonus	Нагрітий бонус
+Scraped Bonus	Вишкрябаний бонус
+in your inventory.	у твоєму інвентарі.
+Inserts your inventory items into	Вкладає предмети з інвентарю в
+{0} base weapon damage for every	{0} базової шкоди зброї за кожен
+lasts {0}s each time you kill a mob.	триває {0}с щоразу, коли вбиваєш моба.
+Trunk Efficiency	Ефективність хобота
+Increases Combat Stats by {0}	§7Збільшує §cбойові характеристики §7на §a{0}
+all sources.	усіх джерел.
+Reduces fall damage by {0}.	Зменшує шкоду від падіння на {0}.
+player within {0} blocks, up to {1}	гравця в радіусі {0} блоків, до {1}
+players.	гравців.
+Gain buffs for combo kills. Effects	Отримуєш бонуси за серії вбивств. Ефекти
+stack as you increase your combo.	складаються зі зростанням комбо.
+Swaps this helmet's skin through {0}	Перемикає скін цього шолома між §a{0}
+(Max {0} Defense)	(Макс. {0} захисту)
+These ethereal beings can create	Ці ефірні істоти можуть створювати
+dense fog, obscuring vision and	густий туман, що застує зір і
+muffling sound.	глушить звуки.
+They have a unique symbiotic	Вони мають унікальний симбіотичний
+relationship with the swamp flora,	зв'язок з болотними рослинами
+helping to keep the water clean and	й допомагають тримати воду чистою і
+clear.	прозорою.
+These spectral creatures are	Ці примарні істоти —
+remnants of lost souls.	залишки загублених душ.
+Seldom seen, always heard.	Рідко видно, завжди чути.
+These enderman-like creatures are	Ці схожі на ендерменів істоти
+fiercely territorial, defending their	люто бережуть свою територію, захищаючи
+domain with swift, shadowy strikes.	володіння швидкими тіньовими ударами.
+Coralots have a unique ability to	Коралоти мають унікальну здатність
+regenerate lost limbs, making them	відрощувати втрачені кінцівки, тож вони
+resilient survivors in their colorful	витривалі мешканці свого барвистого
+habitat.	середовища.
+gain extra Chums.	отримати додаткову приманку.
+A silent tiller revered for its unseen	Тихий орач, якого шанують за непомітну,
+but vital role in the life cycle of the	але життєво важливу роль у колообігу
+These undead creatures are driven	Цих неживих істот жене
+by an insatiable greed, forever	ненаситна жадібність, і вони вічно
+seeking out precious metals and	шукають дорогоцінні метали й
+jewels.	коштовності.
+This unusual blaze confounds its	Цей незвичайний іфрит збиває з пантелику
+enemies with its disorienting	ворогів своїм оманливим
+unexpected angles.	несподіваних боків.
+A particularly large and intimidating	Особливо великий і грізний
+beetle, though it spends most of its	жук, хоча здебільшого він
+time fighting other Stag Beetles.	б'ється з іншими жуками-оленями.
+Has an adventurous spirit and can	Має дух шукача пригод, тож його
+thus be found just about anywhere.	можна знайти майже будь-де.
+Born blind, Flitters often spend their	Флітери народжуються сліпими й часто все
+entire lives flying in the same	життя летять в одному
+direction. Because of this, they can	напрямку. Тому вони можуть
+end up just about anywhere.	опинитися майже будь-де.
+Lets you solve a puzzle.	Дає розв'язати головоломку.
+Store global items you can access	Зберігай предмети, доступні
+anywhere in your ender chest.	звідусіль, в ендер-скрині.
+Unlock more Ender Chest pages in	Відкривай більше сторінок ендер-скрині в
+Place backpack items in these slots	Клади рюкзаки в ці слоти,
+to use them as additional storage	щоб мати додаткове сховище,
+that can be accessed anywhere.	доступне звідусіль.
+Shoot a skull that deals {0} damage.	Вистрілює черепом, що завдає {0} шкоди.
+Reduces the cooldown of Guided	Скорочує перезарядку керованих
+Sheep by {0} seconds, and prevents	§7овець на §6{0} §7секунд і не дає
+randomly while holding this item.	випадково, поки тримаєш цей предмет.
+Angers all monsters in a {0} block	Розлючує всіх монстрів у радіусі {0}
+range, consuming {1} of your max	блоків, витрачаючи {1} твого макс.
+mana and causing them to run	запасу мани, і вони біжать
+towards you.	до тебе.
+Reduces the ability mana cost of this	Зменшує вартість мани здібності цього
+item by {0}.	предмета на {0}.
+Creates a veil of fire around you for {0}s,	Створює навколо тебе вогняну завісу на {0}с,
+dealing {0} damage per second to mobs	§7яка завдає §c{0} §7шкоди за секунду мобам
+within.	всередині.
+Throw the bone a short distance,	Кидає кістку на коротку відстань,
+dealing the damage an arrow would.	завдаючи шкоди, як від стріли.
+Deals double damage when coming	§7Завдає §cподвійної шкоди§7, коли
+back. Pierces up to {0} foes.	§7повертається. Пробиває до §e{0} §7ворогів.
+Your arrows have a {0} chance to	Твої стріли мають {0} шансу
+bounce to another target after it	відскочити в іншу ціль після того, як
+hits something.	у щось влучать.
+Monsters you kill while you have this item will	Монстри, яких ти вбиваєш із цим предметом,
+drop their soul. You can click on their souls	лишають свою душу. Клацни по душі
+on the ground using this item to absorb them	на землі цим предметом, щоб поглинути її
+and then spawn them to fight by your side.	і потім викликати бійця на свій бік.
+Mana cost is based on the power of the	Вартість мани залежить від сили
+{0} Second Cooldown	Перезарядка {0} с
+Increases all explosion damage dealt by {0}.	Збільшує всю шкоду від вибухів на {0}.
+Shoot an extra arrow dealing {0} of the	Випускає додаткову стрілу, що завдає {0}
+first arrow's damage.	шкоди першої стріли.
+Targets hit take {0} fire damage	Цілі отримують {0} шкоди від вогню
+mobs by {0}.	мобам на {0}.
+Saves arrows {0} of the time when	Зберігає стріли в {0} випадків, коли
+you fire your bow.	стріляєш із лука.
+Shoot an enhanced shot, healing you	Посилений постріл, що лікує тебе
+for {0}❤ Health on hit.	на {0}❤ здоров'я при влучанні.
+take priority in your quiver.	пріоритет у сагайдаку.
+Strongly believes he will become the	Свято вірить, що колись стане
+Lord one day. Subject of mockeries,	Володарем. Предмет кпинів,
+even from his disciples.	навіть від власних учнів.
+specializes in animals. Calls himself a	спеціалізується на тваринах. Називає себе
+vegetarian, go figure.	вегетаріанцем, от і зрозумій.
+Chomp Bonus	Бонус «Хрум»
+Commemorates your participation in	Пам'ять про твою участь у
+Excavator alongside a Suspicious	§6скам'янілостей §7разом із §9підозрілим
+Scrap to begin the excavation	§9уламком§7, щоб почати
+Allows you to teleport to any teammate! Grants	Дає телепортуватися до будь-кого з команди! Дає
+{0} second of immunity after teleporting,	{0} секунду невразливості після телепорту,
+immunity is cancelled upon dealing damage.	невразливість зникає, щойно завдаєш шкоди.
+Island.	§6острові§7.
+Deal {0} more damage to mobs.	Завдаєш на {0} більше шкоди мобам.
+Lets you break fire pillars {0}	Дає ламати вогняні стовпи в {0}
+Kill Blazes to gain defense against	Вбивай іфритів, щоб отримати захист від
+them and demons.	них і демонів.
+Blazes.	§6іфритів§7.
+Marks your location and teleport back there	Позначає твоє місце й телепортує тебе туди
+after {0}s.	через {0}с.
+Soulflow costs from abilities are	Витрати потоку душ на здібності
+drained from your internalized ⸎.	беруться з твого засвоєного ⸎.
+When leaving combat, convert up to	Виходячи з бою, перетворює до
+Mana.	§3мани§7.
+Healing Wands heal {0}.	Жезли зцілення лікують на {0}.
+Kill Zombies to accumulate defense	Вбивай зомбі, щоб накопичувати захист
+{0} to all other mobs.	§c{0} §7до всіх інших мобів.
+Gold's Power	Сила золота
+Thorny Bonus	Колючий бонус
+of your armor pieces.	твоєї броні.
+rarity.	рідкості.
+Sacred Strength	Священна сила
+in your current chain.	у поточному ланцюгу.
+mobs	мобів
+Convert {0} of  Vitality used as 	§7Перетворює §a{0} §7витраченої §4 життєздатності §7на §c
+Adds {0} Fuel to a refuelable	§7Додає §2{0} пального §7до заправного
+Deals {0} damage to  Undead	§7Завдає на §a{0} §7більше шкоди проти §2 немертвих
+Deal {0} damage to  Undead mobs.	§7Завдаєш §a{0} §7шкоди §2 нежиті§7.
+Deal {0}x damage to  Skeletal mobs.	§7Завдаєш §c{0}x §7шкоди §f скелетам§7.
+Deal {0}x damage to  Wither mobs.	§7Завдаєш §c{0}x §7шкоди §8 візер-мобам§7.
+Axolotl and Amphibian Family	§8Родина аксолотлів і амфібій
+Increase damage to  Skeletal mobs	§7Збільшує шкоду §f скелетам
+by {0} {1}.	§7на {0} {1}§7.
+Grants {0}→{1} {2}→{3} ☯	§7Дає {0}→{1} {2}→{3} ☯
+Dyes by {0}.	§cб§6а§eр§aв§7ників на §a{0}§7.
+While in the The End, consume all of your	§7У §dКраю§7 витрачає всю твою
+remaining  Mana and gain the following buffs	§7решту §b мани §7і дає такі бафи
+for every {0} Mana consumed:	§7за кожні §b{0} мани§7:
+- Damage Reduction: {0} (Max {1}, last {2}s)	§8- §7Зменшення шкоди: §a{0} §8(макс. {1}, діє {2}с)
+- Next Hit Damage: {0} (Max {1})	§8- §7Шкода наступного удару: §c{0} §8(макс. {1})
+Endermen when held.	§7ендерменів, поки тримаєш у руці.
+Each shot costs {0} mana more than	§7Кожен постріл коштує на §3{0} мани §7більше, ніж
+the previous, resetting after {0}s of	§7попередній; скидається через §a{0}с §7без
+not firing.	§7стрільби.
+Gain {0} Defense for {1}s and cast vortex of	§7Отримуєш §a{0} захисту §7на §a{1}с§7 і запускаєш вихор
+flames towards enemies, dealing up to	§7полум'я на ворогів, що завдає до
+{0} over {1} seconds.	§c{0}§7 за §a{1}§7 секунд.
+◆ Pestilence Rune II	§2◆ Руна мору II
+Throw your Halberd, damaging all	§7Кидаєш алебарду, ранячи всіх
+enemies in its path, dealing {0} melee	§7ворогів на її шляху на §c{0}§7 шкоди
+damage. Consecutive throws cost {0}x	§7ближнього бою. Кожен наступний кидок коштує §9{0}x
+more mana and deal {0}x more damage	§7більше мани й завдає §c{0}x §7більше шкоди
+than the previous. (max {0}x)	§7за попередній. §8(макс. {0}x)
+ Crits have a chance to deal up to	§9 Крити §7мають шанс завдати до
+{0} more  Damage.	§7на §c{0} §7більше §c шкоди§7.
+Wand heals don't stack.	§8Лікування жезлів не сумується.
+Up to {0} from buckets!	§8До {0} з відер!
+Materializes Ice in your inventory	§7Створює §fлід §7у твоєму інвентарі,
+whenever you catch something.	§7щоразу, коли щось ловиш.
+If incoming  Damage would hit for	§7Якщо вхідна §c шкода §7має зняти
+at least half of your  Max Health,	§7щонайменше половину твого §c макс. здоров'я§7,
+Deal {0}x damage against 	§7Завдаєш §a{0}x §7шкоди проти §4
+On coming back, burn enemies within {0} blocks	§7Повернувшись, §6підпалює §7ворогів у радіусі §b{0} §7блоків
+and set your  Health to HALF of what it was.	§7і встановлює твоє §c здоров'я §7на ПОЛОВИНУ від того, що було.
+The burn deals {0} of ALL damage you dealt	§6Підпал §7завдає §c{0} §7від УСІЄЇ твоєї шкоди
+within the {0}s, spread over {1}s.	§7за ці §a{0}с§7, розподіленої на §6{1}с§7.
+Releases a horde of evil bats. Take {0}	§7Випускає орду злих кажанів. Втрачаєш §c{0}
+This item is Undead !	§2Цей предмет — нежить !
+Gain {0} against  Undead mobs.	§7Отримуєш §a{0} §7проти §2 нежиті§7.
+Heal {0}❤ on  Undead mob kills.	§7Відновлює §c{0}❤ §7за вбивство §2 нежиті§7.
+Enrage for {0}s gaining {1} Speed, {2}	§7Лютуєш §a{0}с§7, отримуючи §f{1} швидкості§7, §c{2}
+Damage, and {0} Strength.	§cшкоди§7 і §c{0} сили§7.
+Buffs Transmission abilities, granting	§7Посилює здібності телепортації, даючи
+Increases your odds to find a	§7Збільшує шанс знайти
+Before death, become immune and	§7Перед смертю стаєш §eневразливим §7і
+On {0}th melee strike, ignite mobs,	§7На {0}-му ударі ближнього бою §6підпалює §7мобів,
+Increases Combat stats by {0} while	§7Збільшує §cбойові §7характеристики на §a{0}§7, коли ти
+Gain {0} Defense for every {1} 	§7Отримуєш §a{0} захисту §7за кожні {1} §f
+Gain {0} Health for every {1} 	§7Отримуєш §c{0} здоров'я §7за кожні {1} §a
+Bathing in it heals {0}❤ now and	§7Купання в ньому лікує §c{0}❤ §7одразу і
+{0}❤/s for {1}s.	§c{0}❤§7/с протягом §a{1}с§7.
+Gives {0} Strength to players	§7Дає §c{0} сили §7гравцям
+Potions and Mixins by {0}.	§cзілля §7і §cміксинів §7на §a{0}§7.
+Strength for {0}s. (Max {1}	§cсилу §7на §a{0}с§7. (Макс. {1}
+Strength).	§cсили§7).
+Your Critter Capsules are {0} more	§7Твої §cкапсули для звірят §7на §a{0} §7частіше
+likely to catch  Critters.	§7ловлять §a звірят§7.
+Aquatic mobs.	§9водних мобів§7.
+Wither mobs.	§8візер-мобів§7.
+Elusive mobs.	§dневловимих мобів§7.
+Frozen mobs.	§bзамерзлих мобів§7.
+Glacial mobs.	§bльодовикових мобів§7.
+Humanoid mobs.	§eгуманоїдів§7.
+Shielded mobs.	§eмобів зі щитом§7.
+Subterranean mobs.	§6підземних мобів§7.
+Convert {0} of  Mana used as 	§7Перетворює §a{0} §7витраченої §b мани §7на §a
+Defense for {0}s.	§aзахист §7на §a{0}с§7.
+Upon hitting a monster, it becomes	§7Коли б'єш монстра, він
+slowed by {0}.	§7сповільнюється на §a{0}§7.
+Killing mobs grants {0} Strength	§7Вбивство мобів дає §c{0} сили
+for {0}s to all players staying within	§7на §a{0}с §7усім гравцям у межах
+{0} blocks of where they died. Stacks	§a{0} §7блоків від місця їхньої смерті. §8Складається
+up to {0} times.	§8до {0} разів.
+Spiders.	§4павуків§7.
+Magma Fields.	§cМагмових полях§7.
+Each stack grants {0} Damage and {1}	§7Кожен заряд дає §c{0} шкоди§7 і §b{1}
+At {0} stacks shoot {1} arrows that deal {2}	§7На §c{0}§7 зарядах випускаєш §a{1}§7 стріл, що завдають §c{2}
+Calcified Bonus	§9Скам'янілий бонус
+ Timid mobs have a {0} chance to	§e Полохливі §7моби мають §a{0} §7шансу
+remain still instead of fleeing.	§7завмерти замість того, щоб утекти.
+Chance for double drops: {0}	§7Шанс §aподвійної §7здобичі: §a{0}
+Chance for double blocks: {0}	§7Шанс §aподвійних §7блоків: §a{0}
+Damage Reduction: {0}	§7Зменшення шкоди: §a{0}
+Stiff Bonus	§9Жорсткий бонус
+Speed Dial	§5 §b§lШвидкий набір
+▶ Normal Enchantments	§6▶ §7Звичайні зачарування
+Unique items that allow you to learn	§7Унікальні предмети, що дають вивчити
+Powers at the Thaumaturgist.	§7Сили в Тауматурга.
+Consume to gain the Cookie Buff for	§7З'їж, щоб отримати §dпечивний баф §7на
+‣ {0} Magic Find	§8‣ §b{0} §7магічної удачі
+A cup of soup from the Communal	§7Чашка супу з §eСпільного
+Stew.	§eрагу§7.
+Found in the Burning Desert.	§7Трапляється в §eПалючій пустелі§7.
+Bring this to Odger at the top of the	§7Принеси це §fОджеру §7на вершину
+the Mountain perks.	§5гори§7.
+Hyper Bonus	§9Гіпербонус
+Grants {0} Speed for {1}s after	§7Дає §f{0} швидкості §7на §a{1}с §7після
+using a Transmission ability.	§7використання здібності §6телепортації§7.
+Shoots balloons that create a large explosion	§7Стріляє кульками, що створюють великий вибух
+on impact, dealing up to {0} damage.	§7при влучанні й завдають до §c{0} §7шкоди.
+After {0}s, all mobs inside are frozen for {1}s.	§7Через §a{0}с§7 усі моби всередині замерзають на §a{1}с§7.
+Shoots {0} arrows at once.	§7Випускає §b{0} §7стріли одночасно.
+Can damage endermen.	§7Може ранити ендерменів.
+Divides your  Crit Chance by {0}!	§cДілить твій §9 шанс криту §cна {0}!
+Can be cast after landing {0} hits.	§7Можна застосувати після §6{0} §7влучань.
+Shoot a beam, penetrating up to {0}	§7Випускає промінь, що пробиває до §e{0}
+The beam always crits.	§7Промінь завжди критує.
+◆ Blood Rune I	§c◆ Руна крові I
+➤ When you run out of  Vitality,	§8➤ §7Коли закінчується §4 життєздатність§7,
+consume all  Vitality and take slight	§7витрачаєш усю §4 життєздатність §7і отримуєш легке
+➤ You cannot attack or regenerate	§8➤ §7Ти не можеш атакувати чи відновлювати
+Vitality while the veil is up.	§4життєздатність§7, поки завіса активна.
+Gain {0}☯ Combat Wisdom towards	§7Отримуєш §3{0}☯ бойової мудрості §7проти
+deactivate. Cooldown is halved on	§7вимкнути. Перезарядка вдвічі коротша при
+The Hex - Your one-stop shop for	§8Гекс — твоя універсальна крамниця
+Enchantments {0}/{1}	§5  §7Зачарування §e{0}§7/§a{1}
+Reforge ✔	§5  §7Перекування §a✔
+Apply Reforges to your item with	§7Перековуй предмет за допомогою
+Reforge Stones or by rolling a	§aкаменів перекування §7або накладаючи
+random reforge.	§bвипадкове §7перекування.
+Ambered Bonus	§9Бурштиновий бонус
+This item already has that reforge!	§cЦей предмет уже має таке перекування!
+Spread like a sickness through the	§8Поширювався, мов хвороба,
+tunnels, sucking the life from	§8тунелями, висмоктуючи життя
+everything it covered.	§8з усього, що вкривав.
+Magical form of diamond.	§8Чарівна форма алмазу.
+It's not actually a star.	§8Насправді це не зірка.
+Stellar Bonus	§9Зоряний бонус
+Apply a random, basic Reforge to the	§7Накладає на предмет випадкове базове
+item, like in the Blacksmith anvil!	§7перекування, як у ковадлі коваля!
+View all Reforges and their effects!	§7Переглянь усі §cперекування §7та їхні ефекти!
+You gain {0}  Pressure Resistance.	§7Отримуєш §a{0} §9 спротиву тиску§7.
+Berries and Island Resources have	§7Ягоди й ресурси острова мають
+resource.	§7ресурс.
+Each block broken consumes {0} Mana.	§7Кожен зламаний блок забирає §b{0} мани§7.
+Increases your chances of finding a	§7Збільшує шанс знайти
+Kill mobs within Families to progress	§7Вбивай мобів із §aродин§7, щоб просуватися
+and earn rewards, including  Magic	§7й отримувати §aнагороди§7, зокрема бонуси §b магічної
+Find bonuses towards mobs in the	§bудачі §7проти мобів цієї
+Family.	§7родини.
+current tier.	§7поточному рівні.
+Abhorrent Zombie stuck between	§7Огидний зомбі, що застряг між
+life and death for an eternity.	§7життям і смертю на цілу вічність.
+ Arthropod	§4 Членистоногі
+Monstrous Spider who poisons	§7Жахливий павук, що отруює
+and devours its victims.	§7і пожирає своїх жертв.
+ Animal	§a Тварини
+Rabid Wolf genetically modified	§7Скажений вовк, генетично змінений
+by a famous mad scientist. Eats	§7відомим божевільним ученим. Їсть
+bones and flesh.	§7кістки й плоть.
+ Ender	§5 Ендер
+A half-vampire, half-thrall,	§7Напіввампір, напівневільник,
+coven in combat.	§7ковен у бою.
+burning desire for destruction.	§7палкою жагою руйнування.
+This boss is still in development!	§7Цей бос ще в розробці!
+Tier I, II, III: {0}☯ Combat Wisdom.	§7Рівні I, II, III: §3{0}☯ бойової мудрості§7.
+Tier IV, Tier V: {0}☯ Combat Wisdom.	§7Рівні IV, V: §3{0}☯ бойової мудрості§7.
+Unlock bonuses by reaching a LVL	§7Відкривай бонуси, досягнувши певного РІВ.
+on the first {0} bosses.	§7на перших {0} босах.
+Earn {0} of any boss's main token	§7Отримуєш §a{0} §7головного жетона будь-якого боса
+drop when slaying its mini-bosses.	§7за вбивство його мінібосів.
+Kill Blazes to spawn the boss!	§eВбивай іфритів, щоб викликати боса!
+{0}/{1}/{2} Boss Health respectively	§c{0}/{1}/{2} здоров'я боса §7відповідно
+every second.	§7щосекунди.
+Splits into two powerful demons.	§7Розділяється на двох могутніх демонів.
+dagger to damage the boss.	§7кинджала, щоб ранити боса.
+Spawns fire pillars.	§7Створює вогняні стовпи.
+Destroy them or die.	§7Знищ їх або загинь.
+At {0} HP and {1} HP	§8На {0} і {1} здоров'я
+Spawns dangerous fire pits which	§7Створює небезпечні вогняні ями,
+you need to dodge.	§7від яких треба ухилятися.
+{0}. Gain LVL from XP	§5{0}. §7Досвід підвищує рівень
+If you're lucky, you may get one	§7Якщо пощастить, можеш отримати
+Blaze boss.	§7боса-іфрита.
+Unlock recipes and collect rare	§7Відкривай рецепти й збирай рідкісну
+drops in order to craft powerful	§7здобич, щоб крафтити могутні
+Kill the boss to gain XP.	§7Вбий боса, щоб отримати досвід.
+Higher tiers reward more XP.	§7Вищі рівні дають більше досвіду.
+More rewards will be added with new	§7Більше нагород з'явиться з новими
+items in the future.	§7предметами в майбутньому.
+At {0}/{1}/{2} HP	§8На {0}/{1}/{2} здоров'я
+Immunity shield dropped by hits	§7Щит невразливості збивається ударами
+regardless of damage.	§7незалежно від шкоди.
+Enderman boss.	§7боса-ендермена.
+Zombie boss.	§7боса-зомбі.
+Spider boss.	§7боса-павука.
+Wolf boss.	§7боса-вовка.
+At {0} HP	§8На {0} здоров'я
+Gabagool.	§5 §dГабагул.
+Usually, the boss will drop Brick	§7Зазвичай бос скидає §cцегляно-
+Red Dye which are used for	§cчервоний барвник§7, з якого крафтять
+Your [Lv1] Bat Stats:	§7Твої характеристики §8[§7Рів.1§8] §fкажана§7:
+Rankings may take some time to	§8Рейтинг може оновлюватися
+refresh.	§8не одразу.
+Loading rankings...	§7Завантаження рейтингу...
+available reward.	§7доступній нагороді.
+Avoid getting in eyes. It’ll hurt!	§7Уникай потрапляння в очі. Буде боляче!
+Dropped by the Brineling in Torrhus	§7Випадає з §aРозсольчика §7в §6каньйоні
+Dropped by the Silkbreeze in	§7Випадає з §6Шовкобриза §7в
+Torrhus Canyon.	§6каньйоні Торрус§7.
+Silkbreeze. It's so soft that it	§8Шовкобриз. Він такий м'який, що
+practically trickles through your	§8буквально протікає крізь
+fingers as you hold it.	§8пальці, коли його тримаєш.
+◆ Music Rune I	§b◆ Музична руна I
+You will be refunded {0}x items.	§7Тобі повернуть §a{0}§7x предметів.
+Set the price per unit that you want.	§7Вкажи бажану ціну за одиницю.
+Up to {0}x the best offer.	§7До §a{0}x §7від найкращої пропозиції.
+Through your adventure, you will	§7Під час пригод ти
+unlock recipes for all kinds of	§7відкриватимеш рецепти всіляких
+special items! You can view how to	§7особливих предметів! Тут можна подивитися, як
+craft these items here.	§7їх крафтити.
+progressed in SkyBlock and earn	§7у SkyBlock і отримуй
+rewards from completing unique	§7нагороди за виконання унікальних
+tasks.	§7завдань.
+Each island has its own series of	§7Кожен острів має власну серію
+Chapters for you to complete!	§bрозділів§7, які можна пройти!
+Complete tasks within a Chapter to	§7Виконуй завдання розділу, щоб
+earn small rewards, or complete	§7отримувати невеликі §6нагороди§7, або проходь
+entire Chapters to earn big ones!	§7розділи повністю заради великих!
+Store global items that you want to	§7Зберігай тут загальні предмети, до яких
+access at any time from anywhere	§7хочеш мати доступ будь-коли й будь-де.
+here.	§7
+Opens the crafting grid.	§7Відкриває сітку крафту.
+make switching activities easy.	§7легко перемикатися між заняттями.
+Teleport to islands you've already	§7Телепортуйся на острови, де ти вже
+visited.	§7бував.
+Upgrade Star on your armor.	§6Зірку покращення §7на твоїй броні.
+withers by {0}.	§7візерів на §c{0}§7.
+Your withers will travel to and	§7Твої візери летять до
+explode on nearby enemies.	§7ворогів поруч і вибухають.
+Upgrades your grappling hook and	§7Покращує твій гак-кішку і
+turns you into a true vigilante!	§7робить тебе справжнім месником!
+You are the hero this world needs.	§8Ти — герой, якого потребує цей світ.
+Grants a {0} chance to rebound {1}	§7Дає §a{0} §7шансу відбити §a{1}
+of damage dealt back at the attacker.	§7шкоди назад у нападника.
+Grants {0} Fear on Great Spook	§7Дає §a{0} §5страху §7на §5Великому переляку
+Lets you spook other players while	§7Дає §8§oлякати §7інших гравців, поки
+worn by punching them with the Great	§7вдягнено, — б'ючи їх §6Посохом
+Spook Staff.	§6Великого переляку§7.
+Monsters at or below your total	§7Монстри з рівнем не вищим за твій загальний
+Fear level will run away from you.	§7рівень §5страху §7тікатимуть від тебе.
+Obtained during the Alchemist	§7Отримується під час §5алхімічного
+Each stack grants {0} Swing Range	§7Кожен заряд дає §e{0} дальності замаху
+At {0} stacks swipe in a random direction	§7На §c{0}§7 зарядах б'єш у випадковому напрямку
+path.	§7на шляху.
+ℏ Heal {0} more from wands.	§8ℏ §7Лікуєшся на §a{0} §7більше від жезлів.
+Grants immunity to trampling crops.	§7Дає імунітет до витоптування посівів.
+This slot is ready to be equipped.	§7Цей слот готовий до спорядження.
+Obtained from: Alan and Vinesap	§7Здобувається з: §bАлан §7і §aВайнсеп
+inventory to add it to your toolkit!	§7інвентарі, щоб додати його до набору!
+Reduces the time to capture by {0}.	§7Скорочує час упіймання на §c{0}§7.
+store it in your toolkit.	§7покласти його до набору.
+tool to swap between your stored	§eінструменту, щоб перемикатися між
+tools.	§eзбереженими.
+Gives {0}  Strength and 	§7Дає §a{0} §c сили §7і §a
+Defense when near water or lava	§aзахисту§7 біля води чи лави
+Increases the stats of Diver Armor,	§7Посилює характеристики §aброні нирця§7,
+Magma Lord Armor, and Abyssal	§aброні Магмового лорда §7і §aброні
+Armor by {0}.	§aбезодні §7на §a{0}§7.
+Increases the chance to activate	§7Збільшує шанс активувати
+the Flash Enchantment by {0}.	§7зачарування §d§lСпалах §7на §a{0}§7.
+Choose your selected Power Stone.	§7Вибери свій камінь сили.
+Bloodshot Bonus	§9Налитий кров'ю бонус
+When killing an enemy, you have a	§7Вбиваючи ворога, маєш
+Cocooned enemies will quickly hatch,	§7Вороги в коконі швидко вилуплюються,
+and can be killed again.	§7і їх можна вбити ще раз.
+You must customize this loadout	§cСпершу налаштуй цей комплект,
+Beat the price of the best offer so	§7Переплюнь ціну найкращої пропозиції, щоб
+yours is filled first.	§7твою виконали першою.
+✓ Order Protection: Safe	§a✓ §7Захист замовлення: §aБезпечно
+Hold Ctrl to copy the remaining amount.	§7Затисни Ctrl, щоб скопіювати решту кількості.
+Hold CTRL to copy the remaining amount.	§8Затисни CTRL, щоб скопіювати решту кількості.
+Estimated Armor Value:	§aОрієнтовна вартість броні:
+Status Unknown	Статус невідомий
+< to use your tool!	§e<, щоб використати інструмент!
+Attempts to pickup all items in this	§7Намагається забрати всі предмети з цього
+sack.	§7мішка.
+A special bag which can hold	§7Особлива сумка, у якій можна тримати
+Talismans, Rings, Artifacts, and Orbs	§7талісмани, персні, артефакти й сфери.
+within it. All will still work while in this	§7Усі вони працюють і тоді, коли лежать у цій
+Upgraded using Master Skull - Tier	§7Покращено §9Майстерним черепом — рівень
+Points towards the nearest Relic	§7Вказує на найближчу §bреліквію§7,
+while on the Spider's Den.	§7коли ти в §cПавуковому лігві§7.
+Automatically compacts various	§7Автоматично ущільнює різні
+Combat items that are in your Sacks.	§cбойові §7предмети у твоїх мішках.
+Keeps {0} of Sack capacity uncompacted!	§8Лишає {0} місткості мішка неущільненими!
+Jacobus in the Combat Settlement in	§6Якобус §7у §cБойовому поселенні §7в
+the Hub.	§bХабі§7.
+Apply a natural regen tick when you	§7Природне відновлення спрацьовує, коли
+deal  Melee Damage.	§7завдаєш §c шкоди ближнього бою§7.
+Obtained during the {0} Alchemist	§7Отримано під час §e{0} §5алхімічних
+Grants {0} Intelligence in combat	§7Дає §b{0} інтелекту §7в бою
+for a cost of {0}⸎ Soulflow per {1}s.	§7ціною §3{0}⸎ потоку душ §7кожні §a{1}с§7.
+Powerful Potions	§6Могутні зілля
+In the future, everything is chrome	§8У майбутньому все буде з §fхрому
+and everything is automated. For this	§8і все §aавтоматизоване§8. Для цієї
+little old factory, that future is now!	§8старенької фабрики майбутнє — §dвже зараз§8!
+This is what that guy was singing	§8Ось про що співав той тип
+about in that musical.	§8у тому §5мюзиклі§8.
+worldwide! But some "political"	§7на весь світ! Але деякі «політичні»
+You are in the top {0} of players!	§8Ти серед найкращих §a{0}§8 гравців!
+This chance is added on top of your	§7Цей шанс додається до твого
+God Potion Effects	§7Ефекти божественного зілля
+Non-God Potion Effects	§7Ефекти інших зілль
+Sorts by name from A to Z.	§7Сортує за назвою від А до Я.
+Left click to use!	§eЛКМ, щоб використати!
+Drink an Agility potion.	§7Випий зілля спритності.
+[Co-op or you] Place {0} unique	§7[Ти або кооп] Постав {0} унікальних
+Islands on your private world.	§7острови у своєму приватному світі.
+Power a Beacon of any kind.	§7Запусти маяк будь-якого типу.
+[Co-op or you] Place a Large	§7[Ти або кооп] Постав велику
+Storage Chest.	§7скриню для зберігання.
+Grapple {0} blazes at once.	§7Зачепи гаком {0} іфритів одночасно.
+Recombobulate an Aspect of the	§7Рекомбобулюй Аспект
+Take down an Endstone Protector.	§7Здолай Захисника ендерняку.
+Wash off the King's Scent using	§7Змий Королівський запах
+water.	§7водою.
+Doing various activities while on the	§7Різні заняття в
+Torrhus Canyon grants points.	§6каньйоні Торрус §7дають §9очки§7.
+Spend your Miria's Coupons in her	§7Витрачай §9купони Мірії §7в її
+Some items are locked behind higher	§7Деякі предмети відкриваються лише на вищих
+tiers of Miria's Milestones!	§7рівнях §6віх Мірії§7!
+You don't have any rewards to claim!	§7У тебе немає нагород, які можна забрати!
+Can be spent in Miria's Shop!	§7Можна витратити в §bкрамниці Мірії§7!
+Allows you to do maintenance on	§7Дає обслуговувати
+relays for the Abiphone network.	§7ретранслятори мережі §3Абіфон§7.
+Wear Fairy Armor to view relays.	§7Вдягни §dброню феї§7, щоб бачити ретранслятори.
+which both own an Abiphone AND are	§7які мають Абіфон І готові
+willing to add you as a contact.	§7додати тебе до контактів.
+Start the Critter Safari with a Sparkling	§7Починай §2Сафарі звірят§7 з §bІскристим
+Amulet, which increases the chance of 	§bамулетом§7, що збільшує шанс, що §a
+Critters being SPARKLING by {0}x.	§aзвірята§7 будуть §6§lІСКРИСТИМИ§7, у §a{0}x§7.
+Sparkling Amulet bonuses do not stack.	§8Бонуси Іскристого амулета не сумуються.
+Applies the Majestic reforge when	§7Накладає перекування §9Величавий§7, коли
+combined with Safari Belt.	§7поєднаний із §fпоясом сафарі§7.
+That, too, soon fades away, along	§8І це теж скоро зникне разом
+with a single tear, like morning dew.	§8з єдиною сльозою, мов ранкова роса.
+Start the Critter Safari with the following:	§7Починай §2Сафарі звірят§7 із таким:
+You have the items to craft.	§7У тебе є предмети для крафту.
+The trade recently changed.	§7Обмін нещодавно змінився.
+accepting.	§7прийняттям.
+The trade changed recently.	§7Обмін нещодавно змінився.
+the next tier.	§7наступного рівня.
+You accepted the trade. Wait	§7Обмін прийнято. Зачекай,
+for the other party to accept.	§7поки інша сторона теж прийме.
+Waiting for them to confirm...	§7Чекаємо на підтвердження...
+Totalling {0} hours on this profile!	§7Загалом §b{0} год §7на цьому профілі!
+Salvage weapons and armor for	§7Розбирай зброю й броню на
+materials.	§7матеріали.
+Insert all salvageable Uncommon	§7Вкласти всі §aнезвичайні §7предмети для розбору,
+items dropped from mobs in your	§7що випали з мобів, у твоєму
+inventory that have not been	§7інвентарі, які не були
+modified or upgraded.	§7змінені чи покращені.
+Insert all salvageable Rare items	§7Вкласти всі §9рідкісні §7предмети для розбору,
+dropped from mobs in your	§7що випали з мобів, у твоєму
+WARNING! Don't click any suspicious	§cУВАГА! Не переходь за підозрілими
+links or Discord invites. Never share	§cпосиланнями чи запрошеннями в Discord. Ніколи не ділися
+You should party up with {0} players	§7Збери групу з {0} гравців
+versions.	§7версій.
+Not enough inventory space!	§cНедостатньо місця в інвентарі!
+Beat the price of the top order so	§7Переплюнь ціну найкращого замовлення, щоб
+Set the price per unit you're willing	§7Вкажи ціну за одиницю, яку хочеш
+to pay. Minimum {0} of the best order.	§7заплатити. Мінімум {0} від найкращого замовлення.
+Every season, Taylor offers a	§7Щосезону §bТейлор §7пропонує
+selection of new and returning items	§7добірку §6нових §7і §aповоротних §7предметів
+for sale in a season-long bundle.	§7у сезонному наборі.
+This skin can be applied to Superior	§7Цей скін можна застосувати до шолома §6Вищого
+Dragon Helmet.	§6Дракона§7.
+This skin can be applied to Unstable	§7Цей скін можна застосувати до шолома §6Нестабільного
+This skin can be applied to Wise	§7Цей скін можна застосувати до шолома §6Мудрого
+This skin can be applied to Strong	§7Цей скін можна застосувати до шолома §6Сильного
+This skin can be applied to Young	§7Цей скін можна застосувати до шолома §6Молодого
+This skin can be applied to Protector	§7Цей скін можна застосувати до шолома §6Захисного
+This skin can be applied to Old	§7Цей скін можна застосувати до шолома §6Старого
+This skin can be applied to Holy	§7Цей скін можна застосувати до шолома §6Святого
+This skin can be applied to Water	§7Цей скін можна застосувати до §5Голови
+Hydra Head.	§5водяної гідри§7.
+Let the flowers hit the floor.	§7Хай квіти падають додолу.
+Obtained from the Taylor Fall Bundle.	§7Отримано з осіннього набору Тейлор.
+Let the slain be one with nature.	§7Хай полеглі зіллються з природою.
+Changes color based on the current	§7Змінює колір залежно від поточного
+SkyBlock season. Obtained from the	§7сезону SkyBlock. Отримано з
+Taylor Fall Bundle.	§7осіннього набору Тейлор.
+This skin can be applied to Primordial	§7Цей скін можна застосувати до §6Первісного
+Helmet.	§6шолома§7.
+between {0} favorite hunted versions!	§aміж {0} улюбленими мисливськими версіями!
+▶ Displays the amount of players	§8▶ §7Показує кількість гравців,
+that have been buffed by this orb!	§7яких підсилила ця сфера!
+This skin can be applied to Spirit	§7Цей скін можна застосувати до §5Маски
+Mask and  Spirit Mask.	§5духа §7і §6 Маски духа§7.
+This skin can only be applied to Frog	§7Цей скін можна застосувати лише до §aжаб'ячих
+between {0} biome themed frogs!	§aміж {0} жабами в стилі різних біомів!
+This skin can be applied to Werewolf	§7Цей скін можна застосувати до §6Перевертневого
+between {0} favorite wolf packs!	§aміж {0} улюбленими вовчими зграями!
+Change the appearance of your item	§7Зміни вигляд свого предмета,
+by selecting your favorite skin!	§7вибравши улюблений скін!
+{0}-Piece Set Bonus: Mist Aura	§6Бонус комплекту з {0} частин: Аура туману
+Hides the wearer in a guise of mist,	§7Ховає власника під серпанком туману,
+multiplying damage from ghosts by	§7множачи шкоду від привидів на
+Deal {0} damage to Ghosts and gain	§7Завдаєш на {0} більше шкоди §fпривидам §7і отримуєш
+{0} Magic Find on them.	§b{0} магічної удачі §7на них.
+Renowned Bonus	§9Славетний бонус
+Gain {0} Intelligence for every {1}	§7Отримуєш §b{0} §7інтелекту за кожні §b{1}
+levels of exp you have on you.	§7рівнів досвіду, які в тебе є.
+Capped at {0} Intelligence.	§7Максимум — §b{0} §7інтелекту.
+Heal for {0}❤ per  Vitality used.	§7Відновлює §c{0}❤ §7за кожну одиницю використаної §4 життєздатності§7.
+Lose {0} stack after {1}s of not gaining a stack.	§8Втрачаєш {0} заряд, якщо {1}с не отримуєш нових.
+Loving Bonus	§9Люблячий бонус
+This slot contains your current set.	§7У цьому слоті — твій поточний набір.
+Talk to David to view your progress!	§7Поговори з §bДевідом§7, щоб переглянути прогрес!
+The more Safari Milestones you have,	§7Що більше в тебе §2віх сафарі§7,
+the stronger this belt gets!	§7то сильнішим стає цей пояс!
+Majestic Bonus	§9Величавий бонус
+rewards you have obtained from	§7нагороди, здобуті за
+Stats that influence how much	§7Характеристики, що впливають на те,
+damage you take and deal when in	§7скільки шкоди ти отримуєш і завдаєш
+combat.	§7у бою.
+Stats that augment various aspects	§7Характеристики, що посилюють різні аспекти
+of your gameplay.	§7твоєї гри.
+potion effects and buffs.	§7ефектами зілль і бафами.
+Drink Potions or splash them on the	§7Пий зілля або розбивай їх об
+ALL SkyBlock statistics, or just	§aВСЮ §7статистику SkyBlock, чи лише
+the ones you have.	§7ту, що в тебе є.
+Powerful stones which allow you to	§7Могутні камені, що дають змогу
+modify items with reforges not found	§7змінювати предмети перекуваннями, яких немає
+at the Blacksmith.	§7в коваля.
+Honeyhives have a {0} chance to	§6Вулики §7мають {0} шансу
+contain double the Honeycomb.	§7містити вдвічі більше §6стільників§7.
+Bartender's Shop by {0}.	§6крамниці Бармена §7на {0}.
+{0} faster.	§7на {0} швидше.
+to bring Tasty Cheese.	§7принести §aсмачний сир§7.
+to bring Dung.	§7принести §aгній§7.
+When under {0} maximum HP, your 	§7Коли в тебе менше {0} макс. здоров'я, твої §c
+Damage and  Defense increase by	§cшкода §7і §a захист §7зростають на
+Grants a {0}→{1} chance to	§7Дає {0}→{1} шансу
+Grants {0}→{1} {2}→{3} 	§7Дає {0}→{1} {2}→{3} §d
+Gain {0}→{1} {2}→{3} extra	§7Отримуєш {0}→{1} {2}→{3} додаткового
+Vanquisher by {0}.	§5Карателя §7на {0}.
+Placing recombobulated Summoning	§8Рекомбобульовані очі призову, поставлені
+Eyes increases your chance of	§8на вівтар, збільшують шанс
+spawning a Superior Dragon.	§8появи Вищого Дракона.
+during the night.	§7вночі.
+Grants immunity to ALL knockback.	§7Дає імунітет до БУДЬ-ЯКОГО відкидання.
+Warty when breaking Nether Warts.	§5Бородавчика §7під час збору пекельного наросту.
+The effect of Starborn Temples is	§7Ефект §dЗорянородних храмів
+{0} stronger on you.	§7на {0} сильніший для тебе.
+Increases the chance of The	§7Збільшує шанс, що §6Первісний
+Back in my day, we swam upstream	§7За моїх часів ми годинами пливли
+for hours to get to school, and we	§7проти течії до школи, і ми
+Memento acquirer name becomes	§8Ім'я власника пам'ятки
+hidden if traded.	§8приховується після обміну.
+This book will never find a publisher.	§7Ця книжка ніколи не знайде видавця.
+An old wet napkin that appears to	§7Стара мокра серветка, на звороті
+have some scribbling on the back,	§7якої щось нашкрябано,
+but part of it is too blurry to make	§7але частина надто розмита, щоб
+The total -------- plus time	§8§oСума §8§k§o--------§8§o плюс час,
+times time, all that subtracted	§8§oпомножений на час, усе це відняти
+from thrice the commencement,	§8§oвід потроєного початку,
+the whole thing elbuod.	§8§oі все це йівдоп.
+Now Playing: Earthworm Ensemble (Earthworm)	§7Зараз грає: §aАнсамбль дощових черв'яків §8(Дощовий черв'як)
+Buzzing Bonus	§9Дзижчачий бонус
+Bonus Charges: {0}	§7Бонусні заряди: {0}
+"That horribly rigid, overfrozen	§7«Ця жахливо тверда, перемерзла
+water in nearby lake almost kills	§7вода в озері поблизу мало не вбиває
+Increases melee damage dealt by {0}.	§7Збільшує шкоду в ближньому бою на {0}.
+Gain {0} Strength for every {1} of total HP	§7Отримуєш §c{0} сили §7за кожні {1} загального здоров'я,
+you have for {0}s. Capped at {1} Strength.	§7що в тебе є, на §a{0}с§7. Максимум — §c{1} сили§7.
+Produces a cone of ice in front of the caster	§7Створює конус льоду перед заклинателем,
+that deals {0} damage to mobs and	§7що завдає §c{0} §7шкоди мобам і
+freezes them in place for {0} seconds! Frozen	§7заморожує їх на місці на §e{0} §7секунд! Заморожені
+mobs take {0} increased damage!	§7моби отримують на §c{0}§7 більше шкоди!
+Create a large rift at the aimed	§7Створює великий §5розлом §7у місці,
+location, pulling all mobs together.	§7куди цілишся, стягуючи всіх мобів докупи.
+Regen mana {0}x slower for {1}s after	§8Мана відновлюється в {0}x повільніше {1}с після
+cast.	§8застосування.
+Splits incoming damage and applies it	§7Розділяє отриману шкоду й завдає її
+over {0}s.	§7протягом §a{0}с§7.
+Precise Bonus	§9Точний бонус
+Deal {0}  Damage when hitting a	§7Завдаєш на {0} більше §c шкоди§7, коли влучаєш
+mob's head.	§7мобу в голову.
+Aim and hold in the direction of a	§7Цілься й тримай у напрямку
+plant to water it. Dispenses {0}	§2рослини§7, щоб полити її. Виливає §b{0}
+water per second.	§7води щосекунди.
+When aiming at a water source, fills	§7Якщо цілишся в джерело води, наповнює
+your can back up with water.	§7лійку водою.
+Spreads water in a larger area at	§7Розливає воду на більшу площу
+once.	§7одразу.
+A relentless plant that spreads its	§7Невблаганна рослина, що розкидає
+root far and wide, consuming and	§7коріння всюди, поглинаючи й
+destroying everything in its path.	§7нищачи все на своєму шляху.
+Heal for {0}❤ and heal players within {1}	§7Відновлює §c{0}❤ §7і лікує гравців у радіусі §a{1}
+blocks for {0}❤.	§7блоків на §c{0}❤§7.
+Grants {0}  Tracking towards	§7Дає §d{0}  вистежування §7для
+Grants {0}  Tracking while on	§7Дає §d{0}  вистежування §7на
+Combat Islands.	§cбойових островах§7.
+Swap between Spirit and Crystal mode in order	§7Перемикайся між режимами §fДуха §7і §bКристала§7, щоб
+to attack through Hellion Shields.	§7атакувати крізь щити Хелліона.
+On hit, heal for {0} + {1}❤ after {2}s	§7При ударі відновлює §c{0} §7+ §c{1}❤ §7через §a{2}с§7,
+if the Hellion Shield has switched	§7якщо щит Хелліона змінив
+Swap between Ashen and Auric mode in order	§7Перемикайся між режимами §8Попелу §7і §eЗолота§7, щоб
+On hit, repeat the last {0} hits of dealt	§7При ударі §cповторює §7останні {0} ударів завданої
+damage after {0}s if the Hellion Shield	§7шкоди через §a{0}с§7, якщо щит Хелліона
+Begin a channel.	§7Починає трансляцію.
+After not taking damage for {0}s, gain {1}x this	§7Якщо §a{0}с §7не отримуєш шкоди, отримуєш {1}x
+weapon's  Strength for {0}s.	§c сили §7цієї зброї на §a{0}с§7.
+Throw a hook to grab and pull blazes and	§7Кидає гак, що хапає й притягує іфритів і
+certain other  Airborne mobs.	§7деяких інших §f летючих мобів§7.
+Pulling a mob multiplies its damage taken by {0}x	§7Притягнутий моб отримує в {0}x більше шкоди
+and stops it from flying.	§7і не може літати.
+You and {0} nearby players gain:	§7Ти й {0} гравців поблизу отримуєте:
+Effect doesn't stack.	§8Ефект не сумується.
+If exactly two players within {0} blocks are	§7Якщо рівно двоє гравців у межах §a{0} §7блоків
+on the same channel, both gain:	§7на одному каналі, обоє отримують:
+Earn half stats while alone!	§8Наодинці — половина характеристик!
+Switches to the next radio channel.	§7Перемикає на наступний радіоканал.
+Gain {0} Health Regen and {1}	§7Отримуєш §c{0} відновлення здоров'я §7і §f{1}
+Convert {0}⸎ Soulflow to gain up to {1}	§7Перетворює §3{0}⸎ потоку душ§7, даючи до §3{1}
+Overflow.	§3переповнення§7.
+Heal for {0}❤.	§7Відновлює §c{0}❤§7.
+Dropped rarely from Wild Rose	§7Зрідка випадає з §bдикої троянди
+Upgrade an item with a variety of	§7Покращуй предмет усякими
+bells and whistles, all in one place!	§7наворотами — все в одному місці!
+Every SkyBlock day, you receive a	§7Щодня в SkyBlock ти отримуєш
+random effect.	§7випадковий ефект.
+You will be reimbursed with:	§7Тобі повернуть:
+WARNING: This is permanent.	§cУВАГА: це назавжди.
+(Caps at {0} Speed).	§8(Максимум — {0} швидкості).
+■ Honeyhives refill {0} faster.	§8 ■ §6Вулики §7наповнюються на {0} швидше.
+attract  Critters {0} faster.	§7приваблюють §a звірят §7на {0} швидше.
+Critter.	§aзвіря§7.
+Your Current Effect	§aТвій поточний ефект
+• Fallen Stars	§7 • §5Впалі зірки
+■ Fallen Stars	§8 ■ §5Впалі зірки
+Unlock more Token of the Mountain	§8Отримуй більше §5жетонів гори§8,
+by leveling up your Heart of the	§8підвищуючи рівні свого Серця
+Mountain tiers.	§8Гори.
+■ {0} chance to find a Suspicious Scrap.	§8 ■ {0} §7шансу знайти §9підозрілий уламок§7.
++Access to Zealot Bruiser Hideout	§8+§aДоступ до §5Схованки зелотів-громил
+This excruciatingly difficult boss	§7Цей нестерпно складний рівень
+tier will release at a later date.	§7боса вийде пізніше.
+really good pill.	§7дуже хорошу пігулку.
+Consuming it allows you to use	§7Спожита, вона дає змогу користуватися
+teleport pads on your private island	§7телепортаційними платформами на приватному острові
+from anywhere.	§7звідусіль.
+Filling the meter increases the drop	§7Заповнення лічильника збільшує шанс
+chance of this item. Reaching {0}	§7випадіння цього предмета. Досягнувши {0}§7,
+Throws glyphs down.	§7Кидає гліфи на землю.
+Stand next to them or die.	§7Стань поруч із ними або помреш.
+Spawns weird heads.	§7Створює дивні голови.
+Clear them by looking at them or	§7Прибери їх, дивлячись на них, або
+suffer damage.	§7отримуй шкоду.
+upgrade.	§7покращення.
+Costs {0}⸎ Soulflow per {1}s in combat	§7Коштує §3{0}⸎ потоку душ §7кожні {1}с у бою,
+⁍ {0} Strength	§3⁍ §c{0} сили
+⁍ {0} Attack Speed	§3⁍ §e{0} швидкості атаки
+⁍ {0} Speed	§3⁍ §f{0} швидкості
+⁍ Multiply  Intelligence by {0}x	§3⁍ §7Множить §b інтелект §7на {0}x
+⁍ {0} Ferocity against Endermen	§3⁍ §c{0} лютості §7проти ендерменів
+⁍ {0} damage against Endermen	§3⁍ {0} §7шкоди проти ендерменів
+Kill Endermen to accumulate defense	§7Убивай ендерменів, щоб накопичувати захист
+Become invulnerable for {0}s, but can't deal	§7Стаєш §9невразливим §7на §a{0}с§7, але не можеш завдавати
+Halves your damage for {0}s afterwards.	§7Після цього твоя шкода вдвічі менша протягом §a{0}с§7.
+Hits {0} mobs on impact.	§7Під час удару зачіпає §c{0} §7мобів.
+Zap a line {0} blocks forward.	§7Б'є блискавкою по лінії на §5{0} §7блоків уперед.
+Recast within {0}s ({1}x mana) or warp	§7Повтори протягом {0}с (§b{1}x мани§7) або повернися
+back to starting point.	§7в початкову точку.
+Mobs crossing the line(s) receive a	§7Моби, що перетинають лінію(-ї), отримують
+melee hit from what you're holding.	§cудар у ближньому бою §7тим, що в тебе в руці.
+The wolf is small and fast, making it hard	§7Вовк малий і швидкий, тож у нього важко
+to hit.	§7влучити.
+Ignores your defense. Very painful.	§7Ігнорує твій захист. Дуже боляче.
+At {0} health, calls its deadly pack of	§7Коли здоров'я {0}, кличе смертоносну зграю
+pups.	§7цуценят.
+Wolf Fur Mixin in Bartender Shop	§9Міксин «Вовче хутро»§7 у крамниці Бармена
+Take {0} damage from  Animal mobs	§7Шкода від §a тварин§7: {0}
+- Receive {0} damage from  Animal mobs.	§8- §7Шкода від §a тварин§7: {0}.
+- Gain {0}❤ Health per {1} Crit Damage. (Max	§8- §7Отримуєш §c{0}❤ здоров'я §7за кожні §9{1} шкоди криту§7. §8(Макс.
+{0} HP).	§8{0} здоров'я).
+- Gain {0} Crit Damage per {1} Defense.	§8- §7Отримуєш §9{0} шкоди криту §7за кожні §a{1} захисту§7.
+- Heal {0}❤ when hit, consuming {1} Vitality.	§8- §7Відновлює §c{0}❤ §7при отриманні удару, витрачаючи §4{1} життєздатності§7.
+({0}s cooldown).	§8(перезарядка {0}с).
+- Your  Defense is capped at {0}.	§8- §7Твій §a захист §7обмежено до {0}.
+Your next attack deals double damage and	§7Твоя наступна атака завдає §cподвійної шкоди §7і
+weakens  Animal mobs, making them deal {0}	§7послаблює §a тварин§7, і вони завдають {0}
+damage for {0} seconds.	§7шкоди протягом §a{0} §7секунд.
+Debuff doesn't stack.	§8Дебаф не сумується.
+when wearing a full set of Armor of	§7у повному комплекті §cброні
+the Pack or Mastiff Armor.	§cзграї §7або §6броні мастифа§7.
+Gain {0} Strength and {1}	§7Отримуєш §c{0} сили §7і §a{1}
+Defense for each Armor of the Pack	§aзахисту §7за кожного власника §cброні зграї
+wearer within {0} blocks.	§7у радіусі §a{0} §7блоків.
+Bartender's Abiphone Contact	§3Контакт §fБармена §3в Абіфоні
+Tier IV odds: Pray RNGesus ({0})	§7Шанс на IV ступені: §dМолись РНГсусу §7({0})
+Tier V odds: Pray RNGesus ({0})	§7Шанс на V ступені: §dМолись РНГсусу §7({0})
+The boss begins to heal and spews	§7Бос починає лікуватися й вивергає
+Reduces your  Vitality by {0},  Speed	§7Зменшує твою §4 життєздатність §7на {0}, §f швидкість
+by {0}, and disables Absorption.	§7на {0} і вимикає §6поглинання§7.
+Drains health every few seconds.	§7Що кілька секунд висмоктує здоров'я.
+Deals AOE damage every second,	§7Щосекунди завдає шкоди по області,
+shredding armor by {0}.	§7розриваючи броню на {0}.
+Gets real mad once in a while.	§7Час від часу страшенно лютує.
+Heals rapidly and is immune to magic	§7Швидко лікується й не вразливий до магії
+Throws explosive TNT.	§7Кидає вибуховий динаміт.
+Charges up and releases a massive	§7Заряджається й вивільняє потужний
+explosion.	§7вибух.
+Shoot arrows from every direction around	§7Випускає стріли з усіх боків навколо
+the targeted monster.	§7вибраного монстра.
+Monsters hit by at least one arrow are slowed	§7Монстри, в яких влучила хоч одна стріла, сповільнюються
+and receive {0} damage/s for {1}s.	§7й отримують §c{0} §7шкоди/с протягом §a{1}с§7.
+• Zombie Armor triggers on all hits.	§2• §7Броня зомбі спрацьовує від усіх ударів.
+• Store {0} extra necromancer souls.	§2• §7Зберігає на {0} душі некроманта більше.
+• Summon {0} more necromancy mobs.	§2• §7Призиває на {0} мобів некромантії більше.
+Monsters you kill using this item will drop their	§7Монстри, яких ти вб'єш цим предметом, залишать свою
+soul. You can click on their souls on the	§7душу. Клацни по душах на
+ground using this item to absorb them and	§7землі цим предметом, щоб поглинути їх і
+then spawn them to fight by your side.	§7потім викликати битися на твоєму боці.
+This item has been removed from this	§cЦей предмет вилучено з цього
+sack! After withdrawal it can no	§cмішка! Після вилучення його вже не
+longer be deposited into this sack.	§cможна буде покласти назад у цей мішок.
+Defense during the night.	§aзахисту §7вночі.
+Defense during the day.	§aзахисту §7вдень.
+It's an opt-out system, after all.	§8Зрештою, участь тут за замовчуванням.
+Take {0} less  Damage from 	§7Отримуєш на {0} менше §c шкоди §7від §f
+Take {0} less  Damage from 	§7Отримуєш на {0} менше §c шкоди §7від §a
+This book has reached its full	§7Ця книга розкрила весь свій
+potential.	§7потенціал.
+Gives between {0} and {1} 	§7Дає від {0} до {1} §c
+Strength and  Defense the closer	§cсили §7й §a захисту§7 — тим більше, що ближче
+you are to the spawn of an Island!	§7ти до точки появи на острові!
+Pick up items from x3 as far.	§7Підбирає предмети з §ax3 §7більшої відстані.
+You can fall an extra {0} blocks	§7Можеш падати на {0} §7блоків вище
+before taking fall damage. When you	§7без шкоди від падіння. А коли все ж
+do take fall damage, take {0} less.	§7отримуєш шкоду від падіння, вона на {0} менша.
+Grants permanent Haste III.	§7Дає постійний §eПоспіх III§7.
+Grants permanent Night Vision I.	§7Дає постійне §9Нічне бачення I§7.
+Potions you drink last {0} longer.	§7Випиті зілля діють на {0} довше.
+The Factory's pinnacle creation - its	§8Вершинне творіння Фабрики — його
+epic taste shatters expectations,	§8епічний смак перевершує всі очікування,
+offering a taste of utopia.	§8даруючи присмак утопії.
+Grants {0} chance to find	§7Дає {0} шансу знайти
+ENDANGERED and ELUSIVE mobs.	§5§lЗНИКОМИХ §7і §6§lНЕВЛОВИМИХ §7мобів.
+Increases the speed of your Pocket	§7Збільшує швидкість твоїх §5кишенькових
+Black Holes by {0}.	§5чорних дір §7на {0}.
+Grants {0}  Defense,  Strength,	§7Дає §a{0}  захисту§7, §c сили§7,
+and  Intelligence for each bat you	§7і §b інтелекту §7за кожного кажана,
+have summoned.	§7викликаного тобою.
+The human body produces {0}-{1} million	§8Людське тіло виробляє {0}-{1} мільйонів
+red blood cells per SECOND.	§8еритроцитів за СЕКУНДУ.
+Tracks how many mobs you have	§7Лічильником відстежує, скільки мобів
+killed with a counter.	§7убито.
+Grants {0} Strength per digit on	§7Дає §c{0} сили §7за кожну цифру
+the counter. (Max: {0})	§7лічильника. §8(Макс.: {0})
+Gain {0} Health Regen while burning.	§7Отримуєш §c{0} відновлення здоров'я§7, поки гориш.
+Provides immunity to  Fire Damage.	§7Дає імунітет до §c шкоди від вогню§7.
+{0}  Lava Damage reduction	§c{0}  §7зниження шкоди від лави
+instead.	§7замість цього.
+Grants a {0} chance to deal {1}	§7Дає {0} шансу завдати на {1} більше
+ Damage when hitting a mob.	§c шкоди §7під час удару по мобу.
+True love is tough to find, but	§8Справжнє кохання важко знайти, але
+Tracks how many Runic mobs you	§7Відстежує, скільки §5рунічних §7мобів
+have killed.	§7убито.
+Grants {0} Defense while burning.	§7Дає §a{0} захисту§7, поки гориш.
+Adds {0} contact slots.	§7Додає {0} §7слоти для контактів.
+Why are we still here? Just to	§8Чому ми досі тут? Просто щоб
+Grants a {0} chance to automatically	§7Дає {0} шансу автоматично
+recombobulate a drop from a mob.	§7рекомбобулювати здобич із моба.
+Crafted using Wither Catalysts and a	§7Скрафтовано з §9каталізаторів візера §7і
+Devourer.	§6Пожирача§7.
+Fried Frozen?! There is no such	§8Смажений Морозний?! Такого
+Makes you invisible to Dive Ghasts.	§7Гасти-нирці тебе не бачать.
+A perfectly fine tooth, besides its	§8Цілком звичайний зуб, якщо не зважати на
+radiant brightness...	§8його сяйливий блиск...
+Grants {0} Magic Find on  Animal	§7Дає §b{0} магічної удачі §7проти §a тварин
+A brilliant treatise documenting the	§8Блискучий трактат, що описує
+species, their impact on surrounding	§8жаб, їхній вплив на довколишню
+wildlife, and...tears in the fabric of	§8природу і... розриви в тканині
+reality beyond our conception? What?	§8реальності за межами нашого розуміння? Що?
+Deal {0}  Damage to Dragons.	§7Завдаєш §c{0}  шкоди §5драконам§7.
+Created from ripping The End of its	§8Створено, позбавивши Край його
+fauna.	§8фауни.
+Grants {0} Ferocity in combat for	§7Дає §c{0} лютості §7в бою ціною
+a cost of {0}⸎ Soulflow per {1}s.	§3{0}⸎ потоку душ §7кожні §a{1}с§7.
+Mobs at or below Level {0} will no	§7Моби §aрівня {0} §7і нижче більше
+longer target you.	§7не нападатимуть на тебе.
+Take {0} less  Damage from	§7Отримуєш на {0} менше §c шкоди §7від
+Every SkyBlock Season, the Magic {0}	§7Кожного §aсезону SkyBlock §5Магічна куля-{0}
+Ball will grant one of the following	§7дає один із таких
+bonuses:	§7бонусів:
+Get a {0} discount at most shops.	§7Отримуєш знижку {0} у більшості крамниць.
+Every {0}th melee hit on the same	§7Кожен §a{0}-й удар у ближньому бою §7по тому самому
+mob deals {0}  Damage.	§7мобу завдає §c{0}  шкоди§7.
+A powerful tool that breaks after	§7Потужний інструмент, що ламається після
+{0} uses.	§a{0}§7 використань.
+Gain {0} chance to deal your	§7Отримуєш {0} шансу завдати свою
+regular damage	§7звичайну шкоду
+Editable in Hypixel lobbies.	§8Змінюється в лобі Hypixel.
+{0} chance to drop an extra End	{0}§7 шансу випадіння додаткового блока
+Stone block.	§7ендерняку.
+◆ Music Rune III	§b◆ Музична руна III
+◆ Blood Rune III	§c◆ Руна крові III
+This torch replica representing the	§7Ця копія смолоскипа, що символізує
+passion and dreams at Hypixel is now	§7пристрасть і мрії §6Hypixel§7, тепер
+in your hands.	§7у твоїх руках.
+Thank you for an amazing {0} years	§7Дякуємо за чудові §b{0} років
+A dainty piece of jewelry covered in	§7Витончена прикраса, вкрита
+a thick coat of glacite. The frosty	§7товстим шаром крижаніту. Морозний
+layer obscures the details of the	§7шар приховує деталі
+photograph nestled within.	§7фотографії всередині.
+Lucky Bonus	§9Щасливий бонус
+Treasure catches are {0} more likely	§6Скарби §7на {0} частіше
+to be OUTSTANDING.	§7бувають §d§lВИДАТНИМИ§7.
+Bring the pig back to the orb to gain	§7Приведи свиню назад до сфери, щоб отримати
+loot.	§7здобич.
+Mana Saver	§6Економія мани
+Reduces the mana cost of abilities by	§7Зменшує витрати мани на здібності на
+Gives a {0} shield after not taking	§7Дає щит на {0}, якщо ти не отримуєш
+damage for {0}s	§7шкоди {0}с
+If you obtain {0} unique handles you	§7Коли збереш {0} §7унікальні руків'я,
+can consume this item to permanently	§7можеш спожити цей предмет, щоб назавжди
+chance to drop an enchanted item.	§7шансу випадіння зачарованого предмета.
+Combine with an Overflux Power Orb	§7Поєднай з §5Оверфлакс сферою сили§7,
+to increase its strength and create	§7щоб посилити її й створити
+a Plasmaflux Power Orb.	§6Плазмафлакс сферу сили§7.
+It is known that scientists and other	§7Відомо, що науковці та інші
+disagree on every subject known to	§7посперечатися на будь-яку тему,
+humankind. However, they can all	§7відому людству. Проте всі вони
+agree on one thing - that this is the	§7згодні в одному: це
+greatest meal ever created in	§7найвеличніша страва, яку будь-коли створили
+history.	§7в історії.
+Take {0} less damage from wolves	§7Отримуєш на {0} менше шкоди від вовків
+Gain {0}  Crit Damage for every	§7Отримуєш {0} §9 шкоди криту §7за кожного
+Killing an enemy causes an explosion	§7Убивство ворога спричиняє вибух,
+dealing {0} of their total  Health	§7що завдає {0} його загального §c здоров'я
+as damage to all enemies within {0}	§7як шкоду всім ворогам у радіусі §a{0}
+blocks. Enemies in the blast radius	§aблоків§7. Вороги в радіусі вибуху
+will also be contaminated causing	§7також §6заражаються§7, через що
+them to explode on death.	§7вибухають після смерті.
+◆ Fiery Burst Rune III	§c◆ Руна вогняного вибуху III
+◆ Fiery Burst Rune I	§c◆ Руна вогняного вибуху I
+Grants permanent Jump Boost IV.	§7Дає постійне §bПідсилення стрибка IV§7.
+Mob kills grant a stack of {0} 	§7Убивства мобів дають заряд §e{0} 
+Attack Speed and {0}  Strength	§eшвидкості атаки §7і §c{0}  сили
+Reduces damage taken by {0}.	§7Зменшує отримувану шкоду на {0}.
+This item CANNOT be reforged!	§8Цей предмет НЕ МОЖНА перекувати!
+Drops very rarely from the Inferno	§7Дуже рідко випадає з Пекельного
+A notably large wasp carcass,	§7Помітно велика туша оси,
+drowned in the web and drained of	§7що потонула в павутинні й втратила
+blood. Its stinger remains intact.	§7всю кров. Жало вціліло.
+Salty Bonus	§9Солоний бонус
+Consume to unwrap the bundle	§7Спожий, щоб розгорнути пакунок
+containing {0}x Eccentric Painting.	§7з §a{0}x §6Ексцентричними картинами§7.
+A peculiar set of paintings, all of	§8Дивний набір картин, кожна з
+which are said to be originals.	§8яких, кажуть, оригінал.
+Bling Armor	§6Блискуча броня
+A splendid jewel, once thrown into	§7Пишна коштовність, яку колись кинули
+the Lotus Eater's pond as tribute. It	§7в ставок Лотосоїда як данину. Тепер
+now serves as the centerpiece of	§7вона — окраса
+the Frog Prince's makeshift crown.	§7саморобної корони Жаб'ячого принца.
+A single, all-seeing eye, forcefully	§7Єдине всевидюче око, силою
+Trophies are {0} more likely to be	§6Трофеї §7на {0}§7 частіше бувають
+DIAMOND.	§b§lДІАМАНТОВИМИ§7.
+Bonus Treasure: {0}	§7Бонусні скарби: {0}
+For each player within {0} blocks:	§7За кожного гравця в радіусі {0} §7блоків:
+Grants {0} Sunflower,	§7Дає §6{0} фортуни соняшника§7,
+Enemies within {0} blocks are slowed	§7Вороги в радіусі {0} §7блоків сповільнюються
+by {0} and deal {1} less damage.	§7на {0} і завдають на {1} менше шкоди.
+Your freezing aura slows enemy	§7Твоя крижана аура сповільнює атаки
+attacks causing you to take {0}	§7ворогів, тож ти отримуєш на {0}
+reduced damage	§7менше шкоди
+Shoots a snowball towards an enemy	§7Коли атакуєш, випускає в ворога сніжку,
+when you attack dealing {0} of your	§7що завдає {0} твоєї
+last dealt melee damage, capped at	§7останньої шкоди в ближньому бою, але не більше
+Your snowballs have {0} chance of	§7Твої сніжки мають {0} §7шансу
+dealing double damage!	§7завдати §cподвійної §7шкоди!
+Regenerate mana {0} faster	§7Мана відновлюється на {0} швидше
+Grants {0} Speed while in The Park.	§7Дає §f{0} швидкості §7у §aПарку§7.
+If you obtain {0} unique dyes you can	§7Коли збереш {0} §7унікальних барвників, можеш
+- Dung Dye	§8 - Гнійний барвник
+- Mango Dye	§8 - §6Манговий барвник
+Material extracted from the heart of	§7Матеріал, видобутий із серця
+giant Magma Cubes. It can be used to	§7гігантських магмових кубів. З нього можна
+craft powerful items.	§7крафтити могутні предмети.
+Can be placed on your private island.	§7Можна поставити на приватному острові.
+Melee attacks reduce healing by {0}	§7Атаки в ближньому бою зменшують лікування на {0}
+Deal {0} damage against targets	§7Завдаєш {0} §7шкоди цілям,
+with no other mobs within {0} blocks.	§7поруч з якими немає інших мобів у радіусі {0} §7блоків.
+Invented by the famous Thomas	§8Винайдена знаменитим Томасом
+Pickson.	§8Піксоном.
+If you have any absorption active,	§7Якщо на тобі діє поглинання,
+gain {0} Damage Reduction.	§7отримуєш {0} §aзниження шкоди§7.
+Gain {0} Defense per {1} Max 	§7Отримуєш §a{0} захисту §7за кожні §c{1} макс. 
+Health.	§cздоров'я§7.
+Gain {0} Max  Health.	§7Отримуєш §c{0} макс.  здоров'я§7.
+Treacherous Bonus	§9Підступний бонус
+Earthy Bonus	§9Земляний бонус
+Ender mobs	§5ендер§7-мобів
+A private joke amongst Wizards, but	§7Жарт для своїх серед чарівників, але
+you wouldn't understand.	§7ти не зрозумієш.
+Teleport through time (a work in progress).	§7Телепортація крізь час (ще в розробці).
+Gain {0} more Magma Cream when	§7Отримуєш на {0} більше §cмагмового крему§7, коли
+killing Magma Cubes.	§7вбиваєш магмові куби.
+{0}. Place on water.	{0}. §7Постав на воду.
+{0}. Drains other water.	{0}. §7Відкачує решту води.
+{0}. Double-bill client.	{0}. §7Двічі вистав рахунок клієнту.
+Also works with lava and floating liquids!	§eПрацює також із лавою й текучою рідиною!
+answer may shock you.	§7Відповідь тебе шокує.
+◆ Fading White Rune I	§f◆ Блякло-біла руна I
+Unhealthy power.	§7силу «§cНездорова§7».
+An array of cells from different	§7Набір клітин від різних
+creatures mashed together in some	§7істот, зліплених докупи в якомусь
+crude, unnatural arrangement.	§7грубому, неприродному порядку.
+Wolves.	§fвовків§7.
+Primal Force	§6Первісна сила
+Adds {0}  Damage and {1} 	§7Додає §c{0}  шкоди §7і §c{1} 
+Strength to your weapons.	§cсили §7твоїй зброї.
+First Strike, Triple-Strike, and	§d§lПерший удар§7, §d§lПотрійний удар §7і
+Combo are {0} more effective.	§d§lКомбо §7на {0} ефективніші.
+Deal {0}  Damage against mobs	§7Завдаєш §c{0}  шкоди §7мобам,
+that have attacked you.	§7які тебе атакували.
+Buffs the Pigman Sword by {0} 	§7Посилює §6Меч свинолюда §7на {0} §c
+Damage and {0}  Strength.	§cшкоди §7і {0} §c сили§7.
+Deal {0} damage to monsters Level	§7Завдаєш {0} §7шкоди монстрам рівня
+{0}+ and {1} damage to monsters	{0}+ §7і {1} §7шкоди монстрам
+Level {0}+.	§7рівня {0}+.
+As a Rat, you smell CHEESE nearby!	§7Як щур, ти чуєш поблизу §e§lСИР§7!
+Has a chance to grant a random	§7Має шанс дати випадковому
+player {0} Health Regen for {1}	§7гравцю §c{0} відновлення здоров'я §7на {1}
+seconds after finding a yummy piece	§7секунд після того, як знайде смачний шматочок
+of Cheese! If the player gets a drop	§7сиру! Якщо гравець отримає здобич
+during this buff, you have a {0}	§7під час цього бафу, ти маєш {0}
+chance to get it too.	§7шансу теж її отримати.
+Your skeleton shoots an arrow	§7Твій скелет стріляє,
+when a mob gets close to you ({0}s	§7щойно моб наближається до тебе ({0}с
+cooldown).	§7перезарядки).
+{0} during any Weather.	{0} §7за будь-якої §bпогоди§7.
+Reduce the damage taken from	§7Зменшує шкоду від
+zombies by {0}.	§7зомбі на {0}.
+Deal {0} more damage to  Undead	§7Завдаєш на {0} більше шкоди проти §2 немертвих
+Gain {0}  Defense and an	§7Отримуєш §a{0}  захисту §7і
+additional {0}  Defense when	§7додатково §a{0}  захисту§7, коли
+standing still.	§7стоїш нерухомо.
+Grants {0}  Defense to {1}	§7Дає §a{0}  захисту {1} §7гравцям
+players within {0} blocks of you.	§7у радіусі {0} §7блоків від тебе.
+Zombies.	§2зомбі§7.
+Increases the amount of souls you	§7Збільшує кількість душ, які ти
+can store by {0} and the chance of	§7можеш зберігати, на {0}, а шанс
+getting a mob's soul by {0}.	§7отримати душу моба — на {0}.
+Deal {0} more damage to slimes	§7Завдаєш на {0} більше шкоди слизням
+Earn {0} XP Orbs from all sources.	§7Отримуєш {0} §aсфер досвіду §7з усіх джерел.
+Sneak to move your rock to your	§7Присядь, щоб перемістити свій камінь до себе
+You have reached max prestige!	§aДосягнуто максимального престижу!
+A delightful treat from the Factory.	§8Чудові ласощі з Фабрики.
+Its crisp taste sparks joy with	§8Його хрусткий смак дарує радість
+every bite.	§8з кожним шматочком.
+smoothness melts hearts and tastes	§8ніжність розтоплює серця, а смак —
+like a sweet escape.	§8наче солодка втеча.
+reserves, its rich flavor is a deep	§8його насичений смак — це глибоке
+dive into indulgence.	§8занурення в насолоду.
+A Factory masterpiece - its divine	§8Шедевр Фабрики — його божественний
+taste transcends reality, offering a	§8смак виходить за межі реальності, даруючи
+heavenly escape.	§8райську втечу.
+Cycle between all the variations of	§7Перемикай усі варіанти
+Knight Skin	§8Скін «Лицар»
+Convert {0} of  Vitality used as 	§7Перетворює {0} використаної §4 життєздатності §7на §e
+Attack Speed for {0}s. (Max {1}	§eшвидкість атаки §7на §a{0}с§7. §8(Макс. {1}
+Attack Speed).	§8швидкості атаки).
+Heal {0}❤/s per enemy within {1}	§7Відновлює §c{0}❤§7/с за кожного ворога в радіусі {1}
+blocks, up to {0}❤/s.	§7блоків, до §c{0}❤§7/с.
+Grants immunity to all damage from	§7Дає імунітет до будь-якої шкоди від
+Lava and Fire.	§cлави§7 й §cвогню§7.
+{0} Magic Find 	§b{0} магічної удачі §2
+Your bows don't consume arrows.	§7Твої луки не витрачають стріл.
+Every {0}s, arrow attacks grant {1}	§7Кожні §a{0}с§7 атаки стрілами дають {1}
+stack of ⁑ Hydra Strike. Lose {0} stack	§7заряд §6⁑ Удару гідри§7. §8Втрачаєш {0} заряд,
+after {0}s of not gaining a stack.	§8якщо {0}с не отримуєш нових.
+Arrow Speed.	§bшвидкості стріл§7.
+Arrow Damage.	§cшкоди стріл§8.
+◆ Zap Rune II	§e◆ Руна розряду II
+Increases how high you can fall	§7Збільшує висоту, з якої можна падати
+before taking fall damage by {0} and	§7без шкоди, на {0} §7і
+◆ Darkness Within Rune I	§8◆ Руна внутрішньої темряви I
+Increases the range of your	§7Збільшує радіус твого пасивного
+Diversion passive by {0} blocks.	§aВідволікання §7на {0} §7блоків.
+Royal Bonus	§9Королівський бонус
+Marshy Bonus	§9Болотяний бонус
+Squeaky Bonus	§9Писклявий бонус
+Blood-Soaked Bonus	§9Закривавлений бонус
+Adds {0} Level to your Life Steal,	§7Додає §d{0} рівень §7до твоїх зачарувань §9Крадіжка життя§7,
+Drain, and Vampirism enchantments.	§9Висмоктування §7і §9Вампіризм§7.
+When an enemy is hit by a Haunted	§7Коли ворога вражає §cПримарний
+Skull, they are stunned for {0}	§cчереп§7, він оглушений на {0}
+seconds and deal {0} less damage.	§7секунд і завдає на {0} менше шкоди.
+Place a helmet here to add it to this	§7Поклади сюди шолом, щоб додати його до цього
+set.	§7набору.
+Place a pair of boots here to add it	§7Поклади сюди чоботи, щоб додати їх
+to this set.	§7до цього набору.
+The cap changes on some islands!	§7На деяких островах межа інша!
+Lotus Atoll cap: {0}	§3Лотосовий атол§7: межа §b{0}
+The cap is {0} everywhere else!	§7Усюди інде межа — §b{0}§7!
+Breaking Power allows you to mine	§7Сила руйнування дає змогу копати
+Increases the speed of breaking	§7Збільшує швидкість ламання
+mining blocks.	§7гірничих блоків.
+Your Health stat increases your	§7Твоє здоров'я збільшує
+maximum health.	§7максимальне здоров'я.
+Your Defense stat reduces the	§7Твій захист зменшує
+damage that you take from enemies.	§7шкоду, яку ти отримуєш від ворогів.
+Effective Health: {0}❤	§7Ефективне здоров'я: {0}§c❤
+Your True Defense stat reduces the	§7Твій справжній захист зменшує
+true damage that you take from	§7справжню шкоду, яку ти отримуєш від
+Strength increases the damage you	§7Сила збільшує шкоду, яку ти
+deal.	§7завдаєш.
+Critical Chance is the percent	§7Шанс криту — це відсоток
+chance that you land a Critical Hit	§7шансу завдати критичного удару,
+when damaging an enemy.	§7коли б'єш ворога.
+Critical Damage multiplies the damage	§7Шкода криту множить шкоду,
+that you deal when you land a	§7яку ти завдаєш
+Critical Hit.	§7критичним ударом.
+Attack Speed decreases the time	§7Швидкість атаки скорочує час
+between hits on your opponent.	§7між ударами по супротивнику.
+Ferocity grants percent chance to	§7Лютість дає відсотковий шанс
+double-strike enemies. Increments of	§7ударити ворога двічі. Кожні
+{0} increases the base number of	{0} §7збільшують базову кількість
+strikes.	§7ударів.
+Increases your melee hit range.	§7Збільшує дальність удару в ближньому бою.
+Your swing range is increased to	§7Твою дальність удару збільшено до
+{0} blocks.	{0} §7блоків.
+Intelligence increases the damage of	§7Інтелект збільшує шкоду
+your magical items and your mana	§7магічних предметів і запас
+pool.	§7мани.
+Magic Damage: {0}	§7Магічна шкода: {0}
+Mana Pool: {0}	§7Запас мани: {0}
+Ability Damage increases the damage	§7Шкода здібностей збільшує шкоду
+applied by certain spells and item	§7від деяких заклять і здібностей
+abilities.	§7предметів.
+Health Regen increases the amount	§7Відновлення здоров'я збільшує кількість
+of health that you naturally	§7здоров'я, яке ти природно
+regenerate over time.	§7відновлюєш із часом.
+Base regen ticks: {0} of Max ❤ + {1}❤	§7Базове відновлення: {0} §7від макс. §c❤ §7+ {1}§c❤
+Regen interval: Every {0} seconds	§7Інтервал відновлення: §aкожні {0} секунд
+Avg HP/s: {0}❤	§7Сер. здоров'я/с: {0}§a❤
+Vitality is a resource, similar to Mana,	§7Життєздатність — ресурс, схожий на ману,
+but for healing abilities.	§7але для лікувальних здібностей.
+You will regenerate {0} Vitality per second.	§7Ти відновлюватимеш §4{0} життєздатності §7щосекунди.
+Mending increases your outgoing	§7Зцілення збільшує лікування,
+healing.	§7яке ти даєш.
+All heals you cast on other players	§7Усе твоє лікування інших гравців
+are multiplied by {0}x.	§7множиться на {0}x.
+Grants the following:	§7Дає таке:
+- {0} Magic Find	§8- §b{0} магічної удачі
+Grants {0} of absorption and {1}	§7Дає {0} §7поглинання і {1}
+Grants {0}  Speed and increases	§7Дає {0} §f швидкості §7і збільшує
+the chance for mob attacks to miss	§7шанс, що атаки мобів промахнуться
+Earn {0} XP Orbs from all sources	§7Отримуєш {0} §aсфер досвіду §7з усіх джерел
+and {0}☯ Combat Wisdom.	§7і §3{0}☯ бойової мудрості§7.
+Increases a bunch of stats!	§7Збільшує купу характеристик!
+Increases your jump height to {0}	§7Збільшує висоту стрибка до {0}
+Grants {0}  Mana per second.	§7Дає §b{0}  мани §7щосекунди.
+Unstable Dragon.	§7Нестабільного дракона.
+Consume {0} Magma Creams using	§7Використай {0} §7магмового крему за допомогою
+the Magma Bow.	§7магмового лука.
+Reactivate a Starborn Temple.	§7Знову активуй Зорянородний храм.
+Apply the Fortune enchantment to	§7Наклади зачарування «Фортуна» на
+an item.	§7предмет.
+Wear the Elegant Tux.	§7Вдягни Елегантний смокінг.
+Obtain the Cheetah Talisman from	§7Отримай Талісман гепарда від
+Guildford.	§7Гілдфорда.
+Find {0} secrets in a single	§7Знайди {0} §7таємниць за один
+Kill a squid with the Ink Wand	§7Убий кальмара здібністю
+Ability.	§7Чорнильного жезла.
+(including extra upgrades).	§7(включно з додатковими покращеннями).
+Kill a zombie using the zombie	§7Убий зомбі мечем
+sword.	§7зомбі.
+Craft the Feather Artifact.	§7Скрафти Пір'яний артефакт.
+Obtain the Seal of the Family.	§7Отримай Печатку Сім'ї.
+Kill Corleone.	§7Убий Корлеоне.
+Max out a promising tool.	§7Прокачай перспективний інструмент до максимуму.
+[Co-op or you] Craft a saddle.	§7[Ти або кооп] Скрафти сідло.
+Obtain Stonk.	§7Отримай Стонк.
+Soul.	§7душу.
+Consume the Saving Grace.	§7Спожий Рятівну благодать.
+Complete Through the Campfire	§7Зіграй пісню «Through the Campfire»
+song at any score.	§7з будь-яким результатом.
+Return back from the breach.	§7Повернися з прориву.
+Sword.	§7свинолюда.
+Find the Belly of the Beast.	§7Знайди Черево звіра.
+Kill {0} monsters with one shot	§7Убий {0} §7монстрів одним пострілом
+from the Runaan's Bow.	§7з Лука Рунаана.
+Obtain the Potion Affinity	§7Отримай Артефакт спорідненості
+Artifact.	§7із зіллями.
+Defeat Sun Gecko.	§7Здолай Сонячного гекона.
+Scale the Spider's Den.	§7Підкори Павукове лігво.
+Obtain the King's Talisman.	§7Отримай Талісман короля.
+Kill the Broodmother.	§7Убий Праматір.
+[Co-op or you] Use Crystal Fuel.	§7[Ти або кооп] Використай кристалічне пальне.
+Drink an Adrenaline Potion.	§7Випий зілля адреналіну.
+Complete a trade with another	§7Заверши обмін з іншим
+player.	§7гравцем.
+Slay a Deathmite.	§7Убий Смертоміта.
+Kill a Kalhuiki Youngling.	§7Убий молодого Калхуїкі.
+Kill a mob with the Voodoo Doll	§7Убий моба Лялькою вуду
+Take down a dragon.	§7Здолай дракона.
+Kill a Headless Horseman.	§7Убий Вершника без голови.
+Use the Hex for the first time.	§7Уперше скористайся Гексом.
+Craft a Speed Artifact.	§7Скрафти Артефакт швидкості.
+Wear the full Speedster Armor.	§7Вдягни повний комплект броні спідстера.
+Reach the Dragon's Nest in the	§7Дійди до Драконячого гнізда в
+End.	§7Краю.
+Give Fetchur the item he asks	§7Дай Фетчуру предмет, який він
+for.	§7просить.
+Find a Dark Monolith.	§7Знайди Темний моноліт.
+Obtain a level {0} enchantment	§7Отримай книгу зачарування {0}
+book.	§7рівня.
+Wear the Spider's Boots.	§7Вдягни Павучі чоботи.
+Find the dragon room.	§7Знайди кімнату дракона.
+Wear the Creeper Pants.	§7Вдягни Кріперові штани.
+Wear a set of Growth Armor with	§7Вдягни комплект броні росту з
+a Bonus {0} HP.	§7бонусом {0} §7здоров'я.
+Take down a Superior Dragon.	§7Здолай Вищого дракона.
+Fields.	§7Магмових полях.
+Consume a McGrubber's Burger.	§7З'їж бургер МакГраббера.
+Where everything happens and	§7Тут усе відбувається, і
+anything is possible.	§7все можливо.
+Your first stop for extended mining	§7Твоя перша зупинка для серйозних
+related activities and home to	§7гірничих справ і дім
+SkyBlock's local janitor Rusty.	§7місцевого двірника SkyBlock — Расті.
+An island that gets progressively	§7Острів, що стає дедалі
+deeper and contains {0} layers of	§7глибшим і має {0} §7шарів
+dangerous mobs and new resources.	§7небезпечних мобів і нових ресурсів.
+You have a free pass to the Crystal	§7У тебе безкоштовний пропуск до Кришталевих
+Fight Zealots, mine End Stone, and	§7Бийся із зелотами, копай ендерняк і
+A world at the intersection of	§7Світ на перетині
+multiple dimensions, where time holds	§7кількох вимірів, де час має
+a different meaning.	§7інше значення.
+Available for a limited time!	§7Доступно обмежений час!
+Check out the most popular islands	§7Переглянь найпопулярніші острови
+to explore various types of islands.	§7щоб знаходити різні типи островів.
+A solid chunk of sweet-smelling	§7Тверда брила запашного
+honey. Its smell attracts all sorts of	§7меду. Її запах приваблює всяких
+critters.	§7звірят.
+A block of sparkling honey. It smells	§7Блок іскристого меду. Пахне
+incredible.	§7неймовірно.
+Deal {0} more  Damage per	§7Завдаєш на {0} більше §c шкоди §7за кожне
+Yeti.	§6Єті§7.
+their soul when killed.	§7свою душу, коли їх убито.
+Your Chums give {0} {1} extra	§7Твоя прикормка дає на {0} {1} більше
+against  Subterranean mobs.	§7проти §6 підземних §7мобів.
+Island-Wide Effect	§8Ефект на весь острів
+This Beacon currently gives you:	§7Цей маяк зараз дає тобі:
+...because it has {0} Stacks.	§7...бо в нього {0} §bзарядів§7.
+the island for {0}.	§7острову на {0}.
+Beacon Upgrade	§8Покращення маяка
+Their bald heads and powerful beaks	§8Їхні лисі голови й могутні дзьоби
+are perfectly adapted for their	§8чудово пристосовані до
+scavenging lifestyle, allowing them to	§8падальницького способу життя, тож вони
+feed efficiently on carcasses.	§8ефективно харчуються тушами.
+Woodpeckers have particularly	§8У дятлів особливо
+durable, shock-absorbant skulls.	§8міцні, ударостійкі черепи.
+Just a spider in a human's world.	§7Просто павук у світі людей.
+Always hungry.	§7Завжди голодний.
+☎ Aranya may call you occasionally!	§b☎ Араня може час від часу дзвонити!
+Reforges items.	§7Перековує предмети.
+Need to build? Call him.	§7Треба будувати? Дзвони йому.
+☎ Clerk Seraphine may call you occasionally!	§b☎ Секретарка Серафіна може час від часу дзвонити!
+Self-proclaimed leader of the Cult	§7Самопроголошений лідер §5Культу
+of the Fallen Star.	§5Впалої зірки§7.
+☎ Dalir may call you occasionally!	§b☎ Далір може час від часу дзвонити!
+Always drowning in his research.	§7Вічно потопає у своїх дослідженнях.
+☎ Elle may call you occasionally!	§b☎ Елль може час від часу дзвонити!
+☎ Fann may call you occasionally!	§b☎ Фанн може час від часу дзвонити!
+Play minigames on your Abiphone!	§7Грай у мініігри на §3Абіфоні§7!
+Needs help with combat, but an	§7Потребує допомоги з боями, але
+optimistic learner.	§7учень він оптимістичний.
+☎ Rollim may call you occasionally!	§8§m☎ Роллім може час від часу дзвонити!
+SkyBlock's Janitor.	§7Двірник SkyBlock.
+Will trade you Arachne Crystals!	§7Обміняє тобі §5кристали Арахни§7!
+Bored bartender be based boldly	§7Бармен-бурчун безстрашно базікає,
+back behind bar.	§7беручи бокали біля бару.
+Either writing a novel or oinking.	§7Чи то пише роман, чи то рохкає.
+☎ Sirius may call you occasionally!	§b☎ Сіріус може час від часу дзвонити!
+Celebrates life all year long, but	§7Святкує життя цілий рік, але
+especially one quarter of it.	§7особливо одну його чверть.
+Her kid seems to keep losing his	§7Її малий, здається, весь час губить свою
+toy...Hmmmmm...	§7іграшку... Хммммм...
+☎ Suus may call you occasionally!	§b☎ Суус може час від часу дзвонити!
+Runs Taylor's Shop.	§7Тримає §bкрамницю Тейлор§7.
+☎ Taylor may call you occasionally!	§b☎ Тейлор може час від часу дзвонити!
+Is... a fairy.	§7Вона... фея.
+Knows all about Dyes and how to use	§7Знає все про барвники та як ними
+☎ Vincent may call you occasionally!	§b☎ Вінсент може час від часу дзвонити!
+Need colorful blocks? Call her.	§7Потрібні кольорові блоки? Дзвони їй.
+Start the Critter Safari with {0}	§7Починай §2Сафарі звірят§7 з {0}
+additional Critter Capsules.	§7додатковими §cкапсулами для звірят§7.
+Masterful Critter Capsule, which will	§cМайстерною капсулою для звірят§7, що
+always catch the critter it's used on.	§7завжди ловить звіря, в яке її кинуто.
+Your Critter Capsules catch 	§7Твої §cкапсули для звірят §7ловлять §a
+Critters {0} faster.	§aзвірят §7на {0} швидше.
+You can upgrade your Safari Belt by	§7Покращувати §fпояс сафарі §7можна,
+progressing through your Safari Milestones.	§7просуваючись у §2віхах сафарі§7.
+Talk to Andrea to check your progress!	§7Поговори з §aАндреа§7, щоб перевірити прогрес!
+You can keep playing the Critter Safari until	§7Грати на §2Сафарі звірят §7можна, доки
+you run out of Critter Capsules. You will need	§7не скінчаться §cкапсули для звірят§7. Щоб
+to obtain a new ticket to play again.	§7зіграти знову, потрібен новий квиток.
+Set as selected craft helper item!	§7Вибрати як предмет для помічника крафту!
+◆ Golden Rune I	§e◆ Золота руна I
+to offer it for trade.	§7щоб запропонувати його для обміну.
+Waiting for you to confirm...	§7Чекаємо на твоє підтвердження...
+Talk to Tony in the Trapper's Den to	§7Поговори з §5Тоні §7в §bЛігві Звіролова§7, щоб
+Highest craftable tier has been reached!	§aДосягнуто найвищого рівня для крафту!
+Grants a {0} Speed Boost	§7Дає {0} §7до швидкості
+Highest tier has been reached!	§aДосягнуто найвищого рівня!
+Involved in the dark arts due to his parents'	§7Взявся за темні мистецтва через
+insistence. Originally worked as a Circus clown.	§7батьків. До того працював клоуном у цирку.
+Completion.	§aпройдено.
+First of his class. His teacher said he will do	§7Найкращий у класі. Учитель казав, що він робитиме
+"great things".	§7«великі справи».
+Despite his great technique, he failed the	§7Попри чудову техніку, тричі провалив
+Masters exam three times. Works from {0} to {1}.	§7магістерський іспит. Працює з {0} до {1}.
+Cares about his students.	§7Дбає про своїх студентів.
+Powerful Necromancer that specializes in	§7Могутній некромант, що спеціалізується на
+animals. Calls himself a vegetarian, go figure.	§7тваринах. Називає себе вегетаріанцем, от і зрозумій.
+Strongly believes he will become the Lord one	§7Твердо вірить, що колись стане Лордом.
+day. Subject of mockeries, even from his	§7З нього кепкують навіть його
+disciples.	§7учні.
+Necromancy was always strong in his family.	§7Некромантія завжди була сильною в його родині.
+Says he once beat a Wither in a duel. Likes to	§7Каже, що колись переміг Візера на дуелі. Любить
+brag.	§7похвалитися.
+Dropped by the Puck in Torrhus	§7Випадає з §9Пака §7в §6Торрусі
+The very essence of a Puck is	§8Сама суть Пака —
+mischief. Though it seldom means	§8пустощі. Хоч він рідко бажає
+harm, it should never be trusted.	§8зла, довіряти йому не можна.
+Craft this recipe by using a crafting	§7Скрафти цей рецепт на верстаку
+table or Supercraft.	§7або через суперкрафт.
+Instantly sell all Cod derivatives in	§7Миттєво продає всю тріску та похідні в
+Instantly sell all Ink Sac derivatives	§7Миттєво продає всі чорнильні мішечки та похідні
+Instantly sell all Prismarine	§7Миттєво продає всі товари категорії «Призмарин»
+You have {0} other order.	§8У тебе ще {0} §8замовлення.
+ > to convert to a stack of items!	§eShift + ПКМ, щоб перетворити на стак предметів!
+ < to upgrade {0} levels!	§eShift+ЛКМ, щоб покращити на {0} рівнів!
+ < to toggle as favorite!	§eShift+ЛКМ, щоб додати в улюблені!
+Gains {0} static charge every {1}	§7Отримує {0} §7статичний заряд кожні {1}
+Hitting a target will cause a	§7Удар по цілі спричиняє
+discharge, adding {0} damage to that	§7розряд, що додає {0} §7шкоди цьому
+hit for each charge collected.	§7удару за кожен накопичений заряд.
+Maximum Charge Capacity: {0}	§7Максимальна місткість заряду: {0}
+Damage taken from  Magmatic mobs	§7Шкода від §c магматичних§7 мобів
+is reduced by {0} and damage dealt	§7зменшується на {0}, а завдана шкода
+is increased by {0}x.	§7збільшується в {0}x.
+Instantly sell all Ice derivatives in	§7Миттєво продає весь лід та похідні в
+Data is loading...	§8Дані завантажуються...
+Applies the Bloodshot reforge when	§7Накладає перекування §9Налитий кров'ю§7, коли
+combined with a Belt.	§7поєднаний з §9поясом§7.
+ Strength	§c Сила
+ Crit Chance	§9 Шанс криту
+ Crit Damage	§9 Шкода криту
+Baby Blue Skin	§8Скін «Ніжно-блакитний»
+{0} Potion Bag Slots	{0} §7слотів §aсумки для зілль
+Access to /bank (Requires Cookie	§7Доступ до §a/bank §8(потрібен баф
+Powers Beacons for up to {0} hours	§7Живить §bмаяки §7до {0} §7годин
+Has a single use and can be stacked.	§7Одноразовий, складається в стаки.
+Crafting {0} items into your inventory!	§aКрафтимо {0} §aпредметів у твій інвентар!
+the island for {0}min.	§7острову на {0}§7 хв.
+You have {0} unclaimed award!	§aУ тебе {0} §aнезабрана нагорода!
+You reached the RARE Bracket!	§7Досягнуто §9§lРІДКІСНОГО§9 порогу§7!
+◆ Golden Rune I ({0})	§e◆ Золота руна I §7({0}§7)
+Enchanted Hay Bale ({0})	§9Зачарований тюк сіна §7({0}§7)
+You are receiving items without	§7Ти отримуєш предмети, нічого
+offering anything in return!	§7не пропонуючи взамін!
+You are offering items without	§7Ти пропонуєш предмети, нічого
+Brain Power	Сила розуму
+Combat Stats	Бойові характеристики
+Deal accepted!	Угоду прийнято!
+Deal timer...	Таймер угоди...
+Higher Enchants	Вищі зачарування
+Knowledge is Power!	Знання — сила!
+Miscellaneous Stats	Інші характеристики
+Rough Deal	Невигідна угода
+Speed	Швидкість
+Toggle Show All Stats	Показувати всю статистику: перемкнути
+Upgrade Items	Покращити предмети
+Upgrade Signal Strength	Підсилити сигнал
+Upgrade Slot	Слот покращення
+Wisdom Stats	Характеристики мудрості
+◆ End Rune	◆ Руна Краю
+◆ Fire Spiral Rune	◆ Руна вогняної спіралі
+◆ Hearts Rune	◆ Руна сердець
+◆ Snow Rune	◆ Снігова руна
+Gives {0}  Strength and  Defense	§7Дає §a{0} §c сили §7і §a захисту
+Every {0} challenges you complete	§7Кожні §a{0} §7виконані випробування
+adds {0} Health and {1} Strength.	§7дають §c{0} здоров'я §7і §c{1} сили§7.
+Complete {0} challenges for the next	§bВиконай {0} випробувань для наступного
+Completed Challenges: {0}/{1}	§7Виконано випробувань: §a{0}§8/{1}
+You must complete {0} challenges	§7Треба виконати §c{0} §7випробувань,
+Place {0}st in damage against an	§7Посядь §6{0}-ше §7місце за шкодою по
+Ender Dragon without using any	§5Ендер-дракону§7, §cне §7завдаючи жодної
+ranged damage. ✔	§7шкоди здалеку.§a ✔
+ranged damage.	§7шкоди здалеку.
+This arrow explodes after {0}s or on	§7Ця стріла вибухає через §a{0} с §7або при
+impact.	§7влучанні.
+The explosion deals the arrow's	§7Вибух розподіляє шкоду стріли
+damage split to mobs within {0} blocks.	§7між мобами в радіусі §e{0} §7блоків.
+Stats added when shot!	§8Стати додаються під час пострілу!
+Some islands can be affected by	§7На деяких островах буває
+weather, which grants bonus stats	§bпогода§7, що дає §aбонусні стати
+and perks to everyone on the island!	§7і §dпереваги §7всім на острові!
+There are two types of weather:	§7Є два типи §bпогоди§7:
+• Mild weather occurs after {0}	§8• §6Помірна §7погода настає після §a{0}
+minutes of clear skies.	§7хвилин ясного неба.
+• EXTREME weather replaces every	§8• §cЕКСТРЕМАЛЬНА §7погода замінює кожен
+{0}rd instance of mild weather.	§a{0}-й §7випадок §6помірної §7погоди.
+{0}nd instance of mild weather.	§a{0}-й §7випадок §6помірної §7погоди.
+{0}th instance of mild weather.	§a{0}-й §7випадок §6помірної §7погоди.
+All weather conditions last for {0}	§7Будь-яка погода триває §a{0}
+minutes.	§7хвилин.
+• Gain {0} more Sowdust	§8• §7Отримуєш на §a{0} §7більше §2посівного пилу
+• Superior Dragons are {0} more	§8• §eВищі Дракони §7з'являються на §a{0}
+• Rain Slimes spawn around the island.	§8• §aДощові слизи §7з'являються по всьому острову.
+• Toxic Rain Slimes spawn around the island	§8• §aОтруйні дощові слизи §7з'являються по всьому острову
+Each Chocobit that you own adds	§7Кожен твій шокобіт додає
+{0}x to your Multiplier.	§6{0}x§7 до твого множника.
+You currently own {0} Chocobits.	§7Зараз у тебе шокобітів: §a{0}§7.
+Grants {0}x Production Multiplier	§7Дає §6{0}x §7до множника виробництва
+If it expires, you will lose this	§7Якщо термін спливе, ти втратиш цього
+Add {0} SkyBlock Year to the timer:	§7Додати до таймера §a{0}§7 рік SkyBlock:
+Here is a list of insider information	§7Ось трохи інсайдерської інформації
+Chocobits currently in the pool:	§7Шокобітів зараз у пулі:
+Chocobits released this season: {0}	§7Випущено шокобітів цього сезону: §a{0}
+Chocobits you found: {0} (#{1})	§7Знайдено шокобітів: §a{0} §7(#{1})
+Do you want to Syphon them all?	§7Поглинути їх усі?
+Syphon {0} more to level up!	Поглини ще {0}, щоб підвищити рівень!
+Harnessing the power of the End	Черпаючи силу кристалів
+near-unstoppable forces.	майже нестримними.
+Earn {0} Pelt from tracker quests.	§7Отримуєш §a{0} §7шкур із завдань на вистеження.
+A single strand of hair from	Одна волосина з
+Melody's head.	голови Мелоді.
+Don't hate the player, hate the game.	Не ненавидь гравця — ненавидь гру.
+conquered... and those still waiting to	від твоєї руки... і про тих, хто досі чекає
+Adds {0} Damage to the bonus of	§7Додає §c{0} шкоди §7до бонусу
+the Blazetekk™ Ham Radio.	§7рації Blazetekk™.
+Though it may not be bluer visually,	Хай на вигляд він і не синіший,
+it is in spirit.	зате душею — так.
+Can be shown to Goons in place of a	§7Можна показати громилам замість
+Happy Mask for entry into official	§7Щасливої маски, щоб увійти до офіційних
+buildings.	§7будівель.
+An official medal proving your	§7Офіційна медаль, що доводить твою
+eternal support for Dante.	§7вічну підтримку Данте.
+✦ It is certain.	✦ Безперечно.
+✧ It is certain.	✧ Безперечно.
+✦ It is decidedly so.	✦ Безумовно так.
+✧ It is decidedly so.	✧ Безумовно так.
+✦ Without a doubt.	✦ Без жодного сумніву.
+✧ Without a doubt.	✧ Без жодного сумніву.
+✦ Yes definitely.	✦ Так, однозначно.
+✧ Yes definitely.	✧ Так, однозначно.
+✦ Yes - definitely.	✦ Так, однозначно.
+✧ Yes - definitely.	✧ Так, однозначно.
+✦ You may rely on it.	✦ Можеш на це покластися.
+✧ You may rely on it.	✧ Можеш на це покластися.
+✦ As I see it, yes.	✦ Як на мене — так.
+✧ As I see it, yes.	✧ Як на мене — так.
+✦ Most likely.	✦ Найімовірніше.
+✧ Most likely.	✧ Найімовірніше.
+✦ Outlook good.	✦ Перспективи добрі.
+✧ Outlook good.	✧ Перспективи добрі.
+✦ Yes.	✦ Так.
+✧ Yes.	✧ Так.
+✦ Signs point to yes.	✦ Знаки кажуть «так».
+✧ Signs point to yes.	✧ Знаки кажуть «так».
+✦ Reply hazy, try again.	✦ Відповідь туманна, спробуй ще.
+✧ Reply hazy, try again.	✧ Відповідь туманна, спробуй ще.
+✦ Ask again later.	✦ Запитай пізніше.
+✧ Ask again later.	✧ Запитай пізніше.
+✦ Better not tell you now.	✦ Краще поки не казати.
+✧ Better not tell you now.	✧ Краще поки не казати.
+✦ Cannot predict now.	✦ Зараз не передбачити.
+✧ Cannot predict now.	✧ Зараз не передбачити.
+✦ Concentrate and ask again.	✦ Зосередься й запитай ще.
+✧ Concentrate and ask again.	✧ Зосередься й запитай ще.
+✦ Don't count on it.	✦ Не розраховуй на це.
+✧ Don't count on it.	✧ Не розраховуй на це.
+✦ My reply is no.	✦ Моя відповідь — ні.
+✧ My reply is no.	✧ Моя відповідь — ні.
+✦ My sources say no.	✦ Мої джерела кажуть «ні».
+✧ My sources say no.	✧ Мої джерела кажуть «ні».
+✦ Outlook not so good.	✦ Перспективи так собі.
+✧ Outlook not so good.	✧ Перспективи так собі.
+✦ Very doubtful.	✦ Дуже сумнівно.
+✧ Very doubtful.	✧ Дуже сумнівно.
+Successfully extended the life of Chocobit #{0} by {1} SkyBlock Year!	Термін шокобіта #{0} продовжено на {1} рік SkyBlock!
+You drowned.	Тебе затягнуло під воду.
+You burned to death.	Тебе спалило вогнем.
+You suffocated.	Тобі забракло повітря.
+Access to Level {0} Runes	Доступ до рун рівня {0}
+Slot {0} Helmet	Слот {0}: шолом
+Slot {0} Leggings	Слот {0}: поножі
+Slot {0} Boots	Слот {0}: чоботи
+Toggle Potion Effects	Перемкнути ефекти зілль
+COMMON Reforge Stats	Стати перековування: ЗВИЧАЙНИЙ
+UNCOMMON Reforge Stats	Стати перековування: НЕЗВИЧАЙНИЙ
+RARE Reforge Stats	Стати перековування: РІДКІСНИЙ
+EPIC Reforge Stats	Стати перековування: ЕПІЧНИЙ
+LEGENDARY Reforge Stats	Стати перековування: ЛЕГЕНДАРНИЙ
+MYTHIC Reforge Stats	Стати перековування: МІФІЧНИЙ
+DIVINE Reforge Stats	Стати перековування: БОЖЕСТВЕННИЙ
+Reforge Bonus	Бонус перековування
+No Power	Без сили
+Learn Power From Stones	Вивчити силу з каменів
+⚑ Enchantment Guide	⚑ Довідник зачарувань
+Storage unlocked at tier VIII	Сховище відкривається на рівні VIII
+Storage unlocked at tier XII	Сховище відкривається на рівні XII
+I Am Speed	Я — швидкість
+Healthy	Здоров'ячко
+There are {0} more recipes that you	§7Є ще {0} §7рецептів, які можна
+Add the items for a valid recipe in	Поклади предмети правильного рецепта
+the crafting grid to the left!	в сітку крафту ліворуч!
+Purchased from Anita in  The	§7Купується в §eАніти§7 в 
+Archaeologist on the  Spider's Den.	§bАрхеологом§7 у  §cПавучому лігві§7.
+Dropped rarely from Bats spawned	§7Зрідка випадає з кажанів, які з'являються
+Upgrades First	Спершу покращення
+Crafted using Agarimoo Tongues.	§7Крафтиться з §9язиків агарімуу§7.
+Milestone IV during the Raffle of the	§6віхи IV§7 під час §6Розіграшу
+Century.	§6століття§7.
+Dropped rarely from Mites in  The	§7Зрідка випадає з §2кліщів§7 у 
+{0} unique Armor Sets	Унікальних комплектів броні: {0}
+Crafting {0} item into your inventory!	§aКрафт: {0} §aшт. в інвентар!
+This slot contains no items.	У цьому слоті немає предметів.
+Dropped rarely from the Bedrock	§7Зрідка випадає зі §8скрині з
+automatically compacted from your	автоматично стискатимуться з твоїх
+Sack's capacity uncompacted.	§7мішка без стискання.
+A sack which contains other sacks.	Мішок, що містить інші мішки.
+A handy bag for holding your	Зручна торбинка для твоїх
+Potions in.	зілль.
+A masterfully crafted Quiver which	Майстерно зроблений сагайдак, який
+holds any kind of projectile you can	вміщує будь-які снаряди, які тільки
+A bag which holds items that evolve	Торба для предметів, що змінюються
+over time. Time flows twice as fast in	з часом. Час тут плине вдвічі
+Dropped rarely by killing Chillblades	§7Зрідка випадає з убитих §cХолодолезів
+Earned upon completing Trial of Blue	§7Отримується за проходження §3Випробування синім
+Flames I.	§3полум'ям I§7.
+Dropped rarely by the Broodmother	§7Зрідка випадає з §cМатки виводку
+at the peak of the  Spider's Den.	§7на вершині  §cПавучого лігва§7.
+Dropped rarely by Water Hydras.	§7Зрідка випадає з §6водяних гідр§7.
+Dropped rarely from Shiny Pigs	§7Зрідка випадає з §6блискучих свиней
+TREASURE in the  Glacial Cave on	§3§lСКАРБАХ§7 у  §3Льодовиковій печері§7 на
+Earned by confronting Jake.	§7Отримується за сутичку з §eДжейком§7.
+Dropped rarely from Nightmares	§7Зрідка випадає з §9кошмарів
+Earned by reaching {0} or higher	§7Отримується за {0} §7або більше
+on Melody's first {0} songs.	§7у перших {0} піснях §eМелоді§7.
+Earned by completing  The End	§7Отримується за перегони в  §dЕнді
+race in {0}s or less.	§7за §a{0} с§7 або швидше.
+Dropped rarely from Old Wolves in	§7Зрідка випадає зі §aстарих вовків§7 у
+the  Hub.	 §bХабі§7.
+Complete all of the goals in the row	Виконай усі цілі в рядку
+to the right to earn a bonus reward!	праворуч, щоб отримати бонусну нагороду!
+to the left to earn a bonus reward!	ліворуч, щоб отримати бонусну нагороду!
+Bonus Reward	Бонусна нагорода
+You have not contributed towards	Від тебе ще немає внеску в
+You have not reached this goal!	Цю ціль ще не досягнуто!
+Wear {0} unique Armor Sets.	§7Одягни {0} §7унікальних комплектів броні.
+Loot {0} drops with a chance of {1}	§7Отримай {0} §7дропів із шансом {1}
+or lower.	§7або нижче.
+Obtain a Cheetah Talisman.	§7Отримай §5Талісман гепарда§7.
+Collect {0} Pelts.	§7Збери §6{0} шкур§7.
+Complete all of the goals in the	Виконай усі цілі в
+diagonal from bottom-left to	діагоналі від нижнього лівого
+top-right to earn a bonus reward!	до верхнього правого кута, щоб отримати бонусну нагороду!
+column above to earn a bonus	стовпці вище, щоб отримати бонусну
+Reach Tier I for all of the Community	§7Досягни §aрівня I §7в усіх §6спільних
+Goals to earn a bonus reward!	§6цілях§7, щоб отримати бонусну нагороду!
+Take {0} less  Damage from Poison.	§7Отримуєш на {0} §7менше §c шкоди §7від §2отрути§7.
+Upgraded using Arachne's Fangs	§7Покращується за допомогою §aіклів Арахни§7,
+which drop rarely from the Arachne	§7які зрідка випадають з §cбоса
+Boss in the  Spider's Den.	§cАрахни§7 у  §cПавучому лігві§7.
+{0}❤ less.	{0}❤ §7менше.
+Potion effects you obtain will have	Отримані ефекти зілль діятимуть
+This is the item you are crafting.	Це предмет, який ти крафтиш.
+Place a dirt block.	Ставить блок землі.
+Can be used within the Builder's Wand!	Можна використовувати в Жезлі будівельника!
+When used, pumps water in the direction the	При використанні випускає воду в той бік,
+player was facing.	куди дивився гравець.
+Place seeds in the basket.	Поклади насіння в кошик.
+Automatically seed a row of farmland.	Автоматично засіває ряд ріллі.
+Place nether wart in the pouch.	Поклади пекельний наріст у торбинку.
+Avoids breaking stems and baby	Не ламає стебел і молодих
+▲ Delicate cannot be combined!	§e▲ §7Делікатність не можна поєднати!
+Purchase the perk in Anita's Shop to	Купи перк у крамниці Аніти, щоб
+Convert and sell your medals.	Обмінюй і продавай свої медалі.
+all blocks in a line.	усі блоки в ряду.
+Can be applied to Equipment.	Можна застосувати до спорядження.
+Applies the Bustling reforge when	§7Накладає перекування §9Метушливий§7, коли
+combined with Armor.	§7поєднаний із §cбронею§7.
+Totalling {0} Organic Matter.	§7Разом §e{0} органіки§7.
+You do not have any stats to show in	Немає характеристик для показу в
+Gains Efficiency III after breaking	§7Отримує §9Ефективність III §7після
+Gains Efficiency II after breaking	§7Отримує §9Ефективність II §7після
+Gains Efficiency I after breaking {0}	§7Отримує §9Ефективність I §7після {0}
+Talk to Helia in the Torrhus Canyon!	Поговори з Гелією в каньйоні Торрус!
+It's time to explore and face new	Час досліджувати й зустрічатися з новими
+creatures and challenges.	істотами та викликами.
+You haven't unlocked this Chapter	Цей розділ ще не
+The halfway point in your adventure.	Половина твоєї пригоди.
+Mastery lies ahead. This chapter	Попереду — майстерність. Цей розділ
+tests everything you've learned.	перевіряє все, чого вдалося навчитися.
+Obtain rewards for completing all	Отримай нагороди за виконання всіх
+Complete all tasks to claim!	Виконай усі завдання, щоб забрати!
+({0} more stacks to Level {1})	§7(ще {0} §7стаків до §aрівня {1}§7)
+Restores {0} Health every second	§7Відновлює {0} §cздоров'я §7щосекунди
+A rusted hilt, dropped by the Minos	Іржаве руків'я, що випадає з Мисливця
+Hunter.	Міноса.
+You have {0} other orders.	У тебе ще {0} замовлень.
+Places a Teleport Pad down, allowing	Ставить телепортаційну платформу, з якої
+you to teleport to any other	можна телепортуватися на будь-яку іншу
+Teleport Pad on your private island!	платформу на твоєму острові!
+Maximum of {0} per island.	Не більше {0} на острів.
++ Start with {0} Medium Storage	§7+ Старт із {0} §aсередніми сховищами
++ Maximum enchanting power in the Hub	+ Максимальна сила зачарування в Хабі
+Quick crafting allows you to craft	Швидкий крафт дає змогу крафтити
+items without assembling the recipe.	предмети, не викладаючи рецепт.
+Earned by donating a Dye to Vincent.	§7Отримується за §cб§6а§eрвник§7, подарований §bВінсенту§7.
+Your Speed	Твоя швидкість
+Your Health	Твоє здоров'я
+Deals {0} damage to  Ender	§7Завдає на {0} §7більше шкоди проти §5 ендер-
+Deals {0} damage to  Arthropod	§7Завдає на {0} §7більше шкоди проти §4 членистоногих
+Deals {0} damage to  Wither	§7Завдає на {0} §7більше шкоди проти §8 візер-
+Time is money! Save a few clicks by	Час — гроші! Заощадь кілька кліків,
+filling up your quiver.	наповнивши сагайдак.
+Solid set to venture into the Deep	Надійний комплект для походу в Глибокі
+Kickstart your warrior journey!	Почни свій шлях воїна!
+Plain old iron armor.	Звичайна стара залізна броня.
+hand-crafted diamond armor.	виготовлена вручну алмазна броня.
+Dip a toe into the world of magic.	Зроби перший крок у світ магії.
+Shower your enemies in love!	Засип ворогів любов'ю!
+You no longer have the ingredients	У тебе більше немає інгредієнтів,
+required to craft any of this item!	щоб скрафтити цей предмет!
+Projectile Protection Exp Discount	§9Захист від снарядів§7: знижка на досвід
+before taking fall damage.	перш ніж отримати шкоду від падіння.
+First of his class. His teacher said	Перший у своєму класі. Учитель казав,
+he will do "great things".	що він зробить «великі справи».
+Regain {0} when killing a monster.	§7Відновлюєш {0} §7за кожного вбитого монстра.
+The whole is better than the sum of	Ціле краще за суму
+its parts...	своїх частин...
+There isn't enough space in your	Недостатньо місця в
+inventory/sacks to store the	інвентарі/мішках для
+Rocks, stones, sands and brick	Скелі, каміння, піски й цегла
+Everything you need to grow a nice	Усе, що потрібно, щоб виростити гарний
+Weird blocks and an assortment of	Дивні блоки й асортимент
+decorative fruits.	декоративних фруктів.
+Uncommon to Rare.	§aнезвичайного §7до §9рідкісного.
+Rare to Epic.	§9рідкісного §7до §5епічного.
+Epic to Legendary.	§5епічного §7до §6легендарного.
+Crux Fortune boosts the chance for	Фортуна круксів підвищує шанс
+bonus crux drops.	додаткового дропу круксів.
+Cannot purchase this trading option!	Цей обмін недоступний!
+Have no strong feelings one way or	Немає особливих уподобань
+Personal Best: {0} collected	§7Особистий рекорд: §6зібрано {0}
+You didn't earn a medal.	Медаль не здобуто.
+Burning Tier or higher.	§cрівень «Палаючий»§7 або вище.
+Chickens killed with this drop {0}	§bКури§7, вбиті цим, дають ще {0}
+additional Feather and Raw Chicken.	§fперо§7 і §fсиру курятину.
+Cows killed with this drop {0} additional	§bКорови§7, вбиті цим, дають ще {0}
+Raw Beef.	сиру яловичину.
+Pigs killed with this drop {0} additional	§bСвині§7, вбиті цим, дають ще {0}
+Raw Porkchop.	сиру свинину.
+Grab as much fuel that will fit into	Візьми стільки палива, скільки
+The Blooming reforge grants the	§7Перекування §9Квітучий §7дає
+following stats when applied to	такі характеристики, якщо накласти на
+Equipment of UNCOMMON rarity:	§9спорядження §a§lНЕЗВИЧАЙНОЇ §7рідкісності:
+Equipment of LEGENDARY rarity:	§9спорядження §6§lЛЕГЕНДАРНОЇ §7рідкісності:
+You must complete the Staying	§cСпершу виконай завдання §6«Бути
+Informed objective to use this!	§6в курсі»§c, щоб використовувати це!
+Place an item above to reforge it!	Поклади предмет вище, щоб перекувати його!
+Reforging items adds a random	Перекування додає предмету випадковий
+modifier to the item that grants stat	модифікатор, який підвищує
+boosts.	характеристики.
+You don't meet the requirement!	Вимогу не виконано!
+Reforges the above item, giving it a	Перековує предмет вище, надаючи йому
+random item modifier that boosts its	випадковий модифікатор, що підвищує його
+stats.	характеристики.
+Bring it to Romero in The Park.	§7Віднеси це §eРомеро §7в §aПарк§7.
+A little rough around the edges, but	Трохи грубувате, але
+beauty can be found within.	краса — всередині.
+Bring it to Juliette in The Park.	§7Віднеси це §eДжульєтті §7в §aПарк§7.
+Uneven, unkempt, disjointed, and	Нерівне, недбале, розхристане — і
+that's just the guy who wrapped it!	це лише про того, хто його пакував!
+Grants a {0} chance to	§7Дає {0} §7шансу
+deal {0} Damage when hitting	§7завдати {0} §cшкоди §7при ударі по
+a mob.	мобу.
+Village.	§bСелі§7.
+Level {0} mobs will no longer target	§7Моби §aрівня {0} §7більше не атакуватимуть
+Crafted using Orbs of Energy	§7Крафтиться зі §9сфер енергії§7,
+obtained from killing Fire Eels in the	§7що випадають з убитих §cвогняних вугрів§7 у
+Dropped rarely from Runic mobs.	§7Зрідка випадає з §5рунічних§7 мобів.
+II.	рівня II.
+III.	рівня III.
+IV.	рівня IV.
+V.	рівня V.
+VI.	рівня VI.
+VII.	рівня VII.
+VIII.	рівня VIII.
+IX.	рівня IX.
+Upgrade purchased from Fear	§7Покращення купується в §6Страхо-
+Purchased from Einary on 	§7Купується в §6Ейнарі§7 у 
+Dropped rarely from Blazes in the	§7Зрідка випадає з §6іфритів§7 у
+Upgraded by progressing through	Покращується в міру проходження
+Starter Power	Початкова сила
+Decline to use any power, as you	Відмовся від будь-якої сили, бо ти
+dread the responsibilities and	боїшся відповідальності та
+expectations that come with better	очікувань, які приходять із кращою
+Power is selected!	Силу вибрано!
+Place an item in the open slot to	Поклади предмет у вільний слот, щоб
+enchantments and their requirements.	зачарувань і їхніх вимог.
+Talk to the Enchantment Nerd at the	§cПоговори з §6Ботаном зачарувань §cу
+Combat Settlement in the Hub to	Бойовому поселенні в Хабі, щоб
+Change how Enchantments are sorted.	Змінити сортування зачарувань.
+Missing Enchantments First	Спершу відсутні зачарування
+You don't have enough Experience	Недостатньо рівнів
+level on kill.	рівень убитого монстра.
+projectiles.	снарядів.
+Arthropod mobs by {0}.	§4членистоногим§7 мобам на {0}§7.
+Undead,  Wither and  Skeletal	§2нежиті§7, §8 візер-§7 і §f скелетним
+Each ring tells tales of sun-kissed	Кожне кільце розповідає про сонячні
+days. Hold it close, and you might	дні. Притули його ближче — і, може,
+hear its stories.	почуєш його історії.
+These slender sticks have a natural	Ці тонкі палички природно
+flexibility, making them ideal for	гнучкі, тож ідеальні для
+crafting and building.	крафту й будівництва.
+Harness the power of Gravity!	Підкори силу гравітації!
+by {0}→{1}.	на {0}§8§l→{1}§7.
+■ {0} to get {1} more rewards.	§8 ■ {0} §7— щоб отримати на {1} §7більше нагород.
+■ {0} to get double rewards!	§8 ■ {0} §7— щоб отримати §aподвійні §7нагороди!
+And who knows, you might even wake	І хто знає, можливо, розбудиш
+up some creatures inside of them!	у них якихось істот!
+This is barely holding together,	Це ледве тримається купи,
+night.	ночі.
+This creature gently illuminates its	Ця істота м'яко освітлює собі
+path as it drifts through the night,	шлях, пливучи крізь ніч,
+warming the air with its peaceful	і зігріває повітря своєю спокійною
+presence.	присутністю.
+Luminous wonders from the ocean's	Світні дива з океанських
+depths, lighting up the watery abyss.	глибин, що освітлюють водну безодню.
+I will teach you how to find and	Я навчу тебе знаходити й
+catch Frogs, for a price.	ловити жаб — за певну плату.
+catch Mudworms, for a price.	ловити грязечервів — за певну плату.
+catch Axolotls, for a price.	ловити аксолотлів — за певну плату.
+catch Cod, for a price.	ловити тріску — за певну плату.
+catch Bambuleafs, for a price.	ловити бамбулистів — за певну плату.
+catch Salmon, for a price.	ловити лососів — за певну плату.
+catch Shulkers, for a price.	ловити шалкерів — за певну плату.
+catch Lumisquids, for a price.	ловити світлокальмарів — за певну плату.
+catch Joydives, for a price.	ловити веселонирів — за певну плату.
+catch Invisibugs, for a price.	ловити невидимух — за певну плату.
+catch Shellwises, for a price.	ловити мудропанцирів — за певну плату.
+catch Spikes, for a price.	ловити шипунів — за певну плату.
+Grants a {0}→{1} chance to drop	§7Дає {0}§8§l→{1}§7 шансу отримати
+You have a {0}→{1} chance to gain	§7У тебе {0}§8§l→{1} §7шансу отримати
+extra Chums.	додаткові приманки.
+change the radius it effects.	змінити радіус дії.
+Bundling what bees find attractive	Збирати разом усе, що приваблює бджіл,
+together in an industrial production	у промисловому виробничому
+process is definitely what nature	процесі — саме те, що природа
+planned.	і задумувала.
+Combine x9 of this item at the	§7Об'єднай §ax9 §7цього предмета в
+Forceful power.	§7силу §aПотужна§7.
+Consumed automatically when joining!	Споживається автоматично під час входу!
+Could not find any SkyBlock recipes	Не знайдено жодного рецепта SkyBlock
+choice to spray.	на вибір, щоб нанести спрей.
+When you pay through the nose,	Хто платить утридорога —
+you'll end up with a nosebleed.	тому й носом кров піде.
+Fire damage taken is increased by	Отримана шкода від вогню збільшується на
+{0}. Increases your next hit by	{0}§7. Посилює твій наступний удар на
+{0} of the last fire damage you took.	{0} §7від останньої отриманої шкоди від вогню.
+All stats on this piece of equipment	Усі характеристики цього спорядження
+are multiplied by {0}x while on The End!	§7множаться на §5{0}x §7в §dЕнді§7!
+Multiplies damage dealt to Dragons	§7Множить шкоду по §5драконах
+by {0}x.	§7на §c{0}x§7.
+Health-consuming abilities deal {0}	§7Здібності, що витрачають здоров'я, завдають на {0}
+more damage.	більше шкоди.
+while worn.	коли вдягнено.
+Kill Ghasts to accumulate  Defense.	§7Убивай §aґастів§7, щоб накопичувати §a захист§7.
+{0} Attack Damage	{0} шкоди атаки
+Deals {0} of your damage	§7Завдає {0} §7твоєї шкоди
+{0} blocks of the target.	{0} §7блоків від цілі.
+Gain the Cookie Buff!	§7Отримай §dбафф печива§7!
+Fear from Great Spook Armor in	§5Страх §7від §5броні Великого Страху §7в
+your wardrobe applies to you, even	§7твоєму §bгардеробі §7діє на тебе, навіть
+if you aren't wearing it.	якщо вона не вдягнена.
+Slender power.	§7сила §aСтрунка§7.
+Grants {0} walk speed for every {1}	§7Дає {0} §fшвидкості ходьби §7за кожні {1}
+defense that you have.	захисту, які в тебе є.
+Deal up to {0} Damage based on	§7Завдаєш до {0} §cшкоди §7залежно від
+the enemy's missing health	втраченого здоров'я ворога
+Enchanted Books	Зачаровані книги
+Every {0}rd strike, deal {1}	§7Кожен {0}-й удар завдає на {1}
+Damage and apply Venom reducing	§cшкоди §7і накладає §2отруту§7, що зменшує
+healing by {0} for {1} seconds.	§7лікування на {0} §7на {1} §7с.
+A truly massive amount of Lily Pads	Справді величезна купа латаття,
+mashed into a large ball.	зім'ята у велику кулю.
+Smells of rust and Lotus... what an	Пахне іржею й лотосом... яка
+interesting mix.	цікава суміш.
+Reforge	Перекування
+Shoots {0} Ice Bolt that deals {1} damage and	§7Випускає {0} §7крижаний снаряд, що завдає {1} §7шкоди й
+slows enemies hit for {0} seconds!	§7сповільнює влучених ворогів на {0} §7с!
+⸎ Soulflow conversions provide	§3⸎ Перетворення потоку душ §7дає
+{0} more  Overflow.	{0} §7більше §3 надлишку§7.
+✔ Find out what Sam wants.	§a✔ §fДізнайся, чого хоче Сем.
+✔ Find Kelly.	§a✔ §fЗнайди Келлі.
+Block and mob drops go directly	Дроп із блоків і мобів потрапляє
+into your inventory.	одразу в інвентар.
+I: Enchantment Table,	§aI: §7стіл зачарування,
+✔ Talk to Molbert.	§a✔ §fПоговори з Кротбертом.
+✔ Leave the area.	§a✔ §fПокинь місцевість.
+✔ Place Mole traps.	§a✔ §fПостав пастки на кротів.
+✔ Leave the area again.	§a✔ §fЗнову покинь місцевість.
+✖ Help Molbert.	§c✖ §eДопоможи Кротберту.
+A fusion of vine resilience and sap	Поєднання стійкості лози та життєвої
+vitality.	сили соку.
+ Communal Stew	 Спільна юшка
+The top players who increase	Найкращі гравці, які збільшують
+additional White Wool and Raw Mutton.	§fбілу вовну§7 і §fсиру баранину.
+You have {0} deliveries available to	Тобі доступно доставок: {0}, їх можна
+You have {0} delivery available to	Тобі доступно доставок: {0}, її можна
+Kill Zombies to spawn the boss!	Вбивай зомбі, щоб викликати боса!
+Field Mice are {0}x more likely to be	Польові миші з'являються в {0}x частіше
+Strength III ({0}:{1})	§4Сила III §f({0}:{1})
+Speed I ({0}:{1})	§9Швидкість I §f({0}:{1})
+When hitting an entity, monsters in a {0} block	Під час удару монстри в радіусі {0} блоків
+range will be hit for a portion of that damage	теж отримують частину цієї
+too.	шкоди.
+Gain {0} Strength per piece of	Дає {0} сили за кожну вдягнену
+Ender Armor worn.	частину ендерської броні.
+Deal {0} bonus damage to Dragons.	Завдає драконам на {0} більше шкоди.
+When applied to a vacuum, grants	Якщо застосувати до пилососа, дає
+This can be applied to a vacuum up	Можна застосувати до пилососа
+explode on impact dealing {0} base	вибухає від удару й завдає {0} базової
+Magic Damage to enemies within {0}	магічної шкоди ворогам у радіусі {0}
+All stats on this armor piece are	Усі характеристики цієї частини броні
+multiplied by {0}x while on the End	множаться на {0}x, поки ти на острові
+are multiplied by {0}x while on the End	множаться на {0}x, поки ти на острові
+Aquatic mobs by {0}.	водним мобам на {0}.
+A broken old bowl. Maybe you can	Стара розбита миска. Може, нею
+use it to upgrade your Ship?	вдасться покращити §6корабель§7?
+A torn article of men's clothing,	Подертий шмат чоловічого одягу,
+waterlogged and mossy. Probably too	мокрий і порослий мохом. Повертати
+late to ask for a refund.	гроші вже, мабуть, пізно.
+SkyBlock is now a little safer	Завдяки тобі SkyBlock тепер
+selected. Choose one to start	не обрано. Обери його, щоб почати
+You do not have this RNG meter	Цей лічильник удачі ще
+Lv1 Graveyard Zombie: Kill {0}	Рів.1 Цвинтарний зомбі: убий {0}
+Earn {0}➜{1} XP Orbs from all	Отримуй {0}➜{1} сфер досвіду з усіх
+Potions that you brew have a {0}	Зілля, які ти вариш, діють на {0}
+longer duration.	довше.
+Ability to purchase Parkour Blocks	Можливість купувати паркур-блоки
+Undead mob within {0} blocks of you.	мертвого моба в радіусі {0} блоків.
+It's no big deal! You can always	Нічого страшного! Завжди можна
+arrows by an extra {0}.	стріл ще на {0}.
+You don't have a drop selected!	Дроп не обрано!
+Catalysts upgrade other items!	Каталізатори покращують інші предмети!
+You've participated in {0} previous	Уже взято участь у {0} попередніх
+You have {0} unclaimed awards!	Незабраних нагород: {0}!
+You placed in the BRONZE bracket!	Ти потрапляєш у §c§lБРОНЗОВУ §7групу!
+caught in this type of trap!	ловиться в цю пастку!
+Can be applied up to {0} times.	Можна застосувати до {0} разів.
+Requires tool level {0}+ to apply.	Потрібен рівень інструмента {0}+.
+When applied to armor, grants {0}	Якщо застосувати до броні, дає {0}
+Defense and {0} Health.	захисту і {0} здоров'я.
+When applied to weapons, grants	Якщо застосувати до зброї, дає
+{0} Strength and {1} Damage.	{0} сили і {1} шкоди.
+This can be applied to an item up to	Можна застосувати до предмета
+The item you want to upgrade should	Предмет, який хочеш покращити,
+be placed in the slot on this side.	поклади в слот із цього боку.
+Place a target item in the left slot	Поклади цільовий предмет у лівий слот,
+and a sacrifice item in the right slot	а предмет на жертву — у правий,
+The item you are sacrificing in order	Предмет, яким жертвуєш, щоб
+to upgrade the item on the left	покращити предмет зліва,
+should be placed in the slot on this	поклади в слот із цього
+side.	боку.
+Combine the items in the slots to the	Поєднай предмети в слотах
+left and right below.	зліва й справа внизу.
+This is the item you will get.	Це предмет, який ти отримаєш.
+Claim the result item above!	Забери отриманий предмет угорі!
+You cannot trade with players	Не можна обмінюватися з гравцями
+outside of this profile in any way.	поза цим профілем у жоден спосіб.
+UNDONE.	СКАСУВАТИ.
+Only against level {0}+ mobs!	Лише проти мобів рівня {0}+!
+Unequip this set and place a helmet	Зніми цей набір і поклади шолом
+here to add it to this set.	сюди, щоб додати його до набору.
+Increases the duration of Starfall	Збільшує тривалість Зорепаду
+by {0}x and its range by {1}.	у {0}x, а радіус — на {1}.
+It really stinks, but...yeah it mostly	Воно справді смердить, але... так, здебільшого
+stinks.	смердить.
+Used to open the entrance to the	Відчиняє вхід до
+Use this slot if you want to	Використай цей слот, щоб
+start a new SkyBlock adventure.	почати нову пригоду в SkyBlock.
+WARNING: Creation of profiles	УВАГА: створення профілів,
+which boost other profiles will	які підсилюють інші профілі,
+punished.	карається.
+Use /coopadd <name> to invite your friends!	Запроси друзів командою /coopadd <ім'я>!
+You are playing on this profile!	Ти граєш на цьому профілі!
+Not enjoying ♲ Ironman? Turn this	Не подобається ♲ Ironman? Перетвори його
+After all the Co-op members agree,	Коли всі учасники кооперативу погодяться,
+you must wait {0}d before the profile	доведеться почекати {0} дн., перш ніж профіль
+is converted!.	перетвориться!
+WARNING! This profile conversion is	УВАГА! Перетворення профілю
+permanent and cannot be undone!	остаточне, його не скасувати!
+deleting this profile forever.	видаливши профіль назавжди.
+You cannot revert this action!	Цю дію не можна скасувати!
+Extra warning! Co-op profile!	Додаткове попередження! Кооперативний профіль!
+Your co-op partners will have	У партнерів по кооперативу буде
+{0} hours to pickup your purse	{0} год, щоб забрати твій гаманець
+and inventory.	та інвентар.
+changes to the game.	зміни в грі.
+Any items that may be delivered to	Усі предмети, доставлені
+yourself or your island will appear	тобі чи на твій острів, з'являться
+Learn all about how to /visit players	Дізнайся все про те, як відвідувати (/visit) гравців
+across the SkyBlock universe!	по всьому світу SkyBlock!
+Modify island time, mob spawns,	Змінюй час на острові, появу мобів,
+biomes, and more.	біоми та інше.
+Smash it open to receive {0} XP	Розбий, щоб отримати {0} сфер
+Orbs.	досвіду.
+Your arrows have a magical shine!	Твої стріли мають чарівне сяйво!
+your island will appear here for	твій острів, з'являться тут, і їх
+yourself will appear here for	тобі, з'являться тут, і їх можна
+You don't have anything to collect	Зараз нема чого
+Its strength and resistance to	Його міцність і стійкість до
+corrosion are the highest of any	корозії — найвищі серед усіх
+metallic element.	металів.
+Applies the Necrotic reforge when	Накладає перековку «Некротичний», якщо
+Rewarded to every Necromancer who	Вручається кожному некроманту, що
+passes the final exam.	складе випускний іспит.
+Adept power.	Сила адепта.
+A small piece of a giant glacier.	Маленький шматок величезного льодовика.
+Doesn't ever melt.	Ніколи не тане.
+/legacytrades.	/legacytrades.
+Specialty amount: {0} to {1}	Особлива кількість: від {0} до {1}
+Can be used in your daily diet or in	Підходить і для щоденного раціону,
+heavy machinery.	і для важкої техніки.
+A smoldering root that oddly can	Жаристий корінь, який, як не дивно,
+also be used as fuel.	теж годиться на паливо.
+Created once in a while by Inferno	Час від часу створюється пекельними
+A leaf that grows on the ground.	Листок, що росте на землі.
+Really pushing the envelope.	Справді виходить за рамки.
+Combine with Catalysts, buffing the	Поєднай із §9каталізаторами§7, щоб посилити
+fuel to x4 for {0} hours duration.	паливо до §ax4 §7на {0} год.
+this item to boost its chances of	цим предметом, щоб підвищити шанс
+Hypergolic fuel by {0} for {1} hours.	§6гіперголічного §7палива на {0} на {1} год.
+Use NPC shops to buy materials for easy crafts.	Купуй матеріали для простих крафтів у NPC.
+Obtained rarely from slaying the	Зрідка випадає під час вбивства
+The core of a powerful weapon,	Серце потужної зброї,
+When applied to a weapon, increases	Якщо застосувати до зброї, підвищує
+Consume this item to permanently	З'їж цей предмет, щоб назавжди
+You can only consume {0} of this item	Можна з'їсти лише {0} таких предметів,
+before the awful taste becomes too	поки жахливий смак не стане
+much to bear.	нестерпним.
+Added directly to inventory.	Додається одразу в інвентар.
+Make sure to NOT shift-click it out	Тільки НЕ забирай її Shift-кліком
+You will need Combat {0} for this.	Для цього потрібен бій {0}.
+Getting a Void Sword and Ender Armor	Меч Порожнечі й ендерська броня
+will make progress in this easier.	полегшать прогрес.
+Claim previous upgrades that have	Забери попередні покращення, які
+been modified or no longer serve a	змінили або які більше не мають
+purpose on this item.	сенсу на цьому предметі.
+Legacy Enchant Reclaim	Повернення застарілих зачарувань
+◆ Fire Spiral Rune I	◆ Руна вогняної спіралі I
+◆ Gem Rune I	◆ Самоцвітна руна I
+Set your yaw and pitch.	§7Налаштуй кути повороту й нахилу.
+Change your  Speed Cap for each	§7Зміни §f обмеження швидкості §7для кожної
+Deep Fried Bonus	§9Фритюрний бонус
+Beady Bonus	§9Бісерний бонус
+Found at the bottom of a vacuum	§8§oЗнайдений на дні мішка
+bag, this furry mousemat comes	§8§oпилососа, цей пухнастий килимок для миші
+complete with a cute pair of ears!	§8§oмає ще й пару милих вушок!
+Applies the Beady reforge when	§7Накладає рефорж §9«Бісерний»§7, якщо
+combined with a Vacuum.	§7поєднати з §aпилососом§7.
+Salty Nozzle Bonus:	§5Бонус солоного сопла:
+ Damage	§c Шкода
+Sunflower Upgrades	Покращення соняшника
+Moonflower Upgrades	Покращення місячної квітки
+Wild Rose Upgrades	Покращення дикої троянди
+ Sunflower Fortune {0}	§6 Фортуна соняшника §f{0}
+ Moonflower Fortune {0}	§6 Фортуна місячної квітки §f{0}
+ Wild Rose Fortune {0}	§6 Фортуна дикої троянди §f{0}
+  Freshly Baked Heirloom	§e  Свіжоспечена реліквія
+ Focaccia Fanatic	§e Фанат фокачі
+▶ Upgrade Stones	§d▶ §7Камені покращення
+"III is better than the II version" -	§7§o«III краща за версію II» —
+CEO of PumpkinDicer LLC.	§7§oгендиректор ТОВ «PumpkinDicer».
+II, but it has Mk. III in the name!	§7§oII, але в назві є Mk. III!
+Book of Stats ✖	  §5Книга статистики §c✖
+Knowledge is power! Apply special	§7Знання — §6сила§7! Застосовуй особливі
+books to your item to upgrade it!	§7книги до предмета, щоб покращити його!
+Higher level already present!	§cВищий рівень уже є!
+This enchantment is already present	§cЦе зачарування вже є
+and can be removed.	§cі його можна зняти.
+InfiniVacuum™ Hooverius, which	§6ІнфініПилососа™ Гуверіуса§7, що
+applies the Stereo Harmony ability.	§7дає здібність §6«Стереогармонія»§7.
+While nobody is sure who came up	§8§oНіхто достеменно не знає, хто вигадав
+with the genius design, everyone	§8§oцю геніальну конструкцію, але всі
+agrees that they are one of the	§8§oпогоджуються, що це одне з
+true engineering greats.	§8§oсправжніх інженерних див.
+Enchantment	§8Зачарування
+Stats from enchantments on your	§8Стати від зачарувань на твоїх
+equipped items.	§8екіпірованих предметах.
+Stats on your equipped necklace,	§8Стати екіпірованого намиста,
+cloak, belt and handwear.	§8плаща, пояса й рукавиць.
+Potion Effect	§8Ефект зілля
+Stats from your active potion	§8Стати від активних ефектів
+effects.	§8зілль.
+Stats from consumable items you've	§8Стати від витратних предметів, які
+consumed or used. Most of them are	§8з'їдено чи використано. Більшість із них
+delicious.	§8смачні.
+Groups all modifiers from the same	§7Об'єднує всі модифікатори з однієї
+category into one.	§7категорії в один.
+Breaks down modifiers on items so	§7Розбиває модифікатори предметів, щоб
+you can compare them individually.	§7їх можна було порівняти окремо.
+Upgrade your Chips to gain powerful	§7Покращуй §9чипи§7, щоб отримати потужні
+Sunflower Fortune is the chance to gain	§7Фортуна соняшника — це шанс отримати
+Sunflower Fortune is the chance to	§7Фортуна соняшника — це шанс
+multiple drops from Sunflower. This	§7кілька одиниць здобичі з §aсоняшника§7. Цей
+gain multiple drops from Sunflower. This	§7отримати кілька одиниць здобичі з §aсоняшника§7. Цей
+gain multiple drops from Sunflower.	§7отримати кілька одиниць здобичі з §aсоняшника§7.
+Moonflower Fortune is the chance to gain	§7Фортуна місячної квітки — це шанс отримати
+Moonflower Fortune is the chance to	§7Фортуна місячної квітки — це шанс
+multiple drops from Moonflower. This	§7кілька одиниць здобичі з §aмісячної квітки§7. Цей
+gain multiple drops from Moonflower. This	§7отримати кілька одиниць здобичі з §aмісячної квітки§7. Цей
+gain multiple drops from Moonflower.	§7отримати кілька одиниць здобичі з §aмісячної квітки§7.
+Wild Rose Fortune is the chance to gain	§7Фортуна дикої троянди — це шанс отримати
+Wild Rose Fortune is the chance to	§7Фортуна дикої троянди — це шанс
+multiple drops from Wild Rose. This	§7кілька одиниць здобичі з §aдикої троянди§7. Цей
+gain multiple drops from Wild Rose. This	§7отримати кілька одиниць здобичі з §aдикої троянди§7. Цей
+gain multiple drops from Wild Rose.	§7отримати кілька одиниць здобичі з §aдикої троянди§7.
+Hold a Fancy Sword	Візьми в руку ошатний меч
+Can be placed on rails in the	Можна поставити на рейки в
+Through some magic only known to	Завдяки магії, відомій лише
+Rusty, this minecart is able to	Расті, ця вагонетка вміє
+accelerate all on its own.	розганятися сама собою.
+Contains reobtainable weapons and	Містить зброю та спорядження, які
+gear that you have lost from all	можна повернути після втрати будь-де
+around SkyBlock.	у SkyBlock.
+Pretty sure they forgot about me...	Здається, про мене забули...
+While pure Golemhearts are naturally	Чисті големові серця трапляються
+occurring, they are impossible to	в природі, але добути їх неможливо,
+extract without being sufficiently	якщо не нагріти їх достатньо.
+heated. This process, unfortunately,	На жаль, під час цього процесу
+destroys most of the Golemheart	більша частина серця руйнується
+during extraction.	при видобуванні.
+Drops a Copper, Iron, or Gold Ingot	§7Кидає §fмідний§7, §fзалізний §7або §fзолотий злиток
+at your feet.	тобі під ноги.
+Fancy Sword Recipe	§7Рецепт: §fОшатний меч
+To Fancy Sword	До: Ошатний меч
+Hoist yourself back from where you	Підтягнись назад туди, звідки
+came.	почався твій шлях.
+I've got so many things to craft...	Мені стільки всього треба скрафтити...
+I can't believe nobody has shown you yet.	Не віриться, що тобі її досі ніхто не показав.
+In there you can find all the recipes you have learned throughout your SkyBlock journey.	Там можна знайти всі рецепти, вивчені тобою за час мандрів §aSkyBlock§f.
+Well I should probably get back to work now, it was nice chatting.	Ну, мені, мабуть, пора до роботи. Було приємно поговорити.
+That's correct! I should probably get back to work now...	Правильно! Мабуть, мені пора до роботи...
+Ahh traveler, welcome, welcome.	О-о, вітаю, вітаю, заходь.
+Will you give one of these lil' guys a home?	Подаруєш домівку одному з цих малюків?
+Much thanks, I'm sure you two will get along great!	Щиро дякую, певен, ви чудово порозумієтеся!
+See I'm pretty good at connecting the magma to the Golemhearts, I know to just mine the blocks next to the magma to extend it.	Бачиш, з'єднувати магму з §aголемовими серцями §fу мене виходить непогано: я знаю, що треба просто копати блоки поруч із магмою, щоб її продовжити.
+But I just can't seem to keep my Golemheart Ripper steady enough to carve out the pattern.	Але мені ніяк не вдається тримати §aвиривач големових сердець §fдосить рівно, щоб вирізати візерунок.
+I was assigned to wax all of these Copper blocks so that they stop oxidizing.	Мені доручили навощити всі ці §6мідні §fблоки, щоб вони перестали окиснюватися.
+Extracted from the depths of the 	§7Видобуто з глибин локації 
+Island Weather is {0} more effective	§bПогода §7на острові на §a{0} §7ефективніша
+Crafting {0} items into your sacks!	§aКрафт §2{0} §aпредметів у твої мішки!
+Upon hitting an enemy inflict the	§7Удар по ворогу накладає
+wither effect for {0} damage over	§7ефект іссушення: §a{0} §7шкоди за
+Automatons.	§9автоматонів§7.
+Grants {0} Speed while in  The	§7Дає §f{0} швидкості §7у локації 
+Park.	§aПарк§7.
+Efficient Trainer	Ефективний тренер
+Makes training sessions at Fann	§7Робить тренування у Фанн
+more efficient when added into a	§7ефективнішими, якщо додати його
+session.	§7до сесії.
+While sitting on your rock, gain {0}	§7Сидячи на своєму камені, отримуєш §a{0}
+Convert every {0} Speed you have	§7Кожні §f{0} швидкості понад
+above {0} into {1} Block Fortune.	§f{0} §7перетворюються на §6{1} фортуни блоків§7.
+Gain a {0} chance to get double	§7Отримуєш §a{0} §7шансу на подвійну
+Buffs the Ink Wand by {0}  Damage	§7Посилює §5Чорнильну паличку §7на §a{0} §c шкоди
+and {0}  Strength.	§7і §a{0} §c сили§7.
+Gives {0} Fear for every {1} Primal	§7Дає §a{0} §5страху §7за кожні §a{1} §cпервісних
+Fears killed, up to {0} Primal Fears.	§cстрахів§7, до §a{0} §cпервісних страхів§7.
+Primal Fear Kills: ({0}/{1})	§cУбито первісних страхів§7: (§a{0}§7/§c{1}§7)
+Increases your  Crit Damage and	§7Збільшує твою §9 шкоду криту §7і
+ Strength by {0} for every {1}	§c силу §7на §c{0} §7за кожні §e{1}
+Swing Range over {0} (up to {1})	§eдальності удару §7понад §e{0} §7(до §e{1}§7)
+Increases your melee damage by	§7Збільшує твою шкоду в ближньому бою на
+{0} if you are more than {1} blocks	§c{0}§7, якщо ти далі ніж за {1} блоки
+Deal {0} more damage to enemies	§7Завдаєш на §a{0} §7більше §cшкоди §7ворогам
+within {0} blocks.	§7у радіусі {0} блока.
+Attacks have a {0} chance to stun	§7Атаки мають §a{0} §7шансу оглушити
+the target ({0}s cooldown).	§7ціль §8(перезарядка {0} с).
+ Vitality regenerates {0} faster	§4 Життєздатність §7відновлюється на §a{0} §7швидше,
+when beneath {0}  Max Health.	§7коли в тебе менше §c{0}  макс. здоров'я§7.
+Allows you to change the weather on your 	§7Дає змогу змінювати погоду на твоєму 
+connected blocks of the same type.	§7з'єднані блоки того самого типу.
+Wear this hat to a Cult of the Fallen	§eНоси цей капелюх на зібрання §5Культу
+Star meeting.	§5Падучої зірки§e.
+Once used to poison a great beast.	§7§oКолись ним отруїли велетенського звіра.
+Its remains show the true mark of a	§7§oЙого рештки — справжній знак
+great adventurer.	§7§oвеликого шукача пригод.
+This item is in its final form!	§8§oЦей предмет уже в остаточній формі!
+Increases damage dealt by {0} for	§7Збільшує завдану шкоду на §a{0} §7за
+B.I.N.G.O.	§8§oБ.І.Н.Г.О.
+increases the effects of gravity on	§7посилює дію гравітації на
+Permanently increases the rarity of	§7Назавжди підвищує рідкість
+an item. Can only be applied to an	§7предмета. Застосувати до одного предмета
+item once.	§7можна лише раз.
+This sack is stitched with a Pocket	§7Цей мішок прошито §cкишеньковим
+Sack-in-a-Sack.	§cмішком-у-мішку§7.
+Applies the Oxidizing reforge when	§7Накладає перековку §9Окиснення§7, коли
+Oxidizing Bonus	§9Бонус окиснення
+Grants {0} Speed if you've mined	§7Дає §f{0} швидкості§7, якщо за останні
+at least {0} blocks in the last {1}s.	§a{1} с §7видобуто щонайменше §a{0} §7блоків.
+Crafting {0} item into your sacks!	§aКрафт §2{0} §aпредмета у твої мішки!
+Once no more than an offering	§8§oКолись лише підношення,
+intended be sacrificed, the Cretan	§8§oпризначене для жертви, Критський
+Bull now roams free, headbutting	§8§oбик тепер вільно блукає й буцає
+whomever it pleases.	§8§oкого заманеться.
+Contribute to various projects to	§bРоби внесок §7у різні проєкти,
+Upgrade your current profile and your	§7Покращуй свій поточний профіль і
+SkyBlock account with permanent	§7акаунт SkyBlock постійними
+upgrades.	§7покращеннями.
+Acquire exclusive cosmetics which are	§7Отримай §6ексклюзивну §7косметику, доступну
+only available in limited quantity	§7лише в §cобмеженій кількості
+across all of SkyBlock.	§7на весь SkyBlock.
+server-wide ranks such as the	§eзагальносерверних §7рангів, як-от
+[MVP++] rank.	§7ранг §6[MVP§f++§6]§7.
+You may only reroll {0} reward	§8Перекинути можна лише {0} нагородну
+Can be used up to {0} times a day!	§8Можна використовувати до {0} разів на день!
+Add some flair to your island with	§7Прикрась свій острів
+(The item will be destroyed)	§8(Предмет буде знищено)
+extend all connected block faces.	§7продовжує всі з'єднані грані блоків.
+Combine in an anvil with any Travel	§7Поєднай у ковадлі з будь-яким §aсувоєм
+Scroll to transform it into a Portal	§aподорожі§7, щоб перетворити його на портал —
+item which can be placed on your	§7предмет, який можна поставити на своєму
+Obtain upgrades and special cases	§7Отримай покращення та особливі чохли
+for your Abiphone.	§7для свого §3Абіфона§7.
+Dyes are exceedingly exclusive items	§7Барвники — надзвичайно ексклюзивні предмети,
+which let you colorize armor pieces.	§7якими можна фарбувати частини броні.
+Unlock unique enchants to apply	§7Відкривай унікальні §9зачарування §7для
+on your gear.	§7свого спорядження.
+Stacking enchants become	§7Накопичувальні зачарування
+stronger as you use the gear it's	§7посилюються, що більше ти користуєшся
+on.	§7цим спорядженням.
+Purchase on store.hypixel.net!	§8Купується на store.hypixel.net!
+ Defense	§a Захист
+This account is shared with all the	§7Цей рахунок спільний для всіх
+Stores up to {0} of your co-op	§7Вміщує до §6{0} §7суми §bкооперативного
+account.	§7рахунку.
+Both accounts accrue interest,	§7Обидва рахунки приносять відсотки,
+but you will only earn {0} of it	§7але ти отримуватимеш лише §6{0} §7від них
+on your personal account.	§7на особистому рахунку.
+Arrows home towards dragons if	§7Стріли самонаводяться на драконів,
+they are within {0} blocks.	§7якщо ті в радіусі §a{0} §7блоків.
+Delicately crafted from the finest	§8§oДбайливо виготовлена з найкращого
+enchanted silk, this cap combines	§8§oзачарованого шовку, ця шапочка поєднує
+elegance with subtlety.	§8§oвишуканість і стриманість.
+A beautifully tailored tunic, featuring	§8§oГарно пошита туніка з
+intricate stitching and a soft, radiant	§8§oвитонченою строчкою та м'яким, сяйливим
+finish.	§8§oвикінченням.
+These trousers boast exquisite	§8§oЦі штани вирізняються вишуканою
+fabric, offering both comfort and a	§8§oтканиною — вони і зручні, і
+polished look.	§8§oмають охайний вигляд.
+Made from the softest materials,	§8§oЗроблені з найм'якших матеріалів,
+these slippers are as stylish as	§8§oці капці такі ж стильні,
+they are serene.	§8§oяк і спокійні.
+Gain {0} Ferocity for {1}s on kill.	§7Отримуєш §c{0} лютості §7на §a{1} с §7після вбивства.
+Why did we follow Shrimp...	§7Навіщо ми пішли за Креветкою...
+The Midas Weapon you want to	§7Зброю Мідаса, яку хочеш
+upgrade should be placed in the slot	§7покращити, поклади в слот
+on this side.	§7з цього боку.
+Place a Midas weapon in the left slot	§7Поклади зброю Мідаса в лівий слот
+and set the price on the right!	§7і задай ціну праворуч!
+Use the button on the right to set	§7Кнопкою праворуч задай
+the price paid for the Midas weapon	§7ціну, заплачену за зброю §6Мідаса
+on the left.	§7ліворуч.
+Cooldown on hit: {0}s	§8Перезарядка при влучанні: §a{0} с
+It contains the middle right section	§7Тут середня права частина
+of plans for the construction of a	§7креслень для створення:
+It contains the bottom right section	§7Тут нижня права частина
+It contains the bottom center section	§7Тут нижня центральна частина
+It contains the top center section of	§7Тут верхня центральна частина
+Use this at the Ender Altar in the 	§7Використай це на §5Ендер-вівтарі §7в 
+Dragon's Nest to summon Ender	§5Драконячому гнізді§7, щоб викликати ендер-
+Grants a {0} chance of receiving	§7Дає §a{0} §7шансу отримати
+flint from gravel.	§7кремінь із гравію.
+You have not donated this, but you	§7Цього не передано, але тобі
+What does the Armadillo say?!	§8§oЩо каже броненосець?!
+Show info on your donated items:	§7Показувати інформацію про передані предмети:
+Gains {0} Damage for each	§7Дає §c{0} шкоди §7за кожну
+If you are having lag issues, try	§7Якщо гра лагає, спробуй
+using middle click (clicking the	§7використовувати §aсередню кнопку §7(натискання
+mousewheel).	§7коліщатка миші).
+You may also change your Minecraft	§7Також можна змінити в Minecraft
+control for "Drop" to left-click.	§7клавішу «§eВикинути§7» на ліву кнопку миші.
+Finally, try using a larger GUI scale,	§7І нарешті, спробуй більший §dмасштаб інтерфейсу§7,
+Entering an  Area you haven't	§7Вхід у  зону, не відвідану
+Discover more new Reforge Stones	§7Відкрий нові §9камені перековки
+and an overly-inhabited village with	§7і перенаселене село, що має
+a Slime problem.	§7проблему зі слизнями.
+Teleport to layers of the Deep	§7Телепортуйся на шари §6Глибоких
+Caverns that you have visited.	§6печер§7, які вже відвідано.
+A Lapis Zombie roams the  Lapis	§cЛазуритовий зомбі §7блукає  §9Лазуритовим
+Quarry. Put your new Fancy Sword	§9кар'єром§7. Випробуй на ньому свій новий
+Learn how to enchant your items by	§7Дізнайся, як зачаровувати предмети,
+talking to Elder Paige.	§7поговоривши зі §dСтарійшиною Пейдж§7.
+Familiarize yourself with Superboom	§7Ознайомся з §9супербум-
+TNT and its various... explosive	§9динамітом §7і його різноманітними... вибуховими
+applications.	§7застосуваннями.
+An upgrade to Prospector Armor	§7Покращена §fброня старателя§7,
+Grants immunity to explosion damage.	§7Дає імунітет до шкоди від вибухів.
+{0} for the first hit on a mob.	§a{0} §7за перший удар по мобу.
+Heal {0}❤ every time you kill a mob.	§7Відновлює §c{0}❤ §7за кожне вбивство моба.
+Gives {0}  Defense for each	§7Дає §a{0}  захисту §7за кожного
+Zombie within {0} blocks.	§7зомбі в радіусі §e{0} §7блоків.
+Grants immunity to de-buffs while	§7Дає імунітет до дебафів, поки
+equipped.	§7вдягнено.
+Crouch to splash some magma around.	§7Присядь, щоб розбризкати магму довкола.
+Strikes lightning up to {0} blocks away, dealing	§7Б'є блискавкою на відстань до §f{0} блоків§7, завдаючи
+{0} damage to the nearest monster.	§c{0} §7шкоди найближчому монстру.
+Guh.	§8§oГух.
+Deals {0} damage while in water.	§7Завдає на §a{0} §7більше шкоди у воді.
+Shower stars in a {0} blocks area for {1}s,	§7Обсипає зорями зону §f{0} блоки §7на §a{1} с§7,
+Throw the spear like an arrow which	§7Кинь спис, наче стрілу, — він
+will return to you.	§7повернеться до тебе.
+A ceremonial mask worn by the	§7Церемоніальна маска, яку носять
+members of the Kalhuiki Tribe.	§7члени племені Калгуїкі.
+While wearing this mask, members of	§7Поки на тобі ця маска, члени
+the Kalhuiki Tribe will not attack you!	§7племені Калгуїкі не нападатимуть!
+Ignites enemies for {0}s.	§7Підпалює ворогів на §a{0} с§7.
+All damage dealt with this bow is	§7Уся шкода від цього лука
+doubled.	§aподвоюється§7.
+Arrows deal {0} damage for every	§7Стріли завдають на §a{0} §7більше шкоди за кожні
+{0} blocks traveled.	§a{0} §7пролетілих блоків.
+Very stylish.	§8§oДуже стильно.
+Deals up to {0} of your damage dealt	§7Завдає до §a{0} §7твоєї шкоди
+to other monsters within {0} blocks	§7іншим монстрам у радіусі §a{0} §7блоків
+of the target.	§7від цілі.
+Regen {0} Vitality every time you	§7Відновлює §4{0} життєздатності §7за кожен
+hit a mob.	§7удар по мобу.
+each percent of health missing on	§7кожен відсоток втраченого здоров'я
+your target.	§7цілі.
+Ignites your enemies for {0}s, dealing	§7Підпалює ворогів на §a{0} с§7, завдаючи
+{0} of your damage per second.	§a{0} §7твоєї шкоди щосекунди.
+each percent of extra health that	§7кожен відсоток здоров'я, яким ціль
+your target has above you up to {0}.	§7перевищує тебе, до §a{0}§7.
+Increases knockback by {0} blocks.	§7Збільшує відкидання на §a{0}§7 блоки.
+Find pairs of items on the grid to	§7Знаходь §bпари §7предметів на полі, щоб
+Repeat the musical pattern to form the	§aПовторюй §7музичний §dвізерунок§7, щоб скласти
+longest chain of notes.	§7найдовший ланцюжок нот.
+{0}. Number(s) appear for {1} seconds.	§a{0}. §7Числа з'являються на {1} секунди.
+per number in highest series!	§7за кожне §6число в найдовшій серії§7!
+Do you think you can do better	§7Думаєш, у цьому експерименті
+Decline your rewards to play one	§7Відмовся від нагород, щоб зіграти
+will cost XP levels.	§cкоштуватиме рівнів досвіду.
+{0}-{1} Grand Experience Bottles	§a{0}{1} великих пляшок досвіду
+III-VI Enchanted Books	§6Зачаровані книги III-VI
+Tiny chance to find VII books!	§dКрихітний шанс знайти книги VII!
+Minuscule chance to find Nadeshiko Dye!	§6Мізерний шанс знайти барвник «Надесіко»!
+Incredibly rare chance to find Nadeshiko Dye!	§6Неймовірно рідкісний шанс знайти барвник «Надесіко»!
+Rare chance to find VII books!	§dРідкісний шанс знайти книги VII!
+Very rare chance to find Nadeshiko Dye!	§6Дуже рідкісний шанс знайти барвник «Надесіко»!
+Will be in-season for another {0}!	§eСезон триватиме ще {0}!
+You placed in the SILVER bracket!	§7Твоє місце — у групі §f§lСРІБЛО§7!
+You placed in the GOLD bracket!	§7Твоє місце — у групі §6§lЗОЛОТО§7!
+You placed in the PLATINUM bracket!	§7Твоє місце — у групі §3§lПЛАТИНА§7!
+You placed in the DIAMOND bracket!	§7Твоє місце — у групі §b§lДІАМАНТ§7!
+Show your pride for SkyBlock's {0}th	§7Покажи, як пишаєшся §d{0}-ю
+This Magical Water Bucket will never	§7Це чарівне відро води ніколи
+run out of water, no matter how	§7не спорожніє, хоч скільки разів
+many times it is emptied.	§7його виливай.
+This Magical Lava Bucket holds a tiny	§7У цьому чарівному відрі лави — крихітний
+volcano. Easy infinite lava!	§7вулкан. Нескінченна лава без зусиль!
+Summons two bats that will follow you	§7Викликає двох кажанів, які стежать за тобою
+and attack nearby enemies, dealing	§7й атакують ворогів поблизу, завдаючи
+{0} damage upon exploding. Your	§c{0} §7шкоди під час вибуху. Твої
+bats will not spawn on your island.	§7кажани не з'являються на твоєму острові.
+While wearing, drains {0} health per	§7Поки вдягнено, висмоктує §a{0} §7здоров'я
+second from all monsters within {0}	§7щосекунди з усіх монстрів у радіусі §e{0}
+The tried and true tool in an escape	§8§oПеревірений інструмент в арсеналі
+artist's arsenal.	§8§oвтікача.
+When wearing the full set, grants the	§7Повний комплект дає власникові
+wearer with the ability to burst	§7змогу §aробити ривок
+forward when sneaking in water.	§aвперед§7, якщо крастися у воді.
+The term 'century' was actually	§7Кажуть, слово «століття» насправді
+named after him, or so he says.	§7назвали на його честь — принаймні так каже він.
+present. By he who is both false idol	§8§oпоруч. Так велить той, хто водночас лжекумир
+and beacon of hope.	§8§oі маяк надії.
+Mmm, oh I lom chomlate so mumch!	§7Ммм, ох, я так любвю шомоколад!
+I...cam't get enoumgh of it! It's the	§7Мемні...його мало! Це ж
+My...chomlate...	§7Мій...шомоколад...
+However it's missing something...	§7Проте чогось у ньому бракує...
+Found in a hidden warehouse. Not	§8§oЗнайдено в потаємному складі. Користі
+very useful but still pretty nice to	§8§oмало, але носити все одно
+wear.	§8§oприємно.
+It looks like the Wallet of a very	§7§oСхоже на гаманець дуже
+famous and relentless detective.	§7§oвідомого й невтомного детектива.
+A precious trinket from a powerful	§8Коштовна дрібничка від впливового
+member of The Family who doesn't	§8члена Сім'ї, якому вона
+really need it anymore....	§8вже не дуже потрібна....
+Unlocks the Great Spook	§7Відкриває зачарування «Великий
+Enchantment in the Tyashoi	§7Переляк» у крамниці
+Alchemist's shop.	§7Тяшойського алхіміка.
+Oh! You scared me.	Ой! Аж серце в п'яти!
+It's unusual because the blocks seem to re-wax themselves by the time I start again the next morning.	Дивно, але до ранку, коли я знову беруся до роботи, блоки ніби самі вкриваються воском.
+Me? Well I haven't gotten a bite for approximately {0} SkyBlock Years...	Я? Ну, в мене не клювало вже приблизно §a{0} років SkyBlock§f...
+...but I'm telling you I'm gonna feel a bite any year now...	...але кажу тобі, ось-ось, цього року чи наступного, клюне...
+I'm not particularly dedicated to the collective or anything.	Я не те щоб дуже відданий §f§oспільноті§f чи щось таке.
+Really I'm just here for the free XP Orbs.	Насправді я тут лише заради безкоштовних §aсфер досвіду§f.
+So far I've reached Minecraft Level {0}.	Поки що в мене §aрівень Minecraft {0}§f.
+I find them beautiful...	Як на мене, вони прекрасні...

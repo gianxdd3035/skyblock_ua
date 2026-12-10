@@ -1,0 +1,1009 @@
+# Системні повідомлення чату без окремої теми.
+
+RARE DROP!	РІДКІСНИЙ ДРОП!
+UNCOMMON DROP!	НЕЗВИЧАЙНИЙ ДРОП!
+VERY RARE DROP!	ДУЖЕ РІДКІСНИЙ ДРОП!
+CRAZY RARE DROP!	НЕЙМОВІРНО РІДКІСНИЙ ДРОП!
+INSANE DROP!	БОЖЕВІЛЬНИЙ ДРОП!
+PRAY RNGESUS DROP!	МОЛИСЯ РНГІСУСУ! РНГ-ЗДОБИЧ!
+FLOOR DROP!	ЗНАХІДКА НА ЗЕМЛІ!
+LOOT SHARE!	СПІЛЬНА ЗДОБИЧ!
+BLESSED!	БЛАГОСЛОВЕННЯ!
+PRISTINE!	БЕЗДОГАННО!
+TROPHY FROG!	ТРОФЕЙНА ЖАБА!
+PLAYTIME!	ЧАС ГРИ!
+OVERFLOW!	ПЕРЕПОВНЕННЯ!
+YUCK!	ФУ!
+WOAH!	ОГО!
+GONE!	МИНУЛО!
+BEEHEEMOTH!	БДЖОЛОГЕМОТ!
+SOUL!	ДУША!
+ENCHANTED BOOK!	ЗАЧАРОВАНА КНИГА!
+BEETLE!	ЖУК!
+CRICKET!	ЦВІРКУН!
+EARTHWORM!	ДОЩОВИЙ ЧЕРВ'ЯК!
+DRAGONFLY!	БАБКА!
+FIELD MOUSE!	ПОЛЬОВА МИША!
+FIREFLY!	СВІТЛЯЧОК!
+FLY!	МУХА!
+LOCUST!	САРАНА!
+MITE!	КЛІЩ!
+MOSQUITO!	КОМАР!
+MOTH!	МІЛЬ!
+PRAYING MANTIS!	БОГОМОЛ!
+RAT!	ЩУР!
+SLUG!	СЛИМАК!
+BONUS GIFT	БОНУСНИЙ ДАРУНОК
+REWARDS	НАГОРОДИ
+CHEST LOCKPICKED	СКРИНЮ ЗЛАМАНО
+LILY-SPLOSION!	ЛАТАТТЄВИБУХ!
+[WATCHDOG ANNOUNCEMENT]	[ОГОЛОШЕННЯ WATCHDOG]
+[Sacks] {0} items. (Last {1}s.)	§6[Мішки] §a{0}§e предм.§8 (за останні {1} с)
+[Sacks] {0} item. (Last {1}s.)	§6[Мішки] §a{0}§e предм.§8 (за останні {1} с)
+[Sacks] {0} items, {1} items. (Last {2}s.)	§6[Мішки] §a{0}§e предм., §c{1}§e предм.§8 (за останні {2} с)
+You have {0} materials stashed away!	У тебе {0} матеріалів у схованці!
+You have {0} items stashed away!	У тебе {0} предметів у схованці!
+(This totals {0} type of material stashed!)	(Разом {0} вид матеріалів у схованці!)
+(This totals {0} types of materials stashed!)	(Разом {0} видів матеріалів у схованці!)
+(This totals {0} type of item stashed!)	(Разом {0} вид предметів у схованці!)
+(This totals {0} types of items stashed!)	(Разом {0} видів предметів у схованці!)
+>>> CLICK HERE to pick them up! <<<	>>> НАТИСНИ ТУТ, щоб забрати їх! <<<
+>>> CLICK HERE to pick it up! <<<	>>> НАТИСНИ ТУТ, щоб забрати! <<<
+One or more items didn't fit in your inventory and were added to your material stash! Click here to pick them up!	Деякі предмети не влізли в інвентар і потрапили до схованки матеріалів! Натисни тут, щоб забрати їх!
+Your inventory is full!	Твій інвентар заповнено!
+Inventory full? Don't forget to check out your Storage inside the SkyBlock Menu!	Інвентар заповнено? Не забудь про Сховище в Меню SkyBlock!
+You don't have enough of the required item!	У тебе недостатньо потрібного предмета!
+You must double tap the drop button to drop this item!	Щоб викинути цей предмет, натисни кнопку викидання двічі!
+You can disable this in the Settings in your SkyBlock Menu!	Це можна вимкнути в Налаштуваннях у Меню SkyBlock!
+Click here to view them!	Натисни тут, щоб переглянути їх!
+This menu has been throttled! Please slow down...	Меню тимчасово обмежено! Будь ласка, повільніше...
+Welcome to Hypixel SkyBlock!	Ласкаво просимо до Hypixel SkyBlock!
+Warping...	Переміщення...
+Your spawn location has been set!	Твою точку появи встановлено!
+There are blocks in the way!	На шляху є блоки!
+Follow the arrows!	Іди за стрілками!
+You have {0} unclaimed leveling rewards!	У тебе {0} незабраних нагород за рівні!
+You earned {0} GEXP from playing SkyBlock!	Зароблено {0} GEXP за гру в SkyBlock!
+{0} rewards gained! (hover)	Отримано нагород: {0}! (наведи)
+{0} chance for extra XP orbs	{0} шансу на додаткові сфери досвіду
+New day! Your Lottery buff changed!	Новий день! Твій бонус Лотереї змінився!
+You equipped Loadout {0}!	Вдягнено комплект №{0}!
+You gained {0} Raffle Ticket!	Отримано {0} лотерейний квиток!
+You gained {0} Raffle Tickets!	Отримано {0} лотерейних квитків!
+Your radio is weak. Find another enjoyer to boost it.	Твоє радіо слабке. Знайди ще одного поціновувача, щоб його підсилити.
+Watchdog has banned {0} players in the last {1} days.	За останні {1} днів Watchdog забанив {0} гравців.
+Staff have banned an additional {0} in the last {1} days.	Персонал забанив ще {0} за останні {1} днів.
+Blacklisted modifications are a bannable offense!	За заборонені модифікації дають бан!
+You haven't claimed your Summer Rewards yet!	Літні нагороди ще не забрано!
+Talk to the Summer Sloth in the Hub!	Поговори з Літнім Лінивцем у Хабі!
+This ability is on cooldown for {0}s.	Ця здібність перезаряджається ще {0} с.
+Pickobulus is now available!	Пікобулус знову доступний!
+Your Pickobulus destroyed {0} blocks!	Твій Пікобулус зруйнував {0} блоків!
+Your hit was reduced by Hellion Shield!	Твій удар послабив Щит Геліона!
+Your bone plating reduced the damage you took by {0}!	Твоя кістяна обшивка зменшила отриману шкоду на {0}!
+Your Kill Combo has expired! You reached a {0} Kill Combo!	Твоє комбо вбивств закінчилося! Досягнуто комбо {0}!
+Rapid Fire is ready to use! Press DROP to activate it!	Швидкий вогонь готовий! Натисни «Викинути», щоб активувати!
+Thunderstorm is ready to use! Press DROP to activate it!	Гроза готова! Натисни «Викинути», щоб активувати!
+Guided Sheep is now available!	Керована вівця знову доступна!
+Maxed the Supercraft to {0}x crafts!	Суперкрафт збільшено до {0}x!
+Your previous Umberella was removed!	Твою попередню Умберелу прибрано!
+The Tewtil seems unbothered by you. Perhaps you can befriend it somehow?	Тьютілу, здається, байдуже до тебе. Може, з ним якось можна потоваришувати?
+You stick your hand into the honeyhive and feel around...	Ти засовуєш руку у вулик і намацуєш...
+The Beeheemoth is starting to slow down!	Бджологемот починає сповільнюватися!
+The Beeheemoth is getting more fatigued!	Бджологемот дедалі більше втомлюється!
+The Beeheemoth is exhausted - not long now!	Бджологемот виснажений — залишилося недовго!
+You destroyed an anthill, angering the ants inside!	Мурашник зруйновано — мурахи всередині розлючені!
+You uncovered a treasure chest!	Відкопано скриню зі скарбом!
+The Wiki Tiki is currently IMMUNE! Attack his Laser Totems!	Вікі Тікі зараз НЕВРАЗЛИВИЙ! Атакуй його лазерні тотеми!
+This chest has already been looted.	Цю скриню вже пограбовано.
+You do not have the key for this door!	У тебе немає ключа від цих дверей!
+RIGHT CLICK on a WITHER door to open it. This key can only be used to open {0} door!	ПКМ по дверях ВІЗЕРА, щоб відчинити їх. Цим ключем можна відчинити лише {0} двері!
+Your Damage: {0} (Position #{1})	Твоя шкода: {0} (місце №{1})
+✆ RING...	✆ ДЗЕЛЕНЬ...
+✆ RING... RING...	✆ ДЗЕЛЕНЬ... ДЗЕЛЕНЬ...
+✆ RING... RING... RING...	✆ ДЗЕЛЕНЬ... ДЗЕЛЕНЬ... ДЗЕЛЕНЬ...
+✆ RING... [PICK UP]	✆ ДЗЕЛЕНЬ... [ВЗЯТИ СЛУХАВКУ]
+✆ RING... RING... [PICK UP]	✆ ДЗЕЛЕНЬ... ДЗЕЛЕНЬ... [ВЗЯТИ СЛУХАВКУ]
+✆ RING... RING... RING... [PICK UP]	✆ ДЗЕЛЕНЬ... ДЗЕЛЕНЬ... ДЗЕЛЕНЬ... [ВЗЯТИ СЛУХАВКУ]
+[PICK UP]	[ВЗЯТИ СЛУХАВКУ]
+☠ You fell into the void.	☠ Ти падаєш у порожнечу.
+Putting item in escrow...	Передаємо предмет на зберігання...
+Swapping your current tool!	Міняємо твій поточний інструмент!
+You are not in a party right now.	Ти зараз не в групі.
+You are not in a party right now. ({0})	Ти зараз не в групі. ({0})
+A Honeybuzz appeared, angry at you for stealing its honey!	§eЗ'явився медодзижчик, розлючений через крадіжку меду!
+You have {0} hours and {1} minutes playtime!	§aТи граєш уже §e{0} год §aі §e{1} хв§a!
+Slow it down!	§cПовільніше!
+Unknown destination! Check the Fast Travel menu to view options!	§cНевідомий пункт призначення! Переглянь варіанти в меню швидкої подорожі!
+You adjusted the frequency of the Beacon!	§aЧастоту маяка налаштовано!
+BEACON REWARD	§b§lНАГОРОДА МАЯКА
+Missing arguments! Usage: /call <contact>	§cБракує аргументів! Використання: /call <контакт>
+Select an option: ➜ [What is the Critter Safari?] ➜ [How do I enter the Critter Safari?] ➜ [What are the rules of the Critter Safari?] ➜ [How can I get Safari Tickets?]	§eВибери варіант: §a➜ [Що таке Сафарі звірят?] §a➜ [Як потрапити на Сафарі звірят?] §a➜ [Які правила Сафарі звірят?] §a➜ [Як отримати квитки сафарі?]
+SkyBlock Party Warp ({0} player)	§eГруповий телепорт SkyBlock ({0} гравець)
+You have {0} guest on your island!	§aНа твоєму острові {0} гість!
+You cancelled the trade!	§cОбмін скасовано!
+You may only use this command after {0}s on the server!	§cЦю команду можна використати лише через {0}с на сервері!
+Powder!	§cпилу!
+GONE WITH THE WIND	ЗВІЯНІ ВІТРОМ
+RAFFLE	ЛОТЕРЕЯ
+{0} Kill Combo {1}  Magic Find	{0} комбо вбивств {1}  магічної удачі
+{0} Kill Combo {1} ✯ Magic Find	{0} комбо вбивств {1} ✯ магічної удачі
+{0} Kill Combo	{0} комбо вбивств
+Strike using the ASHEN attunement on your dagger!	Бий кинджалом у налаштуванні ПОПІЛ!
+Strike using the SPIRIT attunement on your dagger!	Бий кинджалом у налаштуванні ДУХ!
+Strike using the AURIC attunement on your dagger!	Бий кинджалом у налаштуванні ЗОЛОТО!
+Strike using the CRYSTAL attunement on your dagger!	Бий кинджалом у налаштуванні КРИСТАЛ!
+Snapped to squeaky mousemat!	Прив'язано до пискливого килимка!
+Granted you {0}x HP and {1}x  Health Regen.	Надано тобі {0}x HP і {1}x  регенерації здоров'я.
+Granted you {0} & {1}x  Strength.	Надано тобі {0} і {1}x  сили.
+Also granted you {0} & {1}x  Crit Damage.	А також {0} і {1}x  крит. шкоди.
+Granted you {0} & {1}x  Defense and {2}  Damage.	Надано тобі {0} і {1}x  захисту та {2}  шкоди.
+Granted you {0} & {1}x  Intelligence and {2}  Speed.	Надано тобі {0} і {1}x  інтелекту та {2}  швидкості.
+SPRAYONATOR!	РОЗПИЛЮВАЧ!
+This will expire in {0}!	Діятиме ще {0}!
+> Your Hurricane in a Bottle has absorbed Thunder Sparks!	> Твій Ураган у пляшці поглинув громові іскри!
+Your radio signal is strong!	Сигнал твого радіо сильний!
+Starting in {0} seconds.	Початок через {0} с.
+Starting in {0} second.	Початок через {0} с.
+Your previous SOS Flare was removed!	Твою попередню сигнальну ракету SOS прибрано!
+Your flare disappeared because you were too far away!	Твоя ракета зникла: ти надто далеко від неї!
+You are missing some ingredients to execute this Supercraft!	Тобі бракує інгредієнтів для цього суперкрафту!
+» Slay {0} Combat XP worth of Blazes.	» Набий {0} бойового досвіду на іфритах.
+» Slay {0} Combat XP worth of Spiders.	» Набий {0} бойового досвіду на павуках.
+» Slay {0} Combat XP worth of Zombies.	» Набий {0} бойового досвіду на зомбі.
+» Slay {0} Combat XP worth of Wolves.	» Набий {0} бойового досвіду на вовках.
+» Slay {0} Combat XP worth of Endermen.	» Набий {0} бойового досвіду на ендерменах.
+» Slay {0} Combat XP worth of Vampires.	» Набий {0} бойового досвіду на вампірах.
+The water prevents you from teleporting!	Вода не дає тобі телепортуватися!
+The mound is about to fall to pieces! Keep going!	Насип ось-ось розвалиться! Не зупиняйся!
+The cracks seem to be getting larger, keep hitting it!	Тріщини більшають, бий далі!
+Chunks of the mound begin falling away...	Від насипу починають відвалюватися шматки...
+Small cracks begin to form in the mound...	На насипу з'являються дрібні тріщини...
+The mound falls apart, but nothing is inside...	Насип розвалюється, але всередині нічого немає...
+Queuing... (Attempt {0}/{1})	У черзі... (спроба {0}/{1})
+BEEHEEMOTH DOWN!	БДЖОЛЕГЕМОТА ПОВАЛЕНО!
+You have {0} item stashed away!	У тебе {0} предмет у схованці!
+You have {0} material stashed away!	У тебе {0} матеріал у схованці!
+You still have {0} materials totalling {1} types of materials in there!	Там ще лежить {0} матеріалів {1} видів!
+You picked up {0} items from your material stash!	Забрано зі схованки {0} предметів!
+CHARM!	ЧАРИ!
+You buffed yourself for {0}  Strength	Ти підсилюєш себе на {0}  сили
+You already found this profile name in your bowl!	Цю назву профілю вже знайдено у твоїй мисці!
+{0}/{1} Energy Crystals are now active!	Активних енергетичних кристалів: {0}/{1}!
+Your Witherborn hit {0} enemy for {1} damage.	Твій Народжений візером влучив у ворогів ({0}) на {1} шкоди.
+Your Witherborn hit {0} enemies for {1} damage.	Твій Народжений візером влучив у ворогів ({0}) на {1} шкоди.
+Taking out your tool for use!	Дістаєш інструмент!
+You put your tool back in the toolkit!	Інструмент повернуто в набір!
+BRRR!	БРРР!
+It's getting really cold! But you've got to keep moving...	Стає дуже холодно! Але треба рухатися далі...
+It's so cold that you can barely feel your fingers. Moving is getting difficult...	Так холодно, що ледве відчуваєш пальці. Рухатися дедалі важче...
+It's getting really cold in here! But you've got to keep moving...	Тут стає дуже холодно! Але треба рухатися далі...
+It's getting colder in here...	Тут холоднішає...
+Your movement slows to a crawl as the cold threatens to take over. Time to get out of here...	Холод бере гору, і ти ледве повзеш. Час вибиратися звідси...
+You have already purchased this!	Це вже куплено!
+You have already unlocked this!	Це вже розблоковано!
+Checking escrow for recent transaction...	Перевіряємо ескроу останньої угоди...
+FEAR. You got some rewards from killing a Primal Fear!	СТРАХ. Отримано нагороди за вбивство Первісного страху!
+[Sacks] {0} items, {1} item. (Last {2}s.)	§6[Мішки] §a{0}§e предм., §c{1}§e предм.§8 (за останні {2} с)
+[Sacks] {0} item, {1} items. (Last {2}s.)	§6[Мішки] §a{0}§e предм., §c{1}§e предм.§8 (за останні {2} с)
+[Sacks] {0} item, {1} item. (Last {2}s.)	§6[Мішки] §a{0}§e предм., §c{1}§e предм.§8 (за останні {2} с)
+The gate has been destroyed!	Браму зруйновано!
+PETALFALL!	ПЕЛЮСТОПАД!
+WOODPECKER!	ДЯТЕЛ!
+You feel the Totem starting to move faintly...	Ти відчуваєш, як тотем ледь помітно ворушиться...
+This block is already occupied!	Цей блок уже зайнятий!
+Looks like you woke the Tiki up!	Схоже, Тікі прокинувся!
+CLICK HERE to say gg!	НАТИСНИ ТУТ, щоб сказати gg!
+Your Guided Sheep hit {0} enemies for {1} damage.	Твоя керована вівця влучила у ворогів ({0}) на {1} шкоди.
+Your Guided Sheep hit {0} enemy for {1} damage.	Твоя керована вівця влучила у ворогів ({0}) на {1} шкоди.
+>>> CLICK HERE to claim it! <<<	>>> НАТИСНИ ТУТ, щоб забрати! <<<
+Your spawn location was obstructed so you were spawned at the highest non-obstructed point!	Твою точку появи заблоковано, тож тебе перенесено в найвищу вільну точку!
+This lever has already been used.	Цей важіль уже використано.
+This particular Scrappy doesn't seem to care for this type of food...	Цьому Брухтику, схоже, така їжа не до смаку...
+You are AFK. Move around to return from AFK.	Ти AFK. Поворушися, щоб повернутися.
+✦ You earned {0} Mystery Dust!	✦ Зароблено {0} таємничого пилу!
+CLICK TO CLAIM	НАТИСНИ, ЩОБ ЗАБРАТИ
+Your Umberella despawned.	Твоя Умбрелла зникла.
+BYE!	БУВАЙ!
+You cannot set your spawn here!	Тут не можна встановити точку появи!
+You don't have the required items!	У тебе немає потрібних предметів!
+Warping you to your SkyBlock island...	Переносимо тебе на твій острів SkyBlock...
+LAPIS CORPSE LOOT!	ЗДОБИЧ ІЗ ЛАЗУРИТОВОГО ТРУПА!
+UMBER CORPSE LOOT!	ЗДОБИЧ ІЗ БУРОГО ТРУПА!
+TUNGSTEN CORPSE LOOT!	ЗДОБИЧ ІЗ ВОЛЬФРАМОВОГО ТРУПА!
+VANGUARD CORPSE LOOT!	ЗДОБИЧ ІЗ ТРУПА АВАНГАРДУ!
+The Tewtil got so large that it exploded!	Чепаха так розрослася, що вибухнула!
+Looks like the Tewtil enjoyed that!	Схоже, Чепасі сподобалося!
+The Tewtil is getting larger...	Чепаха росте...
+The BLOOD DOOR has been opened!	КРИВАВІ ДВЕРІ відчинено!
+RIGHT CLICK on the BLOOD DOOR to open it. This key can only be used to open {0} door!	ПКМ по КРИВАВИХ ДВЕРЯХ, щоб відчинити. Цим ключем можна відчинити лише {0} двері!
+A shiver runs down your spine...	По спині пробігає холодок...
+TIME TOWER!	ВЕЖА ЧАСУ!
+LEVEL UP!	НОВИЙ РІВЕНЬ!
+Level {0} ➡ [{1}]	Рівень {0} ➡ [{1}]
+FEAR. A Primal Fear has been summoned!	СТРАХ. Викликано Первісний страх!
+The Energy Laser is charging up!	Енергетичний лазер заряджається!
+The bell is too cold to ring...	Дзвін надто холодний, щоб дзвонити...
+Question #{0}	Запитання №{0}
+Question	Запитання
+You ran headfirst into the wall. Some more cracks appeared in it...	Удар головою об стіну! На ній з'явилося ще кілька тріщин...
+You destroyed the wall! Maybe something was hiding behind it...	Стіну зруйновано! Може, за нею щось ховалося...
+Keep running into the wall! More cracks are forming!	Бийся об стіну далі! Тріщин більшає!
+FUSION!	ЗЛИТТЯ!
+You cannot place an orb too close to an NPC!	Не можна ставити сферу надто близько до NPC!
+> EXTRA STATS <	> ДОДАТКОВІ СТАТИ <
+TASK COMPLETE	ЗАВДАННЯ ВИКОНАНО
+Processing purchase...	Обробляємо покупку...
+You need {0} Sowdust to do that!	Для цього потрібно {0} посівного пилу!
+KARMA!	КАРМА!
+GEOMETRIC!	ГЕОМЕТРИЧНО!
+You applied {0} experience!	Застосовано {0} досвіду!
+Right answer! The Sphinx is intrigued by your superior intellect.	Правильна відповідь! Сфінкса заінтригував твій неабиякий розум.
+Click your response to answer!	Натисни на відповідь, щоб відповісти!
+A Vanquisher is spawning nearby!	Поблизу з'являється Підкорювач!
+You can disable this messaging by toggling Lottery in your /hotf!	Ці повідомлення можна вимкнути перемикачем «Лотерея» в /hotf!
+The animal went invisible because you got too close!	Тварина стала невидимою: ти надто близько!
+{0} Superpairs clicks	{0} кліків у Суперпарах
+The wind has changed direction!	Вітер змінив напрямок!
+{0} Mana	{0} мани
+{0} bonus drop!	{0} бонусний дроп!
+One or more items didn't fit in your inventory and were added to your item stash! Click here to pick them up!	Деякі предмети не влізли в інвентар і потрапили у схованку! Натисни тут, щоб забрати їх!
+SAFARI REWARD SUMMARY	ПІДСУМОК НАГОРОД САФАРІ
+This chest has already been searched!	Цю скриню вже обшукано!
+You may not edit the number of crafts for this recipe!	Для цього рецепта не можна змінювати кількість крафтів!
+Used Rapid Fire!	Використано «Швидкий вогонь»!
+Used Explosive Shot!	Використано «Вибуховий постріл»!
+Potion Effect!	Ефект зілля!
+BUFF!	БАФФ!
+TIMBER!	ПАДАЄ!
+MINES!	МІНИ!
+There are {0} bombs hidden nearby.	Поблизу сховано бомб: {0}.
+The Tripwire Trap hit you for {0} damage!	Пастка з розтяжкою завдала тобі {0} шкоди!
+The Arrow Trap hit you for {0} damage!	Пастка зі стрілами завдала тобі {0} шкоди!
+The Ants are protecting their Queen! You'll have to kill them first!	Мурахи захищають свою Королеву! Спершу доведеться вбити їх!
+Your Raffle Tasks have refreshed! Click HERE to view your new ones!	Завдання лотереї оновилися! Натисни ТУТ, щоб побачити нові!
+The Spirit Bow has dropped!	Випав Лук духу!
+God Potion expires in {0}s	Божественне зілля закінчиться через {0} с
+and {0} more...	і ще {0}...
+Placing your bid increase...	Підвищуємо твою ставку...
+You cannot do that in this room!	У цій кімнаті цього робити не можна!
+This Chip has already reached its max level!	Цей чип уже досяг максимального рівня!
+Refreshing...	Оновлюємо...
+Grabbing your prize...	Забираємо твій приз...
+You hear the sound of something opening...	Чути, як щось відчиняється...
+Evacuating to Hub...	Евакуюємо в Хаб...
+You cannot drop items yet!	Поки не можна викидати предмети!
+You have successfully transferred your items from this stash to your sacks!	Предмети з цієї схованки перенесено в мішки!
+A mystical force prevents you from digging that block!	Містична сила не дає тобі копати цей блок!
+You don't have the ingredients required to craft even one of those!	У тебе немає інгредієнтів навіть на один такий предмет!
+You wake up suddenly...	Ти раптово прокидаєшся...
+You cleared a cobweb out the way, yuck!	Павутину прибрано з дороги, бр-р!
+Something stirs in the Haunted Biome...	У Примарному біомі щось ворушиться...
+You need the Cookie Buff to use this feature!	Для цього потрібен бафф печива!
+✆ Taylor ✆	✆ Тейлор ✆
+✆ Suus ✆	✆ Суус ✆
+✆ Miria ✆	✆ Мірія ✆
+✆ Clerk Seraphine ✆	✆ Клерк Серафіна ✆
+✆ Dalir ✆	✆ Далір ✆
+✆ Vincent ✆	✆ Вінсент ✆
+QUEEN BEE!	БДЖОЛИНА МАТКА!
+The Honeyhive instantly refilled with loot!	Вулик миттєво знову наповнився здобиччю!
+You hear the sound of something approaching...	Чути, як щось наближається...
+NEW CRITTER DISCOVERED	ВІДКРИТО НОВЕ ЗВІРЯ
+{0} silver medal	{0} срібна медаль
+{0} gold medal	{0} золота медаль
+{0} bronze medal	{0} бронзова медаль
+The Flamethrower hit you for {0} damage!	Вогнемет завдав тобі {0} шкоди!
+>>> CLICK HERE to claim them! <<<	>>> НАТИСНИ ТУТ, щоб забрати! <<<
+The Core entrance is opening!	Вхід до Ядра відчиняється!
+Please wait a bit before doing this!	Зачекай трохи, перш ніж робити це знову!
+CENTURY CELEBRATION BUFFS	БАФФИ СВЯТА СТОЛІТТЯ
+You picked up all items from your material stash!	Усі предмети забрано зі схованки матеріалів!
+You picked up all items from your item stash!	Усі предмети забрано зі схованки!
+This location is too small for the panda to grow! Push the panda around!	Тут замало місця, щоб панда виросла! Посунь панду кудись!
+You do not have enough inventory/sacks space for the outputs of this Supercraft!	В інвентарі й мішках не вистачає місця для результатів цього суперкрафту!
+CAUGHT!	СПІЙМАНО!
+You claimed the Ultrasequencer rewards!	Нагороди Ультрасеквенсора отримано!
+You claimed the Superpairs rewards!	Нагороди Суперпар отримано!
+You claimed the Chronomatron rewards!	Нагороди Хрономатрона отримано!
+Your Score	Твій рахунок
+You have already obtained this Crystal!	Цей кристал уже отримано!
+Your Regular Ability is currently on cooldown for {0} more seconds.	Звичайна здібність перезаряджається ще {0} с.
+Your AquaMaster™ Hydromax is out of water!	У твоєму AquaMaster™ Hydromax скінчилася вода!
+You traded {0} Bronze for {1} Silver!	Обміняно {0} бронзи на {1} срібла!
+You traded {0} Silver for {1} Gold!	Обміняно {0} срібла на {1} золота!
+You need to equip a Droplet Wisp or better to break fire pillars!	Щоб ламати вогняні стовпи, потрібен Крапельний Вісп або кращий!
+[Click here to collect them.]	[Натисни тут, щоб забрати.]
+A rumbling sound can be heard, and the door at the back of the chamber opens...	Лунає гуркіт, і двері в глибині зали відчиняються...
+You hear the sound of massive footsteps echoing through the Icy Biome... What could it be?	Крижаним біомом лунають важкі кроки... Що б це могло бути?
+RAFFLE!	ЛОТЕРЕЯ!
+Speed Raffle #{0} has been drawn! Check the Raffle Box or click HERE to see if you won!	Швидку лотерею №{0} розіграно! Зазирни в скриньку лотереї або натисни ТУТ, щоб дізнатися, чи є виграш!
+Couldn't warp you! Try again later. (PLAYER_TRANSFER_COOLDOWN)	Не вдалося перенести тебе! Спробуй пізніше. (PLAYER_TRANSFER_COOLDOWN)
+NEW AREA DISCOVERED!	ВІДКРИТО НОВУ МІСЦЕВІСТЬ!
+The darkness in the Haunted Biome fades away...	Темрява в Примарному біомі розвіюється...
+MINES! There is {0} bomb hidden nearby.	МІНИ! Поблизу сховано бомб: {0}.
+There is {0} bomb hidden nearby.	Поблизу сховано бомб: {0}.
+A mystical force in this room prevents you from using that ability!	Містична сила в цій кімнаті не дає використати цю здібність!
+You used the Soothing Incense to light the candle! The ground beneath your feet starts to shift...	Свічку запалено заспокійливими пахощами! Земля під ногами починає рухатися...
+The cave is collapsing...	Печера обвалюється...
+Finding player...	Шукаємо гравця...
+CO-OP » You unlocked the tier	КООП » Розблоковано рівень
++Access to Melody's Harp	+Доступ до арфи Мелоді
+A Stranger appears on your island at {0}, {1}, {2}! You should go talk to them.	На твоєму острові з'явився Незнайомець ({0}, {1}, {2})! Варто з ним поговорити.
+Access to Quick Crafting System	Доступ до системи швидкого крафту
+Access to Wardrobe	Доступ до гардероба
+Auto-Pickup Block and Mob Drops	Автопідбирання дропу з блоків і мобів
+BINGO GOAL COMPLETE! Bedazzled	ЦІЛЬ БІНГО ВИКОНАНО! Засліплений
+BINGO GOAL COMPLETE! Healthy	ЦІЛЬ БІНГО ВИКОНАНО! Здоров'ячко
+BINGO GOAL COMPLETE! I Am Speed	ЦІЛЬ БІНГО ВИКОНАНО! Я — швидкість
+But you will no longer be bothered about it!	Але більше це тебе не турбуватиме!
+CLICK HERE to dismiss this message!	НАТИСНИ ТУТ, щоб приховати це повідомлення!
+Campfire Initiate Badge I	Значок новачка вогнища I
+Check on Melody	Провідай Мелоді
+Claim David Hunterborough's Cloak	Забери плащ Девіда Ловченборо
+Claim the trousers from Charlie!	Забери штани в Чарлі!
+Cleave Enchantment	Зачарування «Розсічення»
+Click here to disable this alert forever!	Натисни тут, щоб назавжди вимкнути це сповіщення!
+Click here to disable this alert forever! ({0})	Натисни тут, щоб назавжди вимкнути це сповіщення! ({0})
+Click on a Day Saver in your inventory to unlock! ({0}/{1})	Натисни на Зберігач дня в інвентарі, щоб відкрити! ({0}/{1})
+Collect the Berry	Збери ягоду
+Complete Trial of Fire I	Пройди Випробування вогнем I
+Craft a workbench	Скрафти верстак
+Cubism Enchantment	Зачарування «Кубізм»
+Diamond Emblem ♦	Діамантова емблема ♦
+Drop chances exceeding {0} have a chance for an extra drop. A {1} drop chance guarantees {2} drop, with a {3} chance for {4}!	Шанс дропу понад {0} дає шанс на додатковий дроп. Шанс {1} гарантує {2} дроп із шансом {3} на {4}!
+Enchant an item	Зачаруй предмет
+Find Kelly	Знайди Келлі
+Find Sam at the Shop Stand	Знайди Сема біля торгового прилавка
+Find out what Sam wants	Дізнайся, чого хоче Сем
+Find the Campfire	Знайди вогнище
+Good luck!	Удачі!
+Harvesting Enchantment	Зачарування «Жнива»
+Help Molbert	Допоможи Кротберту
+Help her out? [YES] [NO]	Допомогти їй? [ТАК] [НІ]
+I should talk to Auryon before attempting to catch this Phanpyre.	Варто поговорити з Аур'йоном, перш ніж ловити цього фанпіра.
+I should talk to Auryon before attempting to catch this Phanpyre. ({0})	Варто поговорити з Аур'йоном, перш ніж ловити цього фанпіра. ({0})
+I understand where to find Equipment...	Тепер зрозуміло, де шукати спорядження...
+Infinite Quiver Enchantment	Зачарування «Безмежний сагайдак»
+Kelly's T-Shirt	Футболка Келлі
+Kill Zombies	Убий зомбі
+Leave the area	Покинь цю місцевість
+Leave the area again	Знову покинь цю місцевість
+Looting Enchantment	Зачарування «Здобич»
+Luck Enchantment	Зачарування «Удача»
+Melody's Shoes	Черевики Мелоді
+Mole Hat	Кротячий капелюх
+NEW OBJECTIVE	НОВЕ ЗАВДАННЯ
+NEW STAT DISCOVERED! ❣ Charm Chance	ВІДКРИТО НОВИЙ СТАТ! ❣ Шанс чарів
+NEW STAT DISCOVERED!  Attack Speed	ВІДКРИТО НОВИЙ СТАТ!  Швидкість атаки
+NEW STAT DISCOVERED!  Ferocity	ВІДКРИТО НОВИЙ СТАТ!  Лютість
+NEW STAT DISCOVERED!  True Defense	ВІДКРИТО НОВИЙ СТАТ!  Справжній захист
+No monsters can be trapped around here...	Тут нікого не впіймаєш у пастку...
+OBJECTIVE COMPLETE	ЗАВДАННЯ ВИКОНАНО
+Only you can pickup your dropped items!	Підібрати твої викинуті предмети можеш тільки ти!
+Open a Shop Stand with Sam	Відкрий із Семом торговий прилавок
+Place Mole traps	Постав пастки на кротів
+Placed trap ({0}/{1})	Пастку поставлено ({0}/{1})
+Reach {0}  Health.	Досягни {0}  здоров'я.
+Reach {0}  Speed.	Досягни {0}  швидкості.
+Scavenger Enchantment	Зачарування «Збирач»
+Select an option: [Anything else?]	Обери варіант: [Щось іще?]
+Select an option: [Are you okay?]	Обери варіант: [З тобою все гаразд?]
+Select an option: [I know that you are a mole]	Обери варіант: [Я знаю, що ти кріт]
+Select an option: [Of course!]	Обери варіант: [Звісно!]
+Select an option: [Ok, then what?]	Обери варіант: [Добре, а далі що?]
+Select an option: [So, how do we access it?]	Обери варіант: [І як туди потрапити?]
+Select an option: [Sure, I guess?]	Обери варіант: [Ну, мабуть, так?]
+Select an option: [Sure...] [You look like a mole yourself]	Обери варіант: [Ну гаразд...] [Ти й сам схожий на крота]
+Select an option: [Sure] [Nah, I'm good]	Обери варіант: [Так] [Ні, дякую]
+Select an option: [Sure] [Nah, I'm good] ({0})	Обери варіант: [Так] [Ні, дякую] ({0})
+Select an option: [That's amazing!]	Обери варіант: [Це чудово!]
+Select an option: [WHAT?]	Обери варіант: [ЩО?]
+Select an option: [What's a berry?]	Обери варіант: [Що таке ягода?]
+Select an option: [Wow, thanks!]	Обери варіант: [Ого, дякую!]
+Select an option: [Yeah] [Never heard of him]	Обери варіант: [Так] [Уперше чую]
+Select an option: [Yes] [No]	Обери варіант: [Так] [Ні]
+Serve your first Customer	Обслужи першого покупця
+Sneak up on Ryan	Підкрадися до Райана
+TRIAL OF FIRE! Completed Trial of Fire I!	ВИПРОБУВАННЯ ВОГНЕМ! Пройдено Випробування вогнем I!
+TRIAL OF FIRE! Started Trial of Fire!	ВИПРОБУВАННЯ ВОГНЕМ! Почато Випробування вогнем!
+Talk to Auryon	Поговори з Аур'йоном
+Talk to Charlie	Поговори з Чарлі
+Talk to David Hunterborough	Поговори з Девідом Ловченборо
+Talk to David and his Hunters	Поговори з Девідом і його мисливцями
+Talk to Gustave	Поговори з Гюставом
+Talk to Jaeger	Поговори з Єгером
+Talk to Kysha	Поговори з Кишею
+Talk to Marco	Поговори з Марко
+Talk to Molbert	Поговори з Кротбертом
+Talk to Oden	Поговори з Оденом
+Talk to Ryan	Поговори з Райаном
+Talk to Sam	Поговори з Семом
+Talk to Swoop	Поговори з Шугаєм
+Talk to Teddy	Поговори з Тедді
+Talk to the Bartender	Поговори з барменом
+The Cod started spinning!	Тріска закрутилася!
+The Cod started spinning! ({0})	Тріска закрутилася! ({0})
+Transferring you to a new island...	Переносимо тебе на новий острів...
+Travel Scroll to The Park	Сувій подорожі до Парку
+Travel to the Dark Thicket	Вирушай до Темних хащів
+Travel to the Savanna Woodland	Вирушай до Саванного рідколісся
+Travel to the Spider's Den	Вирушай до Павукового лігва
+Unable to use this launch pad at the moment, please try again later. (PLAYER_TRANSFER_COOLDOWN)	Цей стартовий майданчик зараз недоступний, спробуй пізніше. (PLAYER_TRANSFER_COOLDOWN)
+Unable to use this launch pad at the moment, please try again later. (PLAYER_TRANSFER_COOLDOWN) ({0})	Цей стартовий майданчик зараз недоступний, спробуй пізніше. (PLAYER_TRANSFER_COOLDOWN) ({0})
+Unlike  Defense,  True Defense reduces the amount of damage you take from all sources of True Damage.	На відміну від  захисту,  справжній захист зменшує шкоду від усіх джерел справжньої шкоди.
+Use /togglerds to toggle the rare drop sound.	Команда /togglerds вмикає та вимикає звук рідкісного дропу.
+You consumed the scroll!	Сувій використано!
+You don't have enough Copper!	Недостатньо міді!
+You don't have enough Experience Levels!	Недостатньо рівнів досвіду!
+You gained {0} Health	Отримано {0} здоров'я
+You have not unlocked this item!	Цей предмет ще не відкрито!
+You haven't unlocked this recipe yet!	Цей рецепт ще не відкрито!
+You need the Cookie Buff active to use this feature!	Для цієї функції потрібен активний бонус печива!
+You need the Cookie Buff active to use this feature! ({0})	Для цієї функції потрібен активний бонус печива! ({0})
+You slowed the Salmon down!	Лосося сповільнено!
+Your Bee is Ready to pick up! [call]	Твоя бджола готова, можна забирати! [дзвінок]
+Your profile was changed to: Grapes	Профіль змінено на: Grapes
+[Good call!] [I'd rather keep it for myself]	[Слушно!] [Краще залишу собі]
+[HELP MOLBERT]	[ДОПОМОГТИ КРОТБЕРТУ]
+Hey there! My name's Jeff...	Привіт! Мене звати Джефф...
+Once you get your hands on one, swing by and see me and I'll teach you about Chips!	Щойно матимеш такий, заходь до мене — розповім про чипи!
+...	...
+A yellow rock? What's the point of that?	Жовтий камінь? І навіщо він?
+Could you find my dear Romero?	Можеш знайти мого любого Ромеро?
+He said he was getting groceries at the downtown markets.	Він казав, що піде по продукти на ринок у центрі.
+He said he was getting groceries at the downtown markets. ({0})	Він казав, що піде по продукти на ринок у центрі. ({0})
+He wanted me to have this? So sweet!	Він хотів, щоб це було в мене? Як мило!
+He wears glasses and blends well in a crowd!	Він носить окуляри й легко губиться в натовпі!
+Here, you keep it!	Ось, залиш собі!
+Nice to meet you!	Приємно познайомитися!
+Oh!	О!
+Since you're here, can you find Romero again?	Раз уже ти тут, можеш знову знайти Ромеро?
+Since you're here, can you find Romero again? ({0})	Раз уже ти тут, можеш знову знайти Ромеро? ({0})
+You found Romero? That's weird, I just saw him!	Ромеро знайшовся? Дивно, я ж його щойно бачила!
+Awesome!	Супер!
+Hey hey! Did Charlie send you?	Агов! Тебе Чарлі прислав?
+I've heard some people are holding a Cult Meeting there RIGHT NOW!	Кажуть, там ПРЯМО ЗАРАЗ збори культу!
+Now I can take this all back to Charlie, and say I did it!	Тепер можу віднести все це Чарлі й сказати, що це моя робота!
+Oh, that's amazing! Thank you so much!	О, це чудово! Щиро дякую!
+Okay, so, basically.	Отже, коротше.
+Hello! ♪	Привіт! ♪
+If you would be so willing, could you bring me the materials so that I may make another?	Якщо твоя ласка, принеси мені матеріали, щоб я змогла зробити нову?
+It worked! This harp looks and sounds even more beautiful than the last! ♪	Вийшло! Ця арфа і виглядає, і звучить ще краще за попередню! ♪
+My brother was on his way to help, but you got here first.	Мій брат уже йшов на допомогу, але ти тут раніше за нього.
+Now, if I’m doing this right, this goes here, and...	Так, якщо я все роблю правильно, це сюди, а...
+Talk to me again if you ever want to give my Harp a try!	Заговори до мене знову, якщо захочеш спробувати мою арфу!
+Thank you for your help - please take this as a reward.	Дякую за допомогу — прийми це як нагороду.
+Thank you so much! ❤	Щиро дякую! ❤
+Yes, I'm fine, though my beloved Harp was broken to pieces by the storm.	Так, зі мною все гаразд, але буря розтрощила мою улюблену арфу.
+Could you lend me a hand here, I can explain everything!	Допоможи мені, я все поясню!
+Don't worry, I've got a stash ready.	Не хвилюйся, у мене є запас.
+Fantastic, that's all I needed to build the traps.	Чудово, це все, що треба для пасток.
+Great. First thing we need is to build some traps.	Чудово. Насамперед треба зробити кілька пасток.
+Here, take this as compensation for all the trouble I made you go through.	Ось, візьми це як компенсацію за всі клопоти, які я тобі завдав.
+Hey.. uhm partner! I swear it's not what you think!	Гей... е-е, напарнику! Клянуся, це не те, що ти думаєш!
+I hope you forgive me after this and we can still be friends.	Сподіваюся, ти мені пробачиш і ми залишимося друзями.
+I watched the comings and goings in this park and it occurred to me that a very common problem plagues these areas.	Я спостерігав, хто приходить і йде в цьому парку, і зрозумів, що ці місця мучить дуже поширена проблема.
+It will take me some time to assemble them, so you should come back later.	Щоб їх зібрати, потрібен час, тож повертайся пізніше.
+Just thinking about them makes me... Uhm, I mean makes them come out of their hiding space.	Від однієї думки про неї мені... е-е, тобто вони вилазять зі схованок.
+Let us keep this between us, and I will generously reward you for your efforts.	Хай це залишиться між нами, а я щедро віддячу за старання.
+Ok, fine you caught me. But please don't tell the others, they wouldn't want to be my friends anymore if they knew the truth.	Гаразд, мене розкусили. Але, прошу, не кажи іншим — якби вони дізналися правду, то не захотіли б зі мною дружити.
+Thank you so much, I was stuck there for at least {0} minutes, I was almost gone for good.	Щиро дякую, я застряг там щонайменше на {0} хв і вже думав, що мені кінець.
+The moles must be dealt with, and I am sure you will do so quickly and quietly.	З кротами треба розібратися, і я певен, що ти зробиш це швидко й тихо.
+The traps are ready for use; All that remains is to set them up in the right place. Once you find the ideal spots, go ahead and deploy them.	Пастки готові; лишилося поставити їх у правильних місцях. Щойно знайдеш ідеальні місця — став.
+This might take some time, so you should come back later.	Це може зайняти трохи часу, тож повертайся пізніше.
+This park deserves better and I want to see it flourish like it used to be.	Цей парк заслуговує на краще, і я хочу, щоб він знову квітнув, як колись.
+Those troublesome creatures are ruining everything and must be dealt with. Do you understand?	Ці капосні створіння все нищать, і з ними треба розібратися. Розумієш?
+You need an experienced person to handle the situation.	Тут потрібен хтось досвідчений.
+Could you find some gold for me, please?	Можеш знайти для мене трохи золота, будь ласка?
+I'm.. trying to find gold...	Я... шукаю золото...
+Thank you so much!	Щиро дякую!
+Also, here take this.	І ще ось, візьми.
+Besides that, you can always go check the desk to find out what to do next!	А ще завжди можна зазирнути до столу й дізнатися, що робити далі!
+Excuse my manners, my name is Sam and I live next door... or should I rather say next "island".	Вибач за нечемність, мене звати Сем, я живу по сусідству... чи, краще сказати, на сусідньому «острові».
+Great, you found it!	Чудово, знайшлося!
+I am so excited to have you here!	Як добре, що ти тут!
+I believe in you. Go make it sparkly clean!	Я в тебе вірю. Іди й наведи там блиск!
+I think this spot would work perfectly!	Думаю, це місце підійде ідеально!
+I was wondering if maybe you could... help me out... with my farm.	Може, допоможеш мені... ну... з фермою?
+I'll head back outside now.	Я повертаюся надвір.
+It needs machine fuel to operate... luckily we can order fuel online!	Йому потрібне машинне паливо... на щастя, його можна замовити онлайн!
+Keep checking back on them, I am sure more people will visit our farm soon.	Заглядай до них частіше — точно скоро на нашу ферму прийде більше людей.
+Oh, we already have our first customer! How exciting, I wonder what they want! Can you check on them?	О, у нас уже перший покупець! Як цікаво, що ж він хоче! Глянеш?
+That shouldn't be a problem for someone like you, right?	Для такої людини, як ти, це ж не проблема, правда?
+The leaves are so colorful!	Яке ж барвисте листя!
+To save you a bit of time, you can also use a preset farm at your desk!	Щоб заощадити час, можна взяти готовий шаблон ферми за своїм столом!
+We need to set up a stand somewhere...	Треба десь поставити прилавок...
+Wow we did it! We served our first customer!	Ого, у нас вийшло! Ми обслужили першого покупця!
+Wow! It's squeaky clean over there, you did so well!	Ого! Там аж блищить, чудова робота!
+Wow!! Thank you so much. I'll bring you right there.	Ого!! Щиро дякую. Зараз я тебе туди відведу.
+Wow, that was quick! Here, take some fresh bread! *nom* *nom*	Ого, як швидко! Ось, візьми свіжого хліба! *хрум* *хрум*
+Wow, you did it!	Ого, вийшло!
+You see this machine here...	Бачиш оцю машину...
+You see, I've been having quite the struggle with my farm that I inherited from my father.	Розумієш, я ніяк не дам ради фермі, що дісталася мені від батька.
+You seem to have quite a talent for growing crops... which is something I couldn't really say about myself...	Схоже, у тебе неабиякий хист до вирощування... чого я про себе сказати не можу...
+What a pleasant surprise! I see you have quite an impressive island.	Який приємний сюрприз! Бачу, острів у тебе просто вражає.
+Can you go and make sure she's okay?	Можеш піти й перевірити, чи з нею все гаразд?
+Don't feel bad about knocking them down - they regrow real fast!	Не переймайся, що зрубуєш їх, — вони дуже швидко відростають!
+WOAH WOAH! Look out there!	ГЕЙ-ГЕЙ! Обережно там!
+[That's a great idea] [I'd rather not]	[Чудова ідея] [Краще не треба]
+[That's a great idea] [I'd rather not] ({0})	[Чудова ідея] [Краще не треба] ({0})
+profile will be deleted!	профіль буде видалено!
+{0} Spin! The Cod got knocked out!	{0} оберт! Тріску приголомшено!
+⚠ Your drops can't be seen by other players in SkyBlock!	⚠ Інші гравці в SkyBlock не бачать твого дропу!
+ Attack Speed increases how quickly you can attack enemies. The higher your  Attack Speed stat, the faster you can hit enemies!	 Швидкість атаки визначає, як швидко ти атакуєш ворогів. Що вищий стат  швидкості атаки, то швидше ти б'єш!
+ Ferocity allows you to hit enemies multiple times with a single swing. For every {0} Ferocity, you have a {1} chance to perform a bonus hit when attacking.	 Лютість дає змогу вдарити ворога кілька разів одним змахом. Кожні {0} лютості дають {1} шансу на додатковий удар під час атаки.
+ Magic Find increases your chance of dropping items when killing mobs. For every {0} Magic Find you have, an item's base drop chance is increased by {1} of its original value. For example, a {2} drop chance becomes {3} with {4}  Magic Find.	 Магічна удача підвищує шанс дропу з убитих мобів. Кожні {0} магічної удачі збільшують базовий шанс дропу предмета на {1} від початкового. Наприклад, шанс {2} стає {3} при {4}  магічної удачі.
+ Blacksmith	 Коваль
+ Combat Settlement	 Бойове поселення
+ Trials of Fire	 Випробування вогнем
+I've heard stories of Frog Man, but I've never quite worked out if he's a frog or a man.	Я чула історії про Людину-жабу, але так і не збагнула, жаба він чи людина.
+Perhaps he is both, perhaps neither.	Може, і те, і те. А може, ні те, ні те.
+[CLICK to disable this feature]	[НАТИСНИ, щоб вимкнути цю функцію]
+Collect iron and gold ingots	Збери залізні й золоті злитки
+NEW STAT DISCOVERED!  Breaking Power	§6§lВІДКРИТО НОВИЙ СТАТ! §2 Сила руйнування
+Talk to the Lift Operator	Поговори з ліфтером
+Talk to Haymitch	Поговори з Геймітчем
+Select an option: [What am I supposed to do about this?]	§eОбери варіант: §a[І що мені з цим робити?]
+Select an option: [It was okay.]	§eОбери варіант: §a[Було нормально.]
+You already have one in your inventory!	У тебе вже є такий в інвентарі!
+BINGO!	БІНГО!
+You completed {0} goals in a row!	§fВиконано §6{0} цілей §fпоспіль!
+You can't modify a currently equipped set!	Не можна змінювати комплект, який зараз вдягнено!
+You should NEVER enter your Microsoft account details anywhere but on official Microsoft services!	НІКОЛИ не вводь дані акаунта Microsoft ніде, крім офіційних сервісів Microsoft!
+External links from untrusted sources should be avoided.	Уникай зовнішніх посилань із ненадійних джерел.
+You are not in a party and were moved to the ALL channel.	Ти не в групі, тому тебе переведено в канал ALL.
+Whoa! Slow down there!	Ого! Не так швидко!
+BINGO GOAL COMPLETE!	ЦІЛЬ БІНГО ВИКОНАНО!
+I don't see many people 'round these parts. Probably the smell of the place that drives them away, I'd think.	Нечасто тут когось побачиш. Мабуть, через сморід, що тут стоїть.
+Like they always say, one man's trash is another man's treasure!	Як то кажуть, що одному сміття, то іншому скарб!
+Some nasty spill happened a while ago, and ever since people 'ave been dumping their trash in the river.	Якось тут сталося паскудне розлиття, і відтоді люди скидають сміття в річку.
+You alright there, my friend?	У тебе все гаразд?
+Conveniently for you, I've got just what you need!	На твоє щастя, у мене якраз є те, що треба!
+Don't tell mom this, but I just use /scg to open it.	Тільки мамі не кажи, але я просто відкриваю його через /scg.
+A Hotspot just popped up right behind you!	Просто в тебе за спиною з'явилося рибне місце!
+I'm most interested by the Blue-Ringed Octopus, which doesn't really behave like a traditional octopus!	Найбільше мене цікавить синьокільчастий восьминіг: він поводиться зовсім не як звичайний восьминіг!
+Sometimes, a ring of particles will appear on the surface of the water near you.	Іноді на воді поруч із тобою з'являється кільце з частинок.
+Ah! The Rusty Ship Engine! Perfect!	О! Іржавий корабельний двигун! Чудово!
+All that's left is to add the Rusty Ship Engine, but I tripped and dropped it into the pond here...	Лишилося тільки поставити іржавий корабельний двигун, але я спіткнувся й упустив його в цей ставок...
+Bring that to Captain Baha and he'll be able to help you set sail!	Віднеси його капітанові Бахі, і він допоможе тобі вирушити в плавання!
+Do you think you could fish it out for me?	Можеш виловити його для мене?
+Hey there buddy, think you can help me out?	Агов, допоможеш мені?
+If you find it, bring it to Captain Baha so you can set sail!	Як знайдеш, віднеси його капітанові Бахі, щоб вирушити в плавання!
+Just leave out the part about me dropping it, would ya?	Тільки не розповідай, що це я його впустив, гаразд?
+If you follow the river that flows under this bridge downstream, you'll find your way to it!	Іди вниз за течією річки, що тече під цим мостом, — і знайдеш його!
+Ahoy, is that the Rusty Ship Engine?	Агов, це іржавий корабельний двигун?
+Amazing! That'll do just the trick!	Неймовірно! Саме те, що треба!
+Apply that Rusty Ship Engine in the Engine slot by clicking the engine in your inventory!	Постав іржавий корабельний двигун у слот двигуна — натисни на нього в інвентарі!
+Apply the Rusty Ship Engine in the Ship Upgrades menu, and then we can set sail!	Постав іржавий корабельний двигун у меню покращень корабля, і можна вирушати!
+Excellent! I'm the Captain of this Ship, which means I oversee everything from repairs to navigation.	Чудово! Я капітан цього корабля, тож відповідаю за все — від ремонту до навігації.
+I was about to set sail, but this Ship is missing its engine!	Я вже збирався відпливати, але в корабля немає двигуна!
+You can access the Ship Upgrades menu by talking to me.	Меню покращень корабля відкривається через розмову зі мною.
+You go on and explore! Come back to the Ship and set sail when you're done!	Іди досліджуй! А як закінчиш, повертайся на корабель і вирушай назад!
+Let's see what I can do for you!	Подивимося, що я можу для тебе зробити!
+Looking for some Reforge Stones, eh?	Шукаєш камені перекування, еге ж?
+That is too deep, traveler!	Це надто глибоко, мандрівна душе!
+How's it going, champ?	Як справи?
+Lines grant bonus stats, no matter where you are!	Волосіні дають бонусні характеристики будь-де!
+Don't know what equipment to aim for?	Не знаєш, яке спорядження вибрати?
+Try some of my starter gear!	Спробуй моє початкове спорядження!
+I would like a total of {0} items. Any from this list will do:	Мені потрібно всього {0} предметів. Згодиться будь-що з цього списку:
+Let's go together now. For future trips, remember the Lift Operator.	Ходімо разом. А надалі пам'ятай про ліфтера.
+Perhaps you are someone we can get along with after all.	Мабуть, ми таки зможемо з тобою порозумітися.
+Thank you for the items!	Дякую за предмети!
+You must bring me some valuable materials that peak my interest.	Принеси мені цінні матеріали, які мене зацікавлять.
+Hello Adventurer!	Вітаю, мандрівна душе!
+I see you've found yourself in my cavernous kingdom.	Бачу, тебе занесло в моє печерне королівство.
+POWDER!	ПИЛ!
+Teleports you to the Gunpowder	§7Телепортує тебе в §bПорохову
+you can spend it on upgrading perks!	його можна витратити на покращення перків!
+Learn About Hotspots	Дізнайся про рибні місця
+Hypercharge Chip	Чип гіперзаряду
++Access to Lotus Atoll	§8+§aДоступ до §3Лотосового атолу
+Operator.	ліфтера.
+dangerous!	небезпечні!
+valuable items!	цінні предмети!
+■ A desert with a lot of plant life.	■ Пустеля з буйною рослинністю.
+■ Behold the destruction of a cruel tyrant.	■ Узри руїни, що лишилися від жорстокого тирана.
+■ Discover hidden secrets.	■ Відкривай приховані таємниці.
+■ Explore the caverns.	■ Досліджуй печери.
+■ Find Jake.	■ Знайди Джейка.
+■ Long live the King(s)!	■ Хай живе король (королі)!
+■ Talk to Old Man Garry.	■ Поговори зі Старим Гаррі.
+■ Talk to Rhys.	■ Поговори з Рісом.
+■ Talk to the Puzzler.	■ Поговори із Загадником.
+■ Talk to the Shepherd.	■ Поговори з пастухом.
+■ Talk to the settlement inhabitants.	■ Поговори з жителями поселення.
+■ The Diamond Reserve can now be traveled to via the Lift	■ До Алмазного заповідника тепер можна дістатися на ліфті —
+■ The Pigmen's Den can now be traveled to via the Lift	■ До Лігва свинолюдів тепер можна дістатися на ліфті —
+■ The Slimehill can now be traveled to via the Lift Operator.	■ На Слизовий пагорб тепер можна дістатися на ліфті.
+■ This area is covered with Emerald Slimes!	■ Тут повно смарагдових слизнів!
+■ Try to make it to the top of the Spider Mound.	■ Спробуй дістатися вершини Павучого горба.
+■ Visit Tia the Fairy at the Fairy Pond.	■ Відвідай фею Тію біля Ставка фей.
+■ Watch out for Lapis Zombies!	■ Стережися лазуритових зомбі!
+■ Watch out for Sneaky Creepers!	■ Стережися підступних кріперів!
+■ Watch out for mobs!	■ Стережися мобів!
+■ Watch out for spiders!	■ Стережися павуків!
+Collect Diamonds	Збери алмази
+Reach Diamond Reserve	Дістанься Алмазного заповідника
+Apply the Rusty Ship Engine to your Ship.	Постав іржавий корабельний двигун на свій корабель.
+Talk to Roddy.	Поговори з Родді.
+Talk to Captain Baha.	Поговори з капітаном Бахою.
+Talk to Hattie.	Поговори з Гетті.
+Select an option: [No, what's that?]	§eОбери варіант: §a[Ні, а що це?]
+Select an option: [What do you need?]	§eОбери варіант: §a[Що тобі треба?]
+Select an option: [Yep!]	§eОбери варіант: §a[Ага!]
+Select an option: [Yes!]	§eОбери варіант: §a[Так!]
+Sending a visit request...	Надсилаємо запит на відвідини...
+Talk to Tia the Fairy in Wilderness to learn about how souls work!	Поговори з феєю Тією в Диких землях, щоб дізнатися, як працюють душі!
+The Redstone Pigmen have forgiven you for now.	Редстоунові свинолюди поки що тебе пробачили.
+You don't have the requirements to use this warp!	Вимог для цього варпу не виконано!
+You have no Enchanted Sand in your Sacks!	У мішках немає зачарованого піску!
+You received these rewards:	Отримано такі нагороди:
+You equipped your Ship with a Rusty Ship Engine!	На корабель поставлено іржавий корабельний двигун!
+Burning Potion Recipe	§7Рецепт: §aЗілля горіння
+Speed Ring Recipe	§7Рецепт: §aКаблучка швидкості
+Desert Biome Stick Recipe	§7Рецепт: §aПаличка біому пустелі
+Stone Platform Recipe	§7Рецепт: §aКам'яна платформа
+Bookcase Furniture Recipe	§7Рецепт меблів: §aКнижкова шафа
+Small Shelves Furniture Recipe	§7Рецепт меблів: §aМаленькі полиці
+Spelunker	Спелеолог
+Conjurer	Чаклун
+Zoologist	Зоолог
+Seasoning (automatically donated)	Приправа (передано автоматично)
+Treasure Hunter	Шукач скарбів
+Gone with the Wind	Звіяні вітром
+Raffle	Лотерея
+Fortunate Freezing	Фартовий мороз
+FORTUNATE FREEZING	ФАРТОВИЙ МОРОЗ
+Click here to teleport to Garry and prepare!	§aНатисни тут§e, щоб телепортуватися до §bГаррі §eй підготуватися!
+Everybody gets twice as much powder of all types!	Усі отримують удвічі більше пилу всіх видів!
+for each player in the same zone as you! (Max {0} players)	за кожного гравця у твоїй зоні! (Макс. {0} гравців)
+You can hear cooperative chattering coming from town...	З міста долинає дружній гомін...
+The Better Together festival is active for {0} minutes!	Свято «Разом краще» триватиме {0} хвилин!
+never dies.	не вмирає ніколи.
+Bring tickets from the ground to the box!	Збирай квитки з землі й неси до скриньки!
+{0} lucky players win exclusive rewards!	{0} щасливчики виграють ексклюзивні нагороди!
+More tickets = more chances & more rewards!	Більше квитків — більше шансів і нагород!
+Go to Far Reserve (or talk to Garry)	Іди до Далекого заповідника (або поговори з Гаррі)
+Go to Royal Palace (or talk to Garry)	Іди до Королівського палацу (або поговори з Гаррі)
+Go to Cliffside Veins (or talk to Garry)	Іди до Скельних жил (або поговори з Гаррі)
+Go to Rampart's Quarry (or talk to Garry)	Іди до Кар'єру Бастіону (або поговори з Гаррі)
+You registered {0} tickets in the raffle event!	Зареєстровано квитків у лотереї: {0}!
+You registered {0} ticket in the raffle event!	Зареєстровано квитків у лотереї: {0}!
+RAFFLE CLOSING! in {0} seconds	ЛОТЕРЕЯ ЗАКРИВАЄТЬСЯ! через {0} секунд
+Lucky Winners	Щасливі переможці
+NICE! Players pooled a total of {0} tickets!	ЧУДОВО! Гравці разом зібрали квитків: {0}!
+LOOT CHEST COLLECTED	СКРИНЮ ЗІ ЗДОБИЧЧЮ ЗІБРАНО
+You haven't claimed your Holidays Rewards yet!	Святкові нагороди ще не забрано!
+Click here to claim!	Натисни тут, щоб забрати!
+ Find the Worm!	 Знайди Черв'яка!
+Your inventory does not have enough free space to add all items!	В інвентарі не вистачає місця для всіх предметів!
+Delivering your item...	Доставка предмета...
+Your item has successfully been delivered!	Предмет успішно доставлено!
+earn rare loot!	отримати рідкісну здобич!
+You have {0} seconds to accept. Click here to join!	На прийняття: {0} секунд. Натисни тут, щоб приєднатися!
+Accept the trapper's task to hunt the animal?	Прийняти завдання мисливця й вистежити тварину?
+Click an option: [YES] - [NO]	Обери варіант: §a§l[ТАК] - §c§l[НІ]
+By contributing to this Community Goal, you can receive	За внесок у цю спільну ціль можна отримати
+You left the party.	Ти виходиш із групи.
+Step on the pressure plate to start the race!	Стань на натискну плиту, щоб почати перегони!
+Used Ragnarok!	Використано Рагнарок!
+Only you and your co-op partners can pickup your drops!	Твій дроп можуть підібрати лише ти й партнери по кооперативу!
+CLICK TO COLLECT	НАТИСНИ, ЩОБ ЗАБРАТИ
+You feel a tremor from beneath the earth!	З-під землі відчувається поштовх!
+You need to have visited this island at least once before fast traveling to it!	Щоб швидко перенестися на цей острів, треба побувати на ньому хоча б раз!
+You haven't unlocked this recipe!	Цей рецепт ще не відкрито!
+You cannot use this here!	Тут це використати не можна!
+You do not have the requirement to use this item!	Немає вимог для використання цього предмета!
+You are not allowed to invite players.	Тобі не можна запрошувати гравців.
+A preset has been loaded recently, you need to wait a minute before loading another preset!	Пресет щойно завантажено, зачекай хвилину перед наступним!
+You haven't unlocked this area yet!	Цю зону ще не відкрито!
+REWARDS AVAILABLE	ДОСТУПНІ НАГОРОДИ
+You don't have anything to claim!	Нема чого забирати!
+This process is still running!	Процес ще триває!
+You have unspent Tokens of the Mountain! Use /hotm to assign them!	Є невикористані жетони Гори! Розподіли їх через /hotm!
+Talk to Gwendolyn	Поговори з Ґвендолін
+Talk to Emissary Braum	Поговори з Посланцем Браумом
+Talk to Pearl Dealer	Поговори з Торговцем перлами
+You must pick the lock on this chest to open it!	Щоб відкрити цю скриню, треба зламати замок!
+✦ CRYSTAL FOUND	✦ КРИСТАЛ ЗНАЙДЕНО
+Goal: Shoot all targets in {0}s	Мета: влучити в усі мішені за {0}с
+Cancelled! You cannot leave the pressure plate!	Скасовано! З натискної плити сходити не можна!
+You can't afford this many arrows!	Не вистачає коштів на стільки стріл!
+You filled your quiver with {0} extra arrows!	Сагайдак поповнено на {0} стріл!
+You are not this party's leader!	Ти не лідер цієї групи!
+The boss looks weak and tired and retreats into the lava...	Бос виглядає слабким і втомленим і відступає в лаву...
+You're already sitting on this island!	Ти вже на цьому острові!
+The door opens!	Двері відчиняються!
+You were teleported out!	Тебе телепортовано назовні!
+Find the {0} Missing Pieces	Знайди {0} загублених частин
+PICK IT UP!	ПІДБЕРИ!
+You have found all of the Crystals! Good stuff!	Усі кристали знайдено! Чудова робота!
+CRYSTAL NUCLEUS LOOT BUNDLE	ЗДОБИЧ КРИСТАЛІЧНОГО ЯДРА
+You placed an Experimentation Table.	Стіл експериментів встановлено.
+You can't use Item Abilities in this race!	У цих перегонах уміння предметів заборонені!
+STRONG DRAGON DOWN!	СИЛЬНОГО ДРАКОНА ПОВАЛЕНО!
+WISE DRAGON DOWN!	МУДРОГО ДРАКОНА ПОВАЛЕНО!
+SUPERIOR DRAGON DOWN!	ВИЩОГО ДРАКОНА ПОВАЛЕНО!
+YOUNG DRAGON DOWN!	МОЛОДОГО ДРАКОНА ПОВАЛЕНО!
+OLD DRAGON DOWN!	СТАРОГО ДРАКОНА ПОВАЛЕНО!
+PROTECTOR DRAGON DOWN!	ДРАКОНА-ЗАХИСНИКА ПОВАЛЕНО!
+UNSTABLE DRAGON DOWN!	НЕСТАБІЛЬНОГО ДРАКОНА ПОВАЛЕНО!
+HORSEMAN HORSE DOWN!	КОНЯ ВЕРШНИКА ПОВАЛЕНО!
+This warning can also be disabled in the config.	Це попередження можна вимкнути в налаштуваннях.
+You cannot message this player.	Цьому гравцеві не можна писати.
+The party was disbanded because all invites expired and the party was empty.	Групу розпущено: усі запрошення спливли, а група порожня.
+You are being transferred to the HUB for being AFK!	Тебе переносить у Хаб через бездіяльність!
+Kill an Arachne's Keeper	Убий Сторожа Арахни
+A wild Dolphin has decided to befriend you!	Дикий дельфін вирішив із тобою потоваришувати!
+You didn't participate...	Участі не взято...
+You can report bugs at the link below!	Повідомити про баги можна за посиланням нижче!
+(Must have a valid forum account)	(Потрібен дійсний акаунт на форумі)
+You are now in the PARTY channel	Тепер ти в каналі ГРУПИ
+Use '/togglereadyup' when the instance has started or the toggle in the queue menu to change this option whenever.	Змінити це можна будь-коли командою '/togglereadyup' після старту або перемикачем у меню черги.
+This menu is disabled here!	Тут це меню вимкнено!
+DIAMOND CHEST REWARDS	НАГОРОДИ АЛМАЗНОЇ СКРИНІ
+GOLD CHEST REWARDS	НАГОРОДИ ЗОЛОТОЇ СКРИНІ
+EMERALD CHEST REWARDS	НАГОРОДИ СМАРАГДОВОЇ СКРИНІ
+BEDROCK CHEST REWARDS	НАГОРОДИ СКРИНІ З КОРІННОЇ ПОРОДИ
+Whow! Slow down there!	Ого! Не так швидко!
+This item cannot be upgraded any further!	Цей предмет більше не покращити!
+Wait a moment before reforging again!	Зачекай трохи перед наступною перековкою!
+HEART OF THE MOUNTAIN RESET!	СЕРЦЕ ГОРИ СКИНУТО!
+Advertising is against the rules. You will receive a punishment on the server if you attempt to advertise.	Реклама заборонена правилами. За спробу рекламувати на сервері буде покарання.
+Couldn't find an item with this name or identifier!	Не вдалося знайти предмет із такою назвою чи ідентифікатором!
+You are too far away to trade with that player!	Ти надто далеко, щоб обмінятися з цим гравцем!
+You cannot use this item in the village!	У селі цей предмет використати не можна!
+Woah slow down, you're doing that too fast!	Ого, повільніше, надто швидко!
+Where is Trevor the Trapper found?	Де знайти мисливця Тревора?
+Which item rarity comes after Mythic?	Яка рідкісність іде після міфічної?
+Which of these is NOT a pet?	Що з цього НЕ пет?
+What does Junker Joel collect?	Що збирає Барахольник Джоел?
+CITY PROJECT HALF FUNDED!	МІСЬКИЙ ПРОЄКТ ПРОФІНАНСОВАНО НАПОЛОВИНУ!
+Processing contribution...	Обробка внеску...
+You are missing a few contributions to claim this!	Щоб забрати це, бракує кількох внесків!
+The party was disbanded because the party leader disconnected.	Групу розпущено, бо лідер від'єднався.
+Everyone is having a party in the Village!	У Селі всі святкують!
+Collect resources for Sam	Збери ресурси для Сема
+You don't meet the requirements to unlock this upgrade!	Вимог для цього покращення не виконано!
+You are too low level to claim this reward!	Рівень замалий, щоб забрати цю нагороду!
+» You died! What a noob!	» Смерть! Оце новачок!
+Return to the Main Lobby.	Повернутися в головне лобі.
+ Vitality is a resource for healing abilities. The more  Vitality you have, the more healing you will have available.	 Життєздатність — ресурс для лікувальних умінь. Що більше  життєздатності, то більше доступного лікування.
+■ Fight Sludges.	■ Бийся зі слизовиками.
+■ Meet the local tribe!	■ Познайомся з місцевим плем'ям!
+■ A vast and sprawling underground civilization.	■ Величезна розлога підземна цивілізація.
+■ Temples and puzzles hide their treasures.	■ Храми й головоломки ховають свої скарби.
+■ ...and deep secrets.	■ ...і глибокі таємниці.
+■ Place all Crystals at the statues.	■ Встанови всі кристали біля статуй.
+■ Buried deep underground away from prying eyes.	■ Сховане глибоко під землею від цікавих очей.
+■ She seeks replacements for her now missing King...	■ Вона шукає заміну своєму зниклому Королю...
+■ Look out for Automatons!	■ Остерігайся Автоматонів!
+■ Ancient machines protecting ancient cities that hide ancient	■ Стародавні машини стережуть стародавні міста, що ховають стародавні
+secrets.	таємниці.
+■ Deep below the Misty Mountains lies the shadow and flame	■ Глибоко під Імлистими горами ховаються тінь і полум'я,
+guarding ancient treasure...	що стережуть давній скарб...
+■ Treasures piled high, who knows what lies beneath.	■ Скарби громадяться горами — хтозна, що під ними.
+■ Talk with Ophelia and Malik.	■ Поговори з Офелією та Маліком.
+■ Discover the lake and its secrets!	■ Відкрий озеро та його таємниці!
+■ Talk to Bramass.	■ Поговори з Брамасом.
+■ Help out little old Grandma.	■ Допоможи старенькій бабусі.
+■ Find out how to make Shaggy happy.	■ Дізнайся, як порадувати Кудланя.
+■ Help out the Hungry Hiker.	■ Допоможи Голодному туристові.
+■ Meet Moby.	■ Познайомся з Мобі.
+■ Complete hunting tasks.	■ Виконуй мисливські завдання.
+■ Browse animal varieties.	■ Переглядай різновиди тварин.
+■ Watch out for the Zombies that lurk here!	■ Остерігайся зомбі, що тут чатують!
+Let's see how you can handle this.	Подивимося, як ти з цим упораєшся.
+Not bad.	Непогано.
+You have proven yourself. You may pass.	Свою силу доведено. Можеш пройти.
+This guy looks like a fighter.	Цей схожий на бійця.
+Hmmm... this one!	Хммм... оцей!
+I'm impressed.	Я вражений.
+Go and live again!	Іди й живи знову!
+That will be enough for now.	Поки що досить.
+Go, fight!	Іди, бийся!
+Ah, we meet again...	А, знову зустрілися...
+I have done some experiments to develop new abilities for my Skulls.	Я провів кілька експериментів, щоб дати своїм Черепам нові здібності.
+Let's see how you handle this!	Подивимося, як ти з цим упораєшся!
+You'll do.	Згодишся.
+Congratulations, you made it through the Entrance.	Вітаю, Вхід пройдено.
+I have been watching you closely...	Я пильно стежив за тобою...
+Unfortunately, for now, this is the end of the road.	На жаль, поки що це кінець шляху.
+I will bring some of them back. Watch this.	Декого з них я поверну. Дивись.
+Ah, you've finally arrived.	А, нарешті ти тут.
+I have been watching you closely since we last met.	Я пильно стежив за тобою від нашої останньої зустрічі.
+I don't know if you are ready for what's behind this door.	Не знаю, чи вистачить тобі сил на те, що за цими дверима.
+So I will decide if you are strong enough.	Тож я сам вирішу, чи досить у тобі сили.
+That one was weak anyway.	Той однаково був слабкий.
+This is where the journey ends for you, Adventurers.	Тут ваша подорож і закінчиться, шукачі пригод.
+If you can beat my Undeads, I'll personally grant you the privilege to replace them.	Якщо здолаєте моїх мерців, я особисто дарую вам честь їх замінити.
+ARISE, MY CREATIONS!	ПОВСТАНЬТЕ, МОЇ ТВОРІННЯ!
+This should be interesting.	Це має бути цікаво.
+Those toys are not strong enough I see.	Бачу, ці іграшки не такі вже й сильні.
+Don't get too excited though.	Але не радійте завчасно.
+Did you forget? I was taught by the best! Let's dance.	Забули? Мене вчив найкращий! Потанцюймо.
+That was nothing my Priest can't heal!	Мій Жрець і не таке вилікує!
+Whatever...	Байдуже...
+You'll never beat my teacher..	Мого вчителя вам ніколи не здолати..
+His technique.. is too advanced..	Його техніка.. надто досконала..
+Oh, you killed my Warrior? No problem.	О, ви вбили мого Воїна? Не біда.
+Oh, you killed my Priest? No problem.	О, ви вбили мого Жерця? Не біда.
+I'll make you take the Warrior's place!	Ви займете місце Воїна!
+I'll make you take the Priest's place!	Ви займете місце Жерця!
+I expected better from you, Priest.	Я чекав від тебе більшого, Жерце.
+Darn! My Warrior!	Трясця! Мій Воїн!
+Gratz for making it this far, but I'm basically unbeatable.	Вітаю, що дійшли аж сюди, але мене, по суті, не перемогти.
+I don't even need to fight, this is the life!	Мені навіть битися не треба, ото життя!
+I can summon lots of undead! Check this out.	Я можу кликати купу мерців! Дивіться.
+Oh noes, you got me.. what ever will I do?!	Ой лишенько, впіймали.. що ж мені тепер робити?!
+Hoho, looks like you killed me!	Хо-хо, схоже, ви мене вбили!
+You fools!	Дурні!
+You fell victim to one of the classic blunders!	Ви попалися на одну з класичних помилок!
+Alright, maybe I'm just weak after all..	Гаразд, може, я таки слабак..
+But my masters are a lot stronger..	Але мої господарі значно сильніші..
+Just you wait...	Ну, постривайте...
+Grrrr! You won't be able to hit my Fire Bats!	Гррр! Моїх вогняних кажанів тобі не влучити!
+AGGHHHHHHHHHHH!	АГГХХХХХХХХХХ!
+THEY'RE STEALING THE CRYSTAL! GET THEM!	КРАДУТЬ КРИСТАЛ! ХАПАЙТЕ ЇХ!
+GET BACK HERE!	А НУ НАЗАД!
+HALT! The Queen does not like your stench...or lack thereof. Leave immediately!	СТІЙ! Королеві не подобається твій сморід... чи його відсутність. Геть звідси!
+Bloodlust Heal Percent	Лікування від жаги крові
+Bloodlust Duration	Тривалість жаги крові
+Bloodlust Damage	Шкода жаги крові
+Lust For Blood Damage Increase Cap	Межа приросту шкоди від спраги крові
+Lust For Blood Damage Increase Per Hit	Приріст шкоди від спраги крові за удар
+Indomitable Strength to Defense	Сила в захист (Незламність)
+Weapon Master Swing Range Increase	Збільшення радіуса замаху (Майстер зброї)
+Melee Damage	Шкода в ближньому бою
+Walk Speed	Швидкість ходьби
+Ragnarok Summon Health	Здоров'я призваних Рагнароком
+Extra Arrow Chance	Шанс додаткової стріли
+Arrow Damage	Шкода стріл
+Bouncy Arrow Chance	Шанс рикошету стріли
+{0} Weapon Master Swing Range Increase	{0} збільшення радіуса замаху (Майстер зброї)
+{0} Ragnarok Summon Health	{0} здоров'я призваних Рагнароком
+{0} Extra Arrow Chance	{0} шансу додаткової стріли
+{0} Arrow Damage	{0} шкоди стріл
+{0} Bouncy Arrow Chance	{0} шансу рикошету стріли
+{0} Melee Damage	{0} шкоди в ближньому бою
+{0} Walk Speed	{0} швидкості ходьби
+{0} Bloodlust Damage	{0} шкоди жаги крові
+{0} Lust For Blood Damage Increase Per Hit	{0} приросту шкоди від спраги крові за удар
+{0} Indomitable Strength to Defense	{0} сили в захист (Незламність)
+{0} Lust For Blood Damage Increase Cap	{0} межі приросту шкоди від спраги крові
+{0} Bloodlust Heal Percent	{0} лікування від жаги крові
+{0} Bloodlust Duration	{0} тривалості жаги крові
+You have {0} unclaimed deliveries!	Незабраних доставок: {0}!
+Killing the animal rewarded you {0} pelts.	За вбивство тварини отримано {0} шкур.
++Access to Critter Safari	+Доступ до Сафарі звірят
++Light Training Session at Fann	+Легке тренування у Фанна
+You don't have enough items to craft that tier! You need {0} more.	Не вистачає предметів для цього рівня! Потрібно ще {0}.
+CRYSTAL CORE RACE Race started! Good luck!	ПЕРЕГОНИ КРИСТАЛІЧНОГО ЯДРА Старт! Удачі!
+CRYSTAL CORE RACE Race cancelled!	ПЕРЕГОНИ КРИСТАЛІЧНОГО ЯДРА Перегони скасовано!
+Crystal Core	Кристалічне ядро
+Anything	Будь-як
+No Abilities	Без умінь
+Nothing at all	Зовсім нічого
+Quickly aim at the particles on the chest {0} times in a row to unlock it.	Швидко наведися на частинки на скрині {0} рази поспіль, щоб відімкнути її.
+Open the GAME SETTINGS to disable this notification!	Вимкнути це сповіщення можна в НАЛАШТУВАННЯХ ГРИ!
+Processing your Legacy Enchant Reclaim claim...	Обробка запиту на повернення застарілих зачарувань...
+Your Legacy Enchant Reclaim claim has been processed!	Запит на повернення застарілих зачарувань оброблено!
+Redstone Caverns	Редстоунові печери
+Piglin's Den	Лігво піглінів
+Slimehold	Слизова твердиня
+Enchanted Cult	Зачарований культ
+Enchanted Cultgrounds	Землі Зачарованого культу
+Hidden Caverns	Приховані печери
+Park Cave	Печера Парку
+Soul Cave	Печера душ
+Frenzied Growth	Шалене зростання
+Hunker Down	Окопатися
+Chapters	Розділи
+Chapter I	Розділ I
+Chapter II	Розділ II
+Chapter III	Розділ III
+Unlock Chapter II	Відкрий розділ II
+Unlock Chapter III	Відкрий розділ III
+■ Talk to Golemsmith Gabriel.	■ Поговори з Големаром Габріелем.
+■ Explore the town.	■ Досліди місто.
+A merchant in the Village sells Sticks (and Copper Ingots).	Торговець у Селі продає палиці (і мідні злитки).
+Hold a Golemheart Ripper	Візьми в руку виривач големових сердець
+Extract a Golemheart	Добудь големове серце
+Hold a Golemheart Extractor	Візьми в руку екстрактор големових сердець
+Great for extracting even more Golemheart Chambers.	Чудово підходить, щоб добувати ще більше камер големових сердець.
+You don't have enough Brass!	Недостатньо латуні!
+{0} Brass	{0} латуні
+Brass in.	§cлатунь§7.
+{0} Brass (paying {1} per)	§c{0} латуні §7(по §6{1} §7за штуку)
+LAST CHANCE	ОСТАННІЙ ШАНС
+ABOUT TIME!	НАРЕШТІ!
+LARVA!	ЛИЧИНКА!
+SACRIFICE!	ЖЕРТВА!
+BONUS LOOT!	БОНУСНА ЗДОБИЧ!
+QUIVER!	САГАЙДАК!
+MAYHEM!	ХАОС!
+GULP!	КОВТОК!
+CHALLENGE COMPLETE	ВИКЛИК ВИКОНАНО
+NEW STAT DISCOVERED!	ВІДКРИТО НОВИЙ СТАТ!
+END STONE PROTECTOR DOWN!	ЕНДЕРНЯКОВОГО ЗАХИСНИКА ПЕРЕМОЖЕНО!
+Pray For Me	Молися за мене
+Wings of Harmony	Крила гармонії
+Cicada Symphony	Симфонія цикад
+Firefly in the Hole	Світлячок у норі
+Earthworm Ensemble	Ансамбль дощових черв'яків
+Cricket Choir	Хор цвіркунів
+[Important] This server will restart soon: Scheduled Reboot	[Важливо] Сервер скоро перезапуститься: планове перезавантаження
+[Important] This server will restart soon: Game Update	[Важливо] Сервер скоро перезапуститься: оновлення гри
+Evacuating to Your Island...	Евакуація на твій острів...
+You cannot say the same message twice!	Не можна надсилати те саме повідомлення двічі!
+You cannot invite that player since they're not online.	Цього гравця не можна запросити: його немає в мережі.
+You need to wait before you can use this again.	Зачекай, перш ніж використати це знову.
+You don't have enough space in your inventory to pick up this item!	В інвентарі не вистачає місця, щоб підняти цей предмет!
+You have 1 unclaimed delivery!	У тебе 1 незабрана доставка!
+You need the Cookie Buff to use this command!	Для цієї команди потрібен бафф печива!
+Something went wrong! (Warp timeout)	Щось пішло не так! (телепортація не вклалася в час)
+A kick occurred in your connection, so you were put in the SkyBlock lobby!	З'єднання розірвалося, тож тебе перенесено в лобі SkyBlock!
+A disconnect occurred in your connection, so you were put in the SkyBlock Lobby!	З'єднання обірвалося, тож тебе перенесено в лобі SkyBlock!
+You have not added this Contact to your Abiphone!	Цього контакту немає в твоєму Абіфоні!
+Unknown Abiphone Contact!	Невідомий контакт Абіфона!
+» You died! Maybe learn to play the game before fighting this!	» Тебе вбито! Може, спершу навчишся грати, а тоді вже битимешся з цим?
+» You died! Death is not permitted!	» Тебе вбито! Смерть заборонена!
+» You died! Wait, if you're dead, how are you reading this?	» Тебе вбито! Стривай, якщо тебе вбито, то як ти це читаєш?
+The ground begins to shake as an End Stone Protector rises from below!	Земля здригається: з-під неї піднімається Ендерняковий захисник!
+BEWARE - An Endstone Protector has risen!	ОБЕРЕЖНО! Ендерняковий захисник піднявся!
+Couldn't warp you!	Не вдалося тебе телепортувати!
+This island doesn't allow everyone to guest!	Цей острів не пускає всіх охочих у гості!
+You are not in a party.	Ти не в групі.
+You can't afford this upgrade!	Тобі не по кишені це покращення!
+You have morphed into a Rat! Use your hotbar keys to move faster or slower!	Тепер ти щур! Клавішами панелі швидкого доступу рухайся швидше чи повільніше!
+The chat is silenced while you're in the Security Hall!	Поки ти в Залі охорони, чат вимкнено!
+Exit the Security Hall to resume chatting.	Вийди із Зали охорони, щоб знову писати в чат.
+You cannot deal ranged damage to this enemy!	Цьому ворогу не можна завдати шкоди здалеку!
+Your quiver is now completely empty!	Твій сагайдак тепер зовсім порожній!
+God Potion has expired!	Дія божественного зілля закінчилася!
+You are not in a party!	Ти не в групі!
+Security Hall	Зала охорони
+produce an extra one.	отримати ще один.
+Increase the maximum machine fuel the composter can	Збільшує максимальний запас палива, який може
+Increase the maximum amount of organic matter that	Збільшує максимальну кількість органіки, яку
+for contributing to Community Goals!	за внесок у спільні цілі!
+Community Goals	Спільні цілі
+Multi Drop	Мультидроп
+Fuel Cap	Ліміт палива
+Organic Matter Cap	Ліміт органіки
+Cost Reduction	Зниження вартості
+GOATed	Козирний
+Blooming Business	Квітучий бізнес
+■ Extract and turn in Reassembled Golemhearts.	§7■ §fДобувай і здавай §aзібрані големові серця§f.
+them up.	§fщоб нагріти їх.
+■ Once heated, carve out the pattern on them with a	§7■ §fКоли нагріються, виріж на них візерунок
+Golemheart Ripper to extract.	§aвиривачем големових сердець§f, щоб добути.
+CHAPTER COMPLETE	РОЗДІЛ ЗАВЕРШЕНО
+TASKS COMPLETE	ЗАВДАННЯ ВИКОНАНО
+You have completed {0} tasks already!	Уже виконано завдань: {0}!
+You need to connect the Golemheart to magma before mining it!	Перш ніж добувати големове серце, з'єднай його з магмою!
+Someone else is already extracting this Golemheart!	Це големове серце вже добуває хтось інший!
+Select an option: [Yeah, it's in the SkyBlock Menu] [I don't know where it is, no]	§eОбери варіант: §a[Так, вона в меню SkyBlock] §c[Ні, не знаю, де вона]
+The minecart disintegrated the second you stepped out!	Щойно вагонетка спорожніла, вона розсипалася!
+Maybe you can buy another from Rusty?	§cМоже, купиш іншу в §eРасті§c?
+You already unlocked this Fast Travel!	Цю точку швидкого переміщення вже відкрито!
+Your Smelting Talisman is now DISABLED!	§fТалісман плавлення§c тепер §c§lВИМКНЕНО§c!
+Your Smelting Talisman is now ENABLED!	§fТалісман плавлення§a тепер §a§lУВІМКНЕНО§a!
+Your Autostep Talisman is now DISABLED!	§fТалісман автокроку§c тепер §c§lВИМКНЕНО§c!
+Your Autostep Talisman is now ENABLED!	§fТалісман автокроку§a тепер §a§lУВІМКНЕНО§a!
+Missing arguments! Usage: /recipe <query>	§cБракує аргументів! Використання: /recipe <запит>
+A Everyone is having a party in the  Village!	§b§k§lA §aУсі святкують у §7 §bСелі§a!
+A special Zealot has spawned nearby!	§aПоруч з'явився особливий §5фанатик§a!
+You can't use abilities right now!	§cЗараз не можна використовувати здібності!
+Your Pickobulus didn't destroy any blocks!	§7Твій §aПікобулус §7не зруйнував жодного блока!
+You haven't unlocked this Chapter yet!	§cЦей розділ ще не відкрито!
+You were tipped by {0} player in the last minute!	§aЗа останню хвилину чайові від гравців: {0}!
+Click the Harp to play your song!	§eНатисни на арфу, щоб зіграти пісню!
+[Harp] Song cancelled! ({0})	§d[Арфа] §cПісню скасовано! §7({0})
+You are not muted! This command is intended to be used to notify players when you are muted!	§cУ тебе немає м'юту! Ця команда потрібна, щоб повідомляти гравців, коли тебе заглушено!
+An anomaly has been detected in your area...	§8§oУ твоїй зоні виявлено аномалію...
+■ Talk to Elder Paige.	§7■ §fПоговори зі §dСтарійшиною Пейдж§f.
+■ Explore the cultgrounds.	§7■ §fДослідь землі культу.
+Select an option: [Yes]	§eОбери варіант: §a[Так]

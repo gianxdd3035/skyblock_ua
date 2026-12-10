@@ -1,0 +1,513 @@
+# Економіка: Базар, Аукціон, банк, біти, гемы, печиво-підсилювач, торгівля.
+
+# --- Чат ---
+{0} Bits	{0} бітів
+Setting up the auction...	Налаштовуємо аукціон...
+ALLOWANCE! You earned {0} coins!	§6§lКИШЕНЬКОВІ! §7Отримано §6{0} монет§7!
+You don't have enough Gems!	§cУ тебе замало гемів!
+Wow! You dug out {0} coins!	Ого! Відкопано {0} монет!
+You may only buy up to {0} of this item each day!	Цього предмета можна купити не більше {0} на день!
+Withdrawing coins...	Знімаємо монети...
+Depositing coins...	Вносимо монети...
+Withdrew {0} coins! There's now {1} coins left in the account!	Знято {0} монет! На рахунку лишилося {1} монет!
+[Bazaar] Executing instant sell...	[Базар] Виконуємо миттєвий продаж...
+Deposited {0} coins! There's now {1} coins in the account!	Внесено {0} монет! Тепер на рахунку {1} монет!
+Since you've been away you earned {0} coins as interest in your personal bank account!	Поки тебе не було, на особистому рахунку нарахувалося {0} монет відсотків!
+Putting coins in escrow...	Переказуємо монети в ескроу...
+{0} Coins	{0} монет
+Obtain a Booster Cookie from the community shop in the hub!	Візьми печиво-підсилювач у громадській крамниці в Хабі!
+Visit the Auction House to collect your item!	Зайди на Аукціон, щоб забрати предмет!
+Booster Cookie expires in {0}s	Печиво-підсилювач закінчиться через {0} с
+✆ Elizabeth ✆	✆ Елізабет ✆
+This server is too laggy to use the Bazaar, sorry!	Цей сервер надто лагає для Базару, вибач!
+[Bazaar] Executing instant buy...	[Базар] Виконуємо миттєву покупку...
+[Bazaar] Putting goods in escrow...	[Базар] Передаємо товар в ескроу...
+[Bazaar] Claiming order...	[Базар] Забираємо замовлення...
+[Bazaar] Submitting sell offer...	[Базар] Виставляємо пропозицію продажу...
+[Bazaar] Submitting buy order...	[Базар] Розміщуємо замовлення на купівлю...
+[Bazaar] You cannot afford this!	[Базар] Тобі це не по кишені!
+Access to Bazaar	Доступ до Базару
+Access to Community Shop	Доступ до Крамниці спільноти
+Dead Bush Trade	Обмін: сухий кущ
+Dirt Trade	Обмін: земля
+Double Tallgrass Trade	Обмін: висока трава
+Fern Trade	Обмін: папороть
+Long Grass Trade	Обмін: трава
+Vines Trade	Обмін: ліани
+You don't have enough Coins!	Недостатньо монет!
+You can also remove them, but that'll cost you some Coins!	Їх можна й зняти, але це коштуватиме кілька монет!
+have enough powder to buy this perk!	вистачає пилу, щоб купити цей перк!
+■ Buy from local shops.	■ Купуй у місцевих крамницях.
+■ Visit the dwarven Bank.	■ Зайди в гномський банк.
+You died and lost {0} coins!	Смерть: втрачено {0} монет!
+You can't use the Auction House while playing on your current profile type!	На цьому типі профілю аукціон недоступний!
+You don't have enough Coins in your bank account!	На банківському рахунку не вистачає монет!
+Visit the Community Center in the Hub to contribute!	Зроби внесок у Громадському центрі в Хабі!
+{0}B Auction House Bid Limit	Ліміт ставки на аукціоні: {0}B
+Piglin's Den Bank	Банк Лігва піглінів
+FIRE SALE	ГАРЯЧИЙ РОЗПРОДАЖ
+Buzzin' Beats	Дзижчачі біти
+Selling an item for a limited time!	Предмет у продажу лише обмежений час!
+You consumed a Booster Cookie! Savory!	Печиво-підсилювач з'їдено! Смакота!
+[Bazaar] You have goods to claim on this order!	[Базар] У цьому замовленні є товар, який можна забрати!
+[Bazaar] Somehow, there was nothing to claim!	[Базар] Якось так вийшло, що забирати нічого!
+[Bazaar] You don't have enough inventory space to fit all of those items!	§6[Базар] §cВ інвентарі не вистачає місця для всіх цих предметів!
+
+# --- Репліки NPC ---
+✆ The next Dark Auction will be taking place very soon. Same time, same place as usual.	✆ Наступний Темний аукціон відбудеться зовсім скоро. Той самий час, те саме місце, що й завжди.
+One day you'll be able to buy the sun, trust me on that mate.	Колись ти зможеш купити й сонце, повір мені, друже.
+That's alright! I'll just save up {0} years to be able to afford one myself.	Нічого страшного! Просто збиратиму {0} років, щоб купити собі такий самому.
+Looks like I'll have to find something else to sell.	Схоже, доведеться знайти щось інше на продаж.
+Wanting to buy something from me? I got some pretty fancy tuxedos for sale, for a price of a small fortune.	Хочеш щось у мене купити? Маю на продаж дуже вишукані смокінги — за ціну невеликого статку.
+Truly Magnificent! I value your farm at a minimum of {0} coins!	Воістину чудово! Оцінюю твою ферму щонайменше в {0} монет!
+You may want to store your Coins in a safe place while you are off adventuring.	Поки мандруєш, монети краще тримати в надійному місці.
+Seriously though, I only accept Coins.	А якщо серйозно, я беру лише монети.
+Maybe some of those items are yours? In which case I'll let you buy them back.	Може, якісь із них твої? Тоді я дам тобі їх викупити.
+
+# --- Описи й меню ---
+(Requires active Booster Cookie)	(Потрібне активне печиво-підсилювач)
+Dark Auction	Темний аукціон
+Click to purchase!	Натисни, щоб купити!
+Click to buy!	Натисни, щоб купити!
+Click to sell!	Натисни, щоб продати!
+Trades	Обміни
+Personal Bank	Особистий банк
+Bazaar	Базар
+Auction House	Аукціон
+Auctions Browser	Перегляд аукціонів
+Manage Auctions	Мої аукціони
+Create Auction	Створити аукціон
+Create BIN Auction	Створити аукціон «Купити зараз»
+View Bids	Мої ставки
+Your Bids	Твої ставки
+Bank Deposit	Внесок у банк
+Bank Withdrawal	Зняття з банку
+Deposit Coins	Внести монети
+Withdraw Coins	Зняти монети
+Sell Item	Продати предмет
+Buy Item	Купити предмет
+Buy Instantly	Купити миттєво
+Sell Instantly	Продати миттєво
+Create Buy Order	Створити замовлення на купівлю
+Create Sell Offer	Створити пропозицію продажу
+Sell Inventory Now	Продати інвентар зараз
+Sell Sacks Now	Продати вміст мішків зараз
+^ to buy!	^§e щоб купити!
+^ to sell!	^§e щоб продати!
+Items offered here are for auction,	§7Предмети тут виставлені на §6аукціон§7,
+meaning you have to place the top	§7тож щоб отримати їх, треба зробити
+bid to acquire them!	§7найвищу ставку!
+You own {0} auction in progress or	§7У тебе §e{0} аукціон§7, що триває або
+which recently ended.	§7нещодавно завершився.
+With {0} auction from co-op!	§bРазом із §3{0} §bаукціоном від коопу!
+Your auction has {0} bid totaling	§7На твоєму аукціоні §a{0} ставка §7на суму
+{0} coins.	§6{0} монет§7.
+You have {0} coins to claim!	§eУ тебе §6{0} монет §eдо отримання!
+Worth {0} coins	§8Вартість: {0} монет
+Manage Bids	Мої ставки
+Bazaar History	Історія Базару
+Co-op Bazaar Orders	Кооп-замовлення Базару
+Co-op Auction House	Кооп-аукціон
+Coin Conversion	Обмін монет
+Booster Cookie	Печиво-підсилювач
+Bazaar Settings	Налаштування базару
+Auction Stats	Статистика аукціону
+BIN Filter	Фільтр BIN
+Instasell Ignore	Ігнор миттєвого продажу
+{0} insta-sells in {1}d	{0} миттєвих продажів за {1} дн.
+{0} insta-buys in {1}d	{0} миттєвих купівель за {1} дн.
+{0}d Avg. price: {1} coins	Сер. ціна за {0} дн.: {1} монет
+You are within the top {0} of	Ти серед найкращих {0}
+- {0} coins each | {1}x in {2} order	- {0} монет за шт. | {1}x в {2} замовленні
+- {0} coins each | {1}x in {2} orders	- {0} монет за шт. | {1}x у {2} замовленнях
+- {0} coins each | {1}x from {2} offer	- {0} монет за шт. | {1}x з {2} пропозиції
+- {0} coins each | {1}x from {2} offers	- {0} монет за шт. | {1}x з {2} пропозицій
+{0}x Other items for {1} coins	{0}x інших предметів за {1} монет
+{0} Combo (lasts {1}s)	Комбо {0} (діє {1}с)
+{0} coin gain	{0} до отримання монет
+Total Value: {0} coins	Загальна вартість: {0} монет
+{0} Gems	{0} гемів
+Gain {0} damage for every million	Отримуєш {0} шкоди за кожен мільйон
+coins in your bank. (Max {0})	монет у банку. (Макс. {0})
+View various statistics about you and	Переглянь різну статистику про себе і
+the Auction House.	аукціон.
+Confirm Buy Order	Підтвердити замовлення на купівлю
+Confirm Sell Offer	Підтвердити пропозицію продажу
+Instantly sell any items in your	Миттєво продай усі предмети з
+inventory that can be sold on the	інвентарю, які можна продати на
+Bazaar.	Базарі.
+You don't have anything to sell!	Тобі нічого продати!
+Instantly sell everything in your	Миттєво продай усе з
+sacks on the Bazaar.	мішків на Базарі.
+Some items can't be sold!	Деякі предмети не можна продати!
+View and edit your Bazaar settings.	Переглянь і зміни налаштування Базару.
+None to sell in your inventory!	В інвентарі нічого продати!
+View detailed Bazaar statistics	Переглянь детальну статистику Базару
+and live market data for this item.	і ринкові дані цього предмета наживо.
+To Bazaar	До Базару
+Bazaar View	Вигляд Базару
+To Co-op Auction House	До аукціону кооперативу
+Auction #{0}	Аукціон #{0}
+Bid #{0}	Ставка #{0}
+Spread = {0} - {1} = {2} coins	Спред = {0} - {1} = {2} монет
+Teleport {0} blocks ahead of you and	Телепортує на {0} блоків уперед і
+Reduces how much you are slowed in	Зменшує сповільнення у
+the water by {0}.	воді на {0}.
+per player within {0} blocks of you,	за кожного гравця в радіусі {0} блоків від тебе,
+up to {0} players.	до {0} гравців.
+Highest Price	Найвища ціна
+Lowest Price	Найнижча ціна
+BIN Only	Лише BIN
+Auctions Only	Лише аукціони
+If the block you are mining has the	Якщо блок, який ти копаєш, має
+Clears your auction browsing	Скидає налаштування перегляду
+settings except BIN Filter.	аукціону, крім фільтра BIN.
+{0} coins per kill	{0} монет за вбивство
+Click to setup Buy Order!	Натисни, щоб створити замовлення!
+Click to setup Sell Offer!	Натисни, щоб створити пропозицію продажу!
+Toggle whether this product is	Перемкни, чи цей товар
+ignored when bulk instaselling from	ігнорується під час масового миттєвого продажу з
+your inventory or sacks.	інвентарю чи мішків.
+for this product.	для цього товару.
+derivatives in your inventory.	§7та похідні з інвентарю.
+You don't have any coins to claim.	Тобі нема монет, щоб забрати.
+More Stonks	Більше стонксів
+Don't lose coins from death.	Не втрачаєш монети при смерті.
+ability by {0}.	здібність на {0}.
+If you own a level {0} Golden	§7Якщо маєш §aЗолотого дракона §7рівня §a{0}§7,
+Dragon, gain {0} coins per monster	§7отримуєш §6{0} монет §7за вбивство
+kill for every other unique maxed	§7монстра за кожного іншого унікального макс.
+Grants an additional {0}	§7Дає додатково §e{0}
+‣ Gain {0} {1} Bits	§8‣ §7Отримуєш §b{0} {1} бітів
+‣ Ability to gain Bits!	§8‣ §7Можливість отримувати §bбіти§7!
+‣ Keep coins on death	§8‣ §7Не втрачаєш §6монети §7при смерті
+‣ Sell items directly to the trades and cookie menu	§8‣ §7Продаж предметів прямо в меню торгівлі та печива
+‣ AFK immunity on your island and garden	§8‣ §aНевразливість §7до АФК на острові й у саду
+‣ Toggle specific potion effects	§8‣ §7Вмикання й вимикання окремих §dефектів зілль
+‣ Link your items in chat using /show	§8‣ §7Показ предметів у чаті через §e/show
+‣ Insta-sell your Material stash to the Bazaar	§8‣ §7Миттєвий продаж схованки матеріалів на §6Базарі
+‣ Increases Chocolate Factory production by {0}x	§8‣ §7Збільшує виробництво §6шоколадної фабрики §7на §6{0}x
+‣ Allows consuming Mixins directly from your inventory	§8‣ §7Дає вживати §9міксини §7прямо з інвентаря
+‣ Call Abiphone Contacts with /call	§8‣ §7Дзвінки §3контактам Абіфона §7через §b/call
+Legendary commodity	§8Легендарний товар
+Fruitful applies the following stats to	§9Плідний §7дає такі характеристики
+Ambered applies the following stats	§9Бурштиновий §7дає такі характеристики
+Magnetic applies the following stats	§9Магнітний §7дає такі характеристики
+Refined applies the following stats to	§9Вишуканий §7дає такі характеристики
+Lustrous applies the following stats	§9Сяйливий §7дає такі характеристики
+Glacial applies the following stats to	§9Льодовиковий §7дає такі характеристики
+Fleet applies the following stats to a	§9Прудкий §7дає такі характеристики
+Mithraic applies the following stats to	§9Мітриловий §7дає такі характеристики
+Heated applies the following stats to	§9Розпечений §7дає такі характеристики
+Scraped applies the following stats	§9Пошкрябаний §7дає такі характеристики
+Auspicious applies the following stats	§9Сприятливий §7дає такі характеристики
+Stellar applies the following stats to	§9Зоряний §7дає такі характеристики
+Bazaar Price	§7Ціна на Базарі
+You are missing some of the cost,	§8Тобі бракує частини вартості,
+but you can buy it from the Bazaar!	§8але її можна докупити на Базарі!
+Not enough supply on the Bazaar!	§cНа Базарі недостатньо пропозицій!
+Upon defeating a boss, automatically	§7Після перемоги над босом §aавтоматично
+completes the quest and starts	§7завершує квест і починає
+another of the same type if you	§7новий такого ж типу, якщо в тебе
+have enough coins in your purse or	§7достатньо §6монет §7у гаманці або
+bank.	§7в банку.
+Sell Offer Setup	§8Налаштування пропозиції продажу
+Use the same price as the lowest	§7Використати ту саму ціну, що й у найдешевшій
+Sell Offer for this item.	§7пропозиції продажу цього предмета.
+Selling: {0}x	§7Продаєш: §a{0}§7x
+Highest Bid	Найвища ставка
+Most Bids	Найбільше ставок
+Set your own items on auction for	§7Виставляй власні предмети на аукціон,
+other players to purchase.	§7щоб інші гравці їх купували.
+Auctions in co-op are shared!	§bАукціони в кооперативі спільні!
+Selects it for auction	§7Вибирає його для аукціону
+select it for this auction.	§7вибрати його для цього аукціону.
+The price at which you want to sell	§7Ціна, за якою ти хочеш продати
+this item.	§7цей предмет.
+Extra fee: {0} coins ({1})	§7Додатковий збір: §6{0} монет §e({1})
+How long the item will be up for sale.	§7Скільки часу предмет буде на продажу.
+Extra fee: {0} coins	§7Додатковий збір: §6{0} монет
+With traditional auctions, multiple	§7У звичайних аукціонах кілька
+buyers compete for the item by	§7покупців змагаються за предмет,
+bidding turn by turn.	§7роблячи ставки по черзі.
+This item will be added to the auction	§7Цей предмет буде виставлено на
+house for other players to	§7аукціоні, щоб інші гравці могли його
+purchase.	§7купити.
+Auction duration: {0} Hours	§7Тривалість аукціону: §e{0} год
+Item price: {0} coins	§7Ціна предмета: §6{0} монет
+Auctions in co-op are shared! Your	§bАукціони в кооперативі спільні! Твої
+coop partners can manage the	§bпартнери по кооперативу можуть керувати
+auctions you create.	§bаукціонами, які ти створюєш.
+Creation fee: {0} coins	§7Збір за створення: §6{0} монет
+This is your own auction!	§aЦе твій власний аукціон!
+Can buy in: {0}s	§7Можна купити через: §e{0}с
+You may cancel auctions as long	§7Аукціон можна скасувати, доки
+as they have {0} bids!	§7на ньому §c{0} §7ставок!
+Click to cancel auction!	§eНатисни, щоб скасувати аукціон!
+Contact your Banker from anywhere.	§7Зв'язок із банкіром звідусіль.
+Obtain the Cookie Buff from Booster	§7Отримай §dпечивний баф §7із бустер-
+Cookies in the hub's Community Shop.	§7печива в громадській крамниці Хабу.
+Best Price!	§aНайкраща ціна!
+^ to create sell offer!	§e^, щоб створити пропозицію продажу!
+• Unlocking slots from Elizabeth in the	§8 • §7Відкриваючи слоти в §dЕлізабет §7у
+Community Center in the Hub.	§bГромадському центрі §7Хабу.
+Purchased from  Shen's Auction.	§7Куплено на  §6аукціоні Шена§7.
+Increase daily NPC buy limits by	§7Збільшує денні ліміти купівлі в NPC у
+Stock Exchange	§dФондова біржа
+Participate in the Stonks Auction	§7Бери участь в §dаукціоні стонксів
+for a chance to win Stock of	§7і май шанс виграти §5Акцію
+Stonks! Trade them for	§5стонксів§7! Обмінюй їх на
+extravagant items at the Trade	§6екстравагантні предмети §7в §bТорговому
+Center.	§bцентрі§7.
+Volume Trading	§dОптова торгівля
+Buy Order Quantity	§8Кількість у замовленні на купівлю
+Buy up to {0}x.	§7Купити до §a{0}§7x.
+Successfully tuning the frequency	§7Успішне налаштування частоти
+grants {0} Stack to all players on	§7дає §b{0} заряд §7усім гравцям на
+Change your color to match the	§7Зміни свій колір під
+beats.	§7біт.
+Change your speed to match the	§7Зміни свою швидкість під
+Change your pitch to match the beats.	§7Зміни висоту звуку під біт.
+Pause your movement to align it to	§7Зупинись, щоб вирівнятися з
+the beat.	§7бітом.
+Buy Order Setup	§8Налаштування замовлення на купівлю
+Use the same price as the highest	§7Використати ту саму ціну, що й у найвищому
+Buy Order for this item.	§7замовленні на купівлю цього предмета.
+Instant buy: {0} coins ({1} each)	§7Миттєва купівля: §6{0} монет ({1} за шт.)
+Buy order: {0} coins ({1} each)	§7Замовлення: §6{0} монет ({1} за шт.)
+Click items in your inventory to sell	§7Клацай предмети в інвентарі, щоб продати
+Use SkyBlock Gems to purchase:	§7За геми SkyBlock можна купити:
+- Fire Sales	§7 - §cВогняні розпродажі
+▶ Account Upgrades - {0} Slots	§8▶ §aПокращення акаунта §8- §6{0} слотів
+Unlock more slots from Elizabeth at	§cБільше слотів відкриває §dЕлізабет §cу
+the Community Center	§bГромадському центрі
+withers by {0} and increases your	§7візерів на §c{0} §7і збільшує
+arrow damage by {0}.	§7шкоду стріл на §c{0}§7.
+Instantly sell all Modifiers	§7Миттєво продати всі модифікатори
+Mythic commodity	§8Міфічний товар
+Instantly sell all Item Upgrades	§7Миттєво продати всі покращення предметів
+▶ Glowstone	§f▶ §7Світлокамінь
+If you do not have the selected	§7Якщо вибраного
+potion in your inventory or Potion	§7зілля немає в інвентарі чи сумці
+Bag, it will be purchased and	§7для зілль, його буде куплено й
+from your purse or bank.	§7з гаманця або банку.
+Whenever you gain Bits, you have a	§7Щоразу, коли отримуєш §bбіти§7, маєш
+{0} chance to gain double!	{0} §7шансу отримати вдвічі більше!
+Grants access to the  Regalia	§7Дає доступ до  §6Регалійної
+Room underneath the  Auction	§6зали §7під  §6Аукціонним
+House.	§6домом§7.
+Sold to shops for {0} coins!	§6Продається крамницям за {0} монет!
+A splendid, yet tiny crown; just	§8Пишна, але крихітна корона — якраз
+about the right size for your pet!	§8для твого улюбленця!
+the Community Center Refurbishment	§7проєкту §bРемонт Громадського центру
+city project.	§7міста.
+This item has no purchasing data yet!	§8Для цього предмета ще немає даних про купівлю!
+Gain {0} coins per monster kill	§7Отримуєш {0} §7монет за кожного вбитого монстра
+Free Food	§6Безкоштовна їжа
+Right-click for more trading options!	§eПКМ — більше варіантів торгівлі!
+Buy an Abiphone.	§7Купи Абіфон.
+Buy something from Tomioka.	§7Купи щось у Томіоки.
+Gain an extra Ender Chest page	§7Отримай додаткову сторінку ендер-скрині
+from Elizabeth.	§7від Елізабет.
+Participate in the Dark Auction.	§7Візьми участь у Темному аукціоні.
+Flexbones by {0}→{1} while in	§aГнучкокісток §7на {0}→{1}, поки ти в
+the Tomb Floodway.	§cЗатопленому проході гробниці§7.
+against  Arcane mobs.	§7проти §5 таємничих §7мобів.
+to bring Honey Jar.	§7принести §aбанку меду§7.
+Sells ingredients for your strongest	§7Продає інгредієнти для твоїх найсильніших
+Sells Abiphones for beginners.	§7Продає §3Абіфони §7для новачків.
+Sells a variety of useful brews.	§7Продає різноманітні корисні настої.
+Runs the Community Shop.	§7Тримає §bГромадську крамницю§7.
+☎ Elizabeth may call you occasionally!	§b☎ Елізабет може час від часу дзвонити!
+Gives all of his contacts a {0}	§7Дає всім своїм контактам {0}
+discount on the Dark Auction! What a	§7знижки на §5Темному аукціоні§7! Оце
+guy...	§7чоловік...
+Sells useful items in exchange for	§7Продає корисні предмети в обмін на
+Pelts.	§5шкури§7.
+Sells a variety of useful fishing	§7Продає різноманітні корисні рибальські
+Reforge Stones.	§7камені перекування.
+Sells Superboom TNT.	§7Продає Супербум-динаміт.
+Sells pet items.	§7Продає предмети для улюбленців.
+Click to create sell offer!	§eНатисни, щоб створити пропозицію продажу!
+Click to buy now!	§eНатисни, щоб купити зараз!
+Directly create a new sell offer for	§7Одразу створити нову пропозицію продажу на
+{0}x products.	{0}§7x товарів.
+Current unit price: {0} coins	§7Поточна ціна за одиницю: §6{0} монет
+This order can't be flipped until it is filled!	§cЦе замовлення не можна перевернути, доки його не виконано!
+^ to setup Buy Order!	§e^ — налаштувати замовлення на купівлю!
+^ to buy now!	§eНатисни, щоб купити зараз!
+^ to purchase!	§eНатисни, щоб купити!
+> for more trading options!	§eПКМ — більше варіантів торгівлі!
+^ to reopen this product's Bazaar page	§7Натисни, щоб знову відкрити сторінку цього товару на базарі
+Unlocks the Great Spook Potion in	§7Відкриває §6Велике моторошне зілля §7в
+the Tyashoi Alchemist's shop.	§7крамниці алхіміка Тьяшоя.
+You will be refunded {0} coins	§7Тобі повернуть §6{0} монет
+from {0}x missing items.	§7за {0}§7x відсутніх предметів.
+Buy Order	Замовлення на купівлю
+Buy a big stack!	Купити великий стак!
+Buy a stack!	Купити стак!
+Buy a thousand!	Купити тисячу!
+Buy only one!	Купити лише один!
+Cancel Buy Order	Скасувати замовлення на купівлю
+Change the Beat	Зміни біт
+Hemovibe	Гемовайб
+Hemovibe I	Гемовайб I
+Hemovibe II	Гемовайб II
+Hemovibe III	Гемовайб III
+Hemovibe IV	Гемовайб IV
+Hemovibe V	Гемовайб V
+Hemovibe VI	Гемовайб VI
+Hemovibe VII	Гемовайб VII
+Hemovibe VIII	Гемовайб VIII
+Hemovibe IX	Гемовайб IX
+Match the Beat	Влучи в біт
+Trading!	Обмін!
+WARNING: To keep your Chocobits,	§c§lУВАГА:§7 Щоб зберегти шокобітів,
+you need to pay a Coin fee every	§7треба сплачувати внесок у монетах
+SkyBlock year!	§7щороку в SkyBlock!
+You will be refunded {0}	§7Тобі повернуть §6{0}
+coins from {0}x missing items.	§6монет §7за §a{0}§7x відсутніх предметів.
+Click to reopen this product's Bazaar page	§7Натисни, щоб знову відкрити сторінку товару на Базарі
+Buy a dozen!	Купити дюжину!
+Shop Trading Options	Варіанти торгівлі
+Consume Booster Cookie?	З'їсти печиво-бустер?
+Trades Unlocked: {0}	Відкрито обмінів: {0}
+Click to buyback!	§eНатисни, щоб викупити!
+Purchased from the Bits Shop.	§7Купується в §bкрамниці бітів§7.
+Purchased from the Combat Merchant.	§7Купується в §eторговця бойовим спорядженням§7.
+Earned by completing the quest in	§7Отримується за виконання квесту в
+the  Security Hall within the 	 §bЗалі охорони§7 в 
+Community Center.	§bГромадському центрі§7.
+You don't have enough Bits!	Недостатньо бітів!
+Gain {0} more coins per monster	§7Отримуєш на {0} §7більше монет за кожен рівень
+level on kill	§7убитого монстра
+Costs {0} coin.	§7Коштує §6{0} монет§7.
+Costs {0} coins.	§7Коштує §6{0} монет§7.
+Purchased from the Darker Auction	§7Купується на §5Темнішому аукціоні
+Earned by increasing the size of	§7Отримується за розширення
+your Accessory Bag at Jacobus	§6сумки аксесуарів§7 в §eЯкобуса
+enough.	§7до потрібного розміру.
+Purchased at the  Dark Auction.	§7Купується на  §5Темному аукціоні§7.
+Confirm when purchasing items worth	Підтверджувати купівлю предметів вартістю
+at least a million coins.	від мільйона монет.
+• No Auction House!	§8• §7Без аукціону!
+• No Bazaar!	§8• §7Без базару!
+• No Gem Shop!	§8• §7Без крамниці самоцвітів!
++ Personal Bank feature unlocked	+ Відкрито особистий банк
++ Start with Auto-pickup unlocked	+ Автопідбирання відкрито з самого початку
++ Access to the Toggle Potion Effects menu option	+ Доступ до пункту меню «Перемкнути ефекти зілль»
++ Access to the Sell option in the Trades menu	+ Доступ до продажу в меню обмінів
++ Start with an AⒷiphone	§7+ Старт з §cАⒷіфоном
+Click to open Bazaar!	Натисни, щоб відкрити базар!
+Buying: {0} arrows	§7Купівля: §f{0} стріл
+Items are sold for {0} of their	§7Предмети продаються за {0} §7від
+selling price.	ціни продажу.
+Items Sold: {0}	Продано предметів: {0}
+Click to take coins!	Натисни, щоб забрати монети!
+To Farm Merchant	До Фермерського торговця
+Upgraded using items purchased	Покращується предметами, купленими
+from Liz at the  Trade Center!	§7в §fЛіз§7 у  §bТорговому центрі§7!
+Earned by purchasing enough items	§7Отримується за купівлю достатньої кількості предметів
+at  Dark Auctions.	§7на  §5Темних аукціонах§7.
+You will be able to gain {0}	§7Можна буде отримати {0}
+Bits from this cookie.	§bбітів §7з цього печива.
+Click to view the Trades Menu!	§eНатисни, щоб переглянути §aменю обмінів§e!
+Projection: {0} coins ({1})	Прогноз: {0} монет ({1})
+Projected: {0} coins ({1})	Прогноз: {0} монет ({1})
+Store coins in the bank to keep them	Зберігай монети в банку, щоб вони
+safe while you go on adventures!	були в безпеці, поки ти в пригодах!
+You will earn {0} interest every season	Щосезону нараховується {0} відсотків
+for your first {0} million banked coins.	на перші {0} млн монет у банку.
+Take your coins out of the bank in	Зніми монети з банку,
+order to spend them.	щоб їх витратити.
+Click to withdraw coins!	Натисни, щоб зняти монети!
+Keep your coins safe in the bank!	Тримай монети в безпеці в банку!
+You lose half the coins in your purse	Під час смерті в бою втрачається
+when dying in combat.	половина монет із гаманця.
+The banker rewards you every {0}	Банкір кожні {0}
+hours with interest for the coins in	год нараховує відсотки на монети
+your bank balance.	на твоєму рахунку.
+>------- Interest Tranches -------<	>------- Відсоткові ставки -------<
+First {0} coins yields {1} interest.	Перші {0} монет: {1} відсотків.
+From {0} to {1} coins yields {2} interest.	Від {0} до {1} монет: {2} відсотків.
+Deposit it in any Chum Bucket to earn	Поклади в будь-яке відро принади, щоб отримати
+Attracts: Rat, Mite	Приваблює: щура, кліща
+• Bank & Purse	• Банк і гаманець
+{0} SkyBlock Gems	{0} самоцвітів SkyBlock
+This book has an enchantment that is	У цій книзі є зачарування, яке
+no longer supported, and can be	більше не підтримується; його можна
+exchanged in your Legacy Trades	обміняти в меню застарілих обмінів,
+menu, accessed through	яке відкривається командою
+Click to deposit coins!	Натисни, щоб покласти монети!
+Buy a Dirt Bottle ({0}) from the Smithmonger in the Hub	Купи пляшку землі ({0}) у Ковалюги в Хабі
+and reforge a weapon with it.	і перекуй нею зброю.
+To Enchanted Bread ➜ Instant Buy	§7До: Зачарований хліб ➜ Миттєва купівля
+To pricing selection.	§7До вибору ціни.
+now Created Sell Offer for {0}x {item}	§8щойно §7Створено §6пропозицію продажу §7на §a{0}§7x {item}
+Simple! Just consume the Experience	§7Легко! Просто використай §3пляшки
+Bottles from your inventories	§3досвіду §7зі своїх інвентарів
+directly or purchase some at the	§7або купи кілька за
+current Bazaar price!	§7поточною ціною §6Базару§7!
+If you misplace a one-time reward	§7Якщо загубиш §6одноразову нагороду
+from a quest, Rusty might sell you a	за квест, Расті може продати тобі
+replacement here!	заміну тут!
+Rusty will let you buy back one-time	§eРасті §7дозволить викупити одноразові
+claimable items you may have lost on	предмети, які могли загубитися під час
+your journey.	твоїх мандрів.
+Boss says all the Coins in SkyBlock are forged here...	Бос каже, що всі §6монети §fу §aSkyBlock §fкують тут...
+Without a Booster Cookie, you'll lose {0} of your Coins on death!	Без §6печива-підсилювача §fпісля смерті ти втрачатимеш §6{0} §fсвоїх §6монет§f!
+However, you can safely store your Coins in any bank across SkyBlock - they are all in sync with one another!	Утім, §6монети §fможна безпечно зберігати в будь-якому банку §aSkyBlock §f— усі вони синхронізовані між собою!
+It doesn't pay too many Coins, but it's enough to make a decent living.	§6Монет §fза це платять небагато, але на пристойне життя вистачає.
+♨ FIRE Sales ♨	§6♨ §c§lГАРЯЧІ §cрозпродажі §6♨
+Can buy in {0}s	§cМожна купити через {0} с
+{0} ago Multi-sell for {1} coins	§8{0} тому §6Мультипродаж §7за §6{1} монет
+Colors on board: {0}	§7Кольорів на полі: §d{0}
+The more coins you spend on Fann's	§7Що більше монет витрачаєш на
+Sessions, the less coins they will	§7сесії з Фанн, то дешевше вони
+cost in the future. (Max {0} off).	§7коштуватимуть надалі. §8(Макс. знижка {0}).
+Click to buy on the Bazaar!	§eНатисни, щоб купити на Базарі!
+You own {0} auctions in progress or	§7У тебе §e{0} аукціонів §7триває або
+With {0} auctions from co-op!	§bЗ них §3{0} §bаукціонів кооперативу!
+Your auctions have {0} bids totaling	§7На твоїх аукціонах §a{0} ставок §7на суму
+Forgot which items you listed, and	§7Не пам'ятаєш, які предмети виставлено тобою,
+which belong to others in your	§7а які — іншими учасниками
+co-op? Click this button to claim all	§7кооперативу? Натисни, щоб забрати всі
+the items that YOU listed!	§7предмети, які виставлено §7§lТОБОЮ§7!
+You got {0} bids on {1} auction sales	§7Отримано §a{0} ставок §7на §e{1} §7аукціонних лотах
+totaling {0} coins.	§7на суму §6{0} монет§7.
+Wow that's TONS of coins!	§6Ого, це ж ЦІЛА КУПА монет!
+Ended Auctions	§8Завершені аукціони
+Obtain a temporary buff letting	§7Отримай тимчасовий бонус, завдяки якому
+you earn bits, as well as tons of	§7заробляєш §bбіти§7, а ще §dкупу
+perks.	§dпереваг§7.
+Spend bits on a variety of	§7Витрачай §bбіти §7на різноманітні
+powerful items.	§7потужні предмети.
+Earn bits from Booster Cookies.	§7Біти дають §6печива-підсилювачі§7.
+No ongoing sale!	§8Розпродажу зараз немає!
+{0}→{1} of your Booster Cookie Bits	§8{0}§8§l→§a{1}§7 бітів з §bпечива-підсилювача
+are gained up front.	§7нараховується одразу.
+Obtain sack capacity upgrades as well	§7Отримай покращення місткості мішків,
+as exclusive bits shop sacks.	§7а також ексклюзивні мішки з крамниці бітів.
+Buying a lot and never	§7Купуєш багато й ніколи
+second-guess a decision?	§7не сумніваєшся в рішеннях?
+Fame Rank: Attaché	§7Ранг слави: §eАташе
+Rank up by spending gems & bits!	§8Підвищуй ранг, витрачаючи геми й біти!
+Buying: Accessory Enrichment	§7Купівля: §cЗбагачення аксесуара
+You cannot modify this item!	§7Цей предмет не можна змінити!
+Co-op bank limit: {0}	§7Ліміт кооперативного банку: §6{0}
+Spend coins to cast a projectile which deals	§7Витрачай монети, щоб випустити снаряд, який завдає
+{0} damage on hit and knocks enemies	§c{0} §7шкоди при влучанні й відкидає ворогів
+Coin Cost: {0}	§8Ціна в монетах: §6{0}
+Right click to search this item on the	§eПКМ, щоб знайти цей предмет на
+Auction House!	§eаукціоні!
+Instantly sell all Diamond derivatives	§7Миттєво продати всі похідні алмазу
+This rabbit can be purchased once	§8§oЦього кролика можна купити лише раз
+this season!	§8§oза сезон!
+Just sell it, it's easy coins!	§7Просто продай — легкі монети!
+Welcome to  The Mint!	Ласкаво просимо до §7 §6Монетного двору§f!
+Every Coin in existence starts and ends its life here.	Кожна §6монета §fу світі починає й закінчує своє життя тут.
+I'd tell you just how many Coins we make here, but that'd get me in trouble with the big boss!	Я б розповіла, скільки §6монет §fми тут робимо, але тоді мені влетить від великого боса!
+I thought you were my employer. They're paying me {0} Coins a day to scrape all the wax off of these Copper blocks...for some reason.	Я думала, це мій роботодавець. Мені платять §6{0} монет §fна день, щоб я зіскрібала весь віск із цих §6мідних §fблоків... навіщось.
+{0}h ago Multi-sell for {1} coins	§8{0} год тому §6Мультипродаж §7за §6{1} монет
+{0}d ago Multi-sell for {1} coins	§8{0} д тому §6Мультипродаж §7за §6{1} монет
+{0}s ago Multi-sell for {1} coins	§8{0} с тому §6Мультипродаж §7за §6{1} монет

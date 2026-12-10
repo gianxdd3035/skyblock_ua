@@ -1,0 +1,1253 @@
+# Лісорубство, Галатея, полювання, осколки й атрибути.
+
+# --- Чат ---
+TREE GIFT	ДАРУНОК ДЕРЕВА
+{0} Foraging Experience	{0} досвіду лісорубства
+You used Syphon on {0} Shards!	Поглинуто {0} осколків!
+Sweep Details: {0} Sweep	Деталі розмаху: {0} розмаху
+Helix Tree Toughness: {0} {1} Logs	Міцність дерева гелікса: {0} {1} колод
+Mangrove Tree Toughness: {0} {1} Logs	Міцність мангрового дерева: {0} {1} колод
+Fig Tree Toughness: {0} {1} Logs	Міцність інжирового дерева: {0} {1} колод
+You helped cut {0} of the Helix Tree.	Твій внесок у зрубування дерева гелікса: {0}.
+You helped cut {0} of the Mangrove Tree.	Твій внесок у зрубування мангрового дерева: {0}.
+You helped cut {0} of the Fig Tree.	Твій внесок у зрубування інжирового дерева: {0}.
+Helix Tree Gift. You helped cut {0} and gained {1} rewards!	Дарунок дерева гелікса. Твій внесок: {0}, отримано нагород: {1}!
+Mangrove Tree Gift. You helped cut {0} and gained {1} rewards!	Дарунок мангрового дерева. Твій внесок: {0}, отримано нагород: {1}!
+Fig Tree Gift. You helped cut {0} and gained {1} rewards!	Дарунок інжирового дерева. Твій внесок: {0}, отримано нагород: {1}!
+Wrong Style: {0} Sweep {1} Logs Cut the beige logs first!!	Неправильний стиль: {0} розмаху, {1} колод. Спершу рубай бежеві колоди!!
+Wrong Style: {0} Sweep {1} Logs Cut the branches first!!	Неправильний стиль: {0} розмаху, {1} колод. Спершу рубай гілки!!
+Wrong Style: {0} Sweep {1} Logs Cut branches and trunk first!!	Неправильний стиль: {0} розмаху, {1} колод. Спершу рубай гілки й стовбур!!
+You cannot damage a tree while it is regenerating!	Не можна пошкодити дерево, поки воно відновлюється!
+You found {0} Hunting Experience on the ground!	Знайдено на землі {0} досвіду полювання!
+You have already lathered this tree with honey!	§cЦе дерево вже намащено медом!
+Your radio lost signal. There's too many enjoyers on this channel.	Твоє радіо втратило сигнал. На цьому каналі забагато слухачів.
+The toughness of this tree is way too high!	Це дерево надто міцне!
+{0} HOTF Exp	{0} досвіду Серця Лісу
+You lathered the Helix Tree with Honeycomb!	Дерево гелікса намащено стільником!
+You felled the entire Tree!	Дерево зрубано цілком!
+You can't move your Black Hole while a monster is being captured!	Не можна рухати Чорну діру, поки ловиться монстр!
+You cannot place a Black Hole too close to an NPC!	Не можна ставити Чорну діру надто близько до NPC!
+PURE REPTILE You received double shards from the fusion!	ЧИСТА РЕПТИЛІЯ Подвійні осколки зі злиття!
+Your Tree Gift contained double loot!	У дарунку дерева виявилася подвійна здобич!
+You don't have enough Desert Whispers!	Тобі не вистачає пустельних шепотів!
+You don't have enough Forest Whispers!	Тобі не вистачає лісових шепотів!
+You are currently Hunting this monster with a Huntaxe. Don't kill it!	Ти полюєш на цього монстра з мисливською сокирою. Не вбивай його!
+You placed a Trap near a Shard location! ({0}/{1} Hunting Traps placed)	Пастку поставлено біля осколка! (мисливських пасток: {0}/{1})
+You're freezing! All you can think about is getting out of here to a warm campfire...	Ти замерзаєш! Думаєш лише про те, як вибратися звідси до теплого багаття...
+You found {0} Desert Whispers on the ground!	Знайдено на землі {0} пустельних шепотів!
+You found {0} Forest Whispers on the ground!	Знайдено на землі {0} лісових шепотів!
+✆ Agatha ✆	✆ Агата ✆
+{0} Forest Whispers (Daily Bonus)	{0} §3лісових шепотів §e(щоденний бонус)
+There is already a mob attracted to this honey tree! You should capture it before attracting another!	До цього медового дерева вже приманено моба! Спіймай його, перш ніж приманювати іншого!
+HONEY TREE!	МЕДОВЕ ДЕРЕВО!
+You only have so many fingers! You can't click any faster!	Пальців у тебе не так багато! Швидше клікати не вийде!
+Acacia Leaves Trade	Обмін: листя акації
+Birch Leaves Trade	Обмін: листя берези
+Buy a Hunting Weapon from Alan	Купи мисливську зброю в Алана
+Buy a Pocket Black Hole from Albert	Купи кишенькову чорну діру в Альберта
+Collect Acacia Logs	Збери акацієві колоди
+Collect Birch Logs	Збери березові колоди
+Collect Dark Oak Logs	Збери колоди темного дуба
+Collect Jungle Logs	Збери тропічні колоди
+Collect Oak Logs	Збери дубові колоди
+Collect Spruce Logs	Збери ялинові колоди
+Cut a Fig Tree	Зрубай інжирове дерево
+Dark Oak Leaves Trade	Обмін: листя темного дуба
+Give Charlie Birch Logs	Віддай Чарлі березові колоди
+Give Kelly Spruce Logs	Віддай Келлі ялинові колоди
+Give Lumber Jack Oak Logs	Віддай Лісорубу Джеку дубові колоди
+Give Melody Acacia Logs	Віддай Мелоді акацієві колоди
+Give Molbert Jungle Logs	Віддай Кротберту тропічні колоди
+Give Ryan Dark Oak Logs	Віддай Райану колоди темного дуба
+Hunt the Chillshot	Уполюй холодостріла
+It got sent to your Hunting Box! [I GET IT]	Його надіслано в мисливську скриньку! [ЗРОЗУМІЛО]
+Jungle Leaves Trade	Обмін: листя тропічного дерева
+Kysha gave you {0}x Phanpyre Shard!	Киша дала тобі {0}x осколок фанпіра!
+Kysha gave you {0}x Phanpyre Shards and {1}x Cod Shards!	Киша дала тобі {0}x осколки фанпіра і {1}x осколки тріски!
+NEW QUEST UNLOCKED: David's Hunting Lessons	ВІДКРИТО НОВИЙ КВЕСТ: Мисливські уроки Девіда
+NEW STAT DISCOVERED!  Hunting Fortune	ВІДКРИТО НОВИЙ СТАТ!  Фортуна полювання
+Promising Axe	Багатообіцяльна сокира
+Select an option: [A Shard?]	Обери варіант: [Осколок?]
+Select an option: [Does the type of the Shard matter?]	Обери варіант: [А тип осколка має значення?]
+Select an option: [Hunting?]	Обери варіант: [Полювання?]
+Select an option: [Interesting. What does a Shard look like?]	Обери варіант: [Цікаво. А який вигляд має осколок?]
+Spruce Leaves Trade	Обмін: листя ялини
+Syphon a Shard	Поглини осколок
+Talk to Agatha	Поговори з Агатою
+Travel to the Spruce Woods	Вирушай до Ялинового лісу
+Use the Fusion Machine	Скористайся машиною злиття
+You gained {0} Sweep	Отримано {0} розмаху
+You received a Shard...	Отримано осколок...
+And now I don't want to break any more trees, in case I break any more axes!	І тепер я не хочу більше рубати дерева, раптом зламаю ще одну сокиру!
+Anyways, if you can bring me {0} Spruce Logs, I'll give you a reward!	Коротше, якщо принесеш мені {0} ялинових колод, дам нагороду!
+But then I broke my axe!	А тут — бац, і сокира зламалася!
+I was breaking this tree right here, right.	Отже, рубаю я ось це дерево, так.
+I already have some string, so I can just use this wood to fashion the frame of the harp.	Нитки в мене вже є, тож із цієї деревини я просто зроблю раму для арфи.
+If you'd be so kind as to bring me {0} Acacia Logs, I'll be able to do the rest.	Будь ласка, принеси мені {0} акацієвих колод, а решту я зроблю сама.
+For that however, I need {0} Jungle Logs, should be enough to get things going.	Але для цього мені треба {0} тропічних колод — для початку вистачить.
+There's been a huge storm! It knocked down a bunch of trees - it's a safety hazard!	Була страшна буря! Вона повалила купу дерев — це небезпечно!
+{0} Cod Shard	{0} осколок тріски
+{0} Phanpyre Shard	{0} осколок фанпіра
+❣ Charm Chance increases the likelihood that mobs will drop their Attribute Shard when slain.	❣ Шанс чарів підвищує ймовірність того, що вбиті моби впустять свій осколок атрибута.
+ Sweep increases how many logs you cut at once when cutting a tree. The more  Sweep you have, the more logs you'll cut in a single click. Some trees have a high Toughness, which reduces the effectiveness of  Sweep.	 Розмах визначає, скільки колод ти зрубуєш за раз. Що більше  розмаху, то більше колод за один удар. Деякі дерева мають високу міцність, яка зменшує дію  розмаху.
+ Foraging Fortune increases how many drops you get from breaking wood. For every {0} Foraging Fortune, you gain a {1} chance for an additional drop.	 Фортуна лісорубства збільшує дроп із деревини. Кожні {0} фортуни лісорубства дають {1} шансу на додатковий дроп.
+ Hunting Fortune increases your chance of obtaining multiple shards from a single hunt. For every {0} Hunting Fortune, you have a {1} chance to gain an additional shard.	 Фортуна полювання підвищує шанс отримати кілька осколків за одне полювання. Кожні {0} фортуни полювання дають {1} шансу на додатковий осколок.
+ Foraging Camp	 Табір лісорубів
+All work here is rewarded, complete commissions and I will bestow you with riches!	Тут винагороджується будь-яка праця: виконуй доручення, і я обдарую тебе багатствами!
+Used Throwing Axe!	Використано метальну сокиру!
+ Woodland mobs can only be damaged with an axe! [I GET IT]	§2 §cЛісовим мобам шкоди можна завдати лише сокирою! §2§l[ЗРОЗУМІЛО]
+Return to the Trapper soon to get a new animal to hunt!	Повертайся до мисливця, щоб отримати нову тварину для полювання!
+Use an axe next time...	Наступного разу візьми сокиру...
+WOOD CHEST REWARDS	НАГОРОДИ ДЕРЕВ'ЯНОЇ СКРИНІ
+■ Hunt all living creatures!	■ Полюй на всіх живих істот!
+I sense many dead spirits eager to return to the living..	Я відчуваю багато мертвих душ, що прагнуть повернутися до живих..
+Throwing Axe Damage	Шкода метальної сокири
+Ghost Axe Damage	Шкода примарної сокири
+{0} Ghost Axe Damage	{0} шкоди примарної сокири
+{0} Throwing Axe Damage	{0} шкоди метальної сокири
+You need {0} unique Attributes to use this!	Для цього потрібно {0} унікальних атрибутів!
+
+# --- Репліки NPC ---
+Come see me at Moonglade Marsh or CLICK HERE to claim your rewards!	Приходь до мене на Місячногаєвому болоті або НАТИСНИ ТУТ, щоб забрати нагороди!
+Come see me at Moonglade Marsh or Click Here to claim your rewards!	Приходь до мене на Місячногаєвому болоті або натисни тут, щоб забрати нагороди!
+I thought you'd be more thankful for the Promising Axe I gave you.	Я думав, ти більше дякуватимеш за Обнадійливу сокиру, яку я тобі дав.
+A Jungle Key! I will open the door for you.	Ключ джунглів! Я відчиню тобі двері.
+Thanks Pal! Why don't you sit around the campfire with us and enjoy these tasty treats?	Дякую, друзяко! Може, посидиш із нами біля багаття й поласуєш смаколиками?
+
+# --- Описи й меню ---
+Hunting Tool	Мисливський інструмент
+Foraging Pet	Улюбленець лісорубства
+Axe	Сокира
+Tree Gifts	Дари дерев
+Right-click to send to Hunting Box!	ПКМ, щоб надіслати до Мисливської скрині!
+❣ Requires Foraging Skill {0}.	§4❣ §cПотрібна навичка §aЛісорубство {0}§c.
+❣ Requires Hunting Skill {0}.	§4❣ §cПотрібна навичка §aПолювання {0}§c.
+❣ Requires Heart of the Forest Tier {0}.	§4❣ §cПотрібне §2Серце Лісу, рівень {0}§c.
+You can Syphon this shard from	Цей осколок можна поглинути з
+your Hunting Box.	§7твоєї §aМисливської скрині§7.
+Quest Log	Журнал завдань
+Foraging	Лісорубство
+Hunting	Полювання
+Foraging Skill	Навичка лісорубства
+Hunting Skill	Навичка полювання
+Galatea	Галатея
+Throw the Lasso at Forest	§7Кидай Ласо в §2лісових
+creatures and hold them still until	§7істот і тримай їх, доки вони
+they lose all their stamina.	§7не втратять усю §9витривалість§7.
+Reel in creatures caught by the	§7Підтягуй істот, спійманих
+Lasso each time their stamina	§7Ласо, щоразу як їхня §9витривалість
+depletes.	§7вичерпується.
+Grants {0} Hunting Fortune on	§7Дає §d{0} Фортуни полювання §7на
+Forest Shards caught with this Lasso.	§2лісових осколках§7, спійманих цим Ласо.
+Gains {0} Sweep every {1} Logs	§7Дає §2{0} розмаху §7за кожні §a{1} колод
+cut on Galatea. (max {0})	§7зрубаних на §2Галатеї§7. §8(макс. {0})
+Different bags allow you to store	Різні сумки дозволяють зберігати
+many different items inside!	всередині багато різних предметів!
+Your Heart of the Forest contains	§7Твоє §aСерце Лісу §7містить
+your progression for the Foraging	§7твій прогрес на §9Лісових
+Islands.	§9островах§7.
+Unlock Tiers by participating in	§7Відкривай рівні, беручи участь у
+Starlyn Contests and upgrade perks	§5конкурсах Старлін§7 і покращуй бонуси
+using Whispers.	§7за допомогою §3Шепотів§7.
+Cut trees and forage for other	Рубай дерева й збирай інші
+plants to earn Foraging EXP!	рослини, щоб заробляти досвід Лісорубства!
+Hunt various monsters to earn	Полюй на різних чудовиськ, щоб
+Hunting EXP!	заробляти досвід Полювання!
+Wood	Деревина
+Oak	Дуб
+Spruce	Ялина
+Birch	Береза
+Dark Oak	Темний дуб
+Acacia	Акація
+Jungle	Тропічне дерево
+Fig	Інжир
+Mangrove	Мангр
+Absorb Logs Chopped: {0} / {1}	Поглинання, зрубано колод: {0} / {1}
+Grants {0}➜{1} ❣ Charm Chance.	Дає {0}➜{1} ❣ шансу чарів.
+Riches	Багатства
+Throwing Axe	Метальна сокира
+Black Hole	Чорна діра
+Axe Toss	Кидок сокири
+Moonglade Marsh	Місячногаєве болото
+Heart of the Forest	Серце лісу
+Hunting Box	Мисливська скринька
+Attribute Menu	Меню атрибутів
+Attribute Transfer	Перенесення атрибутів
+Shards	Осколки
+Foraging Boosters	Бустери лісорубства
+Place the Black Hole for {0}s, and	§7Постав чорну діру на §a{0}с§7, і
+it'll start pulling low HP monsters	§7вона почне притягувати §cслабких §7монстрів
+towards it.	§7до себе.
+Monsters below {0} HP can even get	Монстри з менш ніж {0} здоров'я можуть навіть
+their Shard captured!	§7віддати свій §9осколок§7!
+Combat Shards caught with this Black	§cБойові осколки§7, спіймані цією чорною
+Hole!	§7дірою!
+Combat Shards get caught by Traps	§cБойові осколки §7потрапляють у пастки
+This bottle is empty, I wonder if	Ця пляшка порожня. Цікаво, чи
+there is a way to charge it up...	можна якось її зарядити...
+Syphon {0} shards to max!	Поглини ще {0} осколків до максимуму!
+Syphon {0} shards to level up!	Поглини ще {0} осколків до наступного рівня!
+Owned: {0} Shards	Маєш: {0} осколків
+Foraging Islands.	§2островах лісорубів§7.
+Airborne Resistance	Спротив летючим
+Animal Resistance	Спротив тваринам
+Aquatic Resistance	Спротив водним
+Arcane Resistance	Спротив чарівним
+Arthropod Resistance	Спротив членистоногим
+Ender Resistance	Спротив ендер-мобам
+Fire Resistance	Спротив вогню
+Frozen Resistance	Спротив замерзлим
+Skeletal Resistance	Спротив скелетам
+Subterranean Resistance	Спротив підземним
+Undead Resistance	Спротив нежиті
+Woodland Resistance	Спротив лісовим
+Airborne Ruler	Володар летючих
+Animal Ruler	Володар тварин
+Arcane Ruler	Володар чарівних
+Arthropod Ruler	Володар членистоногих
+Construct Ruler	Володар конструктів
+Elusive Ruler	Володар невловимих
+Ender Ruler	Володар ендер-мобів
+Frozen Ruler	Володар замерзлих
+Magmatic Ruler	Володар магматичних
+Skeletal Ruler	Володар скелетів
+Subterranean Ruler	Володар підземних
+Animal Fortune	Фортуна з тварин
+Construct Fortune	Фортуна з конструктів
+Critter Fortune	Фортуна зі звірят
+Cubic Fortune	Кубічна фортуна
+Fiesta Fortune	Фортуна фієсти
+Helix Fortune	Фортуна гелікса
+Magic Find	Магічна удача
+Earth Elemental	Елементаль землі
+Fog Elemental	Елементаль туману
+Forest Elemental	Елементаль лісу
+Frost Elemental	Елементаль морозу
+Light Elemental	Елементаль світла
+Lightning Elemental	Елементаль блискавки
+Nature Elemental	Елементаль природи
+Torrent Elemental	Елементаль потоку
+Wind Elemental	Елементаль вітру
+Echo of Atomized	Відлуння атомізації
+Echo of Echoes	Відлуння відлунь
+Echo of Elemental	Відлуння стихій
+Echo of Resistance	Відлуння спротиву
+Echo of Sharpening	Відлуння заточування
+Echo of Tracking	Відлуння вистежування
+Echo of Wisdom	Відлуння мудрості
+Almighty Echo	Всемогутнє відлуння
+Deep Diver	Глибоководний нирець
+Deep Diving	Глибоке пірнання
+Deep Technique	Глибинна техніка
+Bucket Greed	Відерна жадібність
+Bucket Lover	Любитель відер
+Eelastic	Вугреластичність
+Shellwise	Мудропанцир
+Bartender Discount	Знижка бармена
+Builder Discount	Знижка будівельника
+Decent Karma	Пристойна карма
+Excellent Karma	Чудова карма
+Hunter's Karma	Карма мисливця
+Hunter's Grasp	Хватка мисливця
+Hunter's Suppress	Придушення мисливця
+Hunting Hotspot	Мисливська гаряча точка
+Battle Tracker	Бойовий слідопит
+Queen Tracker	Слідопит маток
+Tiki Tracker	Слідопит Тікі
+Yeti Tracker	Слідопит єті
+Zealot Tracker	Слідопит фанатиків
+Galatea Training	Тренування Галатеї
+Starlyn Training	Тренування Старлін
+Honey Luck	Медова удача
+Honey Serendipity	Медова випадковість
+Honey Speed	Медова швидкість
+Gold Box	Золота скринька
+Happy Box	Щаслива скринька
+Mossy Box	Мохова скринька
+Berry Enjoyer	Поціновувач ягід
+Berry Mogul	Ягідний магнат
+Combat Trap	Бойова пастка
+Cocoon Chance	Шанс кокона
+Critter Catcher	Ловець звірят
+Critter Master	Майстер звірят
+Diurnal Animal	Денна тварина
+Nocturnal Animal	Нічна тварина
+Extreme Pressure	Екстремальний тиск
+Fig Sharpening	Заточування інжиру
+Filter Upgrade	Покращення фільтра
+Forest Strength	Сила лісу
+Foraging Speed	Швидкість лісорубства
+Helix Timber	Лісоповал гелікса
+Ignition	Запалювання
+Lifeline	Рятівний трос
+Lunar Power	Місячна сила
+Midas Touch	Дотик Мідаса
+Mite Spawner	Розплідник кліщів
+Moonglade Mastery	Майстерність Місячногаю
+Owl Friend	Друг сов
+Pure Reptile	Чиста рептилія
+Reborn	Відроджений
+Sack Size	Розмір мішка
+Sky High	До небес
+Special Upgrades	Особливі покращення
+Torrhus Beacon	Маяк Торрусу
+Torrhus Diver	Нирець Торрусу
+Torrhus Mastery	Майстерність Торрусу
+Tree Lurker	Чугайстер
+Unity is Strength	Єдність — це сила
+Yog Membrane	Мембрана Йога
+Yummy	Смакота
+Battle Experience	Бойовий досвід
+Breeze	Бриз
+Chill	Холодок
+Chop	Рубка
+Cheapstake	Скупердяй
+Cloak Improvement	Покращення плаща
+Unlimited Energy	Безмежна енергія
+Unlimited Fortitude	Безмежна стійкість
+Unlimited Power	Безмежна сила
+Unlimited Torment	Безмежні муки
+Augmentation	Аугментація
+Climbing the Ranks	Підйом у рейтингу
+Concoctor	Зіллєвар
+Dodge	Ухилення
+Eagle's Advantage	Перевага орла
+Excavator	Екскаватор
+Festive Altruist	Святковий альтруїст
+Fresh Footprints	Свіжі сліди
+Gatherer	Збирач
+Harvester	Жнець
+Haste	Поспіх
+Head Start	Фора
+Healing	Зцілення
+Help From Above	Допомога згори
+Infection	Зараження
+Infiltration	Проникнення
+Jump Boost	Підсилення стрибка
+Lily Puncher	Штовхач лілій
+Miracle Chance	Шанс дива
+Pack Spirit	Дух зграї
+Payback	Розплата
+People Pleaser	Душа компанії
+Pity	Невдачомір
+Predator	Хижак
+Seer	Провидець
+Sparkling Specialist	Іскристий фахівець
+Splendor	Розкіш
+Starborn	Зоренароджений
+Strong Legs	Сильні ноги
+Thawing	Відлига
+Tough Claws	Міцні кігті
+Treasury	Скарбниця
+Unique Bonus	Унікальний бонус
+Veteran	Ветеран
+Warrior	Воїн
+Why Not More	Давай ще
+Wings of Destiny	Крила долі
+Elite	Еліта
+Burning	Горіння
+Charmed	Зачарований
+Thunder	Грім
+Flare	Спалах
+Agility	Спритність
+Adrenaline	Адреналін
+Regeneration	Регенерація
+Resistance	Спротив
+Archery	Влучність
+Vitality	Життєздатність
+Tracking	Вистежування
+Book Wisdom	Книжкова мудрість
+Foraging Wisdom	Мудрість лісорубства
+Combat XP Boost	Прискорення досвіду бою
+Foraging XP Boost	Прискорення досвіду лісорубства
+Campfire God Badge	Значок бога вогнища
+Soul Campfire God Badge	Значок бога душевного вогнища
+Hunting Level	Рівень полювання
+Helix Log	Колода гелікса
+Helix Personal Best	Особистий рекорд гелікса
+Miria's Milestone	Віха Мірії
+Miria's Power	Сила Мірії
+Living Metal Heart	Серце з живого металу
+Brine Tonic	Розсольний тонік
+Agaricus Cap	Шапинка агарика
+Bambuleaf	Бамбулист
+Caducous Stem	Опадне стебло
+Chili Pepper	Перець чилі
+Lushlilac	Пишнобузок
+Lotus	Лотос
+Vinesap	Лозовий сік
+Wilted Berberis	В'ялий барбарис
+Fried Chicken	Смажена курка
+Beacon	Маяк
+Faker	Підробник
+Shell	Панцир
+Wart Eater	Пожирач наростів
+Queenly Echo	Королівське відлуння
+Helix Collector	Збирач гелікса
+Mass Syphon	Масове поглинання
+{0} Foraging Exp	{0} досвіду лісорубства
+{0} Hunting XP gain	{0} до отримання досвіду полювання
+Gives {0} pet exp for Foraging.	§7Дає улюбленцю §a{0} §7досвіду з §aлісорубства§7.
+Woodland mobs by {0}.	§2лісових§7 мобів на §a{0}§7.
+Foraging Sack	Мішок лісоруба
+Enchanted Foraging Sack	Зачарований мішок лісоруба
+Foraging Collections	Колекції лісорубства
+This is where all your Shards are	Тут зберігаються всі твої
+stored!	осколки!
+From here you can Syphon shards,	Звідси можна поглинати осколки
+or turn them into items!	або перетворювати їх на предмети!
+attribute.	атрибута.
+Attribute Maxed!	Атрибут на максимумі!
+{0} Token of the Forest	{0} жетон лісу
+memories of days gone by.	спогади про давно минулі дні.
+New Shards	Нові осколки
+You have {0} Shards across {1}	У тебе {0} осколків для {1}
+different Attributes that are not	різних атрибутів, які ще не
+maxed out yet.	на максимумі.
+Store all of your Hunting Tools in	Зберігай усі мисливські інструменти в
+one convenient place and swap	одному зручному місці й легко
+between them with ease.	перемикайся між ними.
+Syphon Shards to unlock and level	Поглинай осколки, щоб відкривати й покращувати
+up your Attributes!	§7свої §aатрибути§7!
+Each Attribute grant its own unique	Кожен атрибут дає свою унікальну
+power, active at all times, no matter	§dсилу§7, що діє завжди
+where you are.	й усюди.
+Attributes can reach up to level {0},	§aАтрибути §7досягають максимум §b{0}§7 рівня,
+with shard costs scaling based on	а вартість в осколках залежить від
+Left-Click to open!	ЛКМ, щоб відкрити!
+sacks.	мішки.
+You don't have enough Token of the	§cТобі не вистачає §aжетонів
+Forest!	§aлісу§c!
+Click to swap to the Attribute Menu!	Натисни, щоб перейти до меню атрибутів!
+Click to swap to the Hunting Box!	Натисни, щоб перейти до мисливської скриньки!
+When threatened, the Tadgang has	Коли їм загрожують, Тадгенги мають
+the unique ability to group together,	унікальну здатність збиратися докупи,
+merging their tiny forms to	зливаючи свої крихітні тільця, щоб
+transform into a large, formidable	перетворитися на велику грізну
+frog.	жабу.
+unique Common Attribute you own.	§7унікальний §f§lзвичайний §7атрибут, який маєш.
+Harpies have a wingspan of up to {0}	Розмах крил гарпій — до {0}
+meters, their powerful wings enabling	метрів, а потужні крила дають їм
+swift, agile flight and sudden, deadly	швидкий спритний політ і раптові смертельні
+dives.	піке.
+monsters from Tree Gifts by {0}.	§7монстрів з §2дарів дерев §7на §a{0}§7.
+Cavernfish stick to the quiet caves	Печерні рибки тримаються тихих печер,
+due to the solace they offer from	бо там вони ховаються від
+predators and other unwanted	хижаків та інших небажаних
+Search for specific shards in your	Шукай потрібні осколки у своїй
+Hunting Box. You can enter the	мисливській скриньці. Можна ввести
+Shard Name, ID, Family, or Attribute	назву осколка, ID, родину чи категорію
+Category!	атрибута!
+Search for specific attributes in	Шукай потрібні атрибути у своєму
+your Attribute Menu. You can enter	меню атрибутів. Можна ввести
+the Attribute Name, ID, Family, or	назву атрибута, ID, родину чи
+Attribute Category!	категорію атрибута!
+Do you still have old items, with	У тебе ще є старі предмети із
+greyed out Attributes on them?	сірими атрибутами?
+You can use this Anvil to transfer	На цьому ковадлі можна перенести
+those Attributes to the new system!	ці атрибути в нову систему!
+faster.	швидше.
+Right-click to open the Hunting Toolkit!	ПКМ, щоб відкрити мисливський набір!
+Quickly swap between saved trees.	Швидко перемикайся між збереженими деревами.
+Swapping trees has a {0}m cooldown!	Зміна дерева має перезарядку {0} хв!
+Forest Power	Сила лісу
+to all your Axes.	до всіх твоїх сокир.
+Mangrove Collection.	§aколекції мангрового дерева§7.
+Sweep.	§2розмаху§7.
+Shoot the flare up in the sky for {0}	§7Запускає ракету в небо на §a{0}§7,
+Enchantments and gives you the	§7зачарування й дає тобі таку ж
+same  Breaking Power as this item,	§7§2 силу руйнування§7, як у цього предмета,
+available for unlocking with Token of	§7доступні для відкриття за §aЖетон
+{0} Forest Whispers per Fig and	§3{0} лісових шепотів §7за кожен §aінжир§7 і
+Increase  Sweep by {0} and 	§7Збільшує §2 розмах §7на §a{0}§7 і §6
+Swapping trees has a {0} cooldown!	§cЗміна дерева має перезарядку {0}!
+Gain {0} of your total  Speed as	§7Отримуєш §a{0} §7твоєї загальної §f швидкості §7як
+{0} {1} Desert Whispers	§6{0} {1} пустельних шепотів
+{0} {1} {2} Desert Whispers	§6{0} {1} {2} пустельних шепотів
+Gain {0} Foraging Fortune and	§7Отримуєш §6{0} фортуни лісорубства §7і
+{0} Sweep for each player on	§2{0} розмаху §7за кожного гравця на
+Hollows.	§5печерах§8.
+and  Health statistics gain by {0}	§7і приріст §c здоров'я §7на §a{0}
+your inventory.	§7твоєму інвентарі.
+Deal {0} damage to  Undead mobs but	§7Завдаєш §c{0} §7шкоди §2 нежиті§7, але
+Halves your {0} Speed but grants	§7Вдвічі зменшує твою §f{0} швидкість§7, але дає
+Gain a stack of {0} Strength that	§7Отримуєш заряд §c{0} сили§7, що
+Grants {0} Speed while in the 	§7Дає §f{0} швидкості§7, коли ти на 
+Trees smeared with Honeycomb	§aДерева§7, намащені §6стільником§7,
+Grants {0} Magic Find on Sharks.	§7Дає §b{0} магічної удачі §7проти §9акул§7.
+Grants a {0} chance to not consume Fuel when	§7Дає §a{0} §7шансу не витратити §2пальне§7, коли
+Grants {0} Vitality on weekdays and	§7Дає §4{0} життєздатності §7у будні та
+Adds {0} Strength and {1} Speed	§7Додає §c{0} сили §7і §f{1} швидкості
+{0} Sweep for every digit in your	§2{0} розмаху §7за кожну цифру твоєї
+Increase your total  Sweep by	§7Додає до твого загального §2 розмаху
+{0} for every Maxed out Attribute	§2{0} §7за кожен повністю прокачаний атрибут,
+If you own a level {0} Jade Dragon,	§7Якщо маєш §aНефритового дракона §7рівня §a{0}§7,
+every other unique maxed Foraging	§7кожного іншого унікального макс. §aлісорубного
+grants {0} Farming Fortune for	§7дає §6{0} фортуни фермерства §7за
+Grants {0} Farming Fortune for	§7Дає §6{0} фортуни фермерства §7за
+A bag with {0} slots which can be	§7Сумка на §a{0}§7 слотів, яку можна
+Jump potions also give {0} speed	§7Зілля стрибка також дають §a{0} §7швидкості
+Farming minions work {0} faster	§7Фермерські міньйони працюють на §a{0} §7швидше,
+Increases Chocolate Factory	§7Збільшує виробництво §6шоколадної фабрики
+production by {0}x. Duplicate	§7на §a{0}x§7. Дублікати
+Chocolate Rabbits that you find	§aшоколадних кроликів§7, яких ти знаходиш,
+▸ {0} Tracked Kills	§8▸ §6{0}§8 відстежених убивств
+spawn from Griffin Burrows. Their	§7з'являтися з §eнір грифонів§7. Їхні
+stats scale with your Griffin’s	§7характеристики залежать від твого грифона, від його
+Burrows for each burrow excavated	§eнір §7за кожну розкопану нору
+Gain {0}☯ Mining Wisdom and a {1}	§7Отримуєш §3{0}☯ мудрості копання §7і §a{1}
+{0} blocks to tier up!	§8{0} блоків до наступного ступеня!
+When summoned or in your Pets menu,	§7Коли викликаний або в меню улюбленців,
+boost the duration of consumed God	§7подовжує дію випитих §cБожественних
+{0}s every time you jump. Gain Jump	§a{0}с §7щоразу, як стрибаєш. Отримуєш
+Boost IV while on Foraging Islands.	§7Стрибок IV на §2островах лісорубів§7.
+Woodland mobs.	§2лісових мобів§7.
+ Mangrove Fortune.	§6 фортуни мангрового дерева§7.
+Spawns a layered veil that negates	§7Створює багатошарову завісу, що поглинає
+damage for {0}s, as follows:	§7шкоду на §a{0}с§7 ось так:
+This special Enchantment Table	§7Цей особливий §aстіл зачарування
+allows you to access way more	§7відкриває набагато більше
+option to consume Bottles of	§7можливість використовувати §aпляшечки
+Enchanting directly!	§aзачарування §7напряму!
+You gain {0}  Hunting Fortune.	§7Отримуєш §a{0} §d фортуни полювання§7.
+Axe Abilities apply to all of your	§8Здібності сокири діють на всі твої
+Axes. You can select an Axe Ability	§8сокири. Вибрати здібність сокири можна
+from your Heart of the Forest.	§8у своєму Серці лісу.
+Upgrade your Axe Abilities by	§8Покращуй здібності сокири,
+unlocking Center of the Forest in	§8відкривши §cЦентр лісу §8у
+this menu!	§8цьому меню!
+Throwing your Axe has no  Sweep	§7Кидок сокири без штрафу до §2 розмаху
+penalty for {0}s.	§7протягом §a{0}с§7.
+tiers.	§7рівнів.
+Type of mob depends upon type of	§8Тип моба залежить від типу
+tree lathered.	§8намащеного дерева.
+Timber: {0}	§7Лісоповал: §4{0}
+Click to become rich!	§eНатисни, щоб розбагатіти!
+Water Shards caught with this net.	§9водяних осколків§7, впійманих цією сіткою.
+Sticky Bonus	§9Липкий бонус
+towards Water Shards.	§7для §9водяних осколків§7.
+Hunting Traps can be placed near	§6Мисливські пастки §7можна ставити біля
+the spawn location of a Shard	§7місця появи §9істоти-
+creature, with time it will eventually	§9осколка§7, і з часом пастка
+catch it.	§7її впіймає.
+Click on a valid Hunting Tool in your	§7Натисни на відповідний мисливський інструмент в
+^ to become rich!	§e^, щоб розбагатіти!
+Moonglade Marsh Resident	§2Мешканець Місячногаєвого болота
+Achieve Hunting Level V	§fДосягни V рівня полювання
+Perhaps even the trees of Galatea	§7Можливо, навіть дерева Галатеї
+have something to say about its	§7мають що сказати про його
+technological intricacies.	§7технологічні тонкощі.
+The higher your Personal Best, the	§7Що вищий твій §6особистий рекорд§7, то
+more  Sweep you'll get!	§7більше §2 розмаху §7отримаєш!
+Helix Personal Best: {0} Logs	§aОсобистий рекорд гелікса§7: §e{0} колод
+Previous contests	§8Попередні конкурси
+The first {0} contests each day	§7Перші §e{0} §7конкурси щодня
+reward {0} Forest Whispers.	§7дають §3{0} лісових шепотів§7.
+Grants {0} Respiration, doubled while	§7Дає §3{0} дихання§7, подвоєного, коли ти
+on Foraging Islands.	§7на §2островах лісорубів§7.
+View a complete list of all Attributes!	§7Переглянь повний список усіх атрибутів!
+Check your progress, discover new	§7Перевіряй прогрес, відкривай нові
+Attributes, and learn how to obtain	§7атрибути й дізнавайся, як отримати
+the ones you don't own yet.	§7ті, яких у тебе ще немає.
+Start the Critter Safari with a	§7Починай §2Сафарі звірят§7 з
+Highlight a random zone each time	§7Підсвічує випадкову зону щоразу,
+you enter the Critter Safari. Gain	§7як ти входиш на §2Сафарі звірят§7. Отримуєш
+{0}  Hunting Fortune while in it.	§a{0}§7 §d фортуни полювання§7, поки ти в ній.
+in the Critter Safari.	§7на §2Сафарі звірят§7.
+{0} hours on Moonglade Marsh	§b{0} год §7на Місячногаєвому болоті
+{0} hours on The Park	§b{0} год §7у Парку
+{0} hours on Galatea	§b{0} год §7на Галатеї
+Special Cherry Blossom effect on	§7Особливий ефект §dцвітіння сакури §7на
+Foraging Islands! Obtained from the	§2островах лісорубів§7! Отримано з
+blazing campfires!	§7палаючими вогнищами!
+The more you Hunt, the stronger this	§7Що більше полюєш, то сильнішим
+cloak gets!	§7стає цей плащ!
+View your Foraging Collections!	§7Переглянь свої §aколекції лісорубства§7!
+Stat that includes how many drops	§7Характеристика, що визначає, скільки здобичі
+you receive when foraging.	§7ти отримуєш під час лісорубства.
+Stats that influence how quickly you	§7Характеристики, що впливають на те, як швидко ти
+hunt mobs and how many shards you	§7полюєш на мобів і скільки осколків
+get for doing so.	§7за це отримуєш.
+Hunting Wisdom	§3Мудрість полювання
+Shards can be syphoned to increase	§7Осколки можна поглинати, щоб підвищувати
+the levels of your Attributes.	§7рівні своїх атрибутів.
+Your pets gain {0} more Pet EXP	§7Твої улюбленці отримують на {0} більше досвіду
+towards COMMON Attributes.	§7для §f§lЗВИЧАЙНИХ §7атрибутів.
+Trees lathered with Honeycomb	§aДерево§7, намащене §6стільником§7,
+ Arcane mobs.	§5 таємничих мобів§7.
+Trees lathered with Honeycomb have	§aДерева§7, намащені §6стільником§7, мають
+a {0} chance to attract a second	§7{0} шансу привабити ще одного
+Builder's Shop by {0}.	§6крамниці Будівельника §7на {0}.
+Chop an extra log, on top of the	§7зрубати §aдодаткову колоду§7, окрім тих,
+ones you swept.	§7знесених розмахом.
+the last {0}s or more, your mana	§7останні §a{0}с §7або довше, витрати
+costs are decreased by {0}.	§7мани зменшуються на {0}.
+Tracking while on Combat Islands.	§dвистежування §7на §cбойових островах§7.
+shards from a Reptile Fusion.	§7осколки під час злиття рептилій.
+Berries have a {0} chance to	§7Ягоди мають {0} шансу
+grant you double points in Starlyn	§7дати тобі подвійні очки для §dСтарлінових
+Gain {0} {1} more Forest	§7Отримуєш на {0} {1} більше §2лісової
+Your Black Holes gain {0} {1} 	§7Твої чорні діри отримують {0} {1} §d
+Hunting Fortune.	§dфортуни полювання§7.
+Your Sharpening Attributes are {0}	§7Робить кожен твій атрибут «Заточування» на {0}
+Foraging Wisdom.	§3мудрості лісорубства§7.
+Syphon {0} shard to level up!	§7Поглини §b{0} §7осколок, щоб підвищити рівень!
+towards EPIC Attributes.	§7для §5§lЕПІЧНИХ §7атрибутів.
+Lassos deplete Stamina {0} {1}	§7Ласо виснажують витривалість на {0} {1}
+Your Atomized Attributes are	§7Твої атрибути «Атомізація» —
+Summoning Eyes you drop have a {0}	§5Очі призову§7, які ти вибиваєш, мають {0}
+chance to be recombobulated.	§7шансу бути рекомбобульованими.
+Fusing a Chameleon with a Shard	§7Злиття хамелеона з осколком
+grants the next {0} Shards from that	§7дає наступні {0} осколки з лінійки ID
+Shard's ID line as a result.	§7цього осколка.
+This Shard cannot be Syphoned!	§cЦей осколок не можна поглинути!
+while on Foraging Islands.	§7на §2островах лісорубів§7.
+Your "Echo" Attributes are {0}	§7Робить кожен твій атрибут «Відлуння» на {0}
+Your Wisdom Attributes are {0}	§7Робить кожен твій атрибут «Мудрість» на {0}
+Your David's Cloak gains {0}  True	§7Твій §fплащ Девіда §7отримує {0} §f справжнього
+Your  Defense is increased by	§7Твій §a захист §7збільшено на
+Finds a Hitman Egg every	§7Знаходить §cяйце кілера §7кожні
+Your "Tracker" Attributes are {0}	§7Робить кожен твій атрибут «Слідопит» на {0}
+bonus Rainbow Feather when hunting	§7бонусне §5райдужне перо§7, коли §eполюєш
+a SPARKLING  Critter in the	§7на §6§lІСКРИСТЕ §a звіря §7на
+Ananke Feathers by {0}→{1}.	§9пір'я Ананке §7на {0}→{1}.
+Your "Visitor" Attributes are	§7Твої атрибути «Відвідувач» —
+Your  Strength is increased by	§7Твою §c силу §7збільшено на
+Your  Crit Damage is increased by	§7Твою §9 шкоду криту §7збільшено на
+Whenever you cut a Tree with an	§7Щоразу, коли рубаєш §aдерево
+Axe, reduce its Toughness by {0}.	§7сокирою, його §cміцність §7зменшується на {0}.
+Farming Fortune, and  Foraging	§6фортуни фермерства §7і §6 лісорубської
+Your "Unlimited" Attributes are {0}	§7Робить кожен твій атрибут «Безмежність» на {0}
+Buffs all other shards in the	§7Посилює всі інші осколки
+Elemental Family by {0} {1}.	§aстихійної §7родини на {0} {1}.
+Use {0} of your max health to boost your	§7Витрачає §c{0} §7макс. здоров'я, щоб посилити
+nearby allies by {0} Strength for {1}	§7союзників поблизу на §c{0} сили §7на {1}
+The Log penalty on Throwing Axe is	§7Штраф за колоди для §aметальної сокири
+Grants {0} more points towards	§7Дає на {0} більше очок у
+Starlyn Contests.	§dконкурсах Старлін§7.
+You have unlocked this tier. All	§7Цей рівень відкрито. Усі
+perks and abilities on this tier are	§7перки й здібності цього рівня
+the Forest.	§aЛісу§7.
++Foraging Clover Emblem ☘	§8+§aЕмблема лісорубської конюшини §7§l☘
+Fig and Mangrove Tree Gifts give	§aІнжирові §7і §2мангрові дари дерев §7дають
+{0} Forest Whispers and Helix Tree	{0} §3лісових шепотів§7, а §6дари дерев
+Gifts give {0} Desert Whispers.	§6гелікса §7— {0} §6пустельних шепотів§7.
+{0} Axe Ability Level	{0} §cрівень здібності сокири
+{0} Desert Whispers per Helix Tree	§6{0} пустельних шепотів §7за кожен §6дар
+Gift.	§7дерева гелікса.
+{0} Desert Whispers per Helix log cut.	§6{0} пустельних шепотів §7за кожну зрубану колоду §6гелікса§7.
+{0} Tracking on Tree Gifts.	§d{0} вистежування §7на §2дарах дерев§7.
+The first Tree Gift you obtain every	§7Перший §2дар дерева§7, який ти отримуєш
+day will contain a Basic Safari Ticket.	§7щодня, міститиме §2базовий квиток сафарі§7.
+Foraging Fortune by {0}.	§6фортуну лісорубства §7на {0}.
+Your first {0} Tree Gifts of the day	§7Твої перші {0} §7дарів дерев за день
+grant {0} more Loot and {1} extra	§7дають на {0} більше §eздобичі §7і {1} додаткових
+Forest or Desert Whispers.	§3лісових §7або §6пустельних шепотів§7.
+You gain {0}-{1} Whispers	§7Отримуєш {0}-{1} §3шепотів
+from the first type of log you cut on	§7за перший тип колод, які зрубаєш на
+Galatea every day.	§2Галатеї §7щодня.
+Fig Log: {0} Forest Whispers	§eКолода інжиру§7: {0} §3лісових шепотів
+Mangrove Log: {0} Forest Whispers	§eМангрова колода§7: {0} §3лісових шепотів
+Helix Log: {0} Desert Whispers	§eКолода гелікса§7: {0} §6пустельних шепотів
+Foraging Fortune by {0} for the	§6фортуну лісорубства §7на {0} для
+first {0} trees cut every day.	§7перших {0} §7зрубаних за день дерев.
+Trees Remaining: {0}	§7Залишилося дерев: {0}
+A particle appears on every nearby	§7На кожному дереві поблизу
+tree. Cutting the marked log grants	§7з'являється частинка. Зрубана позначена колода дає
+you a {0}  Sweep on that hit.	§7{0} §2 розмаху §7на цей удар.
+Gain {0} Combat Stats on Galatea.	§7Отримуєш на {0} більше бойових характеристик на §2Галатеї§7.
+Your axe deals double  Damage to	§7Твоя сокира завдає подвійної §c шкоди
+creatures on Galatea for {0}s.	§7істотам на §2Галатеї §7протягом §a{0}с§7.
+Tree Gifts grant {0} more loot.	§2Дари дерев §7дають на {0} більше здобичі.
+Increase  Foraging Fortune by {0}.	§7Збільшує §6 фортуну лісорубства §7на {0}.
+Increase  Sweep by {0}.	§7Збільшує §2 розмах §7на {0}.
+Tokens of the Forest: {0}	§7Жетони лісу: {0}
+Gain Tokens of the Forest by	§7Отримуй §aжетони лісу§7, підвищуючи
+leveling up your Heart of the Forest	§7рівень свого §aСерця Лісу
+Forest Whispers are dropped from	§3Лісові шепоти §7випадають з
+Fig and Mangrove Tree Gifts on the	§aінжирових §7і §2мангрових дарів дерев §7на
+Moonglade Marsh.	§2Місячногаєвому болоті§7.
+Desert Whispers are dropped from	§6Пустельні шепоти §7випадають з
+Helix Tree Gifts on Torrhus Canyon.	§6дарів дерев гелікса §7в §6каньйоні Торрус§7.
+Welcome to the Moonglade Marsh, the	§7Ласкаво просимо на §2Місячногаєве болото§7 —
+first island of Galatea.	§7перший острів §2Галатеї§7.
+Here you'll learn about Hunting,	§7Тут ти дізнаєшся про §aполювання§7,
+advanced Foraging, and maybe even	§7просунуте §aлісорубство§7 і, може, навіть
+discover the secrets of the island!	§7розкриєш таємниці острова!
+Torrhus Canyon is the second island	§6Каньйон Торрус §7— другий острів
+of Galatea.	§2Галатеї§7.
+Here you'll continue to hone your	§7Тут ти далі вдосконалюватимеш
+Foraging and Hunting skills as you	§7навички §aлісорубства §7і §aполювання§7, беручи
+partake in Miria's Contests, explore	§7участь у §bконкурсах Мірії§7, досліджуючи
+the Critter Safari, and dive deep into	§2Сафарі звірят §7і пірнаючи в глибини
+Torrhus Springs.	§bДжерел Торрусу§7.
+Resets the Perks and Abilities of	§7Скидає перки й здібності
+your Heart of the Forest, locking	§7твого §aСерця Лісу§7, блокуючи
+them and resetting their levels.	§7їх і обнуляючи їхні рівні.
+- {0} Forest Whispers	§8- {0} §3лісових шепотів
+- {0} Desert Whispers	§8- {0} §6пустельних шепотів
+You will keep any Tiers and Center	§7Ти §aзбережеш §7усі рівні й §cЦентр
+of the Forest that you have	§cЛісу§7, які вже
+unlocked.	§7відкрито.
+Your Throwing Axes gain permanent	§7Твої метальні сокири назавжди
+homing abilities towards trees on	§7самонаводяться на дерева на
+Galatea.	§2Галатеї§7.
+Increase  Strength by {0} while on	§7Збільшує §c силу §7на {0}, коли ти на
+Increase  Speed by {0} while on	§7Збільшує §f швидкість §7на {0}, коли ти на
+Gain {0} more points towards	§7Отримуєш на {0} більше очок у
+Requires Efficient Forager	§cПотрібен «Ефективний лісоруб»
+Throwing your axe consumes {0}	§7Кидок сокири витрачає {0}
+of your total mana. You gain {0}	§7усієї мани. Отримуєш §2{0}
+Sweep for every {0} Mana used, for	§2розмаху §7за кожні §b{0} мани§7, на
+Hunting a  Critter grants {0}	§7Полювання на §a звіря §7дає {0}
+Forest Whispers while on the	§3лісових шепотів§7 на
+Moonglade Marsh or {0} Desert	§2Місячногаєвому болоті §7або {0} §6пустельних
+Whispers if on Torrhus Canyon.	§6шепотів§7 у §6каньйоні Торрус§7.
+ Foraging Fortune and  Sweep.	§6 фортуни лісорубства §7і §2 розмаху§7.
+Requires Timber	§cПотрібен «Лісоповал»
+Gain {0} of your total  Strength	§7Отримуєш {0} своєї загальної §c сили
+as  Foraging Fortune and 	§7як §6 фортуну лісорубства §7і §2
+Sweep. (Caps at {0} Strength).	§2розмах§7. §8(Максимум — {0} сили).
+Every SkyBlock day, gain a random	§7Щодня в SkyBlock отримуєш випадковий
+effect while on any Foraging Island.	§7ефект на будь-якому §2острові лісорубів§7.
+■ Gain {0}x Honeycomb from Honeyhives	§8 ■ §7Отримуєш {0}x §6стільників §7з §6вуликів
+and Trees lathered with Honeycomb.	§7і §aдерев§7, намащених §6стільником§7.
+Requires Forest Strength	§cПотрібна «Сила лісу»
++Golden Foraging Clover Emblem ☘	§8+§aЗолота емблема лісорубської конюшини §6§l☘
+your current island with Half Full	§7на твоєму острові з увімкненою «Напівповною»
+enabled. (Capped at {0} players).	§7. §8(Не більше {0} гравців).
+Your Axe has a {0} chance to bounce	§7Твоя сокира має {0} шансу відскочити
+to a nearby tree when thrown.	§7на дерево поблизу після кидка.
+Requires Starlyn Supreme	§cПотрібен «Верховний Старлін»
+your current island with Half Empty	§7на твоєму острові з увімкненою «Напівпорожньою»
+Conflicts with Half Empty	§cНесумісно з «Напівпорожньою»
+the Mountain.	§5Гори§7.
+Mangrove Tree Gift.	§2мангровий §7дар дерева.
+Mangrove log cut.	§2мангрову §7колоду, яку зрубаєш.
+Foraging items that are in your	§2лісорубські §7предмети з твоїх
+Husbandry items that are in your	§fтваринницькі §7предмети з твоїх
+Sacks.	§7мішків.
+One man's trash is another man's	§8Що одному сміття, те іншому
+Find Shards from fishing {0} more	§7Осколки з риболовлі трапляються на {0}
+Reduces the cooldown for throwing	§7Скорочує перезарядку кидка
+your Foraging Axe by {0}.	§2сокири лісоруба §7на {0}.
+According to rumors, Shen himself	§8Кажуть, сам Шень
+has been crafting special items for	§8виготовляє особливі предмети на
+sale to SkyBlock's richest players.	§8продаж найбагатшим гравцям SkyBlock.
+Purchased from Agatha's Shop!	§7Купується в §bкрамниці Агати§7!
+Materializes Prismarine Shard or	§7Матеріалізує §fпризмаринові уламки §7чи
+Prismarine Crystals in your	§fпризмаринові кристали §7в
+inventory whenever you catch	§7інвентарі щоразу, коли ти щось
+something.	§7ловиш.
+While on Foraging Islands, throw your Axe at a	§7На §2островах лісорубів §7кинь сокиру в
+tree! It will sweep {0} of the logs it normally	§7дерево! Вона знесе {0} колод, які
+would!	§7зносить зазвичай!
+Gain {0} Foraging Fortune while in The Park.	§7Отримуєш §6{0} фортуни лісорубства §7у §aПарку§7.
+Foraging Pet, Gorilla Skin	§8Лісорубський улюбленець, скін «Горила»
+Treeborn	§6Деревонароджений
+which increases your chance at	§7що збільшує твій шанс на
+double logs.	§7подвійні колоди.
+Evolved Axes	§6Еволюціоновані сокири
+Grants {0} Sweep while in The Park.	§7Дає §2{0} розмаху §7у §aПарку§7.
+Like a wise man once said, you can	§8Як казав один мудрець, багато
+never have enough... dyes?	§8не буває... барвників?
+of Wish is reduced by {0}s, up to {1}s.	§aБажання §7скорочується на {0}с, до {1}с.
+Grants {0} Sweep on melee Log	§7Дає §2{0} розмаху §7за кожну колоду,
+Breaks, and your first melee Log	§7зламану в ближньому бою, а перша така колода
+Break on a tree grants you {0}	§7на дереві дає тобі §2{0}
+Fishing Pet, Vampire Skin	§8Рибальський улюбленець, скін «Вампір»
+Hunting Enjoyer	§6Любитель полювання
+Water Shards by {0} while on	§9водяних осколків §7на {0}, коли ти на
+Home Sweet Home	§6Дім, милий дім
+King of the Jungle	§6Король джунглів
+Earn {0} Forest Whispers from	§7Отримуєш §3{0} лісових шепотів §7з
+foraging.	§7лісорубства.
+{0} Hunting Experience	{0} §7досвіду полювання
+{0} Foraging Level Cap	{0} §aлісорубства §7до межі рівня
+Sweep is the ability to cut multiple	§7Розмах — це здатність рубати кілька
+logs at once.	§7колод одночасно.
+Foraging Fortune is the chance to	§7Фортуна лісорубства — це шанс
+gain multiple drops from logs	§7отримати кілька одиниць здобичі з колод
+Fig Fortune is the chance to gain	§7Фортуна інжиру — це шанс отримати
+multiple drops from Fig Trees. This	§7кілька одиниць здобичі з §aінжирових дерев§7. Цей
+chance is added on top of your 	§7шанс додається до твоєї §6
+Foraging Fortune.	§6фортуни лісорубства§7.
+Mangrove Fortune is the chance to	§7Фортуна мангрового дерева — це шанс
+gain multiple drops from Mangrove	§7отримати кілька одиниць здобичі з §aмангрових
+Trees. This chance is added on top	§aдерев§7. Цей шанс додається до
+of your  Foraging Fortune.	§7твоєї §6 фортуни лісорубства§7.
+Helix Fortune is the chance to gain	§7Фортуна гелікса — це шанс отримати
+multiple drops from Helix Trees. This	§7кілька одиниць здобичі з §aдерев гелікса§7. Цей
+Timber is the chance to fell the	§7Лісоповал — це шанс звалити
+entire tree on your first melee axe	§7ціле дерево першим ударом сокири
+cut.	§7впритул.
+Hunting Fortune is the chance to get	§7Фортуна полювання — це шанс отримати
+multiple shards from a Hunt, such as	§7кілька осколків за полювання, як-от
+charming a monster, and using	§7зачарування монстра й використання
+Hunting Tools.	§7мисливських інструментів.
+Charm Chance is the chance you	§7Шанс чарів — це шанс
+have to charm mobs you kill. Charmed	§7зачарувати вбитих мобів. Зачаровані
+mobs will drop their Attribute Shard.	§7моби скидають свій §9осколок атрибута§7.
+Foraging Wisdom increases how much	§7Мудрість лісорубства збільшує, скільки
+Foraging Skill XP that you gain.	§7досвіду навички лісорубства ти отримуєш.
+Hunting Wisdom increases how much	§7Мудрість полювання збільшує, скільки
+Hunting Skill XP that you gain.	§7досвіду навички полювання ти отримуєш.
+- {0} Foraging Fortune	§8- §6{0} фортуни лісорубства
+Complete {0} Shard Fusions.	§7Виконай {0} §7злиттів осколків.
+Fusion Machine.	§7машини злиття.
+Hunt a mob with a Black Hole.	§7Вполюй моба Чорною дірою.
+Tune a Beacon on Galatea.	§7Налаштуй маяк на Галатеї.
+Wear a full set of Bat Person	§7Вдягни повний комплект броні Людини-кажана.
+Reach Agatha's Milestone {0}.	§7Досягни {0}-ї віхи Агати.
+Chop down trees and explore to meet	§7Рубай дерева й досліджуй, щоб зустріти
+various characters across different	§7різних персонажів у різних
+biome layers.	§7шарах біомів.
+Learn about Hunting, chop down rare	§7Дізнайся про полювання, рубай рідкісні
+trees, and compete in Agatha's	§7дерева й змагайся в конкурсах
+Contests!	§7Агати!
+Show additional convenient fast	§7Показувати додаткові зручні варіанти
+travel options such as quick	§7швидкої подорожі, як-от швидкий
+Right-Click warping and extra warps	§7телепорт через ПКМ і додаткові точки,
+obtained from EPIC scrolls.	§7отримані з §5§lЕПІЧНИХ §7сувоїв.
+attract a mob when lathering a Tree	§7привабити моба, коли намащуєш §aдерево
+with Honeycomb.	§6стільником§7.
+Learn how to utilize Honeycomb in	§7Дізнайся, як використовувати §6стільник§7, щоб
+order to hunt  Critters on the	§7полювати на §a звірят §7у
+You can spot if a Tree has an active	§7Чи діє на §aдереві §7активний
+Tree Protection Order if there is a	§cНаказ про захист дерев§7, видно з
+hologram saying “Tree	§7голограми «§c§lНаказ про захист
+Protection Order” next to it. How	§c§lдерев§7» поруч. Як
+nifty!	§7зручно!
+Craft a Fun-Sized Pot of Honeycomb	§7Скрафти §aМіні-горщик стільника
+from the Honeycomb Collection, go up	§7з §aколекції стільника§7, підійди
+to a Protected Tree, and smear it!	§7до §cзахищеного дерева §7й намасти його!
+Keep an eye on your chat and you'll	§7Стеж за чатом — тобі
+be notified when a  Critter takes	§7повідомлять, коли §a звіря §7клюне
+the bait, then go and Hunt it!	§7на приманку, тоді йди й §eвполюй §7його!
+The type of  Critter that shows up	§7Який §a звір §7з'явиться,
+depends upon the type of Protected	§7залежить від типу §cзахищеного
+Tree you smeared:	§cдерева§7, намащеного тобою:
+Fig Tree: Honeyhog, Honeymite, or Hewver	§aІнжирове дерево§7: §fМедовий кабан§7, §aМедокліщ §7або §9Г'ювер
+Mangrove Tree: Stag Beetle, Woodlouse, or Murkbat	§2Мангрове дерево§7: §fЖук-олень§7, §aМокриця §7або §9Мороккажан
+Helix Tree: Pollendart, Parched, or Hivethief	§6Дерево гелікса§7: §fПилкострілка§7, §aВисохлий §7або §9Вуликозлодій
+Once you've caught the  Critter	§7Коли зловиш §a звіря§7,
+that showed up, repeat the process	§7що з'явилося, повтори все
+from Step {0}!	§7з §aкроку {0}§7!
+Raise your Foraging Skill level cap	§7Підніми межу рівня навички лісорубства
+by one.	§7на один.
+Your cap: Foraging LVII	§7Твоя межа: §eЛісорубство LVII
+Grants {0} {1}  Sweep towards	§7Дає {0} {1} §2 розмаху §7для
+Helix Trees.	§7дерев гелікса.
+Every {0}s, your next cut gains	§7Кожні §a{0}с §7твій наступний удар сокирою отримує
+{0} Sweep and {1} Foraging	§2{0} розмаху §7і §6{1} фортуни
+New pets are lowest level!	§cНові улюбленці — найнижчого рівня!
+☎ Agatha may call you occasionally!	§b☎ Агата може час від часу дзвонити!
+Hunts animals and trades pelts.	§7Полює на тварин і торгує шкурами.
+Trade unwanted Critter Safari	§7Обмінюй непотрібні осколки атрибутів
+Attribute Shards for Safari Essence.	§2Сафарі звірят §7на §2есенцію сафарі§7.
+Once in the Critter Safari, you will be given	§7На §2Сафарі звірят §7ти отримаєш
+Critter Capsules to use. Throw these capsules	§cкапсули для звірят§7. Кидай ці капсули
+at any  Critters you find to try and catch	§7в будь-яких §a звірят§7, яких знайдеш, щоб
+them.  Critters that drop Shards of a higher	§7спіймати їх. §a Звірят§7 із §9осколками §7вищої
+rarity are less likely to be caught when a	§7рідкості важче спіймати, коли
+capsule is used on them.	§7в них кидаєш капсулу.
+^ to swap to the Attribute Menu!	§eНатисни, щоб перейти до меню атрибутів!
+^ to swap to the Hunting Box!	§eНатисни, щоб перейти до мисливської скриньки!
+A hardened mass of helix logs all	§7Затверділа маса колод гелікса,
+wrapped around each other in a	§7закручених одна навколо одної
+spiral.	§7спіраллю.
+{0} Honeycomb (Foraging Sack)	§c{0} §eстільник§8 (мішок лісоруба)
+Current Stacks: {0}	§7Поточні заряди: {0}
+reward {0} Whispers.	§7дають {0} §3шепотів§7.
+{0} Desert Whispers (Daily Bonus)	{0} §6пустельних шепотів §e(щоденний бонус)
+Foraging Frog X	Лісорубська жаба X
+Foraging Stats	Лісорубські характеристики
+Hunting Stats	Мисливські характеристики
+Moonglade Marsh - Spawn	Місячногаєве болото — точка появи
+Salvage Safari Shards	Розібрати осколки сафарі
+Step {0}: Find a Protected Tree	Крок {0}: знайди захищене дерево
+Step {0}: Happy Huntin'!	Крок {0}: вдалого полювання!
+• Gain {0} more Forest Whispers.	§8• §7Отримуєш на §a{0} §7більше §3лісових шепотів§7.
+({0}/{1}) Foraging	({0}/{1}) Лісорубство
+({0}/{1}) Hunting	({0}/{1}) Полювання
+You have {0} Shards from {1} Attribute	§7У тебе §c{0} осколків §7від §a{1} §7атрибута,
+You have {0} Shard from {1} Attribute	§7У тебе §c{0} осколок §7від §a{1} §7атрибута,
+that is not maxed out yet.	§7який ще не прокачано до максимуму.
+Shards to Syphon:	§7Осколки для поглинання:
+Requires {0} more Shards to max out	§7Потрібно ще §b{0} §7осколків до максимуму
+> to send to Hunting Box!	>§e щоб надіслати в мисливську скриньку!
+To Draconic Shard	§7До драконячого осколка
+[MOB] Hideyho: It took you {0}s to find me, so you get {1} Shards!	§e[МОБ] §dХовайко§f: Пошуки тривали §a{0} с§f, тож отримуєш §a{1} осколків§f!
+Echo of Ruler	Відлуння володаря
+Solar Power	Сонячна сила
+Echo of Hunter	Відлуння мисливця
+Veil	Завіса
+Mana Regeneration	Відновлення мани
+Hunt Wisdom	Мудрість полювання
+Cavern Wisdom	Печерна мудрість
+King of Greed	Король жадібності
+Ghastly Distraction	Примарне відволікання
+Forager's Fortune	Фортуна лісоруба
+Devouring Spread	Пожирне поширення
+Honey Refill	Медове поповнення
+Lathering Greed	Пінна жадібність
+Dominance	Домінування
+Glossy Fortune	Блискуча фортуна
+Royal Riches	Королівські багатства
+Freezing Spread	Крижане поширення
+Shadow Elemental	Елементаль тіні
+Animal Expertise	Знавець тварин
+Frog Legs	Жаб'ячі лапки
+Beacon Zealot	Фанатик маяка
+Great Karma	Велика карма
+Hunter's Pressure	Тиск мисливця
+Fancy Visit	Вишуканий візит
+Moonglade Serendipity	Щасливий збіг Місячногаю
+Bone Font	Кістяне джерело
+Undead Fortune	Фортуна нежиті
+Helix Sharpening	Заточування гелікса
+Cookie Eater	Пожирач печива
+Crystal Serendipity	Кришталевий щасливий збіг
+Deadeye	Влучне око
+Atomized Crystals	Атомізовані кристали
+Diamond Frog	Діамантова жаба
+Quartz Speed	Кварцова швидкість
+Sleepy Spread	Сонне поширення
+Flying Fortune	Летюча фортуна
+Thunder Speed	Громова швидкість
+Cavernous Tracker	Печерний слідопит
+Scrap Chance	Шанс брухту
+Elusive Fortune	Невловна фортуна
+Great Treasure	Великий скарб
+Subterranean Fortune	Підземна фортуна
+Woodland Fortune	Лісова фортуна
+Frozen Fortune	Замерзла фортуна
+Arcane Fortune	Чарівна фортуна
+Underwater Tracker	Підводний слідопит
+Refined Luck	Витончена удача
+Foraging Tracker	Слідопит лісорубства
+Torrhus Serendipity	Щасливий збіг Торрусу
+Forest Serendipity	Лісовий щасливий збіг
+Arthropod Fortune	Фортуна членистоногих
+Atomized Whispers	Атомізовані шепоти
+Aquatic Fortune	Водна фортуна
+Echo of Buckets	Відлуння відер
+First Sweep	Перший змах
+Axe Cooldown	Перезарядка сокири
+Wood Elemental	Елементаль деревини
+Water Elemental	Елементаль води
+Stone Elemental	Елементаль каменю
+Fig Collector	Збирач інжиру
+Mountain Climber	Скелелаз
+Bigger Box	Більша скринька
+Good Karma	Добра карма
+Echo of Boxes	Відлуння скриньок
+Forest Trap	Лісова пастка
+Humanoid Ruler	Володар гуманоїдів
+Dragon Shortbow Improvement	Покращення драконячого короткого лука
+Mangrove Sharpening	Заточування мангрів
+Witch's Fortune	Фортуна відьми
+Lost and Found	Бюро знахідок
+Hunter's Fang	Ікло мисливця
+Lily Tracker	Слідопит латаття
+Undead Ruler	Володар нежиті
+Strong Arms	Сильні руки
+Life Recovery	Відновлення життя
+Mangrove Collector	Збирач мангрів
+Woodland Ruler	Володар лісових
+Battle Frog	Бойова жаба
+Golden Frog	Золота жаба
+Foraging Frog	Жаба-лісоруб
+Battle Arachnid	Бойовий арахнід
+Soul Snatcher	Викрадач душ
+Forest Felling	Лісова рубка
+Insect Power	Сила комах
+Woodworking	Деревообробка
+Helix Trees	Дерева гелікса
+Mangrove Trees	Мангрові дерева
+Fig Trees	Інжирові дерева
+Axe Throwing	Метання сокири
+Sweep, Toughness, and Style	Розмах, міцність і стиль
+Fusion Box	Скринька злиття
+Combine Shards	Об'єднати осколки
+Second Shard	Другий осколок
+Fusion	Злиття
+Fusion Result	Результат злиття
+Portal to Jungle Island	Портал на Острів джунглів
+Portal to Spruce Woods	Портал до Ялинового лісу
+Portal to Birch Park	Портал до Березового парку
+Personal Foraging Compactor	Особистий лісорубський ущільнювач
+Confirm Fusion	Підтвердження злиття
+Shard Fusion	Злиття осколків
+Foraging: {0}	Лісорубство: {0}
+Hunting: {0}	Полювання: {0}
+Requires Hunting Level {0}	Потрібен рівень полювання {0}
+❣ Requires Foraging Skill {0}!	§4❣ §cПотрібен §6рівень лісорубства {0}§c!
+from the Roofed Forest Island	§7з §fострова темного лісу
+unlocked from Dark Oak Log	§7відкривається за: §2Колода темного дуба
+all Combat items.	§7для всіх §bбойових §7предметів.
+all Foraging items.	§7для всіх предметів §bлісорубства§7.
+Grants {0}→{1} Sweep during the	§7Дає {0}§8§l→{1}  §2розмаху§7 під час
+View your available trades. These	Переглянь доступні обміни. Ці
+trades are always available and	обміни завжди доступні, їх можна
+accessible through the SkyBlock	відкрити через меню
+Menu.	SkyBlock.
+Earned by completing the Woods	§7Отримується за проходження §aлісових
+Race in  The Park in {0}s or less.	§aперегонів§7 у  §aПарку§7 за §a{0} с§7 або швидше.
+Automatically compacts {0}x Blaze	§7Автоматично стискає §8{0}x
+Rod from your sacks into {0}x	§fстрижнів іфрита §7з мішків у §8{0}x
+Automatically compacts {0}x Ender	§7Автоматично стискає §8{0}x §fперлин
+Pearl from your sacks into {0}x	§fЕнду §7з мішків у §8{0}x
+Automatically compacts {0}x Nether	§7Автоматично стискає §8{0}x §fпекельного
+Wart from your sacks into {0}x	§fнаросту §7з мішків у §8{0}x
+Automatically compacts {0}x Brown	§7Автоматично стискає §8{0}x §fкоричневих
+Automatically compacts {0}x Red	§7Автоматично стискає §8{0}x §fчервоних
+Mushroom from your sacks into {0}x	§fгрибів §7з мішків у §8{0}x
+Automatically compacts {0}x Cocoa	§7Автоматично стискає §8{0}x §fкакао
+Beans from your sacks into {0}x	§fбобів §7з мішків у §8{0}x
+Automatically compacts {0}x Melon	§7Автоматично стискає §8{0}x §fскибок
+Slice from your sacks into {0}x	§fкавуна §7з мішків у §8{0}x
+Automatically compacts {0}x Ancient	§7Автоматично стискає §8{0}x §fстародавніх
+Claw from your sacks into {0}x	§fкігтів §7з мішків у §8{0}x
+Automatically compacts {0}x Ghast	§7Автоматично стискає §8{0}x §fсліз
+Tear from your sacks into {0}x	§fґаста §7з мішків у §8{0}x
+Automatically compacts {0}x Magma	§7Автоматично стискає §8{0}x §fмагмового
+Cream from your sacks into {0}x	§fкрему §7з мішків у §8{0}x
+Automatically compacts {0}x Rotten	§7Автоматично стискає §8{0}x §fгнилого
+Flesh from your sacks into {0}x	§fм'яса §7з мішків у §8{0}x
+Automatically compacts {0}x Spider	§7Автоматично стискає §8{0}x §fпавучих
+Eye from your sacks into {0}x	§fочей §7з мішків у §8{0}x
+Automatically compacts {0}x Chili	§7Автоматично стискає §8{0}x §fперцю
+Pepper from your sacks into {0}x	§fчилі §7з мішків у §8{0}x
+Automatically compacts {0}x Acacia	§7Автоматично стискає §8{0}x §fакацієвих
+Automatically compacts {0}x Birch	§7Автоматично стискає §8{0}x §fберезових
+Automatically compacts {0}x Jungle	§7Автоматично стискає §8{0}x §fтропічних
+Automatically compacts {0}x Spruce	§7Автоматично стискає §8{0}x §fялинових
+Automatically compacts {0}x Helix	§7Автоматично стискає §8{0}x §fгеліксових
+Log from your sacks into {0}x	§fколод §7з мішків у §8{0}x
+Automatically compacts {0}x Dark	§7Автоматично стискає §8{0}x §fколод
+Oak Log from your sacks into {0}x	§fтемного дуба §7з мішків у §8{0}x
+Automatically compacts {0}x Ruby	§7Автоматично стискає §8{0}x §fрубінових
+Veilshroom from your sacks into {0}x	§fвуалегрибів §7з мішків у §8{0}x
+Automatically compacts {0}x Sea	§7Автоматично стискає §8{0}x §fморських
+Lumies from your sacks into {0}x	§fсвітляків §7з мішків у §8{0}x
+Automatically compacts {0}x Tender	§7Автоматично стискає §8{0}x §fніжної
+Wood from your sacks into {0}x	§fдеревини §7з мішків у §8{0}x
+your sacks into {0}x Enchanted Brown	§7мішків у §8{0}x §9зачарований блок
+Mushroom Block.	§9коричневого гриба§7.
+sacks into {0}x Enchanted Honeycomb	§7мішків у §8{0}x §9зачарований блок
+Block.	§9стільників§7.
+Can be applied to Axes and Hoes.	Можна застосувати до сокир і мотик.
+Progress through your Heart of the	Розвивай своє Серце
+Forest by gaining HOTF Exp from	§7Лісу, отримуючи §aдосвід СЛ §7з
+Tree Gifts and during Starlyn	§2дарунків дерев §7і під час §dСтарлін
+FREE	БЕЗКОШТОВНО
+You gain {0}-{1} Whispers from the	§7Отримуєш {0}§7-{1} §3шепотів §7з
+first type of log you cut on Galatea	§7першого виду колод, які рубаєш на §2Галатеї
+every day.	щодня.
+You don't have enough Forest	Недостатньо лісових
+Whispers!	шепотів!
+Begin your journey through the	Почни свою подорож
+forest.	лісом.
+Galatea rewards those who pay	§2Галатея §7винагороджує тих, хто
+attention.	уважний.
+You're ready for complex hunts and	Час для складних полювань і
+hidden treasures. Only true	прихованих скарбів. Лише справжні
+foragers thrive this deep.	лісоруби процвітають так глибоко.
+It's time to go deeper. The old	Час іти глибше. Старий
+forest continues underwater.	ліс тягнеться й під водою.
+Swoop will teach you the basics of	§2Шугай §7навчить тебе основ
+Foraging on Galatea.	§7лісорубства на §2Галатеї§7.
+The Fusion Machine will be extremely	§5Машина злиття §7стане надзвичайно
+useful in your Hunting journey.	§7корисною на твоєму шляху §aмисливця§7.
+David Hunterborough's quest	§7Квест §bДевіда Ловченборо
+teaches you the ropes of Hunting.	§7навчить тебе азів §aполювання§7.
+Your Attribute: Level {0}	§7Твій атрибут: §aрівень {0}
+Crafted using Emperor's Skulls	§7Крафтиться з §9черепів імператора§7,
+obtained rarely from killing The Loch	§7які зрідка випадають з §6Імператора
+Emperor on the  Moonglade Marsh.	§6озера§7 на  §2Місячногаєвому болоті§7.
+Wood-related blocks!	Блоки з деревини!
+Foraging Zones.	§2зонах лісорубства§7.
+Use Tokens of the Forest to unlock	§7Використовуй §aжетони лісу§7, щоб відкривати
+perks and abilities, and Whispers to	§7перки й здібності, а §3шепоти§7 — щоб
+upgrade them!	покращувати їх!
+Talk to Hina on Moonglade Marsh!	Поговори з Хіною на Місячногаєвому болоті!
+Ideal for fine woodworking, this	Ідеальна для тонкої столярки, ця
+fig-derived wood is fully impervious,	інжирова деревина зовсім непроникна
+and can even be used to craft	і навіть годиться для крафту
+see-through items.	прозорих предметів.
+Complete your Foraging Training by	Заверши навчання лісорубства,
+increasing your Tree Milestones!	§7підвищуючи свої §2віхи дерев§7!
+Collect Tree Gifts to increase your	§7Збирай §2дарунки дерев§7, щоб підвищити свої
+milestones.	віхи.
+With your {0} Sweep, you would cut	§7З твоїм {0} §2розмаху§7 вийде зрубати
+{0} Fig Logs in a row. Gain {1} Sweep	{0} §6інжирових колод §7поспіль. Отримай ще {1} §2розмаху
+to cut an additional log!	§7, щоб зрубати ще одну колоду!
+{0} Mangrove Log. Gain {1} Sweep to	{0} §6мангрову колоду§7. Отримай ще {1} §2розмаху§7, щоб
+cut an additional log!	зрубати ще одну колоду!
+Style: Beige Logs ({0} ⧉) → Red	§7Стиль: §fбежеві колоди §7({0} ⧉)§f → червоні
+Logs	колоди
+{0} Helix Log. Gain {1} Sweep to cut	{0} §6колоду гелікса§7. Отримай ще {1} §2розмаху§7, щоб зрубати
+an additional log!	ще одну колоду!
+All Foraging Axes can be thrown	§7Усі сокири лісоруба можна §cкидати
+while on Galatea.	§7на §2Галатеї§7.
+However, throwing your axe reduces	Проте кидок сокири зменшує
+the amount of logs you obtain by	кількість отриманих колод
+half! So only throw when needed.	§cвдвічі§7! Тож кидай лише за потреби.
+ Sweep increases the amount of	§2 Розмах §7збільшує кількість
+logs you can cut in a row with your	колод, які можна зрубати поспіль
+axes.	сокирою.
+Tree toughness HEAVILY reduces	§cМіцність §7дерева ДУЖЕ знижує
+the effect of  Sweep.	§7дію §2 розмаху§7.
+Each tree has a different style!	§7Кожне дерево має свій §5стиль§7!
+Cutting logs of a tree in the wrong	Якщо рубати колоди дерева в неправильному
+order will also reduce the amount of	порядку, кількість отриманих колод
+logs you obtain by half!	§7теж зменшиться §cвдвічі§7!
+As long as you participate in cutting	Якщо береш участь у зрубуванні
+down a tree, you will obtain rewards	дерева, отримуєш нагороди
+from a Tree Gift.	з дарунка дерева.
+■ {0} to get a Tree Gift.	§8 ■ {0} §7— щоб отримати §2дарунок дерева§7.
+Click to view Tree Gift loot tables!	Натисни, щоб переглянути таблиці дропу дарунків дерев!
+There are bushes throughout	По всій Галатеї
+Galatea that periodically grow	§7ростуть кущі, на яких час від часу з'являються
+Berries. Simply click the bushes to	§7ягоди. Просто §eнатискай §7на кущі, щоб
+collect them.	зібрати їх.
+You want to know exactly what is	Хочеш знати, що саме
+happening when you cut a Tree?	відбувається, коли рубаєш дерево?
+With this chat message you will see	У цьому повідомленні в чаті буде
+all the details you need to	все, щоб зрозуміти,
+understand if you are cutting trees	чи правильно ти рубаєш
+correctly!	дерева!
+Rewards will scale based on the size	Нагороди залежать від розміру
+of the Tree.	дерева.
+To begin a fusion you need to select	Щоб почати злиття, вибери
+Shard from your box.	§9осколок §7зі своєї скриньки.
+You'll then need to select other	Потім треба вибрати інший
+Shard to fuse them with.	§9осколок§7, з яким їх злити.
+Once done, you'll be given from {0} to	Після цього можна буде вибрати з {0}–
+{0} result shards to choose from!	{0} отриманих осколків!
+Fusion Box. You can enter the Shard	скриньці злиття. Можна ввести назву
+Name, ID, Family, or Attribute	осколка, ID, родину або атрибут
+Smart fusions pick the shards you	Розумні злиття вибирають осколки, які
+don't need to syphon anymore, and	§cбільше не треба §7поглинати, і
+automatically looks for NEW and	§7автоматично шукають §d§lНОВІ §7і
+useful shards you might want to	корисні осколки, які варто
+syphon.	поглинути.
+You have {0} Shards available for	§7У тебе {0} §7осколків для
+Smart Fusion!	розумного злиття!
+Not enough Shards!	Недостатньо осколків!
+fishing treasures.	рибальських скарбів.
+Combine the shard on the left and	Поєднай осколки ліворуч і
+the right to make a new one!	праворуч, щоб отримати новий!
+Allows you to change the biome at	Дає змогу змінити біом
+the targeted block on your private	§7у §aвибраному блоці §7на твоєму
+island to Jungle.	§7острові на §bджунглі§7.
+Safari Manager costs {0} less	§2Керівник сафарі §7коштує на {0} §7менше
+island will create a portal to Jungle	§7острові створить портал на §aОстрів
+Island for you to use whenever you	§aджунглів§7, яким можна користуватися,
+want!	коли захочеш!
+island will create a portal to Dark	§7острові створить портал у §aТемні
+Thicket for you to use whenever you	§aхащі§7, якими можна користуватися,
+island will create a portal to Spruce	§7острові створить портал у §aЯлиновий
+Woods for you to use whenever you	§aліс§7, яким можна користуватися,
+island will create a portal to Birch	§7острові створить портал у §aБерезовий
+Park for you to use whenever you	§aпарк§7, яким можна користуватися,
+island to Birch Forest.	§7острові на §bберезовий ліс§7.
+Right-click on any log on your island	ПКМ по будь-якій колоді на острові,
+to turn it into a {0} sided log!	щоб зробити її колодою з {0} боками!
+View all of the Farming Recipes that	§7Переглянь усі §aрецепти фермерства§7,
+View all of the Mining Recipes that	§7Переглянь усі §aрецепти копання§7,
+View all of the Combat Recipes that	§7Переглянь усі §aбойові рецепти§7,
+View all of the Fishing Recipes that	§7Переглянь усі §aрецепти риболовлі§7,
+View all of the Foraging Recipes that	§7Переглянь усі §aрецепти лісорубства§7,
+View all of the Enchanting Recipes	§7Переглянь усі §aрецепти зачарування
+View all of the Alchemy Recipes that	§7Переглянь усі §aрецепти алхімії§7,
+View all of the Carpentry Recipes	§7Переглянь усі §aрецепти теслярства
+View all of the Hunting Recipes that	§7Переглянь усі §aрецепти полювання§7,
+View all of the Slayer Recipes that	§7Переглянь усі §aрецепти вбивць§7,
+View all of the Special Recipes that	§7Переглянь усі §aособливі рецепти§7,
+you've unlocked!	які вже відкрито!
+that you've unlocked!	які вже відкрито!
+Foraging Wisdom Boost	Підсилення мудрості лісорубства
+✔ Travel to the Spruce Woods.	§a✔ §fВирушай у Ялиновий ліс.
+✔ Collect Spruce Logs.	§a✔ §fЗбери ялинові колоди.
+✖ Give Kelly Spruce Logs.	§c✖ §eВіддай Келлі ялинові колоди.
+Click to open the Tree Gifts guide!	Натисни, щоб відкрити довідник дарунків дерев!
+Initial Sweep: {0}	§6Початковий §2розмах§7: {0}
+Initial Logs: {0} Acacia Logs ({1} toughness)	§6Початково колод: {0} акацієвих §7(§6{1} міцності§7)
+Axe throw: {0} ({1} logs)	§eКидок сокири§7: {0} §7({1} колод)
+Final Logs: {0} Acacia Logs	§6Підсумок: {0} §6акацієвих колод
+✔ Collect Jungle Logs.	§a✔ §fЗбери тропічні колоди.
+✔ Give Molbert Jungle Logs.	§a✔ §fВіддай Кротберту тропічні колоди.
+Click to open the Heart of the Forest!	§eНатисни, щоб відкрити §aСерце Лісу§e!
+Click to open the Hunting Box!	Натисни, щоб відкрити мисливську скриньку!
+combat shard	бойовий осколок
+forest shard	лісовий осколок
+Click to view your Attribute Level	Натисни, щоб переглянути рівень атрибута
+To select a second Shard for your	Щоб вибрати другий осколок для
+fusion click on any available Shard	злиття, натисни на будь-який доступний осколок
+below!	нижче!
+together?	разом?
+Break a log	Зрубай колоду
+Sweep Details	Деталі розмаху
+■ Foraging Experience x100	§8 ■ §3Досвід лісорубства §8x100
+■ Foraging Experience x500	§8 ■ §3Досвід лісорубства §8x500
+■ Forest Whispers x20	§8 ■ §3Лісові шепоти §8x20
+■ Forest Whispers x40	§8 ■ §3Лісові шепоти §8x40
+■ Desert Whispers x75	§8 ■ §6Пустельні шепоти §8x75
+■ Desert Whispers x150	§8 ■ §6Пустельні шепоти §8x150
+{0} Lapis Zombie Shard	{0} §fОсколок лазуритового зомбі
+Click to slay!	Натисни, щоб розпочати полювання!
+Many of these pests don't seem to	Багатьох із них, схоже, вже
+exist anymore - looks like someone	не існує — видно, хтось
+did a good job!	добре попрацював!
+Applies the Toil reforge when	Накладає перековку «Працьовитий», якщо
+combined with an Axe.	поєднати із сокирою.
+{0} chance of dropping an Apple	{0} шансу, що випаде яблуко,
+when chopping logs.	коли рубаєш колоди.
+Attribute	§8Атрибут
+Stats from your equipped Attributes.	§8Стати від екіпірованих атрибутів.
+I feel like we'd be a lot richer if that were true!	Якби це було правдою, ми були б набагато багатші!
+Tree Hugger	Обіймач дерев
+Foraging minions work {0} faster	§7Лісорубні міньйони працюють на §a{0} §7швидше
+Tree Essence	Есенція дерева
+Gain a {0} chance to get exp from	§7Отримуєш §a{0} §7шансу на досвід
+breaking a log	§7за зрубану колоду
+Attack Speed and {0}  Strength for	§eшвидкості атаки§7 і §c{0}  сили§7 на
+Instantly sell all Wood derivatives in	§7Миттєво продати всі похідні деревини з
+Over the last {0} days, players paid	§fЗа останні {0} днів гравці платили
+If you choose to proceed with this	§7Якщо продовжиш цю дію,
+action, this warning will not show for	§7це попередження не з'являтиметься
+the next {0} minutes.	§7наступні {0} хвилин.
+Gains {0} Sweep and {1}	§7Дає §2{0} розмаху §7і §6{1}
+Foraging Fortune on Axe throws.	§6фортуни лісорубства §7під час кидків §2сокири§7.
+Starlyn's Favorite	Улюбленець Старлін
+Cutting Trees give {0} more points	§7Рубання §aдерев §7дає на §a{0} §7більше очок
+towards Starlyn Contests.	§7у §dконкурсах Старлін§7.
+on the  Crimson Isle.	§7на  §cБагряному острові§7.
+towards Zombies.	§7проти §2зомбі§7.
+towards Blazes.	§7проти §6іфритів§7.
+Holds items commonly found in	§7Вміщує предмети, які зазвичай трапляються
+various Events! Items you pickup go	§7на різних §eподіях§7! Підібрані предмети потрапляють
+Instantly sell all Oak derivatives in	§7Миттєво продати всі похідні дуба з
+Allows you to automatically walk up	§7Дає змогу автоматично підніматися
+the side of a single full block.	§7на один повний блок.
+Upgrade your Autostep Talisman with	§7Покращуй свій §fталісман автокроку
+a variety of bells and whistles, all in	§7всілякими примочками — все в
+Participate with the whole SkyBlock	§7Разом з усією спільнотою SkyBlock
+community to upgrade the village	§7покращуй село
+and more.	§7та багато іншого.
+Upgrade many items in SkyBlock	§7Покращуй багато предметів SkyBlock
+through special crafting	§7за допомогою особливих
+components.	§7компонентів для крафту.
+Are you so rich that you can't even	§7Монет так багато, що їх навіть
+store your coins?	§7нікуди покласти?
+Instantly sell all Dark Oak	§7Миттєво продати всі похідні темного дуба
+When applied to an Axe, grants {0}	§7Коли застосовано до §9сокири§7, дає §6{0}
+HOTF: chopping	§7СЛ: §aрубання
+Consumes Prismarine Shards in your	§7Витрачає §aпризмаринові осколки§7 з твого
+Inventory or Quiver which can harm	§eінвентарю§7 або §aсагайдака§7; вони ранять
+sea creatures and deal {0}	§7морських істот і завдають на §a{0}
+damage to Squids, Guardians and	§7більше шкоди §9кальмарам§7, §9вартовим §7і
+Elder Guardians.	§9древнім вартовим§7.
+Dropped rarely from Moonflower	§7Зрідка випадає з §bмісячної квітки

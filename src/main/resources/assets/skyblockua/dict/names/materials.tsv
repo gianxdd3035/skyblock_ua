@@ -1,0 +1,736 @@
+# Назви матеріалів: зачаровані предмети, руди, самоцвіти, культури, здобич мобів.
+
+Oak Log	Дубова колода
+Birch Log	Березова колода
+Spruce Log	Ялинова колода
+Jungle Log	Тропічна колода
+Acacia Log	Акацієва колода
+Dark Oak Log	Колода темного дуба
+Mangrove Log	Мангрова колода
+Fig Log	Інжирова колода
+Enchanted Oak Log	Зачарована дубова колода
+Enchanted Birch Log	Зачарована березова колода
+Enchanted Spruce Log	Зачарована ялинова колода
+Enchanted Jungle Log	Зачарована тропічна колода
+Enchanted Acacia Log	Зачарована акацієва колода
+Enchanted Dark Oak Log	Зачарована колода темного дуба
+Enchanted Mangrove Log	Зачарована мангрова колода
+Enchanted Fig Log	Зачарована інжирова колода
+Tender Wood	Ніжна деревина
+Enchanted Tender Wood	Зачарована ніжна деревина
+Cobblestone	Кругляк
+Stone	Камінь
+Coal	Вугілля
+Block of Coal	Блок вугілля
+Iron Ingot	Залізний злиток
+Gold Ingot	Золотий злиток
+Diamond	Алмаз
+Emerald	Смарагд
+Lapis Lazuli	Лазурит
+Redstone	Редстоун
+Redstone Dust	Редстоуновий пил
+Nether Quartz	Пекельний кварц
+Obsidian	Обсидіан
+Glowstone Dust	Світлокаменевий пил
+Glowstone	Світлокамінь
+Flint	Кремінь
+Gravel	Гравій
+Sand	Пісок
+Red Sand	Червоний пісок
+End Stone	Камінь Енду
+Netherrack	Пекельний камінь
+Ice	Лід
+Packed Ice	Щільний лід
+Snow Block	Сніговий блок
+Snowball	Сніжка
+Clay Ball	Грудка глини
+Mithril	Мітрил
+Titanium	Титан
+Hard Stone	Твердий камінь
+Glacite	Крижаніт
+Umber	Умбра
+Tungsten	Вольфрам
+Sulphur	Сірка
+Enchanted Cobblestone	Зачарований кругляк
+Enchanted Coal	Зачароване вугілля
+Enchanted Coal Block	Зачарований блок вугілля
+Enchanted Charcoal	Зачароване деревне вугілля
+Enchanted Iron Ingot	Зачарований залізний злиток
+Enchanted Iron Block	Зачарований залізний блок
+Enchanted Gold Ingot	Зачарований золотий злиток
+Enchanted Gold Block	Зачарований золотий блок
+Enchanted Diamond	Зачарований алмаз
+Enchanted Diamond Block	Зачарований алмазний блок
+Enchanted Emerald	Зачарований смарагд
+Enchanted Emerald Block	Зачарований смарагдовий блок
+Enchanted Lapis Lazuli	Зачарований лазурит
+Enchanted Lapis Lazuli Block	Зачарований блок лазуриту
+Enchanted Redstone Dust	Зачарований редстоуновий пил
+Enchanted Redstone Block	Зачарований блок редстоуну
+Enchanted Redstone Lamp	Зачарована редстоунова лампа
+Enchanted Nether Quartz	Зачарований пекельний кварц
+Enchanted Quartz Block	Зачарований кварцовий блок
+Enchanted Obsidian	Зачарований обсидіан
+Enchanted Glowstone Dust	Зачарований світлокаменевий пил
+Enchanted Glowstone	Зачарований світлокамінь
+Enchanted Flint	Зачарований кремінь
+Enchanted Sand	Зачарований пісок
+Enchanted Red Sand	Зачарований червоний пісок
+Enchanted Red Sand Cube	Зачарований куб червоного піску
+Enchanted End Stone	Зачарований камінь Енду
+Enchanted Netherrack	Зачарований пекельний камінь
+Enchanted Ice	Зачарований лід
+Enchanted Packed Ice	Зачарований щільний лід
+Enchanted Snow Block	Зачарований сніговий блок
+Enchanted Clay Ball	Зачарована грудка глини
+Enchanted Clay Block	Зачарований блок глини
+Enchanted Mithril	Зачарований мітрил
+Enchanted Titanium	Зачарований титан
+Enchanted Hard Stone	Зачарований твердий камінь
+Enchanted Glacite	Зачарований крижаніт
+Enchanted Umber	Зачарована умбра
+Enchanted Tungsten	Зачарований вольфрам
+Enchanted Sulphur	Зачарована сірка
+Enchanted Sulphur Cube	Зачарований сірчаний куб
+Enchanted Mycelium	Зачарований міцелій
+Enchanted Mycelium Cube	Зачарований куб міцелію
+Wheat	Пшениця
+Seeds	Насіння
+Carrot	Морква
+Potato	Картопля
+Baked Potato	Печена картопля
+Poisonous Potato	Отруйна картопля
+Pumpkin	Гарбуз
+Melon Slice	Скибка кавуна
+Melon	Кавун
+Sugar Cane	Цукрова тростина
+Cactus	Кактус
+Cocoa Beans	Какао-боби
+Nether Wart	Пекельний наріст
+Red Mushroom	Червоний гриб
+Brown Mushroom	Коричневий гриб
+Mycelium	Міцелій
+Hay Bale	Тюк сіна
+Bread	Хліб
+Sugar	Цукор
+Cookie	Печиво
+Cake	Торт
+Golden Carrot	Золота морква
+Golden Apple	Золоте яблуко
+Glistering Melon Slice	Блискуча скибка кавуна
+Sunflower	Соняшник
+Moonflower	Місячна квітка
+Wild Rose	Дика троянда
+Poppy	Мак
+Dandelion	Кульбаба
+Lily Pad	Латаття
+Enchanted Wheat	Зачарована пшениця
+Enchanted Hay Bale	Зачарований тюк сіна
+Enchanted Bread	Зачарований хліб
+Enchanted Seeds	Зачароване насіння
+Enchanted Carrot	Зачарована морква
+Enchanted Golden Carrot	Зачарована золота морква
+Enchanted Carrot on a Stick	Зачарована вудка з морквою
+Enchanted Potato	Зачарована картопля
+Enchanted Baked Potato	Зачарована печена картопля
+Enchanted Poisonous Potato	Зачарована отруйна картопля
+Enchanted Pumpkin	Зачарований гарбуз
+Enchanted Melon Slice	Зачарована скибка кавуна
+Enchanted Melon	Зачарований кавун
+Enchanted Glistering Melon Slice	Зачарована блискуча скибка кавуна
+Enchanted Sugar Cane	Зачарована цукрова тростина
+Enchanted Sugar	Зачарований цукор
+Enchanted Paper	Зачарований папір
+Enchanted Cactus Green	Зачарований зелений барвник
+Enchanted Cactus	Зачарований кактус
+Enchanted Cocoa Beans	Зачаровані какао-боби
+Enchanted Cookie	Зачароване печиво
+Enchanted Nether Wart	Зачарований пекельний наріст
+Enchanted Red Mushroom	Зачарований червоний гриб
+Enchanted Red Mushroom Block	Зачарований блок червоного гриба
+Enchanted Brown Mushroom	Зачарований коричневий гриб
+Enchanted Brown Mushroom Block	Зачарований блок коричневого гриба
+Enchanted Sunflower	Зачарований соняшник
+Enchanted Moonflower	Зачарована місячна квітка
+Enchanted Wild Rose	Зачарована дика троянда
+Enchanted Poppy	Зачарований мак
+Enchanted Dandelion	Зачарована кульбаба
+Enchanted Lily Pad	Зачароване латаття
+Enchanted Golden Apple	Зачароване золоте яблуко
+Enchanted Vampiric Melon	Зачарований вампірський кавун
+Raw Beef	Сира яловичина
+Raw Chicken	Сира курятина
+Raw Porkchop	Сира свинина
+Cooked Porkchop	Смажена свинина
+Raw Mutton	Сира баранина
+Cooked Mutton	Смажена баранина
+Raw Rabbit	Сира крольчатина
+Cooked Rabbit	Смажена крольчатина
+Leather	Шкіра
+Feather	Перо
+Egg	Яйце
+Rabbit Foot	Кроляча лапка
+Rabbit Hide	Кроляча шкурка
+Wool	Вовна
+String	Нитка
+Spider Eye	Павуче око
+Fermented Spider Eye	Ферментоване павуче око
+Bone	Кістка
+Bone Meal	Кісткове борошно
+Rotten Flesh	Гниле м'ясо
+Gunpowder	Порох
+Slimeball	Слизова кулька
+Ender Pearl	Перлина Енду
+Eye of Ender	Око Енду
+Blaze Powder	Порошок іфрита
+Magma Cream	Магмовий крем
+Ghast Tear	Сльоза ґаста
+Enchanted Raw Beef	Зачарована сира яловичина
+Enchanted Raw Chicken	Зачарована сира курятина
+Enchanted Egg	Зачароване яйце
+Enchanted Cake	Зачарований торт
+Enchanted Raw Porkchop	Зачарована сира свинина
+Enchanted Cooked Porkchop	Зачарована смажена свинина
+Enchanted Raw Mutton	Зачарована сира баранина
+Enchanted Cooked Mutton	Зачарована смажена баранина
+Enchanted Raw Rabbit	Зачарована сира крольчатина
+Enchanted Cooked Rabbit	Зачарована смажена крольчатина
+Enchanted Leather	Зачарована шкіра
+Enchanted Feather	Зачароване перо
+Enchanted Rabbit Foot	Зачарована кроляча лапка
+Enchanted Rabbit Hide	Зачарована кроляча шкурка
+Enchanted Wool	Зачарована вовна
+Enchanted String	Зачарована нитка
+Enchanted Spider Eye	Зачароване павуче око
+Enchanted Fermented Spider Eye	Зачароване ферментоване павуче око
+Enchanted Bone	Зачарована кістка
+Enchanted Bone Block	Зачарований кістяний блок
+Enchanted Bone Meal	Зачароване кісткове борошно
+Enchanted Rotten Flesh	Зачароване гниле м'ясо
+Enchanted Gunpowder	Зачарований порох
+Enchanted Firework Rocket	Зачарований феєрверк
+Enchanted Slimeball	Зачарована слизова кулька
+Enchanted Slime Block	Зачарований блок слизу
+Enchanted Ender Pearl	Зачарована перлина Енду
+Enchanted Eye of Ender	Зачароване око Енду
+Enchanted Blaze Powder	Зачарований порошок іфрита
+Enchanted Magma Cream	Зачарований магмовий крем
+Enchanted Ghast Tear	Зачарована сльоза ґаста
+Enchanted Ancient Claw	Зачарований стародавній кіготь
+Raw Cod	Сира тріска
+Cooked Cod	Смажена тріска
+Raw Salmon	Сирий лосось
+Cooked Salmon	Смажений лосось
+Pufferfish	Риба-фугу
+Tropical Fish	Тропічна риба
+Ink Sac	Чорнильний мішечок
+Prismarine Crystals	Кристали призмарину
+Sponge	Губка
+Wet Sponge	Мокра губка
+Clownfish	Риба-клоун
+Shark Fin	Акулячий плавець
+Enchanted Raw Cod	Зачарована сира тріска
+Enchanted Cooked Cod	Зачарована смажена тріска
+Enchanted Raw Salmon	Зачарований сирий лосось
+Enchanted Cooked Salmon	Зачарований смажений лосось
+Enchanted Pufferfish	Зачарована риба-фугу
+Enchanted Tropical Fish	Зачарована тропічна риба
+Enchanted Ink Sac	Зачарований чорнильний мішечок
+Enchanted Prismarine Crystals	Зачаровані кристали призмарину
+Enchanted Sponge	Зачарована губка
+Enchanted Wet Sponge	Зачарована мокра губка
+Enchanted Shark Fin	Зачарований акулячий плавець
+Book	Книга
+Enchanted Book	Зачарована книга
+Enchanted Book Bundle	Набір зачарованих книг
+Enchanted Bookshelf	Зачарована книжкова полиця
+Enchanted Clock	Зачарований годинник
+Enchanted Hopper	Зачарована воронка
+Enchanted Lava Bucket	Зачароване відро лави
+Enchanted Honeycomb	Зачарований стільник
+Enchanted Honeycomb Block	Зачарований блок стільників
+Paper	Папір
+Charcoal	Деревне вугілля
+Lava Bucket	Відро лави
+Water Bucket	Відро води
+Bucket	Відро
+Hopper	Воронка
+Firework Rocket	Феєрверк
+Clock	Годинник
+Compass	Компас
+Bookshelf	Книжкова полиця
+Honeycomb	Стільник
+Arrow	Стріла
+Stick	Палиця
+Bowl	Миска
+Torch	Смолоскип
+Chest	Скриня
+Crafting Table	Верстак
+Furnace	Піч
+Anvil	Ковадло
+Wisp Upgrade Stone	Камінь покращення Віспа	m
+Bamboo	Бамбук	m
+Oil Barrel	Бочка олії	f
+Perfect Chisel	Ідеальне долото	n
+Tungsten Key	Вольфрамовий ключ	m
+Umber Key	Умбровий ключ	m
+Synthetic Heart	Синтетичне серце	n
+Suspicious Scrap	Підозрілий уламок	m
+Deep Root	Глибокий корінь	m
+Glacite Jewel	Крижанітова коштовність	f
+Tarantula Silk	Шовк тарантула	m
+Spider Catalyst	Павучий каталізатор	m
+Tarantula Catalyst	Каталізатор тарантула	m
+Wolf Tooth	Вовчий зуб	m
+Golden Tooth	Золотий зуб	m
+Null Atom	Нуль-атом	m
+Raw Soulflow	Сирий потік душ	m
+Primordial Eye	Первісне око	n
+Warden Heart	Серце вартового	n
+Wood Singularity	Деревна сингулярність	f
+End Stone Idol	Ідол з ендерняку	m
+Vibrant Coral	Яскравий корал	m
+Gold Magmafish	Золота магмова риба	f
+Diamond Magmafish	Діамантова магмова риба	f
+Fried Feather	Смажене перо	n
+Carrot Bait	Морквяна наживка	f
+Ice Bait	Крижана наживка	f
+Scorched Power Crystal	Обпалений кристал сили	m
+Enchanted Turbo Gourd	Зачарований турбогарбуз	m
+Egg Finder	Шукач яєць	m
+Locust Larva	Личинка сарани	f
+Melon Juice	Кавуновий сік	m
+Cane Knot	Вузол очерету	m
+Black Diamond	Чорний діамант	m
+Divan Fragment	Фрагмент Дівана	m
+Umber Plate	Умброва пластина	f
+Tungsten Plate	Вольфрамова пластина	f
+Glacite Amalgamation	Крижанітова амальгама	f
+Perfect Plate	Ідеальна пластина	f
+Footprint Fossil	Скам'янілий слід	m
+Webbed Fossil	Павутинна скам'янілість	f
+Ugly Fossil	Потворна скам'янілість	f
+Tusk Fossil	Скам'янілий бивень	m
+Spine Fossil	Скам'янілий хребет	m
+Clubbed Fossil	Булавоподібна скам'янілість	f
+Claw Fossil	Скам'янілий кіготь	m
+Helix Fossil	Спіральна скам'янілість	f
+Old Leather Boot	Старий шкіряний чобіт	m
+Torn Cloth	Порвана тканина	f
+Sublime Silk	Чудовий шовк	m
+Gold Lotus	Золотий лотос	m
+Diamond Lotus	Діамантовий лотос	m
+Glowing Mushroom	Світний гриб	m
+Hunk of Ice	Брила льоду	f
+Hunk of Blue Ice	Брила синього льоду	f
+Magma Core	Магмове ядро	n
+Half-Eaten Mushroom	Надгризений гриб	m
+Ink Splat	Чорнильна пляма	f
+Enchanted Vinesap	Зачарований лозовий сік	m
+Enchanted Sea Lumies	Зачаровані морські світляки	p
+Enchanted Ruby Veilshroom	Зачарований рубіновий вуалегриб	m
+Enchanted Helix Log	Зачарована колода гелікса	f
+Perfectly-Cut Fuel Tank	Ідеально вирізаний паливний бак	m
+Fuel Canister	Каністра пального	f
+Gemstone Mixture	Самоцвітна суміш	f
+Mithril Plate	Мітрилова пластина	f
+Golden Plate	Золота пластина	f
+Revenant Flesh	Плоть мерлеця	f
+Revenant Viscera	Нутрощі мерлеця	p
+Undead Catalyst	Каталізатор нежиті	m
+Revenant Catalyst	Каталізатор мерлеця	m
+Weak Wolf Catalyst	Слабкий вовчий каталізатор	m
+Red Claw Egg	Яйце червоного пазура	n
+Foul Flesh	Гниле м'ясо	n
+Crystallized Heart	Кристалізоване серце	n
+Revived Heart	Воскресле серце	n
+Small Gemstone Sack	Малий мішок самоцвітів	m
+Medium Gemstone Sack	Середній мішок самоцвітів	m
+Large Gemstone Sack	Великий мішок самоцвітів	m
+Diamond Bonzo Head	Діамантова голова Бонзо	f
+Diamond Scarf Head	Діамантова голова Скарфа	f
+Diamond Professor Head	Діамантова голова Професора	f
+Diamond Thorn Head	Діамантова голова Торна	f
+Diamond Livid Head	Діамантова голова Лівіда	f
+Diamond Sadan Head	Діамантова голова Садана	f
+Diamond Necron Head	Діамантова голова Некрона	f
+Wheat & Seeds	Пшениця й насіння	f
+Chicken & Feather	Курятина й пір'я	f
+Mutton & Wool	Баранина й вовна	f
+Leather & Beef	Шкіра й яловичина	f
+Flint & Gravel	Кремінь і гравій	m
+Chorus Fruit	Плід хорусу	m
+Jungle Heart	Серце джунглів	n
+"Fragranced" Brown Mushroom "Paste"	«Ароматизована» паста з коричневих грибів	f
+Stoplight Petal	Пелюстка-світлофор	f
+Hype Diamond (Right Click)	Хайп-діамант (ПКМ)	m
+Tarantula Fang	Ікло тарантула	n
+Ember Fragment	Фрагмент жару	m
+Wisp's Ice-Flavored Water I Splash Potion	Вибухове зілля «Крижана вода Віспа I»	n
+Iron	Залізо	n
+Gold	Золото	n
+Snow	Сніг	m
+Quartz	Кварц	m
+Gold Essence	Золота есенція	f
+Diamond Essence	Діамантова есенція	f
+Crimson Essence	Багряна есенція	f
+Undead Essence	Есенція нежиті	f
+Wither Essence	Есенція візера	f
+Dragon Essence	Драконяча есенція	f
+Spider Essence	Павуча есенція	f
+Ice Essence	Крижана есенція	f
+Forest Essence	Есенція лісу	f
+Enriched Kuudra Chunk	Збагачений шматок Куудри	m
+Lapis Crystal	Лазуритовий кристал	m
+Gleaming Crystal	Мерехтливий кристал	m
+Pure Mithril	Чистий мітрил	m
+Precious Pearl	Дорогоцінна перлина	f
+Glacite Chunk	Шматок крижаніту	m
+Obsidian Tablet	Обсидіанова табличка	f
+End Stone Shulker	Шалкер з ендерняку	m
+Beating Heart	Серце, що б'ється	n
+Recluse Fang	Ікло затворника	n
+Spooky Fragment	Моторошний фрагмент	m
+Dragon Claw	Кіготь дракона	m
+Dragon Scale	Луска дракона	f
+Dragon Horn	Ріг дракона	m
+Young Dragon Fragment	Фрагмент Молодого Дракона	m
+Old Dragon Fragment	Фрагмент Старого Дракона	m
+Strong Dragon Fragment	Фрагмент Сильного Дракона	m
+Wise Dragon Fragment	Фрагмент Мудрого Дракона	m
+Unstable Dragon Fragment	Фрагмент Нестабільного Дракона	m
+Protector Dragon Fragment	Фрагмент Дракона-Захисника	m
+Superior Dragon Fragment	Фрагмент Вищого Дракона	m
+Holy Dragon Fragment	Фрагмент Святого Дракона	m
+Spider Egg Mixin	Міксин «Павуче яйце»	m
+Reaper Gem	Самоцвіт жнеця	m
+Absolute Ender Pearl	Абсолютна ендер-перлина	f
+Bridge Egg	Яйце-міст	n
+Diamond Froggles	Діамантові жабоокуляри	p
+Diamond Spreading	Діамантове поширення	n
+Farm Crystal	Фермерський кристал	m
+Mushroom Biome Stick	Паличка грибного біому	f
+Mangrove Gem	Мангровий самоцвіт	m
+Meteor Chunk	Шматок метеорита	m
+Mutant Nether Wart	Мутантний пекельний наріст	m
+Mycelium Dust	Міцелієвий пил	m
+Nearly-Whole Carrot	Майже ціла морква	f
+Nether Wart Island	Острів пекельного наросту	m
+Super Enchanted Egg	Суперзачароване яйце	n
+Omega Enchanted Egg	Омега-зачароване яйце	n
+Searing Stone	Пекучий камінь	m
+Silent Pearl	Тиха перлина	f
+Silver Fang	Срібне ікло	n
+Travel Scroll to the Gold Mine	Сувій подорожі до Золотої шахти	m
+Whipped Magma Cream	Збитий магмовий крем	m
+Wither Blood	Кров візера	f
+Spirit Stone	Камінь духа	m
+Sulphur Skitter	Сірчаний бігунець	m
+Slimey Slime	Слизький слиз	m
+Blood God Sigil	Печатка бога крові	f
+Blue Goblin Egg	Синє гоблінове яйце	n
+Green Goblin Egg	Зелене гоблінове яйце	n
+Red Goblin Egg	Червоне гоблінове яйце	n
+Yellow Goblin Egg	Жовте гоблінове яйце	n
+Goblin Egg	Гоблінове яйце	n
+Bonzo Fragment	Фрагмент Бонзо	m
+Scarf Fragment	Фрагмент Скарфа	m
+Thorn Fragment	Фрагмент Торна	m
+Livid Fragment	Фрагмент Лівіда	m
+Burning Eye	Палаюче око	n
+Burning Kuudra Core	Палаюче ядро Куудри	n
+Cactus Green	Кактусовий зелений	m
+Compact Ooze	Компактний мул	m
+Concentrated Stone	Концентрований камінь	m
+Corrupted Fragment	Зіпсований фрагмент	m
+Cup of Blood	Чаша крові	f
+Fel Pearl	Перлина Фел	f
+Flaming Heart	Палаюче серце	n
+Forbidden Fruit	Заборонений плід	m
+Gazing Pearl	Споглядальна перлина	f
+Giant Sloth Claw	Гігантський кіготь лінивця	m
+Large Sloth Claw	Великий кіготь лінивця	m
+Medium Sloth Claw	Середній кіготь лінивця	m
+Small Sloth Claw	Малий кіготь лінивця	m
+Glacite-Plated Chisel	Долото з крижанітовим покриттям	n
+Glowstone Distillate	Світлокаменевий дистилят	m
+Healing Tissue	Лікувальна тканина	f
+Heavy Pearl	Важка перлина	f
+Horn of Taurus	Ріг Тельця	m
+Kismet Feather	Перо кисмету	n
+L.A.S.R.'s Eye	Око Л.А.З.Е.Р.а	n
+Lava Shell	Лавова мушля	f
+Leather Cloth	Шкіряна тканина	f
+Lumino Fiber	Люмінові волокна	p
+Magma Chunk	Шматок магми	m
+Magma Cream Distillate	Дистилят магмового крему	m
+Manticore Claw	Кіготь мантикори	m
+Mimic Fragment	Фрагмент Міміка	m
+Moogma Pelt	Шкура Мугми	f
+Nether Wart Distillate	Дистилят пекельного наросту	m
+Netherrack-Looking Sunshade	Сонцезахисні окуляри під незерак	p
+Pyroclastic Scale	Пірокластична луска	f
+Quick Claw	Швидкий кіготь	m
+Rekindled Ember Fragment	Фрагмент розпаленої жарини	m
+Ritual Residue	Залишки ритуалу	p
+Shimmering Wool	Мерехтлива вовна	f
+SkyBlock Gems	Геми SkyBlock	p
+Spectre Dust	Примарний пил	m
+Spell Soot	Чарівна сажа	f
+Sulphuric Coal	Сірчане вугілля	n
+Thunder Fragment	Фрагмент Грому	m
+Travel Scroll to Mushroom Island	Сувій подорожі на Грибний острів	m
+White Wool	Біла вовна	f
+Wither Catalyst	Каталізатор візера	m
+Wolf Paw	Вовча лапа	f
+Scare Fragment	Фрагмент страху	m
+Moonlight Crystal	Кристал місячного світла	m
+Odger's Diamond Tooth	Діамантовий зуб Оджера	m
+Shark Tooth Heirloom	Реліквія з акулячим зубом	f
+Sunshine Crystal	Кристал сонячного світла	m
+Chocolate Egg	Шоколадне яйце	n
+Chocolate Breakfast Egg	Шоколадне яйце до сніданку	n
+Chocolate Lunch Egg	Шоколадне яйце до обіду	n
+Chocolate Dinner Egg	Шоколадне яйце до вечері	n
+Chocolate Supper Egg	Шоколадне яйце до пізньої вечері	n
+Chocolate Déjeuner Egg	Шоколадне яйце до ланчу	n
+Chocolate Brunch Egg	Шоколадне яйце до бранчу	n
+Hitman Egg	Яйце кілера	n
+Oak Planks	Дубові дошки	p
+Spruce Planks	Ялинові дошки	p
+Birch Planks	Березові дошки	p
+Jungle Planks	Тропічні дошки	p
+Dark Oak Planks	Дошки темного дуба	p
+Acacia Planks	Акацієві дошки	p
+Wooden Pressure Plate	Дерев'яна натискна плита	f
+Cobblestone Wall	Кругляковий мур	m
+Cobblestone Stairs	Круглякові сходи	p
+Cobblestone Slab	Круглякова плита	f
+Soul Sand	Пісок душ	m
+Gold Ore	Золота руда	f
+Fuel	Паливо	n
+Amber Crystal	Бурштиновий кристал	m
+Small Honey Dipper	Мала медова ложка	f
+Medium Honey Dipper	Середня медова ложка	f
+Large Honey Dipper	Велика медова ложка	f
+Giant Honey Dipper	Гігантська медова ложка	f
+Basket of Seeds	Кошик насіння	m
+Nether Wart Basket	Кошик пекельного наросту	m
+Box of Seeds	Скринька насіння	f
+Enchanted Lush Berberis	Зачарований буйний барбарис	m
+Blood God Crest	Герб Бога крові	m
+Day Crystal	Денний кристал	m
+Night Crystal	Нічний кристал	m
+Flint Arrow	Кремінна стріла	f
+Ultimate Carrot Candy	Найкраща морквяна цукерка	f
+Superb Carrot Candy	Чудова морквяна цукерка	f
+Great Carrot Candy	Добра морквяна цукерка	f
+Simple Carrot Candy	Проста морквяна цукерка	f
+Poignant Carrot Bait	Зворушлива морквяна наживка	f
+Carrot-Colored Vinyl Set	Набір вінілу морквяного кольору	m
+Odger's Bronze Tooth	Бронзовий зуб Оджера	m
+Winter Fragment	Зимовий уламок	m
+Turing Sugar Cane Cutter Mk. I	Різак очерету Тюрінга Mk. I	m
+Newton Nether Wart Cutter Mk. I	Різак пекельного наросту Ньютона Mk. I	m
+Turing Sugar Cane Cutter Mk. II	Різак очерету Тюрінга Mk. II	m
+Turing Sugar Cane Cutter Mk. III	Різак очерету Тюрінга Mk. III	m
+Newton Nether Wart Cutter Mk. II	Різак пекельного наросту Ньютона Mk. II	m
+Newton Nether Wart Cutter Mk. III	Різак пекельного наросту Ньютона Mk. III	m
+Bone Reaver	Кістяний жнець	m
+Mithril Lantern	Мітриловий ліхтар	m
+Carrot Zest	Морквяна цедра	f
+Stone Platform	Кам'яна платформа	f
+Hardened Wood	Загартована деревина	f
+Moil Log	Колода трудяги	f
+Rare Diamond	Рідкісний алмаз	m
+Large Mithril Grubber	Великий мітриловий хробак	m
+Medium Mithril Grubber	Середній мітриловий хробак	m
+Bloated Mithril Grubber	Роздутий мітриловий хробак	m
+Mithril Powder	Мітриловий пил	m
+Gemstone Powder	Самоцвітний пил	m
+Glacite Powder	Крижанітовий пил	m
+Hot Potato Book	Книга «Гаряча картопля»	f
+Blessed Fruit	Благословенний плід	m
+Zombie's Heart	Серце зомбі	n
+Brown Mushroom Block	Блок коричневого гриба	m
+Red Mushroom Block	Блок червоного гриба	m
+Arachne's Fang	Ікло Арахни	n
+Rotting Branch	Гнила гілка	f
+Glacial Fragment	Льодовиковий фрагмент	m
+Ancient Claw	Стародавній кіготь	m
+Fuel Gabagool	Паливний габагул	m
+Sunflower Oil	Соняшникова олія	f
+Tungsten Regulator	Вольфрамовий регулятор	m
+Catalyst	Каталізатор	m
+Hyper Catalyst	Гіперкаталізатор	m
+Hyper Catalyst Upgrade	Покращення «Гіперкаталізатор»	n
+Crystal Fragment	Кришталевий фрагмент	m
+Inferno Fuel Block	Блок пекельного палива	m
+Berberis Fuel Injector	Барбарисовий паливний інжектор	m
+Mithril Crystal	Мітриловий кристал	m
+Sapphire Crystal	Сапфіровий кристал	m
+Jade Crystal	Нефритовий кристал	m
+Topaz Crystal	Топазовий кристал	m
+Amethyst Crystal	Аметистовий кристал	m
+Ruby Crystal	Рубіновий кристал	m
+Portal to the Gold Mine	Портал до Золотої копальні	m
+Portal to Mushroom Island	Портал на Грибний острів	m
+Mantid Claw	Кіготь богомола	m
+Diamond Atom	Алмазний атом	m
+Magical Mushroom Soup	Чарівний грибний суп	m
+Mystical Mushroom Soup	Містичний грибний суп	m
+Blood Key	Кривавий ключ	m
+Blessing of Stone	Благословення каменю	n
+Fuming Potato Book	Книга «Димна картопля»	f
+Precursor Gear	Шестерня Предтеч	f
+Turbo-Potato I Book	Книга «Турбо-картопля I»	f
+Turbo-Carrot I Book	Книга «Турбо-морква I»	f
+Rough Ruby Gemstone	Необроблений рубіновий самоцвіт	m
+Rough Amethyst Gemstone	Необроблений аметистовий самоцвіт	m
+Rough Jade Gemstone	Необроблений нефритовий самоцвіт	m
+Rough Sapphire Gemstone	Необроблений сапфіровий самоцвіт	m
+Rough Amber Gemstone	Необроблений бурштиновий самоцвіт	m
+Rough Topaz Gemstone	Необроблений топазовий самоцвіт	m
+Rough Jasper Gemstone	Необроблений яшмовий самоцвіт	m
+Rough Opal Gemstone	Необроблений опаловий самоцвіт	m
+Rough Onyx Gemstone	Необроблений оніксовий самоцвіт	m
+Rough Citrine Gemstone	Необроблений цитриновий самоцвіт	m
+Rough Aquamarine Gemstone	Необроблений аквамариновий самоцвіт	m
+Rough Peridot Gemstone	Необроблений перидотовий самоцвіт	m
+Flawed Ruby Gemstone	Надщерблений рубіновий самоцвіт	m
+Flawed Amethyst Gemstone	Надщерблений аметистовий самоцвіт	m
+Flawed Jade Gemstone	Надщерблений нефритовий самоцвіт	m
+Flawed Sapphire Gemstone	Надщерблений сапфіровий самоцвіт	m
+Flawed Amber Gemstone	Надщерблений бурштиновий самоцвіт	m
+Flawed Topaz Gemstone	Надщерблений топазовий самоцвіт	m
+Flawed Jasper Gemstone	Надщерблений яшмовий самоцвіт	m
+Flawed Opal Gemstone	Надщерблений опаловий самоцвіт	m
+Fine Opal Gemstone	Якісний опаловий самоцвіт	m
+Flawed Onyx Gemstone	Надщерблений оніксовий самоцвіт	m
+Flawed Citrine Gemstone	Надщерблений цитриновий самоцвіт	m
+Flawed Aquamarine Gemstone	Надщерблений аквамариновий самоцвіт	m
+Flawed Peridot Gemstone	Надщерблений перидотовий самоцвіт	m
+Fine Ruby Gemstone	Якісний рубіновий самоцвіт	m
+Fine Amethyst Gemstone	Якісний аметистовий самоцвіт	m
+Fine Jade Gemstone	Якісний нефритовий самоцвіт	m
+Fine Sapphire Gemstone	Якісний сапфіровий самоцвіт	m
+Fine Amber Gemstone	Якісний бурштиновий самоцвіт	m
+Fine Topaz Gemstone	Якісний топазовий самоцвіт	m
+Fine Jasper Gemstone	Якісний яшмовий самоцвіт	m
+Fine Onyx Gemstone	Якісний оніксовий самоцвіт	m
+Fine Citrine Gemstone	Якісний цитриновий самоцвіт	m
+Fine Aquamarine Gemstone	Якісний аквамариновий самоцвіт	m
+Fine Peridot Gemstone	Якісний перидотовий самоцвіт	m
+Flawless Ruby Gemstone	Бездоганний рубіновий самоцвіт	m
+Flawless Amethyst Gemstone	Бездоганний аметистовий самоцвіт	m
+Flawless Jade Gemstone	Бездоганний нефритовий самоцвіт	m
+Flawless Sapphire Gemstone	Бездоганний сапфіровий самоцвіт	m
+Flawless Amber Gemstone	Бездоганний бурштиновий самоцвіт	m
+Flawless Topaz Gemstone	Бездоганний топазовий самоцвіт	m
+Flawless Jasper Gemstone	Бездоганний яшмовий самоцвіт	m
+Flawless Opal Gemstone	Бездоганний опаловий самоцвіт	m
+Flawless Onyx Gemstone	Бездоганний оніксовий самоцвіт	m
+Flawless Citrine Gemstone	Бездоганний цитриновий самоцвіт	m
+Flawless Aquamarine Gemstone	Бездоганний аквамариновий самоцвіт	m
+Flawless Peridot Gemstone	Бездоганний перидотовий самоцвіт	m
+Perfect Ruby Gemstone	Досконалий рубіновий самоцвіт	m
+Perfect Amethyst Gemstone	Досконалий аметистовий самоцвіт	m
+Perfect Jade Gemstone	Досконалий нефритовий самоцвіт	m
+Perfect Sapphire Gemstone	Досконалий сапфіровий самоцвіт	m
+Perfect Amber Gemstone	Досконалий бурштиновий самоцвіт	m
+Perfect Topaz Gemstone	Досконалий топазовий самоцвіт	m
+Perfect Jasper Gemstone	Досконалий яшмовий самоцвіт	m
+Perfect Opal Gemstone	Досконалий опаловий самоцвіт	m
+Perfect Onyx Gemstone	Досконалий оніксовий самоцвіт	m
+Perfect Citrine Gemstone	Досконалий цитриновий самоцвіт	m
+Perfect Aquamarine Gemstone	Досконалий аквамариновий самоцвіт	m
+Perfect Peridot Gemstone	Досконалий перидотовий самоцвіт	m
+Ruby Gemstone Block	Блок: рубіновий самоцвіт	m
+Amethyst Gemstone Block	Блок: аметистовий самоцвіт	m
+Jade Gemstone Block	Блок: нефритовий самоцвіт	m
+Sapphire Gemstone Block	Блок: сапфіровий самоцвіт	m
+Amber Gemstone Block	Блок: бурштиновий самоцвіт	m
+Topaz Gemstone Block	Блок: топазовий самоцвіт	m
+Jasper Gemstone Block	Блок: яшмовий самоцвіт	m
+Opal Gemstone Block	Блок: опаловий самоцвіт	m
+Onyx Gemstone Block	Блок: оніксовий самоцвіт	m
+Citrine Gemstone Block	Блок: цитриновий самоцвіт	m
+Aquamarine Gemstone Block	Блок: аквамариновий самоцвіт	m
+Peridot Gemstone Block	Блок: перидотовий самоцвіт	m
+Summoning Eye	Око призову	n
+Ender Crystal	Кристал Енду	m
+Honey Jar	Банка меду	f
+Enchanted Golden Hopper	Зачарована золота лійка	f
+Redstone Repulsor	Редстоуновий відштовхувач	m
+Redstone Piglin	Редстоуновий піглін	m
+Ore Laser	Рудний лазер	m
+Diamond Flesh	Алмазна плоть	f
+Diamond Scales	Алмазна луска	f
+Bottle of Sand	Пляшка піску	f
+Copper Ingot	Мідний злиток	m
+Enchanted Copper Ingot	Зачарований мідний злиток	m
+Enchanted Copper Block	Зачарований мідний блок	m
+Iron Golem	Залізний голем	m
+Gold Golem	Золотий голем	m
+Raw Copper	Необроблена мідь	f
+Copper Ore	Мідна руда	f
+Pure Coal	Чисте вугілля	n
+Pure Iron	Чисте залізо	n
+Pure Gold	Чисте золото	n
+Pure Emerald	Чистий смарагд	m
+Pure Diamond	Чистий алмаз	m
+Pure Redstone	Чистий редстоун	m
+Pure Quartz	Чистий кварц	m
+Gunpowder Mines Legacy Disc	Застарілий диск «Порохові шахти»	m
+Packmaster Fragment	Фрагмент ватажка	m
+Slayer Fragment	Фрагмент вбивці	m
+Slayer Fragments	Фрагменти вбивці	p
+Blood Injector	Кривавий інжектор	m
+Strong Wolf Catalyst	Сильний вовчий каталізатор	m
+Hydra Heart	Серце гідри	n
+Glistening Scale	Блискуча луска	f
+Enchanted Clay	Зачарована глина	f
+Fine Flour	Тонке борошно	n
+Tasty Mithril	Смачний мітрил	m
+Arachne Fragment	Фрагмент Арахни	m
+Turbo-Cane I Book	Книга «Турбо-тростина I»	f
+Turbo-Melon I Book	Книга «Турбо-кавун I»	f
+Salted Sunflower Seeds	Солоне соняшникове насіння	n
+Cactus Flower	Квітка кактуса	f
+Chilled Pristine Potato	Охолоджена бездоганна картопля	f
+Flint Arrows	Кремінні стріли	p
+Block of Iron	Залізний блок	m
+Weapons & Gear	Зброя та спорядження	f
+Iron Golem Pet	Улюбленець «Залізний голем»	m
+Gold Golem Pet	Улюбленець «Золотий голем»	m
+Small Iron Engine	Малий залізний двигун	m
+Medium Iron Engine	Середній залізний двигун	m
+Large Iron Engine	Великий залізний двигун	m
+Giant Iron Engine	Велетенський залізний двигун	m
+Iron Trapdoor	Залізний люк	m
+Heavy Weighted Pressure Plate	Важка натискна плита	f
+Iron Bars	Залізні ґрати	p
+Iron Door	Залізні двері	p
+Hearty Blueprint Scrap	Ситний клапоть креслення	m
+Ripped Blueprint Scrap	Розірваний клапоть креслення	m
+Fool's Blueprint Scrap	Блазнів клапоть креслення	m
+Voided Blueprint Scrap	Спустошений клапоть креслення	m
+Feline Blueprint Scrap	Котячий клапоть креслення	m
+Resonating Blueprint Scrap	Резонансний клапоть креслення	m
+Timed Blueprint Scrap	Таймерний клапоть креслення	m
+Leafy Blueprint Scrap	Листяний клапоть креслення	m
+Hidden Blueprint Scrap	Прихований клапоть креслення	m
+Gold Golem Pet Blueprint	Креслення улюбленця «Золотий голем»	n
+Inferno Fuel Blocks	Паливні блоки Інферно	p
+Kuudra Chunk	Шматок Куудри	m
+Meaty Kuudra Chunk	М'ясистий шматок Куудри	m
+Hardened Kuudra Chunk	Затверділий шматок Куудри	m
+Travel Scroll to the Crystal Nucleus	Сувій подорожі до Кристалічного ядра	m
+Dust the Fish	Риба Пил	f
+Mithril Equipment	Мітрилове спорядження	n
+Titanium Equipment	Титанове спорядження	n
+Gemstone Equipment	Самоцвітне спорядження	n
+Titanium Lantern	Титановий ліхтар	m
+Glacite Lantern	Крижанітовий ліхтар	m
+Frosty the Snow Blaster	Сніговий бластер «Морозко»	m
+Bag of Gold	Мішечок золота	m

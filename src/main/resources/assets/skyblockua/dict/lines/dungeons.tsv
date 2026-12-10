@@ -1,0 +1,535 @@
+# Підземелля: Катакомби, класи, поверхи, боси підземель.
+
+# --- Чат ---
+{0}x Forest Essence	{0}x есенції лісу
+Your Implosion hit {0} enemies for {1} damage.	Твоя Імплозія влучила в {0} ворогів і завдала {1} шкоди.
+Your Implosion hit {0} enemy for {1} damage.	Твоя Імплозія влучила в {0} ворога й завдала {1} шкоди.
+A Crypt Wither Skull exploded, hitting you for {0} damage.	Візер-череп склепу вибухнув і завдав тобі {0} шкоди.
+{0} Catacombs Experience	{0} досвіду Катакомб
+{0} Tank Experience (Team Bonus)	{0} досвіду танка (командний бонус)
+{0} Berserk Experience (Team Bonus)	{0} досвіду берсерка (командний бонус)
+{0} Healer Experience (Team Bonus)	{0} досвіду цілителя (командний бонус)
+{0} Mage Experience (Team Bonus)	{0} досвіду мага (командний бонус)
+{0} Archer Experience (Team Bonus)	{0} досвіду лучника (командний бонус)
+A Blessing of Life was picked up!	Підібрано Благословення життя!
+A Blessing of Power was picked up!	Підібрано Благословення сили!
+A Blessing of Wisdom was picked up!	Підібрано Благословення мудрості!
+A Blessing of Stone was picked up!	Підібрано Благословення каменю!
+A Blessing of Time was picked up!	Підібрано Благословення часу!
+You can no longer consume or splash any potions during the remainder of this Dungeon run!	До кінця цього забігу в підземелля не можна пити чи розбризкувати зілля!
+DUNGEON BUFF!	БАФФ ПІДЗЕМЕЛЛЯ!
+Party Finder > Your party has been queued in the dungeon finder!	Пошук групи > Твою групу поставлено в чергу пошуку підземель!
+Your Archer stats are doubled because you are the only player using this class!	Твої стати лучника подвоєно, бо цей клас обрав лише ти!
+Your Berserk stats are doubled because you are the only player using this class!	Твої стати берсерка подвоєно, бо цей клас обрав лише ти!
+Your Mage stats are doubled because you are the only player using this class!	Твої стати мага подвоєно, бо цей клас обрав лише ти!
+Your Tank stats are doubled because you are the only player using this class!	Твої стати танка подвоєно, бо цей клас обрав лише ти!
+Your Healer stats are doubled because you are the only player using this class!	Твої стати цілителя подвоєно, бо цей клас обрав лише ти!
+✆ Professor Wynd ✆	✆ Професор Вінд ✆
+{0} Archer Experience	{0} досвіду лучника
+{0} Mage Experience	{0} досвіду мага
+{0} Berserk Experience	{0} досвіду берсерка
+{0} Tank Experience	{0} досвіду танка
+{0} Healer Experience	{0} досвіду цілителя
+{0} Dungeon XP & Class XP	{0} досвіду підземель і класу
+Storm's Static Field hit you for {0} damage.	Статичне поле Шторму завдало тобі {0} шкоди.
+Goldor's Frenzy hit you for {0} damage.	Шаленство Голдора завдало тобі {0} шкоди.
+Your Ultimate is currently on cooldown for {0} more seconds.	Ульта перезаряджається ще {0} с.
+Master Mode The Catacombs - Floor VI	Катакомби, режим майстра — поверх VI
+Master Mode The Catacombs - Floor VII	Катакомби, режим майстра — поверх VII
+Master Mode The Catacombs - Floor I	Катакомби, режим майстра — поверх I
+The Catacombs - Floor I	Катакомби — поверх I
+Master Mode The Catacombs - Floor II	Катакомби, режим майстра — поверх II
+The Catacombs - Floor II	Катакомби — поверх II
+Master Mode The Catacombs - Floor III	Катакомби, режим майстра — поверх III
+The Catacombs - Floor III	Катакомби — поверх III
+Master Mode The Catacombs - Floor IV	Катакомби, режим майстра — поверх IV
+The Catacombs - Floor IV	Катакомби — поверх IV
+Master Mode The Catacombs - Floor V	Катакомби, режим майстра — поверх V
+The Catacombs - Floor V	Катакомби — поверх V
+The Catacombs - Floor VI	Катакомби — поверх VI
+The Catacombs - Floor VII	Катакомби — поверх VII
+Earn {0} Dungeons and Skill EXP and {1}✯ Magic Find!	Отримуй {0} досвіду підземель і навичок та {1}✯ магічної удачі!
+COOL! You personally collected {0} tickets!	КЛАС! Особисто зібрано квитків: {0}!
+You are not allowed to use Potion Effects while in Dungeon, therefore all active effects have been paused and stored. They will be restored when you leave Dungeon!	У підземеллі ефекти зілль заборонені, тож усі активні ефекти призупинено й збережено. Їх відновлять, коли вийдеш із підземелля!
+in The Catacombs.	у Катакомбах.
+while in The Catacombs.	у Катакомбах.
+Your Bonzo's Mask saved your life!	Маска Бонзо врятувала тобі життя!
+The Mage's Magma Pit burned you for {0} damage.	Магмова яма Мага обпекла тебе на {0} шкоди.
+The Mage's Tsunami hit you for {0} damage.	Цунамі Мага вдарило тебе на {0} шкоди.
+You received reduced experience as you only reached Class Milestone ❷! :/	Досвід зменшено, бо досягнуто лише етапу класу ❷! :/
+You need Catacombs Skill {0} to use it!	Для цього потрібна навичка Катакомб {0}!
+You will now auto ready up when joining The Catacombs!	Тепер готовність у Катакомбах ставиться автоматично!
+Dungeon item base stats increased by {0}	Базові характеристики предметів підземелля зросли на {0}
+Dungeon item base stats increased by {0} while	Базові характеристики предметів підземелля зросли на {0}
+You don't have enough Wither Essence!	Не вистачає есенції візера!
+You don't have enough Undead Essence!	Не вистачає есенції нежиті!
+How many floors are there in The Catacombs?	Скільки поверхів у Катакомбах?
+■ Join Dungeons!	■ Вирушай у підземелля!
+■ Meet new friends and organize Dungeon parties!	■ Знаходь друзів і збирай групи в підземелля!
+■ Explore the Crypts.	■ Досліджуй Склепи.
+The last few who tried fighting me are now in those Crypts.	Останні, хто намагався зі мною битися, тепер лежать у тих Склепах.
+Oh, you killed my Mage? No problem.	О, ви вбили мого Мага? Не біда.
+Oh, you killed my Archer? No problem.	О, ви вбили мого Лучника? Не біда.
+I'll make you take the Archer's place!	Ви займете місце Лучника!
+I'll make you take the Mage's place!	Ви займете місце Мага!
+RIP Mage. F	Спочивай з миром, Маге. F
+Ghost Buff Potion Strength	Сила примарного зілля підсилення
+{0} Ghost Buff Potion Strength	{0} сили примарного зілля підсилення
+{0} Gold Essence	{0} золотої есенції
+Archer	Лучник
+Mage	Маг
+Healer	Цілитель
+Tank	Танк
+You don't have enough Dragon Essence!	Недостатньо драконячої есенції!
+
+# --- Репліки NPC ---
+I ordered a snack down to my room in the Catacombs. Took them years to find me, and even then they forgot the toppings!	Я замовив перекус у свою кімнату в Катакомбах. Шукали мене роками, а коли знайшли — забули начинку!
+Here, I found this map when I first entered the dungeon.	Ось, я знайшов цю мапу, коли вперше зайшов у підземелля.
+Sweet, 'ppreciate it!	Клас, дякую!
+
+# --- Описи й меню ---
+Catacombs	Катакомби
+❣ Requires Catacombs Skill {0}.	§4❣ §cПотрібна навичка Катакомби {0}.
+❣ Requires The Catacombs Floor I Completion.	§4❣ §cПотрібно пройти Катакомби, поверх I.
+❣ Requires The Catacombs Floor II Completion.	§4❣ §cПотрібно пройти Катакомби, поверх II.
+❣ Requires The Catacombs Floor III Completion.	§4❣ §cПотрібно пройти Катакомби, поверх III.
+❣ Requires The Catacombs Floor IV Completion.	§4❣ §cПотрібно пройти Катакомби, поверх IV.
+❣ Requires The Catacombs Floor V Completion.	§4❣ §cПотрібно пройти Катакомби, поверх V.
+❣ Requires The Catacombs Floor VI Completion.	§4❣ §cПотрібно пройти Катакомби, поверх VI.
+❣ Requires The Catacombs Floor VII Completion.	§4❣ §cПотрібно пройти Катакомби, поверх VII.
+You can only have {0} Ultimate	Можна мати лише {0} ультимативне
+Enchantment on an item!	зачарування на предметі!
+Dungeoneering	Підземелля
+Dungeon Hub	Хаб підземель
+Grants {0}  Damage and {1} 	§7Дає §c{0}  Шкоди §7і §a{1} §b
+Intelligence per Catacombs level.	§bІнтелекту §7за кожен рівень §cКатакомб§7.
+Right-click to use your class ability!	ПКМ, щоб використати здібність класу!
+Dungeonized	Для підземель
+Complete Dungeons to level up your	Проходь Підземелля, щоб прокачувати
+classes! Unlock new gear and class	класи! Відкривай нове спорядження й
+upgrades by completing higher tier	покращення класів, проходячи складніші
+dungeons!	підземелля!
+Requires Combat Level {0} to enter a	§7Потрібен §bБойовий рівень {0}§7, щоб увійти
+Dungeon.	§7в Підземелля.
+Temporarily earn {0} more skill AND dungeon experience!	§bТимчасово отримуй на §a{0} §bбільше досвіду навичок І підземель!
+Odger's Blessing	Благословення Оджера
+Dungeon Lord	Володар підземель
+Lord's Blessing	Благословення володаря
+Berserk	Берсерк
+Spirit Leap	Стрибок духу
+Implosion	Імплозія
+Puzzle	Головоломка
+Blessing from the Void	Благословення Порожнечі
+Blessing from the Dark	Благословення Темряви
+Dungeon Breaker	Руйнівник підземель
+Exanimate Blessing	Мертвотне благословення
+Revive	Воскресіння
+Wither Shield	Щит візера
+Shadow Warp	Тіньовий перехід
+Gravity Storm	Гравітаційна буря
+The Catacombs	Катакомби
+Ultimate Enchantments	Ультимативні зачарування
+Essence	Есенція
+Forest Essence.	§2есенції лісу§7.
+Echo of Essence	Відлуння есенції
+Essence of Dragons	Есенція драконів
+Essence of Wither	Есенція візера
+Essence of the Forest	Есенція лісу
+Dungeoneer	Підземельник
+Floortunate	Поверх удачі
+Ultimate DNA	Ультимативна ДНК
+The Catacombs - Floor	Катакомби — поверх
+You have a {0} chance to find	Маєш {0} шансу знайти
+✓ Catacombs Skill {0}.	✓ Вміння Катакомб {0}.
+Adds {0} Fuel to a refuelable	§7Додає §2{0} палива §7до заправного
+- Gain {0} Safari Essence	§8- §7Отримуєш §a{0} §2есенції сафарі
+Find {0} Secrets in dungeons	Знайди {0} секретів у підземеллях
+Regenerate {0} extra mana, doubled	Відновлюєш на {0} більше мани, подвоєно
+Syphon {0} more to max!	Поглини ще {0} до максимуму!
+cost of Power Orbs by {0}.	вартість сфер сили на {0}.
+Safari Essence Shop	Крамниця есенції сафарі
+Dungeon Blacksmith	Коваль підземель
+Essence Shop	Крамниця есенції
+Wither Essence Shop	Крамниця есенції візера
+Undead Essence Shop	Крамниця есенції нежиті
+Essence Crafting	Створення з есенції
+Convert to Dungeon Item	Перетворити на предмет підземель
+Catacombs Gate	Брама Катакомб
+Catacombs skill level you have.	§7рівень вміння §cКатакомби§7, який маєш.
+Dungeons only!	Лише в підземеллях!
+Catacombs Misc.	Різне з Катакомб
+Ghost Buster	Мисливець за привидами
+Obtained from killing Sadan in The	§7Здобувається за вбивство §cСадана §7у
+Catacombs lots of times. Grants {0}	§cКатакомбах §7багато разів. Дає §a{0}
+stats on The Catacombs Floor VI.	§7характеристик на §cКатакомбах, поверх VI§7.
+stats on The Catacombs Floor V.	§7характеристик на §cКатакомбах, поверх V§7.
+stats on The Catacombs Floor IV.	§7характеристик на §cКатакомбах, поверх IV§7.
+Obtained from killing Livid in The	§7Здобувається за вбивство §cЛівіда §7у
+Obtained from killing Thorn in The	§7Здобувається за вбивство §cТорна §7у
+Necromancy was always strong in his	Некромантія завжди була сильною в його
+family. Says he once beat a Wither in	родині. Каже, що колись переміг візера
+a duel. Likes to brag.	на дуелі. Любить похвалитися.
+Reach Level {0} of any Dungeon	§fДосягни рівня {0} у підземеллі: будь-який
+Give gifts to {0} different	§fПодаруй подарунки кожному з {0} різних
+Catacombs.	§cКатакомбах§7.
+Catacombs lots of times. Grants {0}x	§cКатакомбах §7багато разів. Дає §a{0}x
+reduces their  Health when fished	§7зменшує їм §c здоров'я§7, коли їх виловлено,
+{0} Chum.	§a{0} прикорму§7.
+an Agarimoo Sea Creature.	§cАгарімуу§7, §3морську істоту§7.
+Perfectly-Cut Fuel Tank	§aІдеально огранений паливний бак
+Grants {0} Strength per Catacombs	§7Дає §c{0} сили §7за кожен рівень уміння §cКатакомб§7,
+skill level you have.	§7який у тебе є.
+Instead of dying, gain damage	§7Замість смерті отримуєш невразливість
+immunity and {0}  Strength for {1}s	§7до шкоди і §a{0} §c сили §7на §a{1}с
+and fully replenish your health. The	§7і повністю відновлюєш здоров'я.
+cooldown and Strength bonus you	§7Перезарядка й бонус сили, який ти
+receive improve based on your	§7отримуєш, залежать від твого
+Dungeoneering Skill level. This ability	§7рівня §aвміння підземель§7. Ця здібність
+only works while in The Catacombs!	§7діє лише в §cКатакомбах§7!
+As a weapon created by Scarf, it automatically	§7Як зброя, створена §cСкарфом§7, вона сама
+adapts to its user inside Dungeons.	§7підлаштовується під власника в підземеллях.
+players within {0} blocks are healed for {1}	§7гравці в радіусі §e{0} §7блоків лікуються на §a{1}
+of your Life Steal, Drain, and Vampirism healing.	§7від твого лікування §9Крадіжкою життя§7, §9Висмоктуванням §7і §9Вампіризмом§7.
+melee attacks restore {0} additional mana.	§7удари ближнього бою відновлюють §b{0} §7додаткової мани.
+take {0} more damage from your arrows for	§7отримують на §c{0} §7більше шкоди від твоїх стріл протягом
+Reduces the defense of your target	§7Зменшує захист твоєї цілі
+by {0} of their max  Defense on	§7на §a{0} §7від її макс. §a захисту §7при
+hit, stacking up to {0} times.	§7ударі, складається до §a{0} §7разів.
+While in The Catacombs, consume {0}⸕	§7У §cКатакомбах §7витрачає §e{0}§c⸕
+charge to break a block. {0} blocks can	§7заряд, щоб зламати блок. §3{0}§7 блоків можна
+be broken at a time, and re-appear after	§7зламати одночасно, і вони з'являються знову через
+{0}s. {1}⸕ charges are regenerated each	§a{0}с§7. §e{1}§c⸕§7 заряди відновлюються кожні
+Creates a circle with a radius of {0} blocks.	§7Створює коло радіусом §a{0} блоків§7.
+➤ Lose a layer on hit, consuming	§8➤ §7При ударі втрачаєш шар, витрачаючи
+{0} Vitality and block up to {1}	§4{0} життєздатності §7і блокуючи до §c{1}
+➤ The damage blocked scales with	§8➤ §7Заблокована шкода залежить від
+your Dungeon Stat Boost while in The	§7твого §5підсилення характеристик у підземеллях§7 у
+➤ When the damage exceeds a	§8➤ §7Коли шкода перевищує
+layer's limit, another layer is	§7межу шару, витрачається
+consumed, until all damage is	§7наступний шар, доки всю шкоду
+accounted for.	§7не буде враховано.
+Ultimate Enchantments {0}/{1}	§5  §7Ультимативні зачарування §a{0}§7/§a{1}
+Power Scroll ✔	§5  §7Сувій сили §a✔
+Allows you to apply Ultimate	§7Дає накладати §d§lУльтимативні
+Apply miscellaneous item modifiers	§7Накладай різні модифікатори предметів,
+like the Recombobulator {0}, Ability	§7як-от §6Рекомбобулятор {0}§7, §5сувої
+Scrolls, and Master Stars!	§5здібностей§7 і §cмайстерні зірки§7!
+If Necron is the right-hand of	§7Якщо Некрон — права рука
+the Wither King, this dark	§7Короля візерів, то цей темний
+demigod is the left-hand.	§7напівбог — ліва.
+Ultimate bragging rights	§8Найвище право хизуватися
+(Cannot trigger in Dungeons, Kuudra,	§8(Не спрацьовує в підземеллях, Куудрі
+or on Bosses).	§8чи на босах).
+Strength while in Master Mode	§cсили §7в режимі §cМайстра
+Dungeons.	§7у підземеллях.
+Your Dungeon Reward Chests have a	§7Твої скрині з нагородами підземель мають
+{0} higher quality.	§7на §a{0} §7вищу якість.
+While in dungeons, reduces the mana	§7У підземеллях зменшує витрату мани
+Stored Energy	§6Накопичена енергія
+While in dungeons, increase the	§7У підземеллях підвищує
+effectiveness of Dungeon Potions by	§7ефективність зілль підземель на
+Spiky Quills	§6Колючі голки
+{0} Safari Essence	§d{0} есенції сафарі
+{0} hours on Dungeon	§b{0} год §7у підземеллі
+{0} hours on Crystal Hollows	§b{0} год §7у Кришталевих печерах
+{0} hours on Dungeon Hub	§b{0} год §7у Хабі підземель
+Upgrade items or convert regular	§7Покращуй предмети або перетворюй звичайні
+items into Dungeon items using	§7на предмети підземель за допомогою
+Essence!	§dесенції§7!
+Exchange Undead Essence for perks	§7Обмінюй §dесенцію нежиті §7на перки
+and items useful in The Catacombs!	§7і предмети, корисні в §cКатакомбах§7!
+Exchange Wither Essence for perks	§7Обмінюй §dесенцію візера §7на перки
+and items!	§7і предмети!
+Upgrade regular items to Dungeon	§7Покращуй звичайні предмети до §bпредметів
+Items using Essence!	§bпідземель §7за допомогою §dесенції§7!
+Upgrade items using materials and	§7Покращуй предмети матеріалами та
+Essence to improve their stats!	§dесенцією§7, щоб посилити характеристики!
+Disciples of the Wither King. Inherited the	§7Учні Короля візерів. Успадкували
+Catacombs eons ago. Never defeated, feared by	§7Катакомби еони тому. Непереможні, їх бояться
+anything living AND dead.	§7всі живі Й мертві.
+✓ The Catacombs Floor VI Completion.	§a✓ Пройдено Катакомби, поверх VI.
+Like normal Dungeons... but more	§8Як звичайні підземелля... тільки
+hardcore.	§8хардкорніші.
+Use the Party Finder to join a party	§7Скористайся пошуком групи, щоб приєднатися
+queued for the dungeon.	§7до групи в черзі на підземелля.
+This skin can be applied to Golden	§7Цей скін можна застосувати до §cЗолотої
+Necron Head and Diamond Necron	§cголови Некрона §7і до §cДіамантової
+Head.	§cголови§7.
+between {0} shiny versions!	§aміж {0} блискучими версіями!
+Essence.	§2есенції§7.
+Dragon Essence.	§5драконячої есенції§7.
+Wither Essence.	§8есенції візера§7.
+Each block you mine has a {0}	§7Кожен видобутий блок має {0}
+chance to grant {0} extra  Pristine	§7шансу дати {0} додаткову §5 бездоганність
+against  Infernal mobs.	§7проти §4 пекельних мобів§7.
+before taking fall damage by {0}	§7без шкоди від падіння, на {0}
+Killing a Prince has a {0} chance	§7Убивство Принца має {0} шансу
+to add {0} Bonus Score to your	§7додати {0} бонусне очко до твого
+Dungeon Run.	§7забігу в підземеллі.
+Your Essence Attributes are	§7Твої атрибути «Есенція» —
+Dungeon Blessings are {0}	§7Благословення підземелля діють на {0}
+stronger on you.	§7сильніше на тебе.
+Apply Aligned to yourself for {0}s,	§7Накладає §aВирівнювання §7на тебе на §a{0}с§7,
+plus {0} nearby players on grouped	§7а також на {0} гравців поблизу на групових
+islands. (Catacombs, etc.)	§7островах. §8(Катакомби тощо)
+Blows up cracked brick walls and	§7Підриває потріскані цегляні стіни й
+crypts, which are typically found in	§7склепи, які зазвичай трапляються в
+Dungeons and the Crystal Hollows.	§cпідземеллях §7і §5Кришталевих печерах§7.
+Every time you obtain Forest	§7Щоразу, коли отримуєш §dесенцію
+Essence, there is a {0} chance for	§dлісу§7, є {0} шансу,
+it to double.	§7що вона подвоїться.
+High Class Archfiend Dice	§6Кубики архідемона вищого класу
+Upon starting a floor in The	§7Коли починаєш поверх у
+Catacombs, automatically consumes	§cКатакомбах§7, автоматично випиває
+the selected Dungeon Potion from	§7вибране §bзілля підземелля §7з
+your inventory or Potion Bag.	§7інвентарю або сумки для зілль.
+a SHINY MYTHIC DUNGEON SWORD a	§d§k§la§5 §d§lБЛИСКУЧИЙ МІФІЧНИЙ МЕЧ ПІДЗЕМЕЛЬ §d§k§la
+SHINY LEGENDARY DUNGEON ITEM	§6§lБЛИСКУЧИЙ ЛЕГЕНДАРНИЙ ПРЕДМЕТ ПІДЗЕМЕЛЬ
+Trial of Fire XXX	§6Випробування вогнем XXX
+Gain {0} more Dungeons class	§7Отримуєш на {0} більше класового
+Dark and powerful spells, includes	§8Темні й могутні закляття, серед них
+his favorite "Barrier" that his	§8його улюблений «Бар'єр», якого його
+Professor taught him.	§8навчив Професор.
+mob you killed.	§7убитого тобою моба.
+Increases Catacombs dungeon	§7Збільшує досвід підземелля §cКатакомби
+experience by {0}.	§7на {0}.
+Dungeon Wizard	§6Чарівник підземель
+Increases your total mana by {0}	§7Збільшує твою загальну ману на {0}
+while in dungeons	§7у підземеллях
+number of Necron's Handles that	§7кількість §6руків'їв Некрона§7, які
+you obtain from Dungeon Chests.	§7ти отримуєш зі скринь підземель.
+MAXED OUT! NICE!	§aМАКСИМУМ! КЛАС!
+Bonus Fossil Essence: {0}	§7Бонусна есенція скам'янілостей: {0}
+- Necron Dye	§8 - §6Барвник Некрона
+Awarded to those who participated in	§7Вручено тим, хто брав участь у
+Dungeons on the Alpha Hypixel	§7підземеллях на альфа-сервері §6Hypixel
+- The Emperor Lv122 ({0} Mana)	§8- §cІмператор §7Рів.122 §8(§3{0} мани§8)
+Earn {0} Ice Essence from	§7Отримуєш {0} §bкрижаної есенції §7зі
+Grants additional bonuses based on your	§7Дає додаткові бонуси залежно від
+selected dungeon class!	§7вибраного класу підземель!
+Imbued with the pure essence of	§7Просякнутий чистою есенцією
+terror, this shard pulsates with an	§7жаху, цей осколок пульсує
+unsettling energy.	§7тривожною енергією.
+Rat's Blessing	§6Благословення щура
+Increase arrow damage by {0}	§7Збільшує шкоду стріл на {0}
+which is doubled while in dungeons	§7(у підземеллях — удвічі більше)
+Gain a combo stack for every bow hit	§7Отримуєш заряд комбо за кожне влучання з лука,
+granting {0}  Strength. Max {1}	§7що дає {0} §c сили§7. Макс. {1}
+stacks, stacks disappear after {0}	§7зарядів, заряди зникають через {0}
+Skeletal Defense	§6Скелетний захист
+Grants {0} extra Crimson Essence.	§7Дає на {0} більше §cбагряної есенції§7.
+Dungeon Hub Resident	§cМешканець Хабу підземель
+Obtained from killing Maxor, Storm,	§7Отримано за вбивство §cМаксора, Шторма,
+Goldor, and Necron in The Catacombs	§cГолдора й Некрона §7в §cКатакомбах
+lots of times. Grants {0}x stats on The	§7багато разів. Дає {0}x характеристик на
+Catacombs Floor VII.	§cVII поверсі Катакомб§7.
+Disciples of the Wither King. Inherited	§8Учні Короля візерів. Успадкували
+the Catacombs eons ago. Never	§8Катакомби еони тому. Непереможні,
+defeated, feared by anything living	§8їх бояться всі живі
+AND dead.	§8Й мертві.
+shiny versions!	§7блискучими версіями!
+Grants the ability to breathe	§7Дає змогу дихати
+permanently while underwater.	§9постійно §7під §9водою§7.
+a SHINY MYTHIC DUNGEON LEGGINGS a	§d§k§la§5 §d§lБЛИСКУЧІ МІФІЧНІ ПОНОЖІ ПІДЗЕМЕЛЬ §d§k§la
+a SHINY MYTHIC DUNGEON BOOTS a	§d§k§la§5 §d§lБЛИСКУЧІ МІФІЧНІ ЧОБОТИ ПІДЗЕМЕЛЬ §d§k§la
+Gain {0} Defense for each enemy	§7Отримуєш §a{0} захисту §7за кожного ворога
+within {0} blocks up to {1} Defense.	§7в радіусі {0} §7блоків, до §a{1} захисту§7.
+Range increases to {0} blocks and	§7Радіус зростає до {0} §7блоків, а
+the cap increases to {0} Defense	§7межа — до §a{0} захисту§7,
+when you play as a Tank in dungeons.	§7коли граєш §aТанком §7у підземеллях.
+While in The Catacombs, summon a	§7У §cКатакомбах §7викликає
+Haunted Skull that slowly revolves	§cПримарний череп§7, що повільно кружляє
+around you every {0} seconds or	§7навколо тебе кожні {0} §7секунд або
+when you kill a mob with melee damage.	§7коли вбиваєш моба в ближньому бою.
+Master Mode completions reward	§7Проходження в режимі §cМайстра §7дають
+more Kill Count:	§7більше вбивств:
+- Basic Dungeons: {0} Kill Count	§8 - §cЗвичайні підземелля: {0} §eвбивство
+- Master Mode: {0} Kill Count	§8 - §cРежим Майстра: {0} §eвбивства
+Beat a dungeon without anyone	§7Пройди підземелля так, щоб ніхто
+dying.	§7не загинув.
+Get launched into the air by the	§7Злети в повітря завдяки
+Kill a Ghost.	§7Убий привида.
+Unlock a Secret Armor Set.	§7Відкрий таємний комплект броні.
+Complete {0} Dungeon Journals.	§7Заповни {0} §7журналів підземель.
+Kill a Fairy while you are a	§7Убий фею, поки ти
+Ghost.	§7привид.
+Get an S+ Score in a Dungeon.	§7Отримай оцінку S+ у підземеллі.
+Salvage an item for Essence.	§7Розбери предмет на есенцію.
+Apply an Ultimate Enchantment on	§7Наклади ультимативне зачарування на
+Murder your past self.	§7Убий себе з минулого.
+Reach Catacombs level {0}.	§7Досягни {0} §7рівня Катакомб.
+Get a score on exploration of {0}	§7Отримай {0} §7очок за дослідження
+or more in a dungeon.	§7або більше в підземеллі.
+Group up with friends and take on	§7Збирайся з друзями й берися за
+challenging Dungeons.	§7складні підземелля.
+Runs the Safari Essence Shop.	§7Тримає §2крамницю есенції сафарі§7.
+Leader of the Mage army.	§7Очільник армії §5магів§7.
+Sells one thing in Dungeons.	§7Продає одну річ у підземеллях.
+Runs the Ice Essence Shop.	§7Тримає §9крамницю крижаної есенції§7.
+Runs the Diamond Essence Shop.	§7Тримає §bкрамницю діамантової есенції§7.
+☎ Professor Wynd may call you occasionally!	§b☎ Професор Вінд може час від часу дзвонити!
+Runs the Forest Essence Shop.	§7Тримає §2крамницю есенції лісу§7.
+Runs the Spider Essence Shop.	§7Тримає §cкрамницю павучої есенції§7.
+Sells Enchanted Books in Dungeons.	§7Продає зачаровані книги в підземеллях.
+Sells potions in Dungeons.	§7Продає зілля в підземеллях.
+Runs the Dragon Essence Shop.	§7Тримає §5крамницю драконячої есенції§7.
+Runs the Crimson Essence Shop.	§7Тримає §cкрамницю багряної есенції§7.
+Exchange Safari Essence for perks	§7Обмінюй §2есенцію сафарі §7на перки,
+useful in the Critter Safari!	§7корисні на §2Сафарі звірят§7!
+Your Safari Essence: {0}	§7Твоя есенція сафарі: {0}
+Use the Ticket Exchange to upgrade	§7Через §2обмін квитків §7можна покращити
+your lower-quality tickets into more	§7дешевші квитки до
+valuable ones for a small Forest	§7цінніших за невелику плату §2есенцією
+Essence fee.	§2лісу§7.
+Your Forest Essence: {0}	§7Твоя есенція лісу: {0}
+- First-Class: {0}	§8- §6Перший клас§7: {0}
+You can use Essence to upgrade	§7§dЕсенцією §7можна покращувати
+items or convert them into Dungeon	§7предмети або перетворювати їх на §bпредмети
+Each item level upgrade ✪ grants a	§7Кожне покращення рівня предмета §6✪ §7дає
+{0} stat bonus and a {1} bonus	{0} §7до характеристик і {1} §7бонусу
+while in Dungeons.	§7в підземеллях.
+Dungeon items grant stat boosts	§7Предмети підземель дають бонуси до характеристик
+while you are in Dungeons based on	§7у підземеллях залежно від
+your Dungeoneering Skill level.	§7рівня твоєї §aнавички підземель§7.
+This guide shows the different	§7Цей довідник показує різні
+Essences you can obtain and which	§7есенції, які можна отримати, і які
+items can be upgraded using each	§7предмети можна покращити кожною
+one.	§7з них.
+Converts an item to a Dungeon item,	§7Перетворює предмет на §bпредмет підземель§7,
+which boosts the item's stats based	§7який посилює характеристики залежно
+on your Dungeoneering Skill level	§7від рівня §aнавички підземель
+while you are in Dungeons. Place an	§7у підземеллях. Поклади
+item above to convert it to a	§7предмет вище, щоб перетворити його на
+Dungeon item!	§7предмет підземель!
+View the Essence Guide below for a	§7Переглянь §dдовідник есенцій §7нижче, щоб побачити
+list of upgradeable items and	§7список предметів для покращення і
+Essences!	§dесенції§7!
+Insert all salvageable Epic items	§7Вкласти всі §5епічні §7предмети для розбору,
+Mini-Boss: The Watcher ✔	§7Мінібос: §cСпостерігач§a ✔
+This strange creature is roaming the Catacombs	§7Ця дивна істота блукає Катакомбами,
+to add powerful adventurers to its collection.	§7щоб поповнити свою колекцію могутніми шукачами пригод.
+✓ The Catacombs Entrance	§a✓ Вхід до Катакомб —
+✓ The Catacombs Floor I Completion.	§a✓ Пройдено Катакомби, поверх I.
+Professor	§8Професор
+✓ The Catacombs Floor II Completion.	§a✓ Пройдено Катакомби, поверх II.
+✓ The Catacombs Floor III Completion.	§a✓ Пройдено Катакомби, поверх III.
+✓ The Catacombs Floor IV Completion.	§a✓ Пройдено Катакомби, поверх IV.
+✓ The Catacombs Floor V Completion.	§a✓ Пройдено Катакомби, поверх V.
+View and select a dungeon class.	§7Переглянь і вибери клас підземель.
+Auto ready up when joining The	§7Автоматично ставати «готовим» під час входу в
+Catacombs if you have the	§aКатакомби§7, якщо виконано
+requirements, so you don't have to!	§7вимоги, щоб не робити цього вручну!
+View your statistics, best	§7Переглядай свою статистику, найкращі
+performances, and more for The	§7результати й інше для
+Catacombs!	§cКатакомб§7!
+SkyBlock Dungeons has special	§7Підземелля SkyBlock мають особливі
+rules! Some things inside Dungeons	§7правила! Дещо в підземеллях
+work differently than they do in	§7працює не так, як у
+regular SkyBlock. This menu	§7звичайному SkyBlock. У цьому меню
+describes the list of changes!	§7описано всі відмінності!
+> to use your class ability!	§eПКМ, щоб використати здібність класу!
+Essence cost estimate	§7Орієнтовна вартість у есенції
+Exchange Undead Essence and	§7Обмінюй §dесенцію нежиті §7та
+Wither Essence for items and perks!	§dесенцію візера §7на предмети й перки!
+Always points towards the closest	§7Завжди вказує на найближчу
+secret while in dungeons.	§7таємницю в підземеллях.
+Shows you where the nearest dungeon secret	§7Показує, де найближча таємниця
+is.	§7підземелля.
+{0} Wither Essence	§d{0} есенції візера
+First-Class Safari Experience	Сафарі: досвід «Перший клас»
+Battle Arachnid X	Битва з арахнідами X
+Catacombs Profile	Профіль Катакомб
+Convert to Dungeon Items	Перетворити на предмети підземель
+Dungeon	Підземелля
+Dungeon Classes	Класи підземель
+Dungeon Explorer	Дослідник підземель
+Dungeon Hub - Spawn	Хаб підземель — точка появи
+Dungeon Rules and Tips	Правила й поради підземель
+Essence Guide	Довідник есенцій
+Hidden Secrets	Приховані таємниці
+Master Mode	Режим Майстра
+Remaining Safari Essence Upgrades	Решта покращень за есенцію сафарі
+Reopen: Prismarine Crystals	Відкрити знову: призмаринові кристали
+The Catacombs - Entrance	Катакомби — вхід
+Reach {0} Intelligence outside	§7Досягни §b{0} інтелекту §7поза
+of dungeons. ✔	§7підземеллями.§a ✔
+of dungeons.	§7підземеллями.
+Configure which weather you want	§7Вибери, про яку §bпогоду
+Professor Wynd to notify you about.	§7тебе попереджатиме Професор Вінд.
+• Gain {0} more Ice Essence.	§8• §7Отримуєш на §a{0} §7більше §bкрижаної есенції§7.
+Tracks how many secrets you have	§7Рахує, скільки секретів
+discovered in The Catacombs.	§7знайдено в Катакомбах.
+Grants {0} to the base stats of	§7Дає §a{0} §7до базових статів
+your dungeon items per digit on the	§7твоїх предметів підземелля за кожну цифру
+counter. (Max {0})	§7лічильника. (Макс. §a{0}§7)
+Catacombs Explorer	Дослідник Катакомб
+Catacombs Graduate	Випускник Катакомб
+Storm Elemental	Елементаль бурі
+Essence of Ice	Есенція льоду
+Catacombs Box	Скринька Катакомб
+Essence of Arthropods	Есенція членистоногих
+Essence of Crimson	Багряна есенція
+Essence of Unliving	Есенція неживих
+Catacombs Cap	Ліміт Катакомб
+Floor Fortune	Фортуна поверху
+Essence of Fossils	Есенція скам'янілостей
+Scarf Offensive	Наступ на Скарфа
+Scarf Offensive I	Наступ на Скарфа I
+Chest in The Catacombs - Floor VII.	§8корінної породи§7 у §cКатакомбах — поверх VII§7.
+Dropped rarely from The Catacombs	§7Зрідка випадає в §cКатакомбах
+Found rarely from Secrets in The	§7Зрідка трапляється в секретах у
+Purchased from Zodd, who can be	§7Купується в §eЗодда§7, якого можна
+found rarely in The Catacombs -	§7зрідка зустріти в §cКатакомбах —
+Obtained rarely from FROZEN	§7Зрідка трапляється в §3§lЗАМЕРЗЛИХ
+Defeat Scarf {0} times.	§7Переможи §cСкарфа {0} §7разів.
+Earned upon completing Trial of Fire	§7Отримується за проходження §6Випробування вогнем
+Earned upon reaching SkyBlock	§7Отримується за досягнення в §bSkyBlock
+Purchased from Fear Mongerer	§7Купується в §6Страхоторговця
+Earned by completing all objectives	§7Отримується за виконання всіх завдань
+in one of the  Dungeon Hub races.	§7в одних із перегонів  §cХабу підземель§7.
+Obtained from killing Scarf in The	§7Отримується за вбивство §cСкарфа §7в
+stats on The Catacombs Floor II.	§7характеристик у §cКатакомбах, поверх II§7.
+A research on how to preserve and	Дослідження про те, як зберегти й
+enhance class abilities in death.	посилити здібності класу після смерті.
+Crafted using Wither Catalysts found	§7Крафтиться з §9каталізаторів візера§7, які трапляються
+from Dungeon Chests in The	§7у скринях підземель у
+Increases your speed cap by {0}	Підвищує межу швидкості на {0}
+› Ultimate enchant	› Ультимативне зачарування
+Upgrade your Eagle Pet in the Safari	Покращуй улюбленця-орла в Крамниці
+Essence Shop!	есенції сафарі!
+Dungeons Hub	Хаб підземель
+When entering a Dungeon, this stone	Коли входиш у підземелля, цей камінь
+adapts to its user and allows them to	підлаштовується під власника й дає
+use their class abilities.	змогу використовувати вміння класу.
+The cooldown and Strength bonus	Перезарядка й бонус до сили
+you receive improve based on your	покращуються залежно від твого
+While in Dungeons, players within {0}	У підземеллях гравці в радіусі {0}
+blocks of you take {0} less damage.	блоків від тебе отримують на {0} менше шкоди.
+This range is extended to {0} blocks	Радіус зростає до {0} блоків,
+while playing as a Tank.	коли граєш за Танка.
+Your Catacombs RNG Meters fill with	Лічильники удачі Катакомб наповнюються
+Dungeon Score each time you	очками підземелля щоразу, коли
+complete an S or S+ run.	проходиш забіг на S або S+.
+guaranteed to appear in a chest	гарантовано з'явиться в скрині,
+once your RNG Meter for a floor is	щойно лічильник удачі для поверху
+Stored Nucleus XP: {0}	Накопичено досвіду Ядра: {0}
+Bovine Blessing	Коров'яче благословення
+Spawns and assists you when you	§7З'являється й допомагає, коли ти
+are a ghost in Dungeons.	§7стаєш привидом у підземеллях.
+Reduces the cooldown of your ghost	§7Скорочує перезарядку здібностей
+abilities in dungeons by {0}.	§7привида в підземеллях на §a{0}§7.
+If you are the first player to die in	§7Якщо в підземеллі ти гинеш
+a dungeon, the score penalty for	§7раніше за всіх, штраф до рахунку
+that death is reduced to {0}.	§7за цю смерть зменшується до §a{0}§7.
+Grants {0} chance of getting	§7Дає §a{0} §7шансу отримати
+double Ice Essence.	§7подвійну §bкрижану есенцію§7.
+Talk to Professor Wynd in the Hub to	§7Поговори з §eпрофесором Віндом §7у §bХабі§7,
+learn more about island Weather.	§7щоб дізнатися більше про §bпогоду §7на острові.
+Allows you to reroll a Dungeon	§7Дає змогу перекинути §cнагородну скриню
+or Kuudra reward chest.	§cпідземелля §7чи §cКуудри§7.
+Keep this feather in your	§7Тримай це перо в
+inventory or Dungeon Sack and	§7інвентарі або §6мішку підземель§7 і
+open a reward chest to use.	§7відкрий нагородну скриню, щоб використати.
+Allows you to speak to Copper, Iron,	§7Дає змогу говорити з §cмідними§7, §fзалізними§7
+and Gold Golems by right-clicking	§7і §6золотими големами §7натисканням ПКМ
+Dungeons and the  Crystal Hollows.	§cпідземеллях §7і  §5Кришталевих печерах§7.

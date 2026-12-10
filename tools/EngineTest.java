@@ -161,8 +161,8 @@ public class EngineTest {
         expect(et, "§7DUNGEON SWORD", Translator.Kind.ANY, "§7МЕЧ ПІДЗЕМЕЛЬ");
         expect(et, "§dLEGION", Translator.Kind.ANY, "§dЛЕГІОН");
         /* рефорж у шаблоні; дві великі літери ("XP") — ще не капс */
-        expect(et, "§7- §dHeroic Hyperion: §622.9M", Translator.Kind.LORE, "§7- §dГероїчний Гіперіон§7: §622.9M");
-        expect(et, "§b10§3/§b100 XP", Translator.Kind.LORE, "§b10/100 досвіду");
+        expect(et, "§7- §dHeroic Hyperion: §622.9M", Translator.Kind.LORE, "§7- §dГероїчний Гіперіон: §622.9M");
+        expect(et, "§b10§3/§b100 XP", Translator.Kind.LORE, "§b10§3/§b100 досвіду");
         /* число без коду перед {0} лишається кольору оригіналу; з кодом ("§6{0}") — фарбується ним */
         expect(et, "§7Grants §a+5% §7more points", Translator.Kind.LORE, "§7Дає на §a+5%§7 більше очок");
         expect(et, "§7Costs §e500 §7coins", Translator.Kind.LORE, "§7Коштує §6500 монет");
@@ -171,7 +171,7 @@ public class EngineTest {
         expect(et, "§cCreatures§7.", Translator.Kind.LORE, "§cістот§7.");
         expect(et, "§9Sharpness VI, §9Critical VI", Translator.Kind.LORE, "§9Гострота VI, Критичний удар VI");
         expect(et, "§e› Bane Of Arthropods VI→VII, Sharpness VI→VII", Translator.Kind.ANY, "§e› Загибель членистоногих VI→VII, Гострота VI→VII");
-        expect(et, "§9▶ §7Enchanted Sponge §c7.2k§8 | §a10.3k", Translator.Kind.ANY, "§9▶ §7Зачарована губка§8 §c7.2k§8 | §a10.3k");
+        expect(et, "§9▶ §7Enchanted Sponge §c7.2k§8 | §a10.3k", Translator.Kind.ANY, "§9▶ §7Зачарована губка §c7.2k§8 | §a10.3k");
         /* кольори в перекладі без §-кодів, теги Iconographic, здібності, книги */
         Dict cd2 = new Dict();
         cd2.load("lines_c.tsv", new StringReader(
@@ -212,6 +212,10 @@ public class EngineTest {
         expect(ct2, "§c[GUARD] Goblak§f: GET BACK HERE!", Translator.Kind.CHAT, "§c[GUARD] Гоблак§f: А НУ НАЗАД!");
         /* прогрес Hypixel у кінці рядка ("(1/4)") відкидається, як лічильник повторів */
         expect(ct2, "§aWelcome back! §7(1/4)", Translator.Kind.CHAT, "§aЗ поверненням! §7(1/4)");
+        /* символи між підстановками беруть колір з оригіналу: права дужка сіра, а не червона, як «Рівень» */
+        cd2.load("chat_c.tsv", new StringReader("Level {0} \u27A1 [{1}]\tРівень {0} \u27A1 [{1}]\n{0} Mining Experience\t\u00A73{0} \u00A77досвіду копання\n"));
+        expect(ct2, "§cLevel §7578 \u27A1 §8[§c579§8]", Translator.Kind.CHAT, "§cРівень §7578§c §7\u27A1§c §8[§c579§8]");
+        expect(ct2, "  §8+§3500 §7Mining Experience", Translator.Kind.LORE, "§f  §3+500 §7досвіду копання");
         /* стиль, якого не передати §-кодами (шрифт іншого мода, як у Feesh), має лишитися на захопленому імені */
         cd2.load("patterns_f.tsv", new StringReader("A {any} has spawned!\tЗ'явилася істота: {any}!\n"));
         List<Seg<TStyle>> feesh = new ArrayList<>();
@@ -303,6 +307,11 @@ public class EngineTest {
             failures++;
             System.out.println("FAIL: rabbit menu name -> " + (rabbitName == null ? null : Lines.legacy(rabbitName, OPS)));
         }
+        List<Seg<TStyle>> caught = rt.translateRabbitName(parse("§fCarrot §d§lCAUGHT!"));
+        if (caught == null || !Lines.legacy(caught, OPS).equals("§fМорквинка §d§lПІЙМАНО!")) {
+            failures++;
+            System.out.println("FAIL: hitman caught name -> " + (caught == null ? null : Lines.legacy(caught, OPS)));
+        }
         /* ступінь істоти як прикметник у роді назви; друге слово з малої — і перше з малої після прикметника */
         Dict pd = new Dict();
         pd.load("names_p.tsv", new StringReader("Siamese Lynx\tСіамська рись\tf\nKing Minos\tЦар Мінос\tm\n"));
@@ -378,16 +387,25 @@ public class EngineTest {
         }
     }
 
+    /* Порядок як у грі: файли з index.txt по черзі (без index.txt — усі *.tsv за абеткою) */
     static Dict loadDir(Path dir) throws IOException {
         Dict d = new Dict();
-        List<Path> files = new ArrayList<>();
-        try (DirectoryStream<Path> ds = Files.newDirectoryStream(dir)) {
-            for (Path p : ds) if (p.toString().endsWith(".tsv") || p.getFileName().toString().startsWith("reforges")) files.add(p);
+        List<String> names = new ArrayList<>();
+        Path index = dir.resolve("index.txt");
+        if (Files.exists(index)) {
+            for (String l : Files.readAllLines(index, StandardCharsets.UTF_8)) {
+                l = l.strip();
+                if (!l.isEmpty() && !l.startsWith("#")) names.add(l);
+            }
+        } else {
+            try (DirectoryStream<Path> ds = Files.newDirectoryStream(dir)) {
+                for (Path p : ds) if (p.toString().endsWith(".tsv") || p.getFileName().toString().startsWith("reforges")) names.add(p.getFileName().toString());
+            }
+            Collections.sort(names);
         }
-        Collections.sort(files);
-        for (Path p : files) {
-            try (Reader r = Files.newBufferedReader(p, StandardCharsets.UTF_8)) {
-                d.load(p.getFileName().toString(), r);
+        for (String n : names) {
+            try (Reader r = Files.newBufferedReader(dir.resolve(n), StandardCharsets.UTF_8)) {
+                d.load(n, r);
             }
         }
         return d;

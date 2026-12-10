@@ -1,0 +1,2441 @@
+# Меню й кнопки без окремої теми: заголовки, навігація, підказки "Натисни...".
+
+This item can be reforged!	Цей предмет можна перекувати!
+Combinable in Anvil	Можна поєднати в ковадлі
+Consumed on use	Витрачається під час використання
+Furniture	Меблі
+Consumable	Витратний предмет
+Decoration Item	Декоративний предмет
+Used for NEU NPC-Shops	Використовується для магазинів NPC у NEU
+Features!	Особливості!
+Holiday Cosmetic	Святкова косметика
+Summer Cosmetic	Літня косметика
+Easter Cosmetic	Великодня косметика
+Bows	Луки
+Weapons	Зброя
+Helmets	Шоломи
+Longsword	Довгий меч
+Gauntlet	Латна рукавиця
+Necklace	Намисто
+Cloak	Плащ
+Belt	Пояс
+Gloves	Рукавички
+Bracelet	Браслет
+Shovel	Лопата
+Shears	Ножиці
+Wand	Жезл
+Experiments	Експерименти
+Pearl Dealer	Торговець перлами
+Right-click to view recipes!	ПКМ, щоб переглянути рецепти!
+Right-click to equip!	ПКМ, щоб екіпірувати!
+Right-click to consume!	ПКМ, щоб спожити!
+Click to consume!	Натисни, щоб спожити!
+Right-click to open!	ПКМ, щоб відкрити!
+Right Click to open!	ПКМ, щоб відкрити!
+Shift Right-click to move all!	Shift + ПКМ, щоб перемістити все!
+Right-click to view rarity scaling!	ПКМ, щоб переглянути залежність від рідкості!
+Right click to add to your Factory!	ПКМ, щоб додати до своєї Фабрики!
+give it this item!	дати йому цей предмет!
+apply this skin!	застосувати цей скін!
+Requires level {0}	Потрібен рівень {0}
+This skin is animated!	Цей скін анімований!
+whenever you want!	коли завгодно!
+cycle!	дня й ночі!
+eco-friendly lamp!	екологічною лампою!
+Pedestal!	постаменті!
+with the item's rarity:	від рідкості предмета:
+Consume this item to unlock the	Спожий цей предмет, щоб відкрити
+experiments!	експериментів!
+This item is Undead !	Цей предмет — Нежить !
+Edition #{0}	Видання №{0}
+Level {0} -> {1} ({2}/{3})	§7Рівень §a{0} §8-> §6{1}   §8({2}/{3})
+{0} hours!	{0} год!
+people! Click NPCs to add them to	з людьми! Натискай на NPC, щоб додати їх
+your contacts!	до контактів!
+Maximum Contacts: {0}	§7Макс. контактів: §b{0}
+Contacts Directory	Довідник контактів
+Do Not Disturb Mode	Режим «Не турбувати»
+Maximum Discs: {0}	§7Макс. дисків: §b{0}
+ꨃ Line NONE	§9ꨃ Волосінь §8§lНЕМАЄ
+Close	Закрити
+Go Back	Назад
+Search	Пошук
+Sort	Сортування
+Refresh	Оновити
+Confirm	Підтвердити
+Cancel	Скасувати
+Back	Назад
+Inventory	Інвентар
+To SkyBlock Menu	До меню SkyBlock
+Click to view!	Натисни, щоб переглянути!
+Click to open!	Натисни, щоб відкрити!
+Click to browse!	Натисни, щоб переглянути!
+Click to manage!	Натисни, щоб керувати!
+Click to claim!	Натисни, щоб забрати!
+Click to select!	Натисни, щоб вибрати!
+Click to toggle!	Натисни, щоб перемкнути!
+Click to warp!	Натисни, щоб переміститися!
+Click to trade!	Натисни, щоб обміняти!
+Click to craft!	Натисни, щоб скрафтити!
+Click to pick up!	Натисни, щоб забрати!
+Click to equip!	Натисни, щоб екіпірувати!
+Click to unequip!	Натисни, щоб зняти!
+Click to summon!	Натисни, щоб викликати!
+Click to despawn!	Натисни, щоб прибрати!
+Click to start!	Натисни, щоб почати!
+Click to upgrade!	Натисни, щоб покращити!
+Right-click to view!	ПКМ, щоб переглянути!
+Left-click to view!	ЛКМ, щоб переглянути!
+Coming soon!	Скоро!
+Locked	Заблоковано
+Unlocked	Відкрито
+Maxed out!	Максимум!
+Requirements not met!	Вимоги не виконано!
+SkyBlock Menu	Меню SkyBlock
+Your SkyBlock Profile	Твій профіль SkyBlock
+Storage	Сховище
+Your Bags	Твої сумки
+Crafting Table	Верстак
+Craft Item	Скрафтити предмет
+Wardrobe	Гардероб
+Fast Travel	Швидке переміщення
+Profile Management	Керування профілями
+Settings	Налаштування
+SkyBlock Leveling	Рівні SkyBlock
+Sack of Sacks	Мішок мішків
+Ender Chest	Скриня Енду
+Quiver	Сагайдак
+Equipment	Спорядження
+Hotbar	Панель швидкого доступу
+Combat	Бій
+Manage Orders	Мої замовлення
+Buyback	Викуп
+Anvil	Ковадло
+Combine Items	Поєднати предмети
+Salvage Items	Розібрати предмети
+Private Island	Особистий острів
+Hub	Хаб
+The Hub	Хаб
+Village	Село
+The Park	Парк
+Spider's Den	Павуче лігво
+The End	Енд
+damage capped at {0} of the	§7обмежена §c{0} §7від
+one in control here?	тут усе контролюєш ти?
+Atmospheric Filter Buff	Бонус атмосферного фільтра
+❒ Part of a Toolkit!	§c❒ §7Частина набору інструментів!
+lasso	ласо
+^ to open!	^§e щоб відкрити!
+^ to view!	^§e щоб переглянути!
+^ to browse!	^§e щоб переглянути!
+^ to claim!	^§e щоб забрати!
+^ to manage!	^§e щоб керувати!
+^ to search!	^§e щоб шукати!
+^ to view products!	^§e щоб переглянути товари!
+^ to select!	^§e щоб вибрати!
+^ to equip!	^§e щоб екіпірувати!
+> to equip!	>§e щоб екіпірувати!
+> to view recipes!	>§e щоб переглянути рецепти!
+View all of the items available in	Переглядай усі предмети, доступні в
+MAX LEVEL	МАКС. РІВЕНЬ
+▸ {0} XP	▸ {0} досвіду
+Unlock Island Ranks	§fВідкриває §dранги острова
+earn Combat EXP!	заробляти Бойовий досвід!
+across Hypixel SkyBlock!	§7по всьому Hypixel SkyBlock!
+View and manage your bids.	Переглядай свої ставки й керуй ними.
+{0} products	{0} товарів
+Currently viewing!	Переглядаєш зараз!
+Find products by name!	Шукай товари за назвою!
+Click!	Натисни!
+◆ Missing enchantments: {0} (hold Shift)	◆ Відсутні зачарування: {0} (затисни Shift)
+◆ Not maxed: {0} (hold Shift)	◆ Не на максимумі: {0} (затисни Shift)
+Prismarine	Призмарин
+Flowers	Квіти
+Clay	Глина
+Oddities	Дивовижі
+Helix	Спіраль
+Salmon	Лосось
+Cod	Тріска
+Latest update: SkyBlock v0.{0} CLICK	§eОстаннє оновлення: §bSkyBlock v0.{0} §e§lНАТИСНИ
+HOLIDAYS!	СВЯТА!
+Game Menu	Меню ігор
+{0} currently playing!	Зараз грає: {0}!
+Random Game	Випадкова гра
+Click to Play	Натисни, щоб грати
+Click to Connect	Натисни, щоб під'єднатися
+Persistent Game	Постійна гра
+Casual Games	Казуальні ігри
+Arcade Games	Аркадні ігри
+friends!	друзями!
+collect all the items!	збирай усі предмети!
+WARNING!	УВАГА!
+Handle with care!	Обережно, крихке!
+CTRL+SHIFT Click to view on Skyblock.bz	§f§lCTRL§8+§f§lSHIFT§7 клік §8— переглянути на §6Skyblock.bz
+Report Bugs	Повідомити про помилки
+Boosters	Підсилювачі
+Party Time!	Час вечірки!
+Arcane Energy	Таємна енергія
+Homing Missiles	Самонавідні ракети
+Witherborn	Народжений візером
+Ground Pound	Удар об землю
+Intimidate	Залякування
+Hydra Strike	Удар гідри
+Spirit	Дух
+Mythos' Might	Міць Міфоса
+Unearthed	Викопаний
+Peace Treaty	Мирний договір
+Deploy	Розгортання
+Rising Celsius	Зростання градусів
+Water Burst	Водяний вибух
+Dashing	Ривок
+Swamp Soldier	Болотний солдат
+Depth Champion	Чемпіон глибин
+Deepness Within	Глибина всередині
+Vindicate	Відплата
+Shadow Assassin	Тіньовий убивця
+Arachne's Faithful	Вірні Арахни
+Octodexterity	Восьмирукість
+Spider Bulwark	Павучий оплот
+Attunement	Налаштування
+Throw	Кидок
+Vacuum	Пилосос
+Trolling The Reaper	Тролінг Жнеця
+Zombie Bulwark	Зомбі-оплот
+Fireproof	Вогнетривкість
+Zombie Knight	Зомбі-лицар
+Hydrate	Зволоження
+Fill	Наповнення
+Springsneak	Пружинний крок
+Shimmer	Мерехтіння
+Pressurized Coating	Герметичне покриття
+Newton's Demise	Загибель Ньютона
+Salesperson	Продавець
+Mineralworks	Мінеральні роботи
+Regenerative Howl	Відновлювальне виття
+Molten Core	Розплавлене ядро
+Reel In	Підсікання
+Webcutter	Різак павутини
+Training	Тренування
+Greed	Жадібність
+Shoal	Косяк риб
+Night Affinity	Спорідненість з ніччю
+Yoink	Хап!
+Sieve Body	Тіло-сито
+Enrage	Лють
+Soul Whisper	Шепіт душ
+Deflect	Відбиття
+Strong Blood	Сильна кров
+Old Blood	Стара кров
+Wise Blood	Мудра кров
+Spawn	Поява
+Young Blood	Молода кров
+Long Tuba	Довга туба
+Eradicator	Винищувач
+Bouncing Arrow	Відскочна стріла
+Superior Blood	Вища кров
+Skeleton Soldier	Скелет-солдат
+Fearsome	Грізний
+Refraction	Заломлення
+Reality Check	Перевірка реальністю
+Florist	Флорист
+Magnetic	Магнетизм
+Season of Giving	Сезон дарування
+Unstable Blood	Нестабільна кров
+Protective Blood	Захисна кров
+Fairy's Outfit	Вбрання феї
+Gravekeeper	Доглядач кладовища
+Death Tax	Податок на смерть
+Nether Lord	Володар Незеру
+Skeletor	Скелетор
+Arrow Infusion	Насичення стріл
+Beginner's Boost	Прискорення новачка
+Rekindle	Відродження полум'я
+Skeleton Master	Майстер скелетів
+Absorption	Поглинання
+Vivacious Darkness	Жвава темрява
+Enderman Bulwark	Ендерменський оплот
+Depth Coating	Глибинне покриття
+Holy Blood	Свята кров
+Follower	Послідовник
+Glossy Mineralworks	Глянцеві мінеральні роботи
+Echo	Відлуння
+Wraith Drain	Висмоктування привида
+Climb!	Лізь!
+Weird Transmission	Дивна передача
+Reaving Strike	Грабіжницький удар
+Ray of Hope	Промінь надії
+Projectile Absorption	Поглинання снарядів
+Instant Heal	Миттєве лікування
+Soulcry	Крик душі
+Swift Slicer	Швидкий різник
+Ice Bolt	Крижаний заряд
+Spirit Bomb	Бомба духу
+Configure	Налаштувати
+Spray	Розпилення
+Raise Souls	Підняти душі
+Burning Vengeance	Палаюча помста
+Burning Vengeance ﬗ	Палаюча помста ﬗ
+Succulence	Соковитість
+Eye Beam	Промінь з очей
+Ice Spray	Крижаний струмінь
+Swing	Замах
+Sinew	Сухожилля
+Extreme Focus	Граничне зосередження
+Guided Bat	Керований кажан
+Fluxation	Флюксація
+Molten Wave	Розплавлена хвиля
+Flay	Бичування
+Howl	Виття
+Wizards All The Way Around	Чарівники довкола
+Aquaburst	Аквавибух
+Aquaburst EX	Аквавибух EX
+Acupuncture	Акупунктура
+Helmets All The Way Around	Шоломи довкола
+Helmets All The Way Down	Шоломи донизу
+Helmets All The Way Up	Шоломи догори
+Faces All The Way Down	Обличчя донизу
+Salubrious	Цілющий
+Gladiator's Will	Воля гладіатора
+Spirit Glide	Ширяння духу
+Built-in Storage	Вбудоване сховище
+Bat Swarm	Рій кажанів
+Showtime	Час шоу
+Second Wind	Друге дихання
+Cube Fanatic	Фанат кубів
+Detonate	Детонація
+A bit of Impalement	Трохи проштрикування
+Spiky	Колючий
+Splash	Сплеск
+Copycat	Копіювальник
+Parley	Перемовини
+Clownin' Around	Клоунада
+Try Your Luck	Спробуй удачу
+Instant Transmission	Миттєва передача
+Ether Transmission	Ефірна передача
+Overindulgence	Надмірність
+Pursuit	Переслідування
+Bloodrush	Прилив крові
+Terrain Toss	Кидок землі
+Capture	Захоплення
+Salvation	Спасіння
+Consolidated	Об'єднаний
+Future Footsteps	Майбутні кроки
+Mega Frenzy	Мегашаленство
+Super Frenzy	Супершаленство
+Frenzy	Шаленство
+Glyph Incantation	Заклинання гліфів
+Small Heal	Мале лікування
+Medium Heal	Середнє лікування
+Big Heal	Велике лікування
+Huge Heal	Величезне лікування
+Park Enthusiast	Любитель парку
+Park Enjoyer	Шанувальник парку
+Petal Barrage	Шквал пелюсток
+Relic Magnet	Магніт реліквій
+Tug	Смикання
+Bone Shield	Кістяний щит
+Place Dirt	Поставити землю
+ME SMASH HEAD	Я ТРОЩИТИ ГОЛОВА
+Glowing	Сяйво
+Think	Подумати
+Meownar	Мяусонар
+Jingle Bells	Дзвіночки
+Gorilla Tactics	Тактика горили
+Detect!	Виявити!
+Bullet Time	Уповільнення часу
+Pack Mentality	Стадне мислення
+Ghast Blaster	Гастомет
+Beat Saver	Рятівник ритму
+Commander Whip	Командирський батіг
+Tempest	Буря
+Nasty Bite	Лихий укус
+Creeper Veil	Покров кріпера
+Bounce Bonanza	Стрибкова лихоманка
+Bounce Bonanza EX	Стрибкова лихоманка EX
+Slippery Slope	Слизький схил
+Stinger	Жало
+Rezonate	Резонанс
+Runic Zap	Рунічний розряд
+Haymaker	Нокаутувальний удар
+Evil Incarnate	Втілене зло
+Stereo Harmony	Стереогармонія
+Organized Builder	Організований будівельник
+Shoot	Постріл
+Sowledge	Посівознавство
+Rapid Fire	Швидкий вогонь
+Rapid-fire	Швидкий вогонь
+Alchemist's Bliss	Блаженство алхіміка
+Pipeline	Трубопровід
+Overhaul	Капремонт
+Evergreen	Вічнозелений
+To the Moon!	На Місяць!
+Echolocation	Ехолокація
+Contaminate	Зараження
+Indulgence	Потурання
+Magma Cube Absorber	Поглинач магмових кубів
+Party Flock	Святкова зграя
+Inhale	Вдих
+Dragon Stalker	Переслідувач драконів
+Certain Capture	Неминуче захоплення
+Explode	Вибух
+Hellstorm	Пекельна буря
+Thwack	Гуп!
+Hypercharge	Гіперзаряд
+Seek the King	Шукай короля
+Rotten	Гнилий
+Legacy	Спадщина
+Firestorm	Вогняна буря
+Track	Вистежити
+Leapfrog	Чехарда
+Feelin' Festive	Святковий настрій
+Time Warp	Викривлення часу
+Time Warp!	Викривлення часу!
+Shadowstep	Тіньовий крок
+Lightning Strike	Удар блискавки
+Soiling! Soiling! Soiling!	Удобрюю! Удобрюю! Удобрюю!
+Big Pull	Великий ривок
+Hotspotter	Шукач гарячих точок
+Synthesis	Синтез
+Quantum Projection	Квантова проєкція
+Bouncy	Пружний
+Splash Yo Face	Хлюп в обличчя
+Ink Bomb	Чорнильна бомба
+Grand Architect	Великий архітектор
+Wither Impact	Удар візера
+Analyze	Аналіз
+Sanity Check	Перевірка глузду
+Chimeric Core	Химерне ядро
+Typo	Друкарська помилка
+Combo Mania	Комбоманія
+Overdrive	Форсаж
+Punch in!	Відмітитись!
+Snap	Клац
+Witherlord	Володар візерів
+Split or Steal	Поділити чи вкрасти
+Mechamind	Механорозум
+Sting	Ужалення
+Buzzy Little Bee	Дзижчала бджілка
+Time Skip	Пропуск часу
+Rarefinder	Шукач рідкісного
+Haunt	Привидне переслідування
+Empyrean Intuition	Небесна інтуїція
+Life Blood	Життєва кров
+Bloodcrave	Кровожерливість
+Reduced To Atoms	Розкладено на атоми
+Kinetic	Кінетика
+Telecommunications	Телекомунікації
+Cells Alignment	Вирівнювання клітин
+Quickdraw	Швидке вихоплення
+Lazer	Лазер
+Dreadlord	Володар жаху
+Blaze Consumer	Пожирач іфритів
+Explosive Shot	Вибуховий постріл
+Iron Punch	Залізний удар
+Life Tap	Висмоктування життя
+Extreme Measures	Крайні заходи
+Forced Metamorphosis	Примусова метаморфоза
+Ancient Recall	Давній спогад
+Fire Freeze	Вогняне заморожування
+Giant's Slam	Удар велетня
+Sparkle	Іскристість
+Ender Warp	Ендер-перехід
+Dragon Rage	Лють дракона
+Fire Blast	Вогняний вибух
+Fire Veil	Вогняна завіса
+Spooker	Лякало
+Spook	Переляк
+Stored Potential	Накопичений потенціал
+Gravity Falls	Гравітаційне падіння
+Venom Mold	Отруйна пліснява
+Grand... Zapper?	Великий... Шокер?
+Triple Shot	Потрійний постріл
+Burning Souls	Палаючі душі
+Weather	Погода
+Angered	Розлючений
+Chain of Agony	Ланцюг агонії
+Stick Around	Залишайся поряд
+Grab	Захват
+Starfall	Зорепад
+Love Tap	Ніжний удар
+Open Shop	Відкрити крамницю
+Maniac Slicer	Маніакальний різник
+Tunnel Vision	Тунельний зір
+Vein Seeker	Шукач жил
+Anomalous Desire	Аномальне бажання
+Your Island	Твій острів
+Lotus Atoll	Лотосовий атол
+Torrhus Canyon	Каньйон Торрус
+Critter Safari	Сафарі звірят
+Lava	Лава
+Undead	Нежить
+Ice	Лід
+Water Orbs	Водяні кулі
+Mob Drops	Здобич мобів
+Other	Інше
+Modifiers	Модифікатори
+Book Modifiers	Модифікатори книг
+The Hex	Гекс
+Backpack Slot {0}	Слот рюкзака {0}
+Tier {0}	Ступінь {0}
+Ender Chest Page {0}	Сторінка ендер-скрині {0}
+Slot {0}: Ready	Слот {0}: готово
+Consumables	Витратні матеріали
+Advanced Mode	Розширений режим
+Filter	Фільтр
+Cosmetics	Косметика
+Tools & Misc	Інструменти й інше
+Item Tier	Рідкість предмета
+Locked Page	Заблокована сторінка
+Backpacks	Рюкзаки
+Toolkits	Набори інструментів
+Reset Settings	Скинути налаштування
+Arachnids	Павукоподібні
+Slimes	Слизні
+Main Lobby	Головне лобі
+Custom Slot	Свій слот
+Game Menu (Right Click)	Меню ігор (ПКМ)
+My Profile (Right Click)	Мій профіль (ПКМ)
+Players: Hidden (Right Click)	Гравці: приховані (ПКМ)
+Players: Visible (Right Click)	Гравці: видимі (ПКМ)
+Lobby Selector (Right Click)	Вибір лобі (ПКМ)
+SkyBlock Menu (Click)	Меню SkyBlock (клік)
+EXP Bottles	Пляшки досвіду
+Fuels	Паливо
+Cross-Dimensional	Міжвимірне
+Open Alerts	Відкрити сповіщення
+Open Order Book	Відкрити книгу заявок
+Product Info	Інформація про товар
+View Graphs	Переглянути графіки
+Ticket Discount	Знижка на квитки
+Accept Offer	Прийняти пропозицію
+Refuse Offer	Відхилити пропозицію
+{0} Copper	{0} міді
+CLICK	НАТИСНИ
+Loot Share	Спільна здобич
+RNGesus Drop	РНГ-здобич
+Pity Counter	Шкала невдач
+HOTSPOT	ГАРЯЧА ТОЧКА
+{0} in {1} orders	{0} у {1} замовленнях
+{0} in {1} order	{0} в {1} замовленні
+{0} in {1} offers	{0} у {1} пропозиціях
+{0} in {1} offer	{0} в {1} пропозиції
+#{0} out of {1} players	#{0} з {1} гравців
+{0} chance for {1} XP Orbs	{0} шансу на {1} сфер досвіду
+Page {0}	Сторінка {0}
+Level {0}/{1}	Рівень {0}/{1}
+Level {0}	Рівень {0}
+{0} remaining	залишилось {0}
+Cost ({0})	Вартість ({0})
+Or: {0} hours	Або: {0} год
+Archery III ({0}:{1})	§bВлучність III §f({0}:{1})
+Critical III ({0}:{1})	§4Критичність III §f({0}:{1})
+Regeneration IV ({0}:{1})	§4Регенерація IV §f({0}:{1})
+Resistance IV ({0}:{1})	§aСпротив IV §f({0}:{1})
+Atmospheric Filter by {0}.	§9атмосферного фільтра §7на §a{0}§7.
+Limit of {0} Score per run	Не більше {0} очок за забіг
+Progress to Level {0}: {1}	Прогрес до рівня {0}: {1}
+{0} Score: {1} Magic Find	§6{0} очок§8: §b{1} магічної удачі
+{0} Combat Experience	{0} досвіду бою
+{0} Token of the Mountain	{0} жетон гори
+Magic Find. (Max {0})	§bмагічної удачі§7. §8(Макс. {0})
+{0} Max Fuel Capacity	{0} макс. місткості палива
+Chance for {0} more: {1}	Шанс на ще {0}: {1}
+now buffed by {0}!	тепер посилено на {0}!
+{0} Copper (paying {1} per)	§c{0} міді §7(по §6{1} §7за штуку)
+Complete {0} commissions	Виконай {0} доручень
+{0}x from Sacks	{0}x з мішків
+Laserbeam	Лазерний промінь
+Lucky Seven	Щаслива сімка
+None	Немає
+{0}h Default	{0} год за замовчуванням
+Husbandry Sack	Мішок тваринника
+Witch's Sack	Мішок відьми
+Agronomy Sack	Агрономічний мішок
+Nether Sack	Незерський мішок
+Dragons Sack	Драконячий мішок
+Combat Sack	Бойовий мішок
+Taylor's Cosmetics	Косметика Тейлор
+Seasonal Bundles	Сезонні набори
+Equipment Sets	Набори спорядження
+Loadouts	Комплекти
+Jumbo Pot of Honeycomb	Величезний горщик стільників
+Tune Frequency	Налаштувати частоту
+Honey Guide	Медовий провідник
+Miria's Milestones	Віхи Мірії
+Miria's Shop	Крамниця Мірії
+Safari Milestones	Віхи сафарі
+Critter Safari Entry	Вхід на сафарі звірят
+Detailed /playtime	Детальний /playtime
+Undersized party!	Замала група!
+How many do you want?	Скільки тобі потрібно?
+How much do you want to pay?	Скільки хочеш заплатити?
+Order options	Параметри замовлення
+(Not enough orders)	(Замало замовлень)
+Unknown Map	Невідома мапа
+None in inventory!	В інвентарі немає!
+graphs?	графіків?
+View prices, orders volume, recent	Переглядай ціни, обсяг замовлень, останні
+Front page data accounts for	Дані головної сторінки враховують
+Click to view details!	Натисни, щоб переглянути деталі!
+Rare commodity	Рідкісний товар
+✔ LVL {0}	✔ РІВ. {0}
+{0} Cosmetic Levels	{0} рівнів косметики
+({0} extra base powder)	({0} додаткового базового пилу)
+({0} more powder)	(на {0} більше пилу)
+Huntress' Intuition	Інтуїція мисливиці
+dumpster of them all?	смітником з усіх?
+Buffed by {item}	Посилено: {item}
+Bogged can launch enchanted	Болотяники вміють пускати зачаровані
+ID (Lowest to Highest)	ID (від меншого до більшого)
+ID (Highest to Lowest)	ID (від більшого до меншого)
+Right-Click to go backwards!	ПКМ, щоб повернутися назад!
+Nothing to Syphon!	Нічого поглинати!
+Right-Click to toggle!	ПКМ, щоб перемкнути!
+And {0} more options	І ще {0} варіанти
+Syphon {0} shard to unlock!	Поглини {0} осколок, щоб відкрити!
+◼ Swords	◼ Мечі
+◼ Magic Weapons	◼ Магічна зброя
+◼ Hats	◼ Капелюхи
+◼ Talismans	◼ Талісмани
+◼ Rings	◼ Персні
+◼ Orbs	◼ Сфери
+◼ Artifacts	◼ Артефакти
+◼ Food	◼ Їжа
+◼ Books	◼ Книги
+◼ Dyes	◼ Барвники
+◼ Tools	◼ Інструменти
+◼ Specials	◼ Особливе
+◼ Magic	◼ Магія
+◼ Staff items	◼ Посохи
+Currently browsing!	Ти зараз тут!
+Right-Click to clear!	ПКМ, щоб очистити!
+Ending soon	Скоро завершуються
+Random	Випадково
+No filter	Без фільтра
+Show All	Показати все
+Right-Click to skip!	ПКМ, щоб пропустити!
+Machine Fuel	Паливо для машин
+rightfully yours!	належить тобі по праву!
+Helix Fortune: {0}	Фортуна гелікса: {0}
+Mountain!	§5гори§c!
+Common commodity	Звичайний товар
+Uncommon commodity	Незвичайний товар
+Dragon Fragments	Фрагменти дракона
+Special Fragments	Особливі фрагменти
+To Your Bags	До твоїх сумок
+Alphabetical	За алфавітом
+Symbiosis	Симбіоз
+End Strike	Удар Енду
+One With The Dragon	Єдиний з драконом
+Superior	Вищий
+Rosy Scales	Рожева луска
+Dragon's Gluttony	Ненажерливість дракона
+Spiritual Perfection	Духовна досконалість
+Ridable	Їздовий
+Tunneller	Тунелекоп
+Long Claws	Довгі кігті
+Well-Worked	Добре навчений
+Dexterity	Спритність рук
+Stomp	Тупіт
+Walking Fortress	Ходяча фортеця
+Iceborn	Народжений у кризі
+Frozen Perfection	Крижана досконалість
+Comfort Zone	Зона комфорту
+Crab Rave	Крабовий рейв
+Hotspot Hazard	Небезпека гарячої точки
+Subterranean Battler	Підземний боєць
+Free Range	Вільний вигул
+Eggstra Loot	Ще-йце
+Light Feet	Легкі ноги
+Pod Tactics	Тактика зграї
+Splash Surprise	Несподіваний сплеск
+Every {0} seconds, the next	Кожні {0} секунд наступний
+Rarity	Рідкість
+A to Z	Від А до Я
+Max level reached!	Досягнуто максимального рівня!
+{0} per second	{0} за секунду
+Click to view products!	Натисни, щоб переглянути товари!
+Click to pick amount!	Натисни, щоб вибрати кількість!
+Click to toggle view!	Натисни, щоб перемкнути вигляд!
+Click to inspect!	Натисни, щоб розглянути!
+Click to switch sort!	Натисни, щоб змінити сортування!
+Right-click to convert to an item!	ПКМ, щоб перетворити на предмет!
+Shift Right-click to convert to a stack of items!	Shift + ПКМ, щоб перетворити на стак предметів!
+appearance, attacking from	виглядом, атакуючи з
+Click to switch filter!	Натисни, щоб змінити фільтр!
+Lowest Level	Найнижчий рівень
+Highest Level	Найвищий рівень
+Click to view items!	Натисни, щоб переглянути предмети!
+Given to every player as a	Видається кожному гравцю як
+year!	SkyBlock!
+Click to edit filter!	Натисни, щоб змінити фільтр!
+Click to switch rarity!	Натисни, щоб змінити рідкість!
+Click to turn page!	Натисни, щоб перегорнути сторінку!
+Right-click to change icon!	ПКМ, щоб змінити значок!
+the community shop!	крамниці спільноти!
+Right-click to remove!	ПКМ, щоб прибрати!
+Guided Sheep from spawning	керованим вівцям з'являтися
+Select the arrow type you want to	Вибери тип стріл, який матиме
+Powerful Necromancer that	Могутній некромант, що
+upgrades!	покращеннях!
+process!	розкопки!
+● Monsters	● §cМонстрів
+● Mythos Fragments	● §9Фрагменти Міфоса
+Right-click to configure!	ПКМ, щоб налаштувати!
+Click to clear!	Натисни, щоб очистити!
+Click to show!	Натисни, щоб показати!
+Left-click to scroll!	ЛКМ, щоб прокрутити!
+Right-click to scroll fast!	ПКМ, щоб прокрутити швидко!
+Click to view recipes!	Натисни, щоб переглянути рецепти!
+Click to view recipe!	Натисни, щоб переглянути рецепт!
+Bulwark	Оплот
+Pack Leader	Ватажок зграї
+Click to put items in!	Натисни, щоб покласти предмети!
+Click to pickup!	Натисни, щоб забрати!
+Shining Scales	Сяйна луска
+Dragon's Greed	Жадібність дракона
+Legendary Treasure	Легендарний скарб
+Dragon's Pride	Гордість дракона
+Apex Predator	Верховний хижак
+you unlocked.	відкритий тобою.
+Happy Feet	Щасливі лапки
+{0} Tracked Kills	{0} відстежених убивств
+Odyssey	Одіссея
+King of Kings	Цар царів
+Ancient Earth	Давня земля
+{0}k blocks to tier up!	{0} тис. блоків до наступного ступеня!
+Daily Commuter	Щоденний подорожній
+(Stacks above {0})	(Складається понад {0})
+Sacrificer	Жертвоприносець
+Enderian	Ендеріанин
+Teleport Savvy	Знавець телепортів
+Zealot Madness	Шаленство фанатиків
+{0}s cooldown	перезарядка {0}с
+Fourth Flare	Четвертий спалах
+Magic Bird	Чарівна пташка
+Fruity Diet	Фруктова дієта
+Personal Deletor {0} Recipe	§5  §7Рецепт §aособистого знищувача {0}
+- {0}x Critter Capsules	§8- §7{0}x §cкапсул для звірят
+Elemental Family	§8Родина стихійних
+Phantom Family	§8Родина фантомів
+Trash Lover Family	§8Родина любителів сміття
+Lapis Family	§8Родина лазуриту
+Bug and Trash Lover Family	§8Родина комах і любителів сміття
+Spider Family	§8Родина павуків
+Frog and Amphibian Family	§8Родина жаб і амфібій
+Bird Family	§8Родина птахів
+Bug Family	§8Родина комах
+Cave Dweller Family	§8Родина печерних мешканців
+Panda's favorite snacks!	§8§oУлюблені ласощі панди!
+Tier IV amount: {0} to {1}	§7Кількість на IV ступені: §a{0}–{1}
+Candied Claws	§6Зацукровані кігті
+Sonar	§6Сонар
+Yeti Fury	§6Лють єті
+Left-click to summon!	§eЛКМ, щоб викликати!
+Shift Left-click to toggle as favorite!	§eShift+ЛКМ, щоб додати в улюблені!
+Doesn't stack	§7Не сумується
+Jumbo Backpack	§6Велетенський рюкзак
+Greater Backpack	§5Великий рюкзак
+Large Backpack	§5Широкий рюкзак
+Spider Whisperer	§6Шептун павуків
+Web Battlefield	§6Павутинне поле бою
+Webbed Cells	§6Павутинні клітини
+Eight Legs	§6Вісім лап
+Furnace	§6Піч
+Dispersion	§6Розсіювання
+Cannibal	§6Канібал
+Rules used: {0}/{1}	§7Використано правил: §c{0}/{1}
+Right-click to toggle name tags!	§bПКМ, щоб перемкнути підписи!
+Left-click to switch visibility!	§eЛКМ, щоб змінити видимість!
+Advance Time by {0} hour!	§7Пересуває час на §d{0} год§7!
+ꨃ Speedy Line	§9ꨃ §aШвидка волосінь
+Ringtones	§5 §6§lРингтони
+Tic Tac Toe	§5 §d§lХрестики-нулики
+Snake	§5 §d§lЗмійка
+{0} product	§8{0} товар
+▶ Pig Ears	§d▶ §7Свинячі вуха
+▶ Seal Plushies	§b▶ §7Плюшеві тюлені
+▶ Honey Dippers	§6▶ §7Медові ложки
+▶ Witch Cauldrons	§5▶ §7Відьмині казани
+▶ Frog Treats	§a▶ §7Ласощі для жаб
+▶ Sloth Claws	§f▶ §7Кігті лінивця
+▶ Minerals	§9▶ §7Мінерали
+▶ Coupons	§a▶ §7Купони
+‣ {0}☯ on all Wisdom stats	§8‣ §3{0}☯ §7до всіх видів §3мудрості
+/compactor, and /deletor	§5  §c/compactor§7 і §c/deletor
+Epic commodity	§8Епічний товар
+Seller is in your co-op!	§bПродавець у твоєму кооперативі!
+{0} unrenewable energy!	§8{0} невідновної енергії!
+Adds {0} Level to all of your unlocked Heart of	§7Додає §a{0} рівень §7до всіх відкритих перків §5Серця
+RIGHT CLICK while active to	§7ПКМ під час дії, щоб
+deactivation.	§7вимкненні.
+personal refinement!	§8особистого вдосконалення!
+Diamonite ✖	§5Діамоніт §c✖
+Oooh, das hot!	§8Ох, гаряче!
+Woah, woah, too many drops!	§8Ого-го, скільки здобичі!
+=====[ UPGRADE ]=====	§a=====[ ПОКРАЩЕННЯ ]=====
+a {0} chance to drop double	§7§a{0} §7шансу дати подвійний
+Requires Steady Hand	§cПотрібна «Тверда рука»
+Requires Crystalline	§cПотрібна «Кришталевість»
+Requires Rags to Riches	§cПотрібно «Із грязі в князі»
+Centers the menu around your	§7Центрує меню на твоєму
+immortal golem creation	§7безсмертне створіння-голем,
+representing the multiverse	§7що представляє мультивсесвітній
+Even demons fear this	§7Навіть демони бояться цього
+incarnation of pure evil,	§7втілення чистого зла,
+constantly feeding on its	§7що постійно живиться своєю
+Highest slain tiers	§8Найвищі здолані рівні
+Lv140 Blaze: Kill {0}	§7Іфрит рів.140: §cВбий {0}
+Beginner	§8Початківець
+Immolate	§6Спалення
+Demonsplit	§5Демонорозкол
+Cancel it first!	§cСпочатку скасуй його!
+Hellion Shield	§bЩит Хелліона
+Match the attunement on your	§7Підбирай налаштування свого
+Fire Pillars	§cВогняні стовпи
+Challenging	§8Складний
+DDR Apocalypse	§dDDR-апокаліпсис
+{0}. Kill boss to get XP	§5{0}. §7Вбий боса, щоб отримати досвід
+{0}. Unlock rewards per LVL	§5{0}. §7Відкривай нагороди за кожен рівень
+this boss!	§7цього боса!
+Rewards claimed!	§aНагороди отримано!
+Demon Eater	§8Пожирач демонів
+Gabagool King	§8Король габагулів
+Level not reached!	§cРівня не досягнуто!
+Find drops by name!	§7Шукай здобич за назвою!
+Malevolent Hitshield	§aЗлісний ударний щит
+Reached max level!	§aДосягнуто макс. рівня!
+Usually, the boss will drop	§7Зазвичай бос скидає
+Passive	§8Пасивна
+Tier I Rewards	§7Нагороди рівня I
+Capped at Tier I	§8Максимум — рівень I
+Tier II Rewards	§7Нагороди рівня II
+Capped at Tier II	§8Максимум — рівень II
+Tier III Rewards	§7Нагороди рівня III
+Capped at Tier III	§8Максимум — рівень III
+Tier IV Rewards	§7Нагороди рівня IV
+Capped at Tier IV	§8Максимум — рівень IV
+Tier V Rewards	§7Нагороди рівня V
+Capped at Tier V	§8Максимум — рівень V
+Tier VI Rewards	§7Нагороди рівня VI
+Capped at Tier VI	§8Максимум — рівень VI
+Tier VII Rewards	§7Нагороди рівня VII
+Capped at Tier VII	§8Максимум — рівень VII
+Tier VIII Rewards	§7Нагороди рівня VIII
+Capped at Tier VIII	§8Максимум — рівень VIII
+Tier IX Rewards	§7Нагороди рівня IX
+Capped at Tier IX	§8Максимум — рівень IX
+Tier X Rewards	§7Нагороди рівня X
+Capped at Tier X	§8Максимум — рівень X
+Tier XI Rewards	§7Нагороди рівня XI
+Capped at Tier XI	§8Максимум — рівень XI
+Tier XII Rewards	§7Нагороди рівня XII
+Capped at Tier XII	§8Максимум — рівень XII
+Tier XIII Rewards	§7Нагороди рівня XIII
+Capped at Tier XIII	§8Максимум — рівень XIII
+Tier XIV Rewards	§7Нагороди рівня XIV
+Capped at Tier XIV	§8Максимум — рівень XIV
+Tier XV Rewards	§7Нагороди рівня XV
+Capped at Tier XV	§8Максимум — рівень XV
+Tier XVI Rewards	§7Нагороди рівня XVI
+Capped at Tier XVI	§8Максимум — рівень XVI
+Tier XVII Rewards	§7Нагороди рівня XVII
+Capped at Tier XVII	§8Максимум — рівень XVII
+Tier XVIII Rewards	§7Нагороди рівня XVIII
+Capped at Tier XVIII	§8Максимум — рівень XVIII
+Tier XIX Rewards	§7Нагороди рівня XIX
+Capped at Tier XIX	§8Максимум — рівень XIX
+Tier XX Rewards	§7Нагороди рівня XX
+Capped at Tier XX	§8Максимум — рівень XX
+Tier XXI Rewards	§7Нагороди рівня XXI
+Capped at Tier XXI	§8Максимум — рівень XXI
+Tier XXII Rewards	§7Нагороди рівня XXII
+Capped at Tier XXII	§8Максимум — рівень XXII
+Tier XXIII Rewards	§7Нагороди рівня XXIII
+Capped at Tier XXIII	§8Максимум — рівень XXIII
+Tier XXIV Rewards	§7Нагороди рівня XXIV
+Capped at Tier XXIV	§8Максимум — рівень XXIV
+Tier XXV Rewards	§7Нагороди рівня XXV
+Capped at Tier XXV	§8Максимум — рівень XXV
+Lustrous	§5    §9Сяйливий
+You haven't unlocked this Family yet!	§cЦю родину ще не відкрито!
+Loot	§eЗдобич
+players!	§7гравців!
+Centers the menu around your last	§7Центрує меню на твоїй останній
+A type of silk woven by the	§8Шовк, який тче
+Left-click to speed dial!	§eЛКМ — швидкий набір!
+Sneak + Right-click to switch tools!	§8Присідання + ПКМ, щоб змінити інструмент!
+Click to search!	§eНатисни, щоб шукати!
+Customers:	§7Покупці:
++ {0} others	§8+ ще {0}
+Click to view options!	§eНатисни, щоб переглянути варіанти!
+Click to proceed!	§eНатисни, щоб продовжити!
+Click to specify!	§eНатисни, щоб указати!
+Recently Updated	Нещодавно оновлені
+No item selected!	§7Предмет не вибрано!
+Click an item in your inventory to	§7Натисни на предмет в інвентарі, щоб
+Click to edit!	§eНатисни, щоб змінити!
+Click to switch!	§eНатисни, щоб перемкнути!
+Click to submit!	§eНатисни, щоб підтвердити!
+(From SkyHanni)	§8(від SkyHanni)
+Click here to run	§7Натисни тут, щоб виконати
+Ctrl + Click to open config	§7Ctrl + клік, щоб відкрити налаштування
+Recipes Unlocked: {0}	§7Відкрито рецептів: §e{0}
+Determine how far you've	§7Переглянь свій поступ
+Progress to Level {0}:	§7Прогрес до рівня {0}:
+View and edit preset armor and	§7Переглядай і змінюй готові набори броні та
+equipment sets with other settings to	§7спорядження з іншими налаштуваннями, щоб
+No cooldown!	§6Без перезарядки!
+Right-click for hub warp!	§8ПКМ — телепорт у Хаб!
+Click to pick location!	§eНатисни, щоб вибрати місце!
+View and edit your SkyBlock settings.	§7Переглядай і змінюй налаштування SkyBlock.
+Click to toggle visibility!	§eНатисни, щоб перемкнути видимість!
+✿ Dung Dyed	§8✿ Пофарбовано гноєм
+✿ Warden Dyed	§9✿ Пофарбовано вартовим
+Click on a valid tool in your	§7Натисни на відповідний інструмент в
+Obtained from: Albert	§7Здобувається з: §bАльберт
+Click on your tool to put it back in	§7Натисни на свій інструмент, щоб повернути його
+your toolkit!	§7до набору!
+Right-click to remove from toolkit!	§eПКМ, щоб прибрати з набору!
+Pull: {0} ({1})	§7Тяга: §b{0} §9({1})
+Throw Distance: {0}	§7Дальність кидка: §a{0}
+Left-click to use your tool!	§eЛКМ, щоб використати інструмент!
+inventory while this menu is open to	§7інвентарі, поки відкрите це меню, щоб
+Sneak + Right-click a checked out	§eПрисідання + ПКМ по взятому
+HOTF: None	§7СЛ: §8Немає
+HOTF: shards	§7СЛ: §ashards
+Left-click to equip!	§eЛКМ, щоб спорядити!
+Right-click to edit	§eПКМ, щоб змінити
+Quick Reel	§6Швидке змотування
+Lava Bender	§6Укротитель лави
+Magmatic Diver	§6Магматичний нирець
+Rapid Decay	§6Стрімкий розпад
+{0} chance to cocoon them!	§a{0}§7 шансу загорнути його в кокон!
+Unassigned Points: {0}!!!	§7Нерозподілені очки: §c{0}!!!
+Your tuning:	§7Твоє налаштування:
+before you can equip it!	§cа тоді вдягай!
+Right-Click to pick amount!	§bПКМ, щоб вибрати кількість!
+Pull	§7Тяга
+^ to view options!	§e^, щоб переглянути варіанти!
+^ to toggle!	§e^, щоб перемкнути!
+^ to proceed!	§e^, щоб продовжити!
+^ to submit order!	§e^, щоб підтвердити замовлення!
+^ to edit!	§e^, щоб змінити!
+^ to switch!	§e^, щоб перемкнути!
+^ to submit!	§e^, щоб підтвердити!
+^ to confirm!	§e^, щоб підтвердити!
+^ to pick location!	§e^, щоб вибрати місце!
+^ to toggle visibility!	§e^, щоб перемкнути видимість!
+< to speed dial!	§e<, щоб швидко набрати!
+> to open!	§e>, щоб відкрити!
+> for hub warp!	§8> — телепорт у Хаб!
+> to remove from toolkit!	§e>, щоб прибрати з набору!
+> to edit	§e>, щоб змінити
+< to equip!	§e<, щоб спорядити!
+Empty sack!	§8Мішок порожній!
+Right-Click for stack!	§bПКМ — цілий стос!
+Right-Click to pick up a stack.	§bПКМ, щоб забрати стос.
+bag!	§7сумці!
+Professional Game Stage	§8Професійний етап гри
+Master Game Stage	§8Майстерний етап гри
+Starter Game Stage	§8Початковий етап гри
+Amateur Game Stage	§8Аматорський етап гри
+Game Stage	§7Етап гри
+Missing First	Спершу відсутні
+Configurable First	Спершу налаштовувані
+Radiant Scyphozoa	§6Сяйлива сцифомедуза
+Hunter's Insight	§6Чуття мисливця
+Z to A	Від Я до А
+Perks List	§8Список перків
+Shopping Spree	§dШопінг-марафон
+Long Term Investment	§dДовгострокова інвестиція
+Year {0}	§8Рік {0}
+Active Perk	§8Активний перк
+Lantern of the Dead	§cЛіхтар мертвих
+Plastic Shovel	§cПластикова лопатка
+Your Factory is now famous	§7Твоя фабрика тепер відома
+{0} (Sigma)	§5  §6{0} §8(§dСигма§8)
+{0}x (Base Multiplier)	§5  §6{0}x §8(базовий множник)
+{0}x (Cookie Buff)	§5  §6{0}x §8(§dпечивний баф§8)
+Lotus Atoll Resident	§3Мешканець Атолу лотосів
+Lowest Rarity	Найнижча рідкість
+Highest Rarity	Найвища рідкість
+Has Requirement	Є вимога
+No Requirement	Без вимог
+Mixins	§7Міксини
+Tier unlocked!	§aСтупінь відкрито!
+Cancels the Search	§7Скасовує пошук
+Shift-click to toggle sound!	§eShift+клік, щоб увімкнути чи вимкнути звук!
+shop!	§7крамниці!
++New items in Miria's Shop	§8  +§aНові предмети в крамниці Мірії
+To Miria	§7До Мірії
+First Added	§7Спершу додані
+Last Called	§7Останні дзвінки
+Most Called	§7Найчастіші дзвінки
+Do Not Disturb First	§7Спершу «Не турбувати»
+Browse through all NPCs in SkyBlock	§7Переглянь усіх NPC у SkyBlock,
+Find contacts by name!	§7Шукай контакти за іменем!
+Click me to open the supercrafter!	§7Натисни, щоб відкрити суперкрафтер!
+Their stuff ⇨	§7Їхні речі ⇨
+Please review it before	§7Будь ласка, перевір його перед
+Open Storage to get Correct Value	§eВідкрий сховище, щоб отримати точне значення
+{0} hours on Hub	§b{0} год §7у Хабі
+{0} hours on The End	§b{0} год §7у Краю
+{0} hours on Private Island	§b{0} год §7на приватному острові
+{0} hours on Spider's Den	§b{0} год §7у Павуковому лігві
+{0} hours on Lotus Atoll	§b{0} год §7на Атолі лотосів
+{0} hours on Instanced	§b{0} год §7в окремих світах
+{0} hours on Safari	§b{0} год §7на Сафарі
+{0} hours on Limbo	§b{0} год §7у Лімбо
+Select items to salvage for materials!	§7Вибери предмети, щоб розібрати на матеріали!
+it forever!	§cназавжди!
+The Wither Lords	§8Лорди візера
+your account information!	§cданими свого акаунта!
+for this instance!	§7для цього світу!
+THIS INSTANCE IS BEST	§cЦЕЙ СВІТ НАЙКРАЩЕ
+Right-Click to set amount!	§bПКМ, щоб указати кількість!
+Missing ingredients!	§cБракує інгредієнтів!
+This recipe has {0}	§7Цей рецепт має {0}
+Undercut!	§cПеребили ціну!
+Right-Click for options!	§bПКМ — варіанти!
+them to this Shop!	§7їх цій крамниці!
+- Booster Cookies	§7 - §6Печиво-бустери
+animated smol dragons!	§7анімованими дракончиками-малючками!
+wispy spirited variants!	§aпримарно-ефірними варіантами!
+Talk to Andrea to view your	§7Поговори з §aАндреа§7, щоб переглянути
+progress!	§7прогрес!
+Unlock more slots from:	§7Більше слотів відкривають:
+{0}/{1} XP	§b{0}§3/§b{1} §7досвіду
+View your progress and claim	§7Переглядай прогрес і забирай
+defeating SkyBlock bosses!	§7перемоги над босами SkyBlock!
+BOSS REWARDS MAXED OUT!	§aУСІ НАГОРОДИ ЗА БОСА ОТРИМАНО!
+Recipe	§7Рецепт
+View and manage all of your active	§7Переглядай і керуй усіма активними
+ground to buff yourself!	§7землю, щоб підсилити себе!
+Toggle whether you want to see	§7Перемкни, чи бачити
+Duration	Тривалість
+▶ Red Sand	§f▶ §7Червоний пісок
+▶ Mycelium	§f▶ §7Міцелій
+didn't complain!	§7не скаржилися!
+out:	§7розібрати:
+then add -- of yourself,	§8§oпотім додай §8§k§o--§8§o себе,
+everything."	§7все живе».
+||| Aligned	§a||| Вирівнювання
+Water: {0}/{1}	§7Вода: §b{0}§7/{1}
+attunement.	§7налаштування.
+has switched attunement.	§7змінив налаштування.
+Nearby: {0} enjoyers	§7Поруч: §c{0} §7слухачів
+Click to reforge!	§eНатисни, щоб перекувати!
+Right-click to disable!	§eПКМ, щоб §cвимкнути§e!
+Right-click to enable!	§eПКМ, щоб §aувімкнути§e!
+Left-click to scroll up!	§eЛКМ §7— прокрутити вгору!
+Right-click to go to the top tier!	§eПКМ §7— до найвищого рівня!
+Left-click to scroll down!	§eЛКМ §7— прокрутити вниз!
+Right-click to go to the bottom tier!	§eПКМ §7— до найнижчого рівня!
+Access to Torrhus Canyon	§aДоступ до §6каньйону Торрус
+Possible Buffs	§7Можливі бафи
+Left-click to upgrade!	§eЛКМ, щоб покращити!
+Shift Left-click to upgrade {0} levels!	§eShift+ЛКМ, щоб покращити на {0} рівнів!
+Total Progress: {0}	§7Загальний прогрес: {0}
+You can not go back after	§cПісля скидання
+resetting your Heart of the	§cповернути не вийде. Скидання Серця
+Requires Ricochet	§cПотрібен «Рикошет»
+Requires Half Full	§cПотрібна «Напівповна»
++New Forgeable Items	§8+§6Нові предмети для кування
+DISABLED	§cВИМКНЕНО
+Blocks remaining: {0}	§7Залишилося блоків: {0}
+■ Worms	§8 ■ §6Черв'яки
+Token of the Mountain: {0}	§7Жетони гори: {0}
+Your Other Crystals	§dТвої інші кристали
+Requires Surveyor	§cПотрібен «Топограф»
+Requires Dead Man's Chest	§cПотрібна «Скриня мерця»
+Requires Vanguard Seeker	§cПотрібен «Шукач авангардистів»
+Click to re-center!	§eНатисни, щоб відцентрувати!
++Access to The End	§8+§aДоступ до §dКраю
++Access to Spider's Den	§8+§aДоступ до §cПавукового лігва
+Click to view boss!	§eНатисни, щоб переглянути боса!
+Click to disable!	§eНатисни, щоб вимкнути!
+Click to view levels!	§eНатисни, щоб переглянути рівні!
+Click to view drops!	§eНатисни, щоб переглянути здобич!
+Right-Click to preview item!	§bПКМ — попередній перегляд предмета!
+Right-Click to preview items!	§bПКМ — попередній перегляд предметів!
+Click to reset!	§eНатисни, щоб скинути!
+Strong	§8Сильний
+Overwhelming Despair	§8Нестерпний відчай
+Noob	§8Нуб
+Novice	§8Новачок
+Skilled	§8Вправний
+Destroyer	§8Руйнівник
+Bulldozer	§8Бульдозер
+Savage	§8Лютий
+Hellsplitter	§8Пеклоруб
+Drophammer	§6Молот-падун
+Right-click on your wisp to upgrade it!	§eПКМ по своєму Віспу, щоб покращити його!
+Right-click to consume a really nice,	§7ПКМ, щоб спожити дуже гарну,
+will guarantee it to drop!	§7гарантуєш його випадіння!
++ Boss drops	§8+ здобич боса
+Yang Glyphs	§cГліфи Ян
+Nukekubi Fixations	§eНукекубі-нав'язливості
+Guaranteed Doom	§8Неминуча загибель
+Hold and right-click to consume,	§7Затисни ПКМ, щоб спожити
+gaining {0}⸎ Soulflow!	§7й отримати §3{0}⸎ потоку душ§7!
+while sneaking:	§7поки ти §aприсідаєш§7:
+Requires MVP+ to consume!	§7Щоб спожити, потрібен §bMVP§c+§7!
+Agile	§aСпритний
+Call the pups!	§bПоклич цуценят!
+Truly Painful	§8Справді болісний
+Overflux Capacitor	§5Оверфлакс конденсатор
+King Hunter	§8Король-мисливець
+Alpha Wolf	§8Вовк-альфа
+Tier I amount: {0} to {1}	§7Кількість на I ступені: §a{0}–{1}
+Tier II amount: {0} to {1}	§7Кількість на II ступені: §a{0}–{1}
+Tier III amount: {0} to {1}	§7Кількість на III ступені: §a{0}–{1}
+Tier V amount: {0} to {1}	§7Кількість на V ступені: §a{0}–{1}
+Max of {0} players!	§8Максимум {0} гравців!
+Survivor Cube	§9Куб виживання
+Spider Annihilator	§8Знищувач павуків
+Backstab	§eУдар у спину
+Web of Lies	§cПавутина брехні
+Debilitating	§8Виснажливий
+Bat Barrage	§cКажановий шквал
+Excruciating	§8Нестерпний
+Til Death Do Us Part	§cДоки смерть не розлучить нас
+Shriveled Wasp	§6Зморщена оса
+Life Drain	§cВисмоктування життя
+Pestilence	§aМор
+Deadly	§8Смертельний
+Redemption	§aСпокута
+Explosive Assault	§cВибуховий штурм
+Thermonuclear	§5Термоядерний
+Warden Heart	§6Серце вартового
+Undead Catalyst	§9Каталізатор нежиті
+Deathripper	§8Смерторіз
+Necromancer	§8Некромант
+Grim Reaper	§8Похмурий жнець
+Who do you voodoo?	§8Кого вудуємо?
+While wearing:	§7Коли вдягнено:
+Click to toggle it off!	§eНатисни, щоб вимкнути!
+Skilled Game Stage	§8Етап гри: вправний
+Expert Game Stage	§8Етап гри: експерт
+Left-click to remove!	§eЛКМ, щоб прибрати!
+Trial of Blue Flames XXX	§3Випробування синім полум'ям XXX
+"Fire guy!"	§8«Вогняний хлопець!»
+finding it hits you hard!	§8коли знаходиш — б'є наповал!
+suffer?	§8страждати?
+thing!	§8не буває!
+physiognomy of various frog	§8фізіономію різних видів
+and beyond!	§7і далі!
+Burrowing	§6Риття
+Perks:	§7Перки:
+Hatches at level {0}	§7Вилуплюється на рівні {0}
+Right-click shiny pigs with this item.	§7Клацни ПКМ цим предметом по блискучих свинях.
+Untills farmland!	§7Перетворює ріллю назад на землю!
+Overheal	§6Надлікування
+gain:	§7отримати:
+experts always find ways to	§7експерти завжди знаходять, як
+Alpha Dog	§6Пес-альфа
+nearby wolf monster	§7вовка-монстра поблизу
+Max {0} wolves	§8Макс. {0} вовків
+Combat Wisdom Boost	§6Підсилення бойової мудрості
+High Stride	§6Високий крок
+Stampede	§6Тиснява
+(Max {0} stacks)	§8(Макс. {0} зарядів)
+Trample	§6Топтання
+Nether Embodiment	§6Втілення Незеру
+removed from the Primordial	§7вирване в Первісного
+Hive	§6Вулик
+Max {0} players	§8Макс. {0} гравців
+Busy Buzz Buzz	§6Дзиж-дзиж, роботи повно
+Honey Harvester	§6Медозбирач
+Powered by Pollen	§6На пилку
+Blizzard	§6Хуртовина
+Frostbite	§6Обмороження
+{0}. ({1}s cooldown)	§f{0}§7. §8(перезарядка {1}с)
+Ouch!	§6Ой!
+Icehammer	§6Крижаний молот
+Extinguish	§6Гасіння
+Ephemeral Stability	§6Ефемерна стабільність
+Toil and Trouble	§6Морока й клопіт
+Vine Swing	§6Ліана-гойдалка
+{0} chance to find Dyes	{0} §7шансу знайти §cб§6а§eр§aвники
+Dyes obtained: {0}/{1}	§7Отримано барвників: {0}§7/{1}
+Intelligent Specimen	§6Розумний екземпляр
+Swift Sickles	§6Швидкі серпи
+Orchid Nectar	§6Нектар орхідеї
+Smooth Jazz	§6Плавний джаз
+Buzzin' Barterer	§6Дзижчальний торговець
+Capped at {0} Fortune	§8Не більше {0} фортуни
+Bloodsucker's Betrayal	§6Зрада кровопивці
+Enhanced Scales	§6Посилена луска
+Blood Scent	§6Запах крові
+Feeding Frenzy	§6Харчовий шал
+Family Gathering	§6Сімейне зібрання
+Merciless Swipe	§6Нещадний змах
+Hemorrhage	§6Крововилив
+Bulk	§6Маса
+Archimedes	§6Архімед
+Click on a player to copy their skin's	§7Клацни по гравцю, щоб перенести голову
+skull to this item!	§7з його скіном на цей предмет!
+Flamboyant	§6Яскравий
+Repeat	§6Повтор
+Bird Discourse	§6Пташина бесіда
+Parrot Feather Infusion	§6Насичення папужим пір'ям
+Showboater	§6Хизувальник
+Peak Performance	§6Пікова форма
+Amphibious	§6Земноводний
+Thanks Plumber Joe!	§8Дякуємо, сантехніку Джо!
+What happens if you open it? The	§7Що станеться, якщо його відкрити?
+Hop	§6Стриб
+Froggy Frenzy	§6Жаб'ячий шал
+Combine {0}x of this stone at	§7Об'єднай {0}x цього каменю в
+Maxwell to permanently unlock the	§bМаксвелла§7, щоб назавжди відкрити
+Creative Mind	§6Творчий розум
+Combat Morph	§8Бойова трансформація
+Morph	§6Трансформація
+morph into it!	§7перетворитися на нього!
+CHEESE!	§6СИР!
+Yummy!	§7Смакота!
+Bone Arrows	§6Кістяні стріли
+Sharp Attitude	§6Гостра вдача
+Adaptive Predator	§6Адаптивний хижак
+Bite Shield	§6Щит від укусів
+Rotten Blade	§6Гниле лезо
+Living Dead	§6Живі мерці
+Turtle Tactics	§6Черепахова тактика
+Genius Amniote	§6Геніальний амніот
+Army of the Dead	§6Армія мертвих
+Orbs are Fun	§6Сфери — це весело
+ride it!	§7осідлати його!
+Sailing Stone	§6Мандрівний камінь
+location ({0}s cooldown)	§8(перезарядка {0}с)
+Hamfisted	§6Важка рука
+Click to click more!	§eНатисни, щоб натискати ще більше!
+Click to claim all!	§eНатисни, щоб забрати все!
+Click to uncover the meaning of life!	§eНатисни, щоб розкрити сенс життя!
+Chocobit Tower: UNLOCKED	§7Вежа шокобітів: §a§lВІДКРИТО
+Ambition on two feet!	§8Амбіції на двох лапах!
+Laid-back legend!	§8Розслаблена легенда!
+Rebel with a cause!	§8Бунтарка з причиною!
+Click for more info!	§eНатисни, щоб дізнатися більше!
+The Park Resident	§aМешканець Парку
+Hub Resident	§bМешканець Хабу
+Spider's Den Resident	§cМешканець Павукового лігва
+The End Resident	§dМешканець Краю
+Click to navigate to Carrolyn!	§eНатисни, щоб прокласти шлях до Керолін!
+Crafted in the Factory, its	§8Створений на Фабриці, його
+From the Factory's secret	§8Із таємних запасів Фабрики —
+Mwah! C'est magnifique, no?	§8Муа! C'est magnifique, хіба ні?
+Click to get link!	§eНатисни, щоб отримати посилання!
+Right-click to preview!	§eПКМ — попередній перегляд!
+Selected!	§aВибрано!
+Click to preview!	§eНатисни для попереднього перегляду!
+the selected preview!	§7вибраного попереднього перегляду!
+Left-Click to select a skin!	§eЛКМ, щоб вибрати скін!
+Right-Click to preview next skin!	§eПКМ — переглянути наступний скін!
+Yogs Killed: {0}	§7Убито Йогів: {0}
+Click to view rewards!	§eНатисни, щоб переглянути нагороди!
+{0} Quiver Slots	{0} §7слотів §aсагайдака
+✔ Tier I	§a✔ Ступінь I
+✔ Tier II	§a✔ Ступінь II
+✔ Tier III	§a✔ Ступінь III
+✔ Tier IV	§a✔ Ступінь IV
+✔ Tier V	§a✔ Ступінь V
+✔ Tier VI	§a✔ Ступінь VI
+✔ Tier VII	§a✔ Ступінь VII
+✔ Tier VIII	§a✔ Ступінь VIII
+✔ Tier IX	§a✔ Ступінь IX
+✔ Tier X	§a✔ Ступінь X
+✔ Tier XI	§a✔ Ступінь XI
+✔ Tier XII	§a✔ Ступінь XII
+✖ Tier I	§c✖ Ступінь I
+✖ Tier II	§c✖ Ступінь II
+✖ Tier III	§c✖ Ступінь III
+✖ Tier IV	§c✖ Ступінь IV
+✖ Tier V	§c✖ Ступінь V
+✖ Tier VI	§c✖ Ступінь VI
+✖ Tier VII	§c✖ Ступінь VII
+✖ Tier VIII	§c✖ Ступінь VIII
+✖ Tier IX	§c✖ Ступінь IX
+✖ Tier X	§c✖ Ступінь X
+✖ Tier XI	§c✖ Ступінь XI
+✖ Tier XII	§c✖ Ступінь XII
+Right-click to warp home!	§8ПКМ — телепорт додому!
+Click for details!	§eНатисни, щоб дізнатися подробиці!
+You have none of this stat!	§8У тебе немає цієї характеристики!
+stronger blocks	§7міцніші блоки
+Multiplicative: {0}x	§7Множник: {0}x
+Critical Chance: {0}	§7Шанс криту: {0}
+You now attack {0} faster!	§7Тепер ти атакуєш на {0} §7швидше!
+Base extra strikes: {0}	§7Базові додаткові удари: {0}
+- {0}☯ Global Wisdom	§8- §3{0}☯ загальної мудрості
+Survive the Blast from the	§7Переживи вибух
+Wear a full set of Fermento	§7Вдягни повний комплект броні Ферменто.
+Right-click for first page!	§bПКМ — перша сторінка!
+Completion sort: No Sort	§7Сортування за виконанням: §8без сортування
+Right click to cycle!	§eПКМ — перемкнути!
+Click to view SkyBlock Tiered	§7Натисни, щоб переглянути ступеневі
+Right-click for last page!	§bПКМ — остання сторінка!
+Kill a pig using the Pigman	§7Убий свиню Мечем
+[Co-op or you] Unlock the	§7[Ти або кооп] Відкрий покращення
+Obtain a new shard from the	§7Отримай новий осколок із
+Obtain the Black Belt from	§7Отримай чорний пояс від
+Face your demise with the	§7Зустрінь свою смерть біля
+Melt to death in the Magma	§7Розплався на смерть на
+Right-Click to warp!	§8ПКМ — телепорт!
+Hollows for helping Dulin!	§7печер за допомогу §6Дуліну§7!
+defeat ancient Dragons!	§7перемагай стародавніх драконів!
+Free infusions: {0}/{1}	§7Безплатні насичення: {0}/{1}
+Spawn in the Lotus Atoll!	§7З'являйся на §3Лотосовому атолі§7!
+in SkyBlock! Filter by category tags	§7SkyBlock! Фільтруй за тегами категорій,
+Click to play!	§eНатисни, щоб грати!
+Left-click to cycle forwards!	§eЛКМ — гортати вперед!
+Right-click to cycle backwards!	§eПКМ — гортати назад!
+Left-click to increase speed!	§eЛКМ — швидше!
+Right-click to decrease speed!	§eПКМ — повільніше!
+Left-click to increase pitch!	§eЛКМ — вища тональність!
+Right-click to decrease pitch!	§eПКМ — нижча тональність!
+Click to pause!	§eНатисни, щоб призупинити!
+Click to unpause!	§eНатисни, щоб продовжити!
+Have no mercy!	§7Без жалю!
+Entertain yourself!	§7Розважайся самотужки!
+Costs	§7Вартість
+Click to unlock!	§eНатисни, щоб відкрити!
+Slow Start	§6Повільний старт
+Torrhus Talisman	§fТалісман Торрусу
+Torrhus Ring	§aКільце Торрусу
+Right-click to manage!	§8ПКМ — керувати!
+Left-click to call!	§eЛКМ — подзвонити!
+And mongers!	§7І торгує!
+Available Games:	§7Доступні ігри:
+Selected Ringtone: Notkia	§7Вибраний рингтон: §aNotkia
+Click to select a new ringtone!	§eНатисни, щоб вибрати новий рингтон!
+Alerts you of the weather!	§7Повідомляє про погоду!
+Do Not Disturb enabled!	§cУвімкнено «Не турбувати»!
+them!	§7користуватися!
+All upgrades purchased!	§aУсі покращення куплено!
+COMMON → {0}	§f§lЗВИЧАЙНІ§7 → {0}
+UNCOMMON → {0}	§a§lНЕЗВИЧАЙНІ§7 → {0}
+RARE → {0}	§9§lРІДКІСНІ§7 → {0}
+EPIC → {0}	§5§lЕПІЧНІ§7 → {0}
+LEGENDARY → {0}	§6§lЛЕГЕНДАРНІ§7 → {0}
+Click to enter!	§eНатисни, щоб увійти!
+Your Tickets:	§7Твої квитки:
+- Basic: {0}	§8- §2Базові§7: {0}
+- Economy: {0}	§8- §9Економ§7: {0}
+- Premium: {0}	§8- §5Преміум§7: {0}
+Hold Shift to add it to your current recipe!	§7Затисни Shift, щоб додати до поточного рецепта!
+Click to give!	§eНатисни, щоб віддати!
+Click to refuse!	§eНатисни, щоб відмовити!
+Dung	§aГній
+Daily limit: {0}/{1}	§7Денний ліміт: {0}/{1}
+Click to add gold!	§eНатисни, щоб додати золото!
+Click an item in your inventory	§7Клацни предмет в інвентарі,
+unlock the next tier!	§7відкрити наступний рівень!
+Click to take fuel out!	§eНатисни, щоб вийняти пальне!
+Click to collect all items!	§eНатисни, щоб забрати всі предмети!
+Free Will	§dВільна воля
+Click to Copy!	§eНатисни, щоб скопіювати!
+Click to move items!	§eНатисни, щоб перемістити предмети!
+Stalker	§8Переслідувач
+Click to join!	§eНатисни, щоб приєднатися!
+New Necromancer	§8Новий некромант
+Apprentice Necromancer	§8Учень некроманта
+Shaman Necromancer	§8Некромант-шаман
+Master Necromancer	§8Майстер-некромант
+Necromancer Lord	§8Лорд-некромант
+Click to play anyway!	§eНатисни, щоб усе одно грати!
+To "whale" Recipes	§7До рецептів «кита»
+Your order:	§7Твоє замовлення:
+^ to view product!	§e^ — переглянути товар!
+^ to view details!	§e^ — подробиці!
+^ to inspect!	§e^ — оглянути!
+^ to switch sort!	§eНатисни, щоб змінити сортування!
+> to convert to an item!	§eПКМ, щоб перетворити на предмет!
+^ to edit filter!	§eНатисни, щоб змінити фільтр!
+> to consume!	§eПКМ, щоб спожити!
+^ to turn page!	§eНатисни, щоб перегорнути сторінку!
+^ to reforge!	§eНатисни, щоб перекувати!
+> to disable!	§eПКМ, щоб §cвимкнути§e!
+< to scroll up!	§eЛКМ §7— прокрутити вгору!
+> to go to the top tier!	§eПКМ §7— до найвищого рівня!
+< to upgrade!	§eЛКМ, щоб покращити!
+< to scroll!	§eЛКМ, щоб прокрутити!
+> to scroll fast!	§eПКМ, щоб прокрутити швидко!
+^ to disable!	§eНатисни, щоб вимкнути!
+^ to view boss!	§eНатисни, щоб переглянути боса!
+^ to view drops!	§eНатисни, щоб переглянути здобич!
+^ to view levels!	§eНатисни, щоб переглянути рівні!
+^ to view recipes!	§eНатисни, щоб переглянути рецепти!
+^ to view recipe!	§eНатисни, щоб переглянути рецепт!
+> to view rarity scaling!	§eПКМ, щоб переглянути залежність від рідкості!
+^ to re-center!	§eНатисни, щоб відцентрувати!
+^ to toggle it off!	§eНатисни, щоб вимкнути!
+^ to put items in!	§eНатисни, щоб покласти предмети!
+^ to pickup!	§eНатисни, щоб забрати!
+< to remove!	§eЛКМ, щоб прибрати!
+> to toggle!	§eПКМ, щоб перемкнути!
+^ to switch filter!	§eНатисни, щоб змінити фільтр!
+^ to view items!	§eНатисни, щоб переглянути предмети!
+> to go backwards!	§eПКМ, щоб повернутися назад!
+^ to switch rarity!	§eНатисни, щоб змінити рідкість!
+^ to clear!	§eНатисни, щоб очистити!
+< to summon!	§eЛКМ, щоб викликати!
+> to toggle name tags!	§bПКМ, щоб перемкнути підписи!
+< to switch visibility!	§eЛКМ, щоб змінити видимість!
+^ to click more!	§eНатисни, щоб натискати ще більше!
+^ to claim all!	§eНатисни, щоб забрати все!
+^ to trade!	§eНатисни, щоб обміняти!
+> to preview!	§eПКМ — попередній перегляд!
+^ to consume!	§eНатисни, щоб спожити!
+^ to preview!	§eНатисни для попереднього перегляду!
+^ to get link!	§eНатисни, щоб отримати посилання!
+^ to view rewards!	§eНатисни, щоб переглянути нагороди!
+^ for details!	§eНатисни, щоб дізнатися подробиці!
+^ to view SkyBlock Tiered	§7Натисни, щоб переглянути ступеневі
+> for last page!	§bПКМ — остання сторінка!
+> for first page!	§bПКМ — перша сторінка!
+^ to craft!	§eНатисни, щоб скрафтити!
+< to increase pitch!	§eЛКМ — вища тональність!
+> to decrease pitch!	§eПКМ — нижча тональність!
+< to cycle forwards!	§eЛКМ — гортати вперед!
+> to cycle backwards!	§eПКМ — гортати назад!
+< to increase speed!	§eЛКМ — швидше!
+> to decrease speed!	§eПКМ — повільніше!
+^ to pause!	§eНатисни, щоб призупинити!
+^ to unpause!	§eНатисни, щоб продовжити!
+^ to enter!	§eНатисни, щоб увійти!
+^ to give!	§eНатисни, щоб віддати!
+^ to refuse!	§eНатисни, щоб відмовити!
+^ to despawn!	§eНатисни, щоб прибрати!
+^ to collect all items!	§eНатисни, щоб забрати всі предмети!
+^ to Copy!	§eНатисни, щоб скопіювати!
+^ to move items!	§eНатисни, щоб перемістити предмети!
+^ to join!	§eНатисни, щоб приєднатися!
+^ to play anyway!	§eНатисни, щоб усе одно грати!
+^ to unequip!	§eНатисни, щоб зняти!
+^ to toggle view!	§eНатисни, щоб перемкнути вигляд!
+^ to specify!	§eНатисни, щоб указати!
+^ to begin tuning!	§eНатисни, щоб почати налаштування!
+^ to claim reward!	§eНатисни, щоб забрати нагороду!
+^ to accept!	§eНатисни, щоб прийняти!
+^ to accept anyway!	§eНатисни, щоб усе одно прийняти!
+Shift-Click to favor!	§aShift+клік, щоб додати в обране!
+II: {0}/{1}	§eII§7: {0}§7/{1}
+III: {0}/{1}	§eIII§7: {0}§7/{1}
+Estimated Equipment Value:	§aОрієнтовна вартість спорядження:
+Buff)	§8печива)
+at a time!	§7за раз!
+{0}x from Inventory	§8{0}x з §eінвентарю
+Co-op partners:	§bПартнери по коопу:
+Removed items:	§cВилучено предмети:
+This message can be disabled in the settings.	§8Це повідомлення можна вимкнути в налаштуваннях.
+Your score: {0} points!	§7Твій результат: {0} §9очок§7!
+{0} Points Required	§8Потрібно {0} очок
+Dung ({0})	§aГній §7({0}§7)
+getting anything in return!	§7не отримуючи взамін!
+"If you wish to defeat me..."	«Якщо хочеш мене перемогти...»
+A Challenging Climb	Складне сходження
+A Face to Remember	Обличчя, яке не забути
+A Good Review	Гарний відгук
+A Royal Meeting	Королівська зустріч
+A good spider is a dead spider	Хороший павук — мертвий павук
+Abiphone Flip+: Lunar	Abiphone Flip+: Місячний
+Abiphone Minigames	Мініігри Абіфона
+Absorb it all!	Поглинь усе!
+Add Epic Items	Додати епічні предмети
+Add Rare Items	Додати рідкісні предмети
+Add Uncommon Items	Додати незвичайні предмети
+Advanced Transportation	Просунутий транспорт
+Always Sunny in SkyBlock	У SkyBlock завжди сонячно
+Amalgamation	Амальгамація
+Amateur Hour X	Година аматора X
+Anchor	Якір
+Arcadia	Аркадія
+At the speed of light	Зі швидкістю світла
+Atlas	Атлас
+Avalanche	Лавина
+Baited	На гачку
+Basic Safari Experience	Сафарі: базовий досвід
+Economy Safari Experience	Сафарі: досвід «Економ»
+Premium Safari Experience	Сафарі: досвід «Преміум»
+Battle Frog X	Битва з жабами X
+Bezos	Безос
+Bigger Storage Is Seeded	Більше сховище посіяно
+Businessman	Бізнесмен
+Buzzkill	Дзижчання припинено
+COMMON Bracket	Поріг ЗВИЧАЙНИЙ
+Canyon	Каньйон
+Caretaker	Доглядач
+Castle	Замок
+Chaos	Хаос
+Chasm	Прірва
+Chocobit Tower	Вежа шокобітів
+Claim All	Забрати все
+Claim your rewards!	Забери свої нагороди!
+Collect All	Зібрати все
+Color	Колір
+Combined efforts	Спільні зусилля
+Critter Safari Guide	Довідник Сафарі звірят
+Custom Amount	Своя кількість
+Cute Little Cube	Милий маленький куб
+Death From Above	Смерть згори
+Declaring Allegiance	Присяга на вірність
+Decoy	Приманка
+Deep Storage	Глибоке сховище
+Defeating Death	Перемога над смертю
+Didn't mean to!	Я не хотів!
+Do you even Voodoo?	А ти взагалі вудуєш?
+Dream	Сон
+Dullahan	Дуллаган
+Dune	Дюна
+Eagle	Орел
+Eisen	Айзен
+End Credits	Фінальні титри
+Ender Dragon	Ендер-дракон
+Every Little Bit Helps	Кожна дрібниця допомагає
+Evolution	Еволюція
+Existential Revelations	Екзистенційні одкровення
+Expensive Brew	Дороге вариво
+Explosive Ending	Вибухова кінцівка
+Eye for an I	Око за «Я»
+Fierce	Лютий
+Fill my inventory!	Заповни мій інвентар!
+Finally over...	Нарешті скінчилося...
+Find a Party	Знайти групу
+Flames	Полум'я
+Flamin Hot	Пекуче-гаряче
+Flawless	Бездоганно
+Flip Order	Перевернути замовлення
+Fortunate	Фортунний
+Friar Lawrence	Брат Лоренцо
+Friend for Life	Друг на все життя
+Frozen Monster	Замерзлий монстр
+Fully Evolved	Повністю еволюціонований
+Genius	Геній
+Geronimo!	Джеронімо!
+Gilded	Позолочений
+Glacier	Льодовик
+Glass Cannon	Скляна гармата
+Golden Frog X	Золота жаба X
+Gonna Put a Spell on You	Зачаклую тебе
+Gotcha!	Попався!
+Gotta go fast!	Треба мчати!
+Gottagofast	Тремчати
+Granite	Граніт
+Grove	Гай
+Handy Blood Chalice	Зручна чаша крові
+Handyman	Майстер на всі руки
+Happy Holidays	Щасливих свят
+He's Bac!	Бак повернувся!
+Heart of the End	Серце Краю
+Helpful Hand	Рука допомоги
+Holy	Святий
+Horizon	Обрій
+Hsssss	Ш-ш-ш-ш
+Humble Beginnings	Скромні початки
+I Am Groot	Я є Ґрут
+I Call That... Mercy	Це я називаю... милосердям
+I am Superior	Я — Вищий
+I believe I can fly!	Я вірю, що можу літати!
+I knew it!	Я так і знав!
+I own this place!	Тут усе моє!
+I'm Not Dead!	Я не мертвий!
+I'm fast as heck boy!!	Я біса швидкий, хлопче!!
+Icefur	Крижане хутро
+Icy Biome Milestones	Віхи Крижаного біому
+Ideal Layout	Ідеальне планування
+Infinite Darkness	Нескінченна темрява
+Inner Machinations	Внутрішні махінації
+Instanced	Окремі світи
+Into the Deep	У глибини
+Iris	Іріс
+Island Browser	Огляд островів
+It Never Ends	Це ніколи не скінчиться
+It worked?!	Воно спрацювало?!
+Jake's Mystery	Таємниця Джейка
+Juniper	Ялівець
+Kada Lead	Кадовий повідець
+King Of The Chickens	Король курей
+King Talisman	Королівський талісман
+Lapidarist	Лапідарій
+Lavender	Лаванда
+Left-click for next page!	ЛКМ — наступна сторінка!
+Left-click for previous page!	ЛКМ — попередня сторінка!
+Lifelong Contract	Довічний контракт
+Limbo	Лімбо
+Lost your belt?	Загубив пояс?
+Lotus Atoll - Spawn	Лотосовий атол — точка появи
+Master Skull - Tier {0}	Череп Майстра — рівень {0}
+Maxima	Максима
+Mistral	Містраль
+Mocktail	Безалкогольний коктейль
+Nearquaad	Ніаркваад
+Need more room?	Треба більше місця?
+Neon	Неон
+New deal	Нова угода
+Next Recipe	Наступний рецепт
+Next Tier	Наступний рівень
+Oasis	Оазис
+Octavia	Октавія
+Old	Старий
+Other player confirmed!	Інший гравець підтвердив!
+Pause	Пауза
+Pearl	Перлина
+Pending their confirm	Чекаємо на підтвердження
+Personal Bests	Особисті рекорди
+Pickup All	Підібрати все
+Pitch	Тональність
+Player of the People	Гравець народу
+Playtime Breakdown	Розподіл часу гри
+Precious Minerals	Цінні мінерали
+Previous Recipe	Попередній рецепт
+Primal	Первісний
+Production Expanded	Виробництво розширено
+Promise Fulfilled	Обіцянку виконано
+Protector	Захисник
+Quite the Crowd	Ціла юрба
+Raaaiiinnnnbbooww!	Ве-е-есе-е-елкаа-а!
+Rebirth	Відродження
+Resourceful	Винахідливий
+Ribbit	Ква
+Ring Ring... Who's this?	Дзинь-дзинь... Хто це?
+S+ Squad	Загін S+
+Sacrifices must be made	Без жертв не обійтися
+Saddle Up!	У сідло!
+Safari	Сафарі
+Safety First	Безпека понад усе
+Same as Top Order	Як у найкращому замовленні
+Scam?	Шахрайство?
+Scree	Осип
+See ya later!	Бувай!
+Seriously?	Серйозно?
+Shine Bright	Сяй яскраво
+Shiniest	Найблискучіший
+Shop	Крамниця
+Should've stayed cool	Треба було не гарячкувати
+Shrimp!?!	Креветка!?!
+Sirius Business	Серйозний бізнес Сіріуса
+Six-star Meal	Страва на шість зірок
+SkyBlock Hub	Хаб SkyBlock
+Smell like roses	Пахни трояндами
+Smells Better	Пахне краще
+Snake Charmer	Заклинач змій
+Sorted by: A to Z	Сортування: від А до Я
+Soul Hunter	Мисливець за душами
+Soul Snatcher X	Викрадач душ X
+Spider's Den - Spawn	Павукове лігво — точка появи
+Starfire	Зоряний вогонь
+Step {0}: Smear it with Honeycomb	Крок {0}: намасти стільником
+Step {0}: Wait a While...	Крок {0}: зачекай трохи...
+Summit	Вершина
+Swappable Preview (Click)	Змінний перегляд (клікни)
+The End - Spawn	Край — точка появи
+The Park - Spawn	Парк — точка появи
+The Perfect Heist	Ідеальне пограбування
+The Prodigy	Вундеркінд
+The first to have ever done it	Перший, хто це зробив
+The ultimate scheme	Найкращий план
+There Can Only Be One	Залишиться лише один
+There and Back Again	Туди й назад
+This is fair	Це чесно
+This is the Way	Такий шлях
+Three Birds, One Arrow	Три птахи, одна стріла
+Ticket Exchange	Обмін квитків
+Tier Boost	Підсилення рівня
+Time to go on vacation	Час у відпустку
+To space we go!	Летимо в космос!
+Toggle Auto Ready Up	Автоготовність: перемкнути
+Top Order {0}	Найкраще замовлення {0}
+Top of the Wizard food chain	Вершина харчового ланцюга чарівників
+Torrhus Canyon - Spawn	Каньйон Торрус — точка появи
+Total Completion	Загальне проходження
+Tough Choice	Важкий вибір
+Tragedy reversed	Трагедію скасовано
+True Adventurer	Справжній шукач пригод
+True Alchemist	Справжній алхімік
+Tundra	Тундра
+Two/Nine	Два з дев'яти
+United in Blood	Об'єднані кров'ю
+Unstable	Нестабільний
+Valley	Долина
+Vega	Вега
+Vulture	Гриф
+What is this?	Що це таке?
+Wild	Дикий
+Wise	Мудрий
+Woodpecker	Дятел
+Young	Молодий
+⇦ Your stuff	⇦ Твої речі
+🌊 Craft Helper	🌊 Помічник крафту
+[Lv{0}] Young Dragon	§8[Рів.{0}] §cМолодий дракон
+[Lv{0}] Old Dragon	§8[Рів.{0}] §cСтарий дракон
+[Lv{0}] Strong Dragon	§8[Рів.{0}] §cСильний дракон
+[Lv{0}] Wise Dragon	§8[Рів.{0}] §cМудрий дракон
+[Lv{0}] Unstable Dragon	§8[Рів.{0}] §cНестабільний дракон
+[Lv{0}] Protector Dragon	§8[Рів.{0}] §cДракон-захисник
+[Lv{0}] Superior Dragon	§8[Рів.{0}] §cВищий дракон
+[Lv{0}] Holy Dragon	§8[Рів.{0}] §cСвятий дракон
+[Lv{0}] Skeletor Prime (Master)	§8[Рів.{0}] §cСкелетор Прайм §8(Майстер)
+[Lv325] Young Dragon	§8[Рів.325] §cМолодий дракон
+[Lv358] Old Dragon	§8[Рів.358] §cСтарий дракон
+[Lv333] Unstable Dragon	§8[Рів.333] §cНестабільний дракон
+[Lv333] Protector Dragon	§8[Рів.333] §cДракон-захисник
+Water Bender	Маг води
+when near water	§7біля води
+when near water or lava	§7біля води або лави
+Click to open the patch notes!	§eНатисни, щоб відкрити список змін!
+Pandora's Box ({0}/{1})	Скринька Пандори ({0}/{1})
+rarity upgrade!	§bпідвищення рідкісності!
+Right-click to open Pandora's Box!	§eПКМ, щоб відкрити скриньку Пандори!
+> to open Pandora's Box!	>§e щоб відкрити скриньку Пандори!
+Click in your inventory to add!	§eКлацни в інвентарі, щоб додати!
+challenges in this tier!	§7випробування цього рівня!
+to unlock this tier!	§7щоб відкрити цей рівень!
+This challenge requires you	§7Це випробування вимагає
+to complete {0} challenges	§7виконати §c{0}§7 випробувань,
+to unlock it!	§7щоб його відкрити!
+Common Challenge	Звичайне випробування
+Uncommon Challenge	Незвичайне випробування
+Rare Challenge	Рідкісне випробування
+Epic Challenge	Епічне випробування
+Legendary Challenge	Легендарне випробування
+NOT STARTED	НЕ РОЗПОЧАТО
+INCOMPLETE	НЕ ВИКОНАНО
+COMPLETE	ВИКОНАНО
+Explosive Arrow: {0}	Вибухова стріла: {0}
+Passive: Explosive	§6Пасивна: вибух
+Arrows Remaining: {0}	§7Залишилося стріл: §a{0}
+Weather Information	Інформація про погоду
+Weather Alerts	Погодні сповіщення
+To Weather Information	§7До інформації про погоду
+Click to configure!	§eНатисни, щоб налаштувати!
+^ to configure!	^§e щоб налаштувати!
+Mild Weather	Помірна погода
+EXTREME Weather	ЕКСТРЕМАЛЬНА погода
+Weather alerts are currently OFF	§7Сповіщення зараз §cВИМКНЕНО
+for this weather type!	§7для цього типу погоди!
+Weather alerts are currently ON for	§7Сповіщення зараз §aУВІМКНЕНО §7для
+this weather type!	§7цього типу погоди!
+Rain:	§bдощу§7:
+Blooming:	§dцвітіння§7:
+Tropical Rain:	§bтропічного дощу§7:
+Blossoming:	§dрозквіту§7:
+Smog:	§7смогу:
+Acid Rain:	§aкислотного дощу§7:
+Moonfall:	§9місяцепаду§7:
+Thunderstorm:	§eгрози§7:
+Ashfall:	§8попелопаду§7:
+Wispfall:	§7вогникопаду:
+Voidstorm:	§5бурі порожнечі§7:
+Rockfall:	§7каменепаду:
+Snowstorm:	§fхуртовини§7:
+likely to spawn	§7частіше
+Rain: for {0}	Дощ: ще {0}
+Blooming: for {0}	Цвітіння: ще {0}
+Tropical Rain: for {0}	Тропічний дощ: ще {0}
+Blossoming: for {0}	Розквіт: ще {0}
+Smog: for {0}	Смог: ще {0}
+Acid Rain: for {0}	Кислотний дощ: ще {0}
+Moonfall: for {0}	Місяцепад: ще {0}
+Thunderstorm: for {0}	Гроза: ще {0}
+Ashfall: for {0}	Попелопад: ще {0}
+Wispfall: for {0}	Вогникопад: ще {0}
+Voidstorm: for {0}	Буря порожнечі: ще {0}
+Rockfall: for {0}	Каменепад: ще {0}
+Snowstorm: for {0}	Хуртовина: ще {0}
+{0} day, {1} hours	{0} д, {1} год
+{0} days, {1} hours	{0} д, {1} год
+{0} day, {1} hour	{0} д, {1} год
+{0} days, {1} hour	{0} д, {1} год
+{0} hours	{0} год
+{0} hour	{0} год
+{0} days	{0} д
+{0} day	{0} д
+{0} Hours ({1})	{0} год ({1})
+({0}/{1}) Combat	({0}/{1}) Бій
+Chocobit #{0}	Шокобіт #{0}
+Chocobit #{0} (NEW!)	Шокобіт #{0} (НОВИЙ!)
+Expire in: {0}d	Спливає через: {0} д
+Chocobits	Шокобіти
+Owned since: Year {0}	§7У тебе з: §6{0} року
+Chocobit and gain {0}	§7шокобіта й отримаєш §6{0}
+Click to pay the fee!	§eНатисни, щоб сплатити внесок!
+^ to pay the fee!	^§e щоб сплатити внесок!
+^ for more info!	^§e щоб дізнатися більше!
+about Chocobits:	§7про шокобітів:
+{0}x (Chocobits)	{0}x (шокобіти)
+Slot cooldown: {0} {1}s	Перезарядка слота: {0} {1}s
+All slots in: {0}h {1} {2}s	Усі слоти через: {0}h {1} {2}s
+On cooldown: {0}h {1} {2}s	Перезарядка: {0}h {1} {2}s
+Click to confirm!	§eНатисни, щоб підтвердити!
+Click to mass Syphon!	§eНатисни, щоб поглинути все!
+^ to mass Syphon!	^§e щоб поглинути все!
+> to move all!	>§e щоб перемістити все!
+Crystals, the Draconics can	Краю, драконіди здатні
+regenerate their formidable	відновлювати свою грізну
+strength, making them	міць, що робить їх
+A mystery was solved!	Загадку розгадано!
+Was it all a test?	Невже це все була перевірка?
+✦ Spring	✦ Весна
+✧ Spring	✧ Весна
+✦ Summer	✦ Літо
+✧ Summer	✧ Літо
+✦ Autumn	✦ Осінь
+✧ Autumn	✧ Осінь
+“Within these pages lie the memories	“На цих сторінках — спогади
+of every creature you've	про кожну істоту, що впала
+meet you.”	на зустріч із тобою.”
+Right-click to activate!	§dПКМ, щоб активувати!
+Enabled: Off	§7Увімкнено: §cНі
+Enabled: On	§7Увімкнено: §aТак
+Internalized: {0}⸎ Soulflow	§7Засвоєно: §3{0}⸎ потоку душ
+({0}/{1}) Loadouts	({0}/{1}) Комплекти
+Loadout {0} needs to be customized before you can equip it!	Комплект №{0} треба налаштувати, перш ніж вдягати!
+Added to your Chocobit Menu!	Додано до твого меню шокобітів!
+near the entrance	біля входу
+near Jessica	біля Джессіки
+near a waterfall	біля водоспаду
+near a pond	біля ставка
+on a lily pad	на листку латаття
+Locked Backpack Slot {0}	Заблокований слот рюкзака {0}
+Empty Backpack Slot {0}	Порожній слот рюкзака {0}
+SkyBlock Hub #{0}	Хаб SkyBlock №{0}
+Slot {0}: Empty	Слот {0}: порожній
+Row #{0}	Рядок №{0}
+Column #{0}	Стовпець №{0}
+Toggle Auto Compacting	Перемкнути автоущільнення
+Recipe Required	Потрібен рецепт
+More Quick Craft Options	Більше варіантів швидкого крафту
+⚑ Compacting Items	⚑ Ущільнення предметів
+Toggle {0} Threshold	Перемкнути поріг {0}
+Item Transfer	Перенесення предметів
+Unique Brackets Reached	Досягнуто унікальних ліг
+Shop Confirmations	Підтвердження покупок
+Empty Equipment Slot	Порожній слот спорядження
+Completion Rewards	Нагороди за проходження
+Prototype	Прототип
+Consume Cookie	З'їсти печиво
+Random Hub	Випадковий хаб
+Quality Of Life Features	Зручності
+Quick Crafting Slot	Слот швидкого крафту
+Get Required Items	Отримати потрібні предмети
+Fill your Quiver	Наповни сагайдак
+Rocks & Bricks	Каміння й цегла
+Variety	Різноманіття
+Supercraft ({0}x crafts)	Суперкрафт ({0}x крафтів)
+Bulk Claim	Забрати все
+Insert Bulk - Fuel	Додати все — паливо
+Fuel Meter	Шкала палива
+Edit Mode	Режим редагування
+Super Flat	Цілком плаский
+Save Preset	Зберегти шаблон
+Confirm Paste	Підтвердити вставлення
+Swoop's Milestones	Віхи Шугая
+Berries	Ягоди
+Smart Fusions	Розумні злиття
+Parent	Батьківський осколок
+Catching Lumisquids	Ловля світлокальмарів
+Catching Mudworms	Ловля грязечервів
+Catching Frogs	Ловля жаб
+Catching Axolotls	Ловля аксолотлів
+Catching Cod	Ловля тріски
+Catching Bambuleafs	Ловля бамбулистів
+Catching Salmon	Ловля лосося
+Catching Shulkers	Ловля шалкерів
+Catching Joydives	Ловля веселонирів
+Catching Invisibugs	Ловля невидимух
+Catching Shellwises	Ловля мудропанцирів
+Catching Spikes	Ловля шипунів
+Portal to Dark Thicket	Портал до Темних хащів
+No Results	Нічого не знайдено
+Desk	Стіл
+Offers Accepted	Прийнято пропозицій
+Storage unlocked at tier II	Сховище відкривається на рівні II
+Storage unlocked at tier IV	Сховище відкривається на рівні IV
+Storage unlocked at tier VI	Сховище відкривається на рівні VI
+Storage unlocked at tier X	Сховище відкривається на рівні X
+A Real Head Scratcher	Справжня головоломка
+Bone Collector	Збирач кісток
+Podium Position	Місце на п'єдесталі
+Fashionable	Модник
+Lucky Looter II	Щасливий здобувач II
+Friend Of The Seas	Друг морів
+Diamond Collector	Збирач діамантів
+Cheetah	Гепард
+Bedazzled	Засліплений
+Hunter I	Мисливець I
+Diagonal	Діагональ
+Community Diagonal	Діагональ спільноти
+Claim Reward	Отримати нагороду
+Rosetta's Starter Gear	Стартове спорядження Розетти
+(LVL {0}/{1})	(РІВ. {0}/{1})
+({0}/{1} XP)	({0}/{1} досвіду)
+Complete Campfire Trials	Пройди випробування вогнища
+Talk to Hina	Поговори з Хіною
+ACTIVE	АКТИВНО
+Combat: {0}	Бій: {0}
+Rain: in {0}	Дощ: через {0}
+Blooming: in {0}	Цвітіння: через {0}
+Tropical Rain: in {0}	Тропічний дощ: через {0}
+Blossoming: in {0}	Розквіт: через {0}
+Smog: in {0}	Смог: через {0}
+Acid Rain: in {0}	Кислотний дощ: через {0}
+Moonfall: in {0}	Місяцепад: через {0}
+Thunderstorm: in {0}	Гроза: через {0}
+Ashfall: in {0}	Попелопад: через {0}
+Wispfall: in {0}	Вогникопад: через {0}
+Voidstorm: in {0}	Буря порожнечі: через {0}
+Rockfall: in {0}	Каменепад: через {0}
+Snowstorm: in {0}	Хуртовина: через {0}
+Bronze has {0}	§7§lБронза§7: {0}
+Bronze with {0}	§7§lБронза§7: {0}
+Bronze requires {0}	§7§lБронза§7: потрібно {0}
+BRONZE has {0}	§c§lБРОНЗА§f: {0}
+BRONZE with {0}	§c§lБРОНЗА§f: {0}
+BRONZE requires {0}	§c§lБРОНЗА§f: потрібно {0}
+Silver has {0}	§7§lСрібло§7: {0}
+Silver with {0}	§7§lСрібло§7: {0}
+Silver requires {0}	§7§lСрібло§7: потрібно {0}
+SILVER has {0}	§f§lСРІБЛО§f: {0}
+SILVER with {0}	§f§lСРІБЛО§f: {0}
+SILVER requires {0}	§f§lСРІБЛО§f: потрібно {0}
+Gold has {0}	§7§lЗолото§7: {0}
+Gold with {0}	§7§lЗолото§7: {0}
+Gold requires {0}	§7§lЗолото§7: потрібно {0}
+GOLD has {0}	§6§lЗОЛОТО§f: {0}
+GOLD with {0}	§6§lЗОЛОТО§f: {0}
+GOLD requires {0}	§6§lЗОЛОТО§f: потрібно {0}
+Platinum has {0}	§7§lПлатина§7: {0}
+Platinum with {0}	§7§lПлатина§7: {0}
+Platinum requires {0}	§7§lПлатина§7: потрібно {0}
+PLATINUM has {0}	§3§lПЛАТИНА§f: {0}
+PLATINUM with {0}	§3§lПЛАТИНА§f: {0}
+PLATINUM requires {0}	§3§lПЛАТИНА§f: потрібно {0}
+Diamond has {0}	§7§lДіамант§7: {0}
+Diamond with {0}	§7§lДіамант§7: {0}
+Diamond requires {0}	§7§lДіамант§7: потрібно {0}
+DIAMOND has {0}	§b§lДІАМАНТ§f: {0}
+DIAMOND with {0}	§b§lДІАМАНТ§f: {0}
+DIAMOND requires {0}	§b§lДІАМАНТ§f: потрібно {0}
+Common has {0}	§7§lЗвичайна§7: {0}
+Common with {0}	§7§lЗвичайна§7: {0}
+Common requires {0}	§7§lЗвичайна§7: потрібно {0}
+COMMON has {0}	§f§lЗВИЧАЙНА§f: {0}
+COMMON with {0}	§f§lЗВИЧАЙНА§f: {0}
+COMMON requires {0}	§f§lЗВИЧАЙНА§f: потрібно {0}
+Uncommon has {0}	§7§lНезвичайна§7: {0}
+Uncommon with {0}	§7§lНезвичайна§7: {0}
+Uncommon requires {0}	§7§lНезвичайна§7: потрібно {0}
+UNCOMMON has {0}	§a§lНЕЗВИЧАЙНА§f: {0}
+UNCOMMON with {0}	§a§lНЕЗВИЧАЙНА§f: {0}
+UNCOMMON requires {0}	§a§lНЕЗВИЧАЙНА§f: потрібно {0}
+Rare has {0}	§7§lРідкісна§7: {0}
+Rare with {0}	§7§lРідкісна§7: {0}
+Rare requires {0}	§7§lРідкісна§7: потрібно {0}
+RARE has {0}	§9§lРІДКІСНА§f: {0}
+RARE with {0}	§9§lРІДКІСНА§f: {0}
+RARE requires {0}	§9§lРІДКІСНА§f: потрібно {0}
+Epic has {0}	§7§lЕпічна§7: {0}
+Epic with {0}	§7§lЕпічна§7: {0}
+Epic requires {0}	§7§lЕпічна§7: потрібно {0}
+EPIC has {0}	§5§lЕПІЧНА§f: {0}
+EPIC with {0}	§5§lЕПІЧНА§f: {0}
+EPIC requires {0}	§5§lЕПІЧНА§f: потрібно {0}
+Legendary has {0}	§7§lЛегендарна§7: {0}
+Legendary with {0}	§7§lЛегендарна§7: {0}
+Legendary requires {0}	§7§lЛегендарна§7: потрібно {0}
+LEGENDARY has {0}	§6§lЛЕГЕНДАРНА§f: {0}
+LEGENDARY with {0}	§6§lЛЕГЕНДАРНА§f: {0}
+LEGENDARY requires {0}	§6§lЛЕГЕНДАРНА§f: потрібно {0}
+Mythic has {0}	§7§lМіфічна§7: {0}
+Mythic with {0}	§7§lМіфічна§7: {0}
+Mythic requires {0}	§7§lМіфічна§7: потрібно {0}
+MYTHIC has {0}	§d§lМІФІЧНА§f: {0}
+MYTHIC with {0}	§d§lМІФІЧНА§f: {0}
+MYTHIC requires {0}	§d§lМІФІЧНА§f: потрібно {0}
+Divine has {0}	§7§lБожественна§7: {0}
+Divine with {0}	§7§lБожественна§7: {0}
+Divine requires {0}	§7§lБожественна§7: потрібно {0}
+DIVINE has {0}	§b§lБОЖЕСТВЕННА§f: {0}
+DIVINE with {0}	§b§lБОЖЕСТВЕННА§f: {0}
+DIVINE requires {0}	§b§lБОЖЕСТВЕННА§f: потрібно {0}
+Craftable: {0}x	Можна скрафтити: {0}x
+may quick craft!	§7швидко скрафтити!
+Requires Tier {0}	Потрібен рівень {0}
+{0} Exp Levels ✔	{0} §3рівнів досвіду §a✔
+{0} Exp Levels ✖	{0} §3рівнів досвіду §c✖
+Earned by talking to the	§7Отримується за розмову з
+Intermediate Game Stage	Середній етап гри
+Shift Right-click to view recipes!	§eShift + ПКМ, щоб переглянути рецепти!
+Ingredients:	Інгредієнти:
+Click to view them!	§eНатисни, щоб їх переглянути!
+Items you enable in this menu will get	Предмети, увімкнені в цьому меню,
+Sacks, not your inventory!	мішків, а не з інвентаря!
+Click to toggle auto compacting for	Натисни, щоб перемкнути автостискання
+When enabled, will leave {0} of your	§7Якщо увімкнено, лишає {0} §7місткості
+Click to enable!	§eНатисни, щоб увімкнути!
+Click to disable all!	§eНатисни, щоб вимкнути все!
+Click to enable all!	§eНатисни, щоб увімкнути все!
+{0} blocks!	{0} §aблоків§7!
+Toughness: {0} ⧉	Міцність: {0} ⧉
+Sackception!	Мішкоцепція!
+think of!	можна уявити!
+here!	швидше!
+Items Transferred: {0}/{1}	Перенесено предметів: {0}/{1}
+Community Goal	Спільна ціль
+Contribution Rewards (Next Tier)	Нагороди за внесок (наступний рівень)
+Contribution Rewards	Нагороди за внесок
+this Community Goal!	цю спільну ціль!
+Personal Goal	Особиста ціль
+reward!	нагороду!
+Not unlocked!	Не відкрито!
+Left-click a backpack item on this	Натисни ЛКМ рюкзаком на цей
+slot to place it!	слот, щоб покласти його сюди!
+Talk to Tia the Fairy to unlock more	Поговори з феєю Тією, щоб відкрити більше
+Backpack Slots!	слотів для рюкзаків!
+GOAL REACHED	ЦІЛЬ ДОСЯГНУТО
+/recipe <query>	/recipe <запит>
+Lucky Looting	Щасливий лут
+Climber	Верхолаз
+Fast Learner	Швидкий учень
+Consumer	Споживач
+{0} more time	на {0} §7довше
+Click to toggle as favorite!	§eНатисни, щоб додати в улюблені або прибрати!
+Bronze medal	Бронзова медаль
+Silver medal	Срібна медаль
+Gold medal	Золота медаль
+Bronze medal x{0}	§cБронзова медаль§8 x{0}
+Silver medal x{0}	§fСрібна медаль§8 x{0}
+Gold medal x{0}	§6Золота медаль§8 x{0}
+Requirement	Вимога
+unlock this menu!	відкрити це меню!
+{0} renewable energy!	{0} відновлюваної енергії!
+Sneak Right-Click a block to collect	Присід + ПКМ по блоку, щоб зібрати
+Right-Click to redeem!	ПКМ, щоб обміняти!
+Shift Right-Click to redeem all!	Shift + ПКМ, щоб обміняти все!
+Chip Level!	§7Рівень §9чипа§7!
+Click on a Day Saver in your	Натисни на Зберігач дня в
+inventory to unlock! ({0}/{1}).	інвентарі, щоб відкрити! ({0}/{1}).
+this category!	цій категорії!
+blocks!	блоків!
+yet!	відкрито!
+To Chapters	До розділів
+tasks in this Chapter!	завдань цього розділу!
+Click to view product!	Натисни, щоб переглянути товар!
+• No /trade!	§8• §7Без /trade!
+Click to create!	Натисни, щоб створити!
+Everyone	Усі
++ {0} Magic Find	§7+ {0} §bмагічної знахідки
+You haven't unlocked this yet!	Ще не відкрито!
+Goals Reached: {0}/{1}	§7Досягнуто цілей: {0}§8/{1}
+Click to view set!	Натисни, щоб переглянути комплект!
+Custom-designed and	Спеціально розроблена й
+⚑ TIP!	⚑ ПОРАДА!
+hours!	годин!
+Time Remaining: {0} hours	§7Залишилося: §b{0} год
+Click to refund remaining fuel!	Натисни, щоб повернути залишок палива!
+Items: {0}	Предметів: {0}
+Recipe not unlocked!	Рецепт не відкрито!
+Left-click to pick color!	ЛКМ, щоб вибрати колір!
+Vinyls: {0}/{1}	Платівок: {0}/{1}
+outputs of this Supercraft!	результатів цього суперкрафту!
+Kill Milestones	Віхи вбивств
+the other?	ні в той, ні в інший бік?
+Hub servers: {0}	Серверів хабу: {0}
+Right-Click for small server!	ПКМ — малий сервер!
+Click to join a random hub!	Натисни, щоб зайти у випадковий хаб!
+Click to store the set you're wearing!	Натисни, щоб зберегти вдягнений комплект!
+Schedule	Розклад
+View this info in your full	Переглянь цю інформацію в повному
+GOLD medals: {0}	§6§lЗОЛОТІ §7медалі: {0}
+SILVER medals: {0}	§f§lСРІБНІ §7медалі: {0}
+BRONZE medals: {0}	§c§lБРОНЗОВІ §7медалі: {0}
+GOLD (Top {0}): {1}	§6§lЗОЛОТО §7(§bтоп {0}§7): {1}
+SILVER (Top {0}): {1}	§f§lСРІБЛО §7(§bтоп {0}§7): {1}
+BRONZE (Top {0}): {1}	§c§lБРОНЗА §7(§bтоп {0}§7): {1}
+Your score: {0} collected!	§7Твій результат: §eзібрано {0}!
+Click to claim reward!	Натисни, щоб забрати нагороду!
+No recipes unlocked!	Рецептів не відкрито!
+In your sacks:	У мішках:
+In your inventory:	В інвентарі:
+Left-click to grab from sacks!	ЛКМ, щоб узяти з мішків!
+Left-click to grab from inventory!	ЛКМ, щоб узяти з інвентаря!
+Click to grab from inventory!	Натисни, щоб узяти з інвентаря!
+Iridium	Іридій
+Equipment of COMMON rarity:	§9спорядження §f§lЗВИЧАЙНОЇ §7рідкісності:
+Equipment of RARE rarity:	§9спорядження §9§lРІДКІСНОЇ §7рідкісності:
+Equipment of EPIC rarity:	§9спорядження §5§lЕПІЧНОЇ §7рідкісності:
+Equipment of MYTHIC rarity:	§9спорядження §d§lМІФІЧНОЇ §7рідкісності:
+Equipment of DIVINE rarity:	§9спорядження §b§lБОЖЕСТВЕННОЇ §7рідкісності:
+Cost to Apply:	Вартість накладання:
+Can be applied in an Anvil!	Можна накласти на ковадлі!
+Click to use!	Натисни, щоб використати!
+Click to view pasting options!	Натисни, щоб переглянути варіанти вставлення!
+this preset!	цей шаблон!
+Click to Save!	Натисни, щоб зберегти!
+Current Name: {0}	Поточна назва: {0}
+Click to Change!	Натисни, щоб змінити!
+You will use:	Буде використано:
+Sharing is Caring	Ділитися — значить дбати
+Purchased from the Tyashoi	§7Купується в §5Тяшойського
+Dropped rarely from MM The	§7Зрідка випадає в §c§lMM
+Click to select power!	Натисни, щоб вибрати силу!
+From your bag	З твоєї сумки
+Click to combine stones!	Натисни, щоб об'єднати камені!
+enchant it!	зачарувати його!
+View a complete list of all	Переглянь повний список усіх
+unlock this!	відкрити це!
+Click to enchant!	Натисни, щоб зачарувати!
+Levels!	досвіду!
+To Librarian	До Бібліотекаря
+Left-click to consume!	ЛКМ, щоб спожити!
+Fortuitous	Фартовий
+Pretty	Гарненький
+Protected	Захищений
+Simple	Простий
+Left-click to syphon!	ЛКМ, щоб поглинути!
+Shift Left-click to syphon all!	Shift + ЛКМ, щоб поглинути все!
+Click to view your milestones!	Натисни, щоб переглянути свої віхи!
+Participation Requirements:	Вимоги до участі:
+Guaranteed Loot	Гарантована здобич
+Rare Loot	Рідкісна здобич
+Legendary Loot	Легендарна здобич
+RNGesus Loot	Здобич від RNGesus
+To Swoop	До Шугая
+CLAIMED	ЗАБРАНО
+seriously who made this?	хто це взагалі зробив?
+Required to fuse: {0}	Потрібно для злиття: {0}
+Click to fuse {0}!	Натисни, щоб злити {0}!
+This is your selection!	Це твій вибір!
+Click on a shard below to change!	Натисни на осколок нижче, щоб змінити!
+Click to fuse!	Натисни, щоб злити!
+Click to pay!	Натисни, щоб заплатити!
+Right-click to use or Left-click to	ПКМ — використати, ЛКМ —
+{0}x from Ender Chest #{1}	§8{0}x з §5ендер-скрині №{1}
+Thaumaturgist in the Hub to unlock the	§6Тауматурга §7в §bХабі§7, щоб відкрити
+Selected Spray: NONE	§eВибраний спрей: §cНЕМАЄ
+Right-click on any wall of your	ПКМ по будь-якій стіні
+Left-click to access the Ink Manager	ЛКМ, щоб відкрити менеджер фарб
+When in Main Hand:	В основній руці:
+‣ Cookie Buff for {0} days	§8‣ §7Бафф печива на {0} §7днів
+Left-click to modify!	ЛКМ, щоб змінити!
+Click to Unlock!	Натисни, щоб відкрити!
+Grunt Work	Чорнова робота
+Fetid Thief	Смердючий злодій
+Fearnesy	Страхонезія
+Critter Capturer	Ловець звірят
+Seer of the Skies	Провидець небес
+Loyalty Chance:	Шанс вірності:
+Materials	Матеріали
+Click to pickup your material stash!	Натисни, щоб забрати схованку матеріалів!
+End Portal Fumes	Випари порталу Енду
+✖ Open a Shop Stand with Sam.	§c✖ §eВідкрий із Семом торговий прилавок.
+Click view tasks!	Натисни, щоб переглянути завдання!
+No inventory space!	Немає місця в інвентарі!
+Click to view all the generators you've crafted so far!	Натисни, щоб переглянути всі вже скрафтені генератори!
+- Desert: {0}	- Пустеля: {0}
+Dirt x2	§fЗемля §8x2
+Dirt x4	§fЗемля §8x4
+Dirt x8	§fЗемля §8x8
+Grass x4	Трава x4
+■ HOTF Experience x10	§8 ■ §aДосвід СЛ §8x10
+■ HOTF Experience x20	§8 ■ §aДосвід СЛ §8x20
+■ HOTF Experience x30	§8 ■ §aДосвід СЛ §8x30
+Click to connect!	Натисни, щоб під'єднатися!
+HOTF	СЛ
+Top {0}	Топ {0}
+Reach LVL {0} to reveal!	Досягни рівня {0}, щоб відкрити!
+- {0}, {1} hours ago	- {0}, {1} год тому
++ {0}, {1} hours ago	+ {0}, {1} год тому
++ {0}, {1} min ago	+ {0}, {1} хв тому
+- {0}, {1} min ago	- {0}, {1} хв тому
+- {0}, {1} mins ago	- {0}, {1} хв тому
++ {0}, {1} mins ago	+ {0}, {1} хв тому
+- {0}, {1} day ago	- {0}, {1} дн. тому
++ {0}, {1} day ago	+ {0}, {1} дн. тому
+- {0}, {1} days ago	- {0}, {1} дн. тому
++ {0}, {1} days ago	+ {0}, {1} дн. тому
+Contribution: {0} kills	Внесок: {0} убивств
+Current Tier: {0}/{1}	Поточний рівень: {0}/{1}
+Age: {0} years, {1} months	Вік: {0} р., {1} міс.
+Age: {0} days, {1} hours	Вік: {0} дн., {1} год
+Current balance: {0}	Поточний баланс: {0}
+profile!	профіль!
+Regeneration I ({0}:{1})	§4Регенерація I §f({0}:{1})
+Critical I ({0}:{1})	§4Критичний удар I §f({0}:{1})
+Resistance I ({0}:{1})	§aОпір I §f({0}:{1})
+to {0} times!	до {0} разів!
+/chocolatefactory	/chocolatefactory
+Island!	Енд!
+Do you dare open it?	Наважишся відкрити?
+Slay Tier I to unlock!	Вбий рівень I, щоб відкрити!
+Slay Tier II to unlock!	Вбий рівень II, щоб відкрити!
+Slay Tier III to unlock!	Вбий рівень III, щоб відкрити!
+You've slain the boss!	Боса вбито!
+thanks to you!	трішки безпечніший!
+Click to collect reward!	Натисни, щоб забрати нагороду!
+You don't have an RNG drop	Дроп для лічильника удачі
+progressing towards it!	прогрес до нього!
+Stored Experimental XP: {0}	Накопичено досвіду експериментів: {0}
+unlocked yet!	не відкрито!
+Found in Hub!	Трапляється в Хабі!
+Level XI Reward:	Нагорода за рівень XI:
+from Amelia	в Амелії
+Click to claim rewards!	Натисни, щоб забрати нагороди!
+Reward is secret!	Нагорода — секрет!
+try again!	спробувати ще раз!
+Until interest: {0} Hours	До відсотків: {0} год
+Click to make a deposit!	Натисни, щоб покласти на рахунок!
+Balance limit: {0} Million	Ліміт балансу: {0} млн
+Max interest: {0}	Макс. відсотки: {0}
+(With {0} balance)	(за балансу {0})
+Spring {0}th LIVE!	Весна, {0}-й день — НАЖИВО!
+Reward claimed!	Нагороду забрано!
+Click to empty your Vacuum Bag!	Натисни, щоб спорожнити мішок пилососа!
+INACTIVE	НЕАКТИВНО
+Limit of {0} Traps	Ліміт: {0} пасток
+{0} times!	до {0} разів!
+to combine them!	щоб поєднати їх!
+Click the ANVIL BELOW to combine.	Натисни на КОВАДЛО НИЖЧЕ, щоб поєднати.
+Click to combine!	Натисни, щоб поєднати!
+Co-op with {0} players:	Кооператив із {0} гравцями:
++ {0} ex-members	+ {0} колишніх учасників
++ {0} ex-member	+ {0} колишній учасник
+Click to transfer an item to this	Натисни, щоб передати предмет у цей
+WARNING: THIS CANNOT BE	УВАГА: ЦЕ НЕМОЖЛИВО
+Click to transfer!	Натисни, щоб передати!
+Slot in use	Слот зайнято
+Available	Доступно
+Each profile has its own:	У кожного профілю свої:
+• Personal island	• Особистий острів
+be considered abusive and	вважається зловживанням і
+Click to create solo profile!	Натисни, щоб створити соло-профіль!
+Unavailable	Недоступно
+Cannot afford this!	Не вистачає коштів!
+Selected slot	Вибраний слот
+Click to manage profile!	Натисни, щоб керувати профілем!
+Click to select profile!	Натисни, щоб вибрати профіль!
+into a Normal Profile!	на звичайний профіль!
+Clear this profile slot by	Звільни цей слот профілю,
+Click to continue!	Натисни, щоб продовжити!
+View the latest features and	Переглянь найновіші функції та
+here for collection!	тут, і їх можна буде забрати!
+Click to learn!	Натисни, щоб дізнатися!
+Click to remove!	Натисни, щоб прибрати!
+collection!	можна буде забрати!
+collect!	забрати!
+right now!	забирати!
+Click to collect!	Натисни, щоб забрати!
+To Deliveries	До доставок
+Days until Christmas: {0}	Днів до Різдва: {0}
+Click to manage co-op!	Натисни, щоб керувати кооперативом!
+Specialty amount: {0}	Особлива кількість: {0}
+{0} items	{0} предм.
+Legacy Item	Застарілий предмет
+Open Wiki	Відкрити вікі
+creating unique drops from	створення §cунікальних §7дропів із
+Guide:	Порада:
+Click to reclaim!	Натисни, щоб повернути!
+Amount to deposit: {0}	Сума внеску: {0}
+XP: {0}	Досвід: {0}
+SkyBlock Mob Drops	Дроп мобів SkyBlock
+Click to show all recipes	Натисни, щоб показати всі рецепти
+its Smite level by {0}!	рівень §9Кари §7на {0}!
+Requires Smite VI!	Потрібна Кара VI!
+Click here to collect your rewards!	Натисни тут, щоб забрати нагороди!
+of the menu after applying!	з меню після застосування!
+Bzzzt	Бззз
+Player Reporting	Скарги на гравців
+Give Feedback	Залишити відгук
+Friends	Друзі
+Click to modify!	§eНатисни, щоб змінити!
+Click to run /cf!	§eНатисни, щоб виконати /cf!
+{0} {1} Exp Levels ✔	§8§m{0}§3 {1} рівнів досвіду §a✔
+Level {0} (MAX!) ({1}/{2})	§7Рівень §a{0} §6§l(МАКС.!)   §8({1}/{2})
+▶ Copper Engines	§6▶ §7Мідні двигуни
+▶ Iron Engines	§f▶ §7Залізні двигуни
+Click to submit order!	§eНатисни, щоб розмістити замовлення!
+Deep Fried	    §9Фритюрний
+Missing experience?	§7Бракує досвіду?
+Default	За замовчуванням
+Dedication I Book ✖	§fКнига «Відданість I» §c✖
+Dedication II Book ✖	§fКнига «Відданість II» §c✖
+Dedication III Book ✖	§fКнига «Відданість III» §c✖
+N/A	§cН/Д
+Cost to Remove	§7Вартість вилучення
+Multiplicative Buffs:	§7Множинні бафи:
+{0}x Zorro's Cape Passive	 §e{0}x §fПасивка Плаща Зорро
+buffs!	§7бафи!
+✿ Sowdust	§2✿ Посівний пил
+Refined Minerals and Glossy	§9очищені мінерали §7і §5глянцеві
+Talk to Rusty	Поговори з Расті
+Talk to Smelter Sienna	Поговори з плавильницею Сієнною
+Craft a Smelting Talisman	Скрафти талісман плавлення
+/chapters golemforge	/chapters golemforge
+Hold and click to consume!	Затисни й клацни, щоб спожити!
+Rusty ➜ Weapons & Gear	Расті ➜ Зброя та спорядження
+Anomaly Detector Recipe	§7Рецепт: §aДетектор аномалій
+✖ {0}/{1} Block of Iron	§c✖ {0}/{1} §fЗалізний блок
+{0}x Block of Iron	§7{0}x Залізний блок
+It has it all!	Тут є все!
+You can also use the /recipes command to get back to the menu whenever you want.	А ще до цього меню можна будь-коли повернутися командою §a/recipes§f.
+The SkyBlock Menu is the item in your 9th slot if you were wondering.	Якщо що, меню SkyBlock — це предмет у 9-му слоті.
+Mrrp	Мрр
+Ma mow	Ма-мяу
+Meow	Мяу
+run /mamow	введи /mamow
+Miscellaneous	Різне
+Timer: {0}s	§7Таймер: §a{0} с
+Remaining Clicks: {0}	§7Залишилося натискань: §e{0}
+Round: {0}	§7Раунд: §e{0}
+▲ Categories	§8▲ §7Категорії
+PLATINUM (Top {0}): {1}	§3§lПЛАТИНА §7(§bТоп {0}§7): §6{1}
+DIAMOND (Top {0}): {1}	§b§lДІАМАНТ §7(§bТоп {0}§7): §6{1}
+Atrium Slot #{0}	§9Слот атріуму #{0}
+Clicks: {0}	§7Натискань: §d§l{0}
+{0} default	§d{0} §7базово
+Stronger Bones	Міцніші кістки
+Death's Touch	Дотик смерті
+{0} seconds	§7{0} секунди
+Does not stack	§8Не накопичується
+Archaeologist	Археолог
+Magnetic Nose	Магнітний ніс
+Nucleic Veins	Ядерні жили
+Training Refunds	Повернення за тренування
+Your Discount: {0} off	§7Твоя знижка: §6{0}
+Increased EXP: {0} EXP	§7Більше досвіду: §b{0}
+Fortify	Укріплення
+Steady Ground	Тверда опора
+Repugnant Aroma	Огидний аромат
+Slow and Steady	Повільно, але впевнено
+Red Sand Enjoyer	Шанувальник червоного піску
+Slimy Reach	Слизька досяжність
+More Ink	Більше чорнила
+drops from squids	§7здобич із кальмарів
+Ink Specialty	Чорнильна спеціалізація
+Fearama	Страхорама
+Fearcreasing	Страхоріст
+Spirit Assistance	Допомога духа
+Spirit Cooldowns	Перезарядка духа
+Half Life	Період напіврозпаду
+Good Heart	Добре серце
+Higher Ground	Висота
+Long Neck	Довга шия
+away from the target	§7від цілі
+Infused	Насичений
+Icy Wind	Крижаний вітер
+Close Combat	Ближній бій
+Ferocious Roar	Лютий рик
+Tyrant	Тиран
+Right-Click a block to zap all	§7ПКМ по блоку розряджає всі
+Balance: {0}	§7Баланс: §6{0}
+Stronk Arm	Сильна рука
+Series of {0}: {1} Clicks	§7Серія з §e{0}§7: §a{1} натискання
+Chain of {0}: {1} Clicks	§7Ланцюжок з §e{0}§7: §a{1} натискання
+Will be in-season in {0}h!	§cСезон почнеться через {0} год!
+When enabled, substantially	§7Коли ввімкнено, значно
+Disabled while sneaking!	§8Не діє, коли крадешся!
+obtain unique perks!	§7щоб отримати унікальні переваги!
+Account: None underway!	§7Акаунт: §8нічого не виконується!
+Currently selected!	§aЗараз вибрано!
+Browse the SkyBlock perks of our	§7Переглянь переваги SkyBlock для наших
+▼ Items	§8▼ §7Предмети
+chest per run!	§8скриню за забіг!
+Colored	§8Кольорова
+custom floating text!	§7власним летючим текстом!
+Right-Click the face of a block to	§7ПКМ по грані блока
+(Max level reached)	§8(Досягнуто максимального рівня)
+Confirmations: Enabled!	§7Підтвердження: §aувімкнено!
+Click to toggle confirm menu!	§eНатисни, щоб перемкнути меню підтвердження!
+Earn from Booster Cookies!	§8Заробляй із печива-підсилювачів!
+Store: store.hypixel.net	§7Крамниця: §bstore.hypixel.net
+Click to apply!	§eНатисни, щоб застосувати!
+members of your co-op!	§7учасників твого §bкооперативу§7!
+Account: Premier	§7Рахунок: §cПрем'єр
+Click to open account!	§eНатисни, щоб відкрити рахунок!
+Your very own account!	§7Твій власний рахунок!
+Current account: Premier	§7Поточний рахунок: §cПрем'єр
+Click to view upgrades!	§eНатисни, щоб переглянути покращення!
+apply this upgrade!	§eщоб застосувати покращення!
+Set price: None	§7Задана ціна: §8немає
+Click to set price!	§eНатисни, щоб задати ціну!
+Dragons!	§7драконів!
+Top Items	§7Найкращі предмети
+Milestone: {0}/{1}	§7Віха: §e{0}§6/§e{1}
+Click to search for an item!	§eНатисни, щоб знайти предмет!
+Item Created	§7Предмет створено
+Click to donate item!	§eНатисни, щоб передати предмет!
+Click to retrieve item!	§eНатисни, щоб забрати предмет!
+have been credited with the	§7зараховано
+Left-click to retrieve items!	§eЛКМ, щоб забрати предмети!
+Right-click to view armor set!	§eПКМ, щоб переглянути комплект броні!
+Value: Unknown	§7Вартість: §cневідома
+Click on this item in your inventory to	§7Натисни на цей предмет в інвентарі, щоб
+- Item created edition	§8- §7Номер видання предмета
+- Item Value	§8- §7Вартість предмета
+- Clean Item Value	§8- §7Чиста вартість предмета
+Ascending XP	За зростанням досвіду
+Descending XP	За спаданням досвіду
+Easy Song	§8Легка пісня
+Best: {0}!	§7Рекорд: §a§l{0}!
+Click to select song!	§eНатисни, щоб вибрати пісню!
+Hard Song	§8Складна пісня
+Expert Song	§8Експертна пісня
+Virtuoso Song	§8Віртуозна пісня
+it helps a lot!	§7це дуже допомагає!
+Nearby: {0} enjoyer	§7Поруч: §c{0} шанувальник
+Well-Oiled	Добре змащений
+Logistics	Логістика
+/chapters caverns	§8/chapters caverns
+to the test against it!	§fошатний меч§7!
+Clean Value: Unknown	§7Чиста вартість: §cневідома
+Click on an armor piece in your	§7Натисни на частину броні в
+Click to donate armor set!	§eНатисни, щоб передати комплект броні!
+Right click to shoot!	§eПКМ, щоб вистрілити!
+Also comes with a hat!	§8§oА ще в комплекті капелюх!
+Butcher ✖	§cМ'ясник ✖
+Main Experiment	§8Основний експеримент
+unlock them.	§7відкрити їх.
+Play add-ons first!	§dСпершу зіграй додаткові!
+Add-on Experiment	§8Додатковий експеримент
+Superpairs!	§dСуперпарах§7!
+{0}. They all disappear!	§e{0}. §7Вони всі зникають!
+{0}. Click them in order from memory.	§c{0}. §7Натискай їх по порядку з пам'яті.
+Superpairs Rewards:	§7Нагороди Суперпар:
+Series of {0}: {1} Click	§7Серія з §e{0}§7: §a{1} натискання
+To Experimentation Table	§7До столу експериментів
+Game closed	§8Гру закрито
+Stakes: Metaphysical	§7Ставки: §dметафізичні
+Highest series: {0} numbers	§7Найдовша серія: §a{0} чисел
+on this experiment?	§7можна зіграти краще?
+more time today!	§7сьогодні ще раз!
+Click to decline rewards!	§eНатисни, щоб відмовитися від нагород!
+per note in longest chain!	§7за кожну §eноту в найдовшому ланцюжку§7!
+Chain of {0}: {1} Click	§7Ланцюжок з §e{0}§7: §a{1} натискання
+Claim	§8Забрати
+You picked the wrong color!	§cНе той колір!
+Longest Chain: {0} notes	§7Найдовший ланцюжок: §a{0} нот
+{0} Superpairs click	§d{0} натискання в Суперпарах
+Right-Click to practice!	§bПКМ, щоб потренуватися!
+On cooldown!	§cПерезаряджається!
+Possible pairs:	§7Можливі пари:
+{0}-{1} Experience Bottles	§f{0}{1} пляшок досвіду
+{0} add-ons	§d{0} §5додаткових
+{0} serum	§d{0} §eсироватка
+{0} Metaphysical Serum	§5{0} метафізична сироватка
+{0} add-ons (doubled!)	§d{0} §5додаткових §8(подвоєно!)
+Instant powerup!	§d§lМиттєве посилення!
+Click any to proceed!	§eНатисни будь-що, щоб продовжити!
+Rare Book!	§9Рідкісна книга!
+In Season	§8У сезоні
+Out of Season	§8Не в сезоні
+Will be in-season in {0}!	§cСезон почнеться через {0}!
+Anniversary!	§dрічницею§7 SkyBlock!
+Tetanus Chance: {0}	§7Шанс правця: §c{0}
+Determination: {0}	§7Рішучість: §a{0}
+⸮tibbiR	§7⸮авК
+Throw it back when they are	§8§oКинь її назад, коли вони
+bemst, the absolutme bemst!	§7найкрашче, найкрашче на світі!
+Talk to Elder Paige	§fПоговори зі Старійшиною Пейдж
+How's it goin' dude?	Як воно, друзяко?
+Click to Open	Натисни, щоб відкрити

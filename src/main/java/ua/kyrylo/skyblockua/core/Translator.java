@@ -422,6 +422,7 @@ public final class Translator<S> {
         StringBuilder out = new StringBuilder();
         List<List<Seg<S>>> slots = new ArrayList<>();
         java.util.Map<Character, Integer> iconSeen = new java.util.HashMap<>();
+        java.util.Map<Character, Integer> bracketSeen = new java.util.HashMap<>();
         String plainLine = Lines.plain(line);
         int i = 0;
         while (i < value.length()) {
@@ -466,7 +467,7 @@ public final class Translator<S> {
                         inWord = false;
                         while (j < value.length()) {
                             char ch = value.charAt(j);
-                            if (".,;:!?)(".indexOf(ch) >= 0 || ch == '{' || isIcon(ch)) break;
+                            if (".,;:!?)([]".indexOf(ch) >= 0 || ch == '{' || isIcon(ch)) break;
                             boolean letter = Character.isLetter(ch) || (inWord && (ch == '\'' || ch == '-'));
                             if (letter && !inWord) {
                                 if (counted == words) break;
@@ -497,6 +498,24 @@ public final class Translator<S> {
                 }
                 i = j;
                 continue;
+            }
+            /*
+             * Дужки й скісна риска беруть колір відповідного символу оригіналу ("➡ §8[§c579§8]"),
+             * якщо їх у перекладі стільки ж, скільки в оригіналі. Інакше — основний колір.
+             */
+            if (BRACKETS.indexOf(c) >= 0 && count(value, c) == count(text, c)) {
+                int occurrence = bracketSeen.merge(c, 1, Integer::sum);
+                int pos = nthIndex(text, c, occurrence);
+                if (pos >= 0) {
+                    S st = Lines.styleAt(line, s + pos);
+                    if (!ops.legacy(st).equals(baseCodes)) {
+                        List<Seg<S>> run = new ArrayList<>();
+                        run.add(new Seg<>(String.valueOf(c), st));
+                        out.append(slot(slots, run));
+                        i++;
+                        continue;
+                    }
+                }
             }
             out.append(c);
             i++;
@@ -610,6 +629,16 @@ public final class Translator<S> {
                     }
                 }
             }
+            /*
+             * Шматок без літер, який збігається з оригіналом ("]", " ➡ [", ": "), беремо з оригіналу
+             * разом з його кольорами — інакше він фарбувався б основним кольором рядка
+             * ("Рівень 578 ➡ [579]": права дужка ставала червоною, як слово «Рівень»).
+             */
+            if (!lit.isEmpty() && !hasLetter(lit) && styledLit.equals(lit)
+                    && lit.equals(text.substring(range[0], range[1]))) {
+                List<Seg<S>> run = originalRun(line, s, range);
+                if (!run.isEmpty()) styledLit = String.valueOf(slot(slots, run));
+            }
             S st = dominantLetters(line, s, range, null);
             if (st != null && !ops.legacy(st).equals(baseCodes) && hasLetter(lit) && styledLit.equals(lit)) {
                 List<Seg<S>> run = new ArrayList<>();
@@ -625,6 +654,32 @@ public final class Translator<S> {
             litStart = k + 1;
         }
         return expected == groups ? out.toString() : value;
+    }
+
+    /* Шматок оригіналу [range) як є: текст разом з усіма його кольорами. */
+    private List<Seg<S>> originalRun(List<Seg<S>> line, int s, int[] range) {
+        List<Seg<S>> run = new ArrayList<>();
+        String plain = Lines.plain(line);
+        StringBuilder buf = new StringBuilder();
+        S cur = null;
+        String curCodes = null;
+        for (int k = range[0]; k < range[1]; k++) {
+            int abs = s + k;
+            if (abs >= plain.length()) break;
+            S st = Lines.styleAt(line, abs);
+            String codes = ops.legacy(st);
+            if (cur != null && !codes.equals(curCodes)) {
+                run.add(new Seg<>(buf.toString(), cur));
+                buf.setLength(0);
+            }
+            if (cur == null || !codes.equals(curCodes)) {
+                cur = st;
+                curCodes = codes;
+            }
+            buf.append(plain.charAt(abs));
+        }
+        if (buf.length() > 0) run.add(new Seg<>(buf.toString(), cur));
+        return run;
     }
 
     /* Стиль, яким написано найбільше літер у шматку [range) ключа; fallback — якщо літер нема. */
@@ -660,6 +715,14 @@ public final class Translator<S> {
     private static <T> char slot(List<List<Seg<T>>> slots, List<Seg<T>> segs) {
         slots.add(segs);
         return (char) (Lines.SLOT0 + slots.size() - 1);
+    }
+
+    private static final String BRACKETS = "[]()/|";
+
+    private static int count(String t, char c) {
+        int n = 0;
+        for (int k = 0; k < t.length(); k++) if (t.charAt(k) == c) n++;
+        return n;
     }
 
     private static int nthIndex(String text, char c, int n) {
@@ -976,7 +1039,7 @@ public final class Translator<S> {
     }
 
     /*
-     * Назва предмета в меню Хоппіті — ім'я кролика ("§aBilbo" -> «§aБільбо»).
+     * Назва предмета в меню Хоппіті чи кролика-кілера — ім'я кролика ("§aBilbo" -> «§aБільбо»).
      * Викликається лише для назв предметів у цих меню, тому "Carrot" деінде лишається «Морквою».
      */
     public List<Seg<S>> translateRabbitName(List<Seg<S>> line) {
@@ -988,8 +1051,15 @@ public final class Translator<S> {
         while (e > s && Character.isWhitespace(text.charAt(e - 1))) e--;
         if (s >= e) return null;
         String ua = d.get(Dict.Section.RABBITS, text.substring(s, e));
-        if (ua == null) return null;
-        return Lines.replaceRange(line, s, e, ua, ops);
+        if (ua != null) return Lines.replaceRange(line, s, e, ua, ops);
+        /* слот кролика-кілера після вилову: "§fCottontail §d§lCAUGHT!" -> «§fПухохвостик §d§lПІЙМАНО!» */
+        if (text.startsWith(" CAUGHT!", e - 8) && e - 8 > s) {
+            ua = d.get(Dict.Section.RABBITS, text.substring(s, e - 8));
+            if (ua == null) return null;
+            List<Seg<S>> r = Lines.replaceRange(line, e - 7, e, "ПІЙМАНО!", ops);
+            return r == null ? null : Lines.replaceRange(r, s, e - 8, ua, ops);
+        }
+        return null;
     }
 
     private List<Seg<S>> npcPrefixName(List<Seg<S>> line, int start, String core, Dict d) {

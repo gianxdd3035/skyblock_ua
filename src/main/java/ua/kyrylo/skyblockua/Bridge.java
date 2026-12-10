@@ -262,12 +262,12 @@ public final class Bridge {
 
     /*
      * Кролики Хоппіті мають імена-слова ("Carrot", "Egg", "Copper", "Magic"), тому їх перекладаємо
-     * лише як назви предметів у меню Хоппіті (колекція, крамниця): там "Carrot" — «Морквинка», а не «Морква».
+     * лише як назви предметів у меню Хоппіті (колекція, крамниця) і кролика-кілера: там "Carrot" — «Морквинка», а не «Морква».
      */
     static List<Seg<Style>> rabbitMenuName(List<Seg<Style>> segs) {
         String name = Lines.plain(segs).strip();
         if (name.isEmpty()) return null;
-        if (!isItemNameInMenu(name, title -> title.contains("Hoppity"))) return null;
+        if (!isItemNameInMenu(name, title -> title.contains("Hoppity") || title.contains("Hitman"))) return null;
         return TRANSLATOR.translateRabbitName(segs);
     }
 

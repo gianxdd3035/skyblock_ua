@@ -1,0 +1,315 @@
+# Міньйони: паливо, ущільнювачі, сховища, слоти.
+
+# --- Чат ---
+You placed a minion! ({0}/{1})	Міньйона поставлено! ({0}/{1})
+You picked up a minion! You currently have {0} out of a maximum of {1} minions placed.	Міньйона забрано! Зараз поставлено {0} з {1} можливих.
+BINGO GOAL COMPLETE! Minion Machine	ЦІЛЬ БІНГО ВИКОНАНО! Фабрика міньйонів
+Craft {0} more unique Minion to unlock your {1}th Minion slot!	Скрафти ще {0} унікального міньйона, щоб відкрити {1}-й слот міньйона!
+Craft {0} more unique Minions to unlock your {1}th Minion slot!	Скрафти ще {0} унікальних міньйонів, щоб відкрити {1}-й слот міньйона!
+Obtain {0} unique Minions.	Отримай {0} унікальних міньйонів.
+You have now unlocked your {0}th Minion slot!	Відкрито {0}-й слот міньйона!
+And then, with the coins he gives me, I can get a Spruce Minion!	А на монети, які він мені дасть, я куплю міньйона ялини!
+■ Purchase new minions!	■ Купуй нових міньйонів!
+
+# --- Описи й меню ---
+Minion Skin	Скін міньйона
+Minion Fuel	Паливо для міньйона
+Minion Upgrade	Покращення міньйона
+Place this minion and it will start	Постав цього міньйона, і він почне
+Minions also work when you are	Міньйони працюють, навіть коли ти
+offline!	не в мережі!
+are offline!	не в мережі!
+you are offline!	ти не в мережі!
+when you are offline!	коли ти не в мережі!
+also work when you are offline!	працюють, навіть коли ти не в мережі!
+work when you are offline!	працюють, навіть коли ти не в мережі!
+Requires an open area to place	Потрібен відкритий простір для
+logs! Requires an open area to place	колоди! Потрібен відкритий простір для
+trees. Minions also work when you	дерев. Міньйони працюють, навіть коли ти
+ore. Minions also work when you are	руди. Міньйони працюють, навіть коли ти
+snow. Minions also work when you are	снігу. Міньйони працюють, навіть коли ти
+sand. Minions also work when you are	піску. Міньйони працюють, навіть коли ти
+placed. Minions also work when you	розміщувати. Міньйони працюють, навіть коли ти
+be planted. Minions also work when	садити кактуси. Міньйони працюють, навіть коли
+can be planted. Minions also work	можна було садити. Міньйони працюють,
+BEWARE OF EXPLOSIONS! Minions also	§cОБЕРЕЖНО, ВИБУХИ!§7 Міньйони також
+generating and mining Cobblestone!	видобувати кругляк!
+Cobblestone. Minions also work when	кругляку. Міньйони працюють, навіть коли
+generating and mining coal ore!	видобувати вугільну руду!
+Requires an open area to place coal	Потрібен відкритий простір для вугільної
+generating and mining iron ore!	видобувати залізну руду!
+Requires an open area to place iron	Потрібен відкритий простір для залізної
+generating and mining gold ore!	видобувати золоту руду!
+Requires an open area to place gold	Потрібен відкритий простір для золотої
+generating and mining lapis ore!	видобувати лазуритову руду!
+Requires an open area to place lapis	Потрібен відкритий простір для лазуритової
+generating and mining diamond ore!	видобувати алмазну руду!
+diamond ore. Minions also work when	алмазної руди. Міньйони працюють, навіть коли
+generating and mining emerald ore!	видобувати смарагдову руду!
+emerald ore. Minions also work when	смарагдової руди. Міньйони працюють, навіть коли
+generating and mining redstone ore!	видобувати редстоунову руду!
+redstone ore. Minions also work when	редстоунової руди. Міньйони працюють, навіть коли
+generating and mining quartz ore!	видобувати кварцову руду!
+quartz ore. Minions also work when	кварцової руди. Міньйони працюють, навіть коли
+generating and mining mithril ore!	видобувати мітрилову руду!
+mithril ore. Minions also work when	мітрилової руди. Міньйони працюють, навіть коли
+generating and mining obsidian!	видобувати обсидіан!
+obsidian. Minions also work when you	обсидіану. Міньйони працюють, навіть коли ти
+generating and mining glowstone!	видобувати світлокамінь!
+glowstone. Minions also work when	світлокаменю. Міньйони працюють, навіть коли
+generating and mining gravel!	видобувати гравій!
+gravel. Minions also work when you	гравію. Міньйони працюють, навіть коли ти
+generating and mining mycelium!	видобувати міцелій!
+mycelium. Minions also work when you	міцелію. Міньйони працюють, навіть коли ти
+generating and mining Hard Stone!	видобувати твердий камінь!
+Hard Stone. Minions also work when	твердого каменю. Міньйони працюють, навіть коли
+generating and mining end stone!	видобувати камінь Енду!
+Requires an open area to place end	Потрібен відкритий простір для каменю
+stone. Minions also work when you	Енду. Міньйони працюють, навіть коли ти
+generating and mining red sand!	видобувати червоний пісок!
+Requires an open area to place red	Потрібен відкритий простір для червоного
+generating and mining clay! Requires	видобувати глину! Потрібен
+an open area to place clay. Minions	відкритий простір для глини. Міньйони
+generating and mining ice! Requires	видобувати лід! Потрібен
+an open area to place ice. Minions	відкритий простір для льоду. Міньйони
+generating and mining sand! Requires	видобувати пісок! Потрібен
+an open area to place sand. Minions	відкритий простір для піску. Міньйони
+generating and shovelling snow!	згрібати сніг!
+generating and chopping oak logs!	вирощувати й рубати дубові колоди!
+generating and chopping birch logs!	вирощувати й рубати березові колоди!
+generating and chopping spruce	вирощувати й рубати ялинові
+generating and chopping jungle logs!	вирощувати й рубати тропічні колоди!
+generating and chopping acacia logs!	вирощувати й рубати акацієві колоди!
+generating and chopping dark oak	вирощувати й рубати темнодубові
+generating and harvesting wheat.	вирощувати й збирати пшеницю.
+generating and harvesting carrots.	вирощувати й збирати моркву.
+generating and harvesting potatoes.	вирощувати й збирати картоплю.
+Requires dirt or soil nearby so	Потрібна земля або ґрунт поруч, щоб
+wheat can be planted. Minions also	можна було садити пшеницю. Міньйони
+carrots can be planted. Minions also	можна було садити моркву. Міньйони
+potatoes can be planted. Minions also	можна було садити картоплю. Міньйони
+generating and harvesting pumpkins!	вирощувати й збирати гарбузи!
+pumpkins. Minions also work when you	гарбузів. Міньйони працюють, навіть коли ти
+generating and harvesting melons!	вирощувати й збирати кавуни!
+melons. Minions also work when you	кавунів. Міньйони працюють, навіть коли ти
+generating and harvesting cactus.	вирощувати й збирати кактуси.
+Requires sand nearby so cacti can	Потрібен пісок поруч, щоб можна було
+generating and harvesting flowers.	вирощувати й збирати квіти.
+Requires grass nearby so flowers	Потрібна трава поруч, щоб квіти
+generating and harvesting lily pads.	вирощувати й збирати латаття.
+Requires water nearby. Minions also	Потрібна вода поруч. Міньйони
+generating and harvesting red and	вирощувати й збирати червоні та
+brown mushrooms! Requires an area	коричневі гриби! Потрібне місце,
+that is suitable for mushrooms to be	у якому гриби можна
+generating and harvesting sugar	вирощувати й збирати цукрову
+canes! Requires an area that is	тростину! Потрібне місце,
+suitable for sugar cane to be	у якому тростину можна
+generating and harvesting cocoa	вирощувати й збирати какао-
+beans. Requires jungle logs nearby	боби. Потрібні тропічні колоди поруч,
+so cocoa can be placed, or air	щоб розмістити какао, або повітря
+nearby so jungle logs can be	поруч, щоб тропічні колоди можна було
+generating and harvesting nether	вирощувати й збирати пекельний
+warts. Requires soul sand nearby so	наріст. Потрібен пісок душ поруч, щоб
+nether warts can be planted. Minions	можна було садити пекельний наріст. Міньйони
+generating sunflowers during the	вирощувати соняшники вдень,
+day, and moonflowers at night.	а місячні квітки вночі.
+generating and slaying Zombies!	розводити й убивати зомбі!
+generating and slaying Skeletons!	розводити й убивати скелетів!
+generating and slaying Spiders!	розводити й убивати павуків!
+generating and slaying Cave Spiders!	розводити й убивати печерних павуків!
+generating and slaying Creepers!	розводити й убивати кріперів!
+generating and slaying Endermen!	розводити й убивати ендерменів!
+generating and slaying Blazes!	розводити й убивати іфритів!
+generating and slaying Ghasts!	розводити й убивати ґастів!
+generating and slaying Magma Cubes!	розводити й убивати магмові куби!
+generating and slaying Chickens!	розводити й убивати курей!
+generating and slaying Sheep!	розводити й убивати овець!
+generating and slaying Rabbits!	розводити й убивати кроликів!
+generating and slaying Voidlings!	розводити й убивати войдлінгів!
+generating and slaying Infernals!	розводити й убивати пекельних істот!
+generating and slaying Cows! Minions	розводити й убивати корів! Міньйони
+generating and slaying Pigs! Minions	розводити й убивати свиней! Міньйони
+generating and slaying Slimes! Minions	розводити й убивати слизнів! Міньйони
+generating and struggling with	розводити мерлеців і боротися
+Revenants! Minions also work when	з ними! Міньйони працюють, навіть коли
+generating and squashing	розводити й чавити
+Tarantulas! Minions also work when	тарантулів! Міньйони працюють, навіть коли
+generating and slaying Vampire	розводити й убивати вампірських
+Scions! Minions also work when you	нащадків! Міньйони працюють, навіть коли ти
+fishing. Requires water nearby.	рибалити. Потрібна вода поруч.
+Can be upgraded at Kat in The Hub!	Можна покращити в Кет у Хабі!
+You can place this item in any minion	Цей предмет можна покласти в будь-якого міньйона
+of your choice!	на твій вибір!
+This item can be used as a minion	Цей предмет можна використати як
+Can be used as minion fuel	Можна використати як паливо для міньйона
+Replaces {0}/{1} of the regular minion	§7Замінює §c{0}/{1} §7звичайної продукції
+production with a specialty item.	§7міньйона §bспеціальним §7предметом.
+This Minion skin changes your	Цей скін міньйона змінює вигляд твого
+Increases the speed of your minion	Збільшує швидкість твого міньйона
+exclusively in the Inferno minion for	лише в Пекельному міньйоні на
+Each Inferno minion increases the	Кожен Пекельний міньйон збільшує
+speed of ALL Inferno minions by {0},	§7швидкість УСІХ Пекельних міньйонів на §a{0}§7,
+up to {0}.	§7до §a{0}§7.
+Apex Minion	Найкращий міньйон
+Minion Upgrades	Покращення міньйонів
+Minion Lover	Любитель міньйонів
+Crafted Minions	Створені міньйони
+Minion Chest	Скриня міньйона
+Max ❤ per second for each bat alive.	§7макс. §c❤ §7щосекунди за кожного живого кажана.
+teleportation abilities until they are	§7здібності телепортації, доки її
+air. Destroy them before they hatch into	§7повітрі. Знищ їх, поки з них не вилупилися
+minions!	§7міньйони!
+Spawns a wither minion every {0}	§7Кожні §e{0}
+seconds up to a maximum {0} wither.	§7секунд викликає міньйона-візера, максимум §a{0}§7.
+Sell an item using the Enchanted	§7Продай предмет за допомогою зачарованої
+Hopper.	§7лійки.
+You can improve your minion by	§7Міньйона можна покращити,
+adding a minion upgrade item here.	§7додавши сюди предмет покращення.
+Click here to upgrade your minion to	§7Натисни тут, щоб покращити міньйона до
+This minion has reached the maximum	§cЦей міньйон досяг максимального
+tier.	§cрівня.
+This skin can only be applied to Seal	§7Цей скін можна застосувати лише до §aтюленячих
+This skin can only be applied to Bat	§7Цей скін можна застосувати лише до §aкажанових
+This dye also displays a special	§7Цей барвник також показує §6особливий
+particle effect when equipped!	§6ефект частинок§7, коли його вдягнено!
+minion's appearance to an	§7міньйона на
+This menu shows all of the unique	§7У цьому меню показано всіх унікальних
+minions that you have crafted so far.	§7міньйонів, уже створених тобою.
+Craft minions you have never crafted	§7Крафти міньйонів, §aяких у тебе ще
+before to increase the minions limit on	§aне було§7, щоб збільшити ліміт міньйонів на
+your Private Island! You can also unlock	§7своєму приватному острові! Також можна відкрити
+{0} bonus slots via the Community Shop in	§7{0} бонусних слотів у §bГромадській крамниці §7в
+the Hub!	§7Хабі!
+Craft {0} more unique minions to unlock	§7Скрафти ще §b{0} §aунікальних §7міньйонів, щоб відкрити
+your {0}st slot.	§7свій §b{0}-й §7слот.
+your {0}nd slot.	§7свій §b{0}-й §7слот.
+your {0}rd slot.	§7свій §b{0}-й §7слот.
+your {0}th slot.	§7свій §b{0}-й §7слот.
+progress and rewards!	§7прогрес і нагороди!
+▶ Minion Storage	§9▶ §7Сховища міньйонів
+▶ Compactors	§9▶ §7Ущільнювачі
+Placing it in a minion will reduce the	§7Якщо вставити в міньйона, його
+minion's output by {0}, but it will	§7продуктивність знизиться на {0}, але він
+start generating Soulflow items.	§7почне виробляти предмети §bпотоку душ§7.
+While equipped on a Voidling minion,	§7Коли встановлено в §5міньйона пустотників§7,
+output is increased by {0} per minion	§7продуктивність зростає на {0} за кожен
+level.	§7рівень.
+Tarantula Minion XII Upgrade Stone in	§6Камінь покращення міньйона тарантулів XII§7 у
+Revenant Minion XII Upgrade Stone in	§6Камінь покращення міньйона мерлеців XII§7 у
+Bartender Shop	§7крамниці Бармена
+Revenant Minion I	§9Міньйон мерлеців I
+After falling {0} or more blocks,	§7Після падіння з {0}§7 і більше блоків
+absorb your fall damage and deal	§7поглинає шкоду від падіння й завдає
+{0} of your weapon's  Damage for	{0}§7 §c шкоди §7твоєї зброї за
+every block fallen to mobs within {0}	§7кожен блок падіння мобам у радіусі {0}
+However, it seems like this minion is	§8Втім, схоже, цей міньйон
+on strike.	§8страйкує.
+generating and shoveling snow!	§7генеруючи й розгрібаючи сніг!
+Pig minions work {0} faster while on	§7Свинячі міньйони працюють на {0} швидше, коли ти на
+Pork Master	§6Майстер свинини
+Slimy Minions	§6Слизові міньйони
+Slime and Magma Cube minions work	§7Міньйони слизнів і магмових кубів працюють
+Salt Blade	§6Соляне лезо
+You haven't crafted this minion.	§7Цього міньйона ще не створено.
+[Co-op or you] Unlock a new	§7[Ти або кооп] Відкрий новий
+minion slot.	§7слот міньйона.
+[Co-op or you] Place the Pond	§7[Ти або кооп] Постав острів
+[Co-op or you] Upgrade a minion	§7[Ти або кооп] Покращ міньйона
+with the Super Compactor {0}.	§7Суперущільнювачем {0}.
+Your very own chunk of SkyBlock. Nice	§7Твій власний шматочок SkyBlock. Гарне
+housing for your minions.	§7житло для міньйонів.
+View the most efficient spot for this	§7Переглянь найкраще місце, щоб поставити
+minion to be placed in.	§7цього міньйона.
+You can insert a Minion Skin here to	§7Сюди можна вставити скін міньйона, щоб
+change the appearance of your	§7змінити вигляд свого
+minion.	§7міньйона.
+Add a Budget Hopper or Enchanted	§7Додай сюди §aБюджетну лійку §7чи §9Зачаровану
+Hopper here to make your minion	§9лійку§7, щоб міньйон
+automatically sell generated items	§7автоматично продавав вироблене,
+after its inventory is full.	§7коли його інвентар заповниться.
+upgrade. This will automatically turn	§7покращення. Воно автоматично перетворює
+materials that a minion produces into	§7матеріали, які виробляє міньйон, на
+their enchanted form when there	§7зачаровану форму, коли
+are enough resources in the	§7ресурсів у сховищі
+minion's storage.	§7міньйона досить.
+Adds {0} minion speed buff and {1}	§7Додає {0} §7до швидкості міньйонів і {1}
+profile stats to beacons fueled by this	§7до характеристик профілю маякам, які живить цей
+power crystal!	§7кристал сили!
+Automated Shipping	Автоматична доставка
+Minion Skin Slot	Слот скіна міньйона
+Pickup Minion	Забрати міньйона
+Quick-Upgrade Minion	Швидко покращити міньйона
+Minion Machine	Фабрика міньйонів
+Personal Combat Compactor	Особистий бойовий ущільнювач
+Increases the speed of	§7Збільшує швидкість
+your minion by {0} for {1}	§7міньйона на {0}§7 протягом {1}
+minutes!	§7хвилин!
+Minion Storage	Сховище міньйона
+Place this chest next to a minion and	Постав цю скриню поруч із міньйоном, і
+the minion will store items inside once	він складатиме в неї предмети, коли
+its storage is full!	його сховище заповниться!
+{0} unique Minions	Унікальних міньйонів: {0}
+{0} unique Minion	Унікальних міньйонів: {0}
+View the items required to upgrade	Переглянь предмети, потрібні для покращення
+this minion to the next tier.	цього міньйона до наступного рівня.
+Increase the speed of your minion	Збільш швидкість свого міньйона,
+by adding minion fuel items here.	поклавши сюди паливо для міньйонів.
+out. Perishable fuel will refunded.	Паливо, що псується, повернуть.
+Minion Shipping	Доставка міньйона
+This item can be placed inside any	Цей предмет можна покласти в будь-якого
+minion. Automatically sells generated	міньйона. Автоматично продає вироблені
+items when the minion has no space.	предмети, коли в міньйона немає місця.
+Minions do not count in contests!	Міньйони в конкурсах не враховуються!
+and Spray Selector.	і вибір спрею.
+upgrade. Place it in any minion and it	покращення. Поклади його в будь-якого міньйона, і він
+will occasionally generate Diamonds!	час від часу вироблятиме алмази!
+Giving this to a minion will give them	Якщо дати це міньйону, у нього з'явиться
+the illusion of Free Will. They will be	§7ілюзія §dвільної волі§7. Перед ним постане
+met with the most important choice of	найважливіший вибір у його
+their minion life.	міньйонському житті.
+They will either stay and become	§7Він або §aлишиться §7і стане
+loyal, granting {0} Minion Speed or	§7вірним, даючи {0} §7, або
+leave you forever and send you a	§cпокине тебе назавжди §7і надішле
+Postcard.	§dлистівку§7.
+{0} at Minion Tier I, {1} per minion	{0} §7на рівні міньйона I, {1} §7за кожен рівень
+This rod is broken and cannot be	Ця вудка зламана, нею не можна
+used to fish.	рибалити.
+Attracts: Praying Mantis, Dragonfly, Firefly	Приваблює: богомола, бабку, світлячка
+When in a minion, this increases the	У міньйоні збільшує
+number of resources created by {0}x	кількість ресурсів у {0}x
+for {0} hour!	на {0} год!
+for {0} hours!	на {0} год!
+Can be placed in a Flower Minion to	Можна покласти в квітковий міньйон, щоб
+exclusively produce Wild Rose.	він виробляв лише §fдику троянду§7.
+Created by Inferno minions, use to	Виробляють пекельні міньйони; ним
+feed Wisp pets or tier up into Fuel	годують улюбленців-вогників або покращують до паливного
+Everburning Bonus: {0} extra speed on	§6Вічновогняний бонус§7: на {0} швидші
+Combat minions.	бойові міньйони.
+Created very rarely by Inferno	Дуже зрідка створюється пекельними
+minions using Hypergolic-grade fuel.	міньйонами на гіперголічному паливі.
+Can be placed in a Sunflower Minion	Можна покласти в міньйон соняшника,
+to exclusively produce Moonflower.	щоб він виробляв лише §fмісячну квітку§7.
+by {0} during the day. Unlimited	на {0} удень. Необмежена
+Duration!	тривалість!
+Right-click on an Inferno minion with	Натисни ПКМ на пекельного міньйона з
+Reacts with gabagool in the crafting	Реагує з габагулом під час крафту
+of Inferno minion fuels.	палива для пекельних міньйонів.
+upgrade, only for farming minions.	покращення, лише для §eфермерських §7міньйонів.
+Your minion will occasionally	Твій міньйон час від часу
+generate Lush Berberis items.	створюватиме §aпишний барбарис§7.
+Golems! Minions also work when you	§7големів! Міньйони працюють, навіть коли ти
+Can extract Golemhearts once they	§7Може добувати §aголемові серця§7, щойно вони
+are sufficiently heated by tracing	достатньо нагріються, — треба обвести
+their pattern.	їхній візерунок.
+Red Sand Minions work {0} faster	§9Міньйони червоного піску §7працюють на §a{0} §7швидше
+while on your Private Island.	§7на твоєму §bособистому острові§7.
+Use fuel blocks when creating	§7Використовуй паливні блоки, коли створюєш
+Inferno minion fuel and level up	§7паливо для міньйона §6Інферно§7 і прокачуєш
+your Chili Pepper collection!	§7свою колекцію §cперцю чилі§7!
+This item can be also used as a	§7Цей предмет можна також використати як
+minion upgrade to allow gravel	§7покращення міньйона, щоб гравійні
+minions to always receive flint.	§7міньйони завжди отримували кремінь.
+Add a Golden Hopper or Enchanted	§7Додай сюди §aзолоту лійку§7 або §9зачаровану
+Golden Hopper here to make your	§9золоту лійку§7, щоб твій
+minion automatically sell generated	§7міньйон автоматично продавав вироблені
+items after its inventory is full.	§7предмети, коли його інвентар заповниться.

@@ -1,0 +1,448 @@
+# Розвиток: навички, колекції, рівень SkyBlock, аксесуари, магічна сила, досягнення, квести.
+
+# --- Чат ---
+Bestiary	Бестіарій
+BESTIARY	БЕСТІАРІЙ
+You have {0} unclaimed achievement rewards!	У тебе {0} незабраних нагород за досягнення!
+{0} SkyBlock XP	{0} досвіду SkyBlock
+{0} Enchanting Exp	{0} досвіду зачарування
+SKYBLOCK LEVEL UP	НОВИЙ РІВЕНЬ SKYBLOCK
+Your Tuning Points were auto-assigned as convenience!	Очки налаштування розподілено автоматично для зручності!
+You have already found that Fairy Soul!	Цю душу феї вже знайдено!
+{0} Skill XP	{0} досвіду навичок
+Saved Tuning Points to template slot #{0}	Очки налаштування збережено в шаблон №{0}
+Loaded Tuning Points from template slot #{0}	Очки налаштування завантажено з шаблону №{0}
+ⓒ {0} Fairy Souls	ⓒ {0} душ фей
+ⓑ {0} Fairy Souls	ⓑ {0} душ фей
+ⓐ {0} Fairy Souls	ⓐ {0} душ фей
++Gearing Up Quest	+Квест «Спорядження»
+BE CAREFUL! You're below the recommended Combat Level for this zone!	ОБЕРЕЖНО! Твій рівень бою нижчий за рекомендований для цієї зони!
+Equip {0} unique Accessories.	Вдягни {0} унікальних аксесуарів.
+NEW QUEST UNLOCKED: Swoop's Instructions	ВІДКРИТО НОВИЙ КВЕСТ: Інструкції Шугая
+Open your Quest Log to find out more!	Відкрий журнал квестів, щоб дізнатися більше!
+QUEST COMPLETE	КВЕСТ ВИКОНАНО
+Requires SkyBlock Level {0}	Потрібен рівень SkyBlock {0}
+Select an option: [Accessory Power?]	Обери варіант: [Сила аксесуарів?]
+The recommended level to enter Spirit Cave is {0}. You are Combat Level {1}.	Рекомендований рівень для входу в Печеру духів — {0}. Твій рівень бою — {1}.
+{0} Enchanting Experience	{0} досвіду зачарування
+Invalid skill 'ench'	Невідома навичка 'ench'
+You need to complete Jeff's Quest first!	Спершу треба виконати квест Джеффа!
+■ Learn about the Bestiary.	■ Дізнайся про бестіарій.
+You cannot afford to start this quest! :(	Не вистачає коштів, щоб почати цей квест! :(
+You need Enchanting level XXV to play this!	Для цього потрібен рівень зачарування XXV!
+Invalid skill 'fish'	Невідома навичка 'fish'
+Talk to Bramass Beastslayer in the Spider's Den to unlock Bestiary!	Поговори з Брамасом Звіробоєм у Павучому лігві, щоб відкрити Бестіарій!
+You can only use the Social Menu in lobbies!	Соціальне меню доступне лише в лобі!
+Reach a non-cosmetic Skill Average of {0}.	Досягни середнього рівня некосметичних навичок {0}.
+You can mine the veins here to increase your Copper Collection.	Тут можна видобувати жили, щоб розвивати колекцію міді.
+Reach Copper Ingot Collection I	Досягни колекції мідних злитків I
+Used to harvest Golemhearts if handled carefully. Unlocked at Copper Ingot Collection II.	Ним можна добувати големові серця, якщо діяти обережно. Відкривається на колекції мідних злитків II.
+Place the Smelting Talisman in your Accessory Bag	§fПоклади талісман плавлення в §aсумку аксесуарів
+
+# --- Репліки NPC ---
+The Copper Ingot Collection has a bunch of useful items within it.	У колекції мідних злитків купа корисних предметів.
+
+# --- Описи й меню ---
+Works while in Accessory Bag!	Діє, коли лежить у Сумці аксесуарів!
+Collection Item	Предмет колекції
+Quest Item	Квестовий предмет
+❣ Requires Combat Skill {0}.	§4❣ §cПотрібна навичка §aБій {0}§c.
+❣ Requires Enchanting Skill {0}.	§4❣ §cПотрібна навичка §aЗачарування {0}§c.
+❣ Requires Alchemy Skill {0}.	§4❣ §cПотрібна навичка §aАлхімія {0}§c.
+❣ Requires Carpentry Skill {0}.	§4❣ §cПотрібна навичка §aТеслярство {0}§c.
+Enchanting Level {0}	Рівень зачарування {0}
+Your Skills	Твої навички
+Collections	Колекції
+Collection	Колекція
+Recipe Book	Книга рецептів
+SkyBlock Level	Рівень SkyBlock
+Accessory Bag	Сумка аксесуарів
+Enchanting	Зачарування
+Alchemy	Алхімія
+Carpentry	Теслярство
+Runecrafting	Рунотворення
+Social	Соціальність
+Combat Skill	Бойова навичка
+Enchanting Skill	Навичка зачарування
+Alchemy Skill	Навичка алхімії
+Carpentry Skill	Навичка теслярства
+Skills	Навички
+View your Skill progression and	Переглядай свій прогрес навичок і
+rewards.	нагороди.
+{0} Skill Avg. (non-cosmetic)	§6{0} — середня навичка §8(без косметичних)
+Slay bosses and runic mobs, and	Убивай босів і рунічних мобів та
+fuse runes to earn Runecrafting EXP!	сплавляй руни, щоб заробляти досвід Рунотворення!
+Level up Runecrafting to activate	Прокачуй Рунотворення, щоб активувати
+the effects of rune-bearing items!	ефекти предметів із рунами!
+Enchant items to earn Enchanting EXP!	Зачаровуй предмети, щоб заробляти досвід Зачарування!
+Brew potions to earn Alchemy EXP!	Вари зілля, щоб заробляти досвід Алхімії!
+Gain Social EXP for every new unique	Отримуй Соціальний досвід за кожного нового
+guest, hosting guests, and visiting	гостя, прийом гостей і відвідування
+islands!	островів!
+Craft items to earn Carpentry EXP!	Крафти предмети, щоб заробляти досвід Теслярства!
+Bestiary Milestones	Віхи бестіарію
+Accessory Enrichment	Збагачення аксесуарів
+Favorite Collectibles	Улюблені колекційні
+Collectibles (Right Click)	Колекційні (ПКМ)
+Unlock {0} Collections	Відкрий {0} колекцій
+Tuning Box	Скринька налаштувань
+Alchemy XP Boost	Прискорення досвіду алхімії
+Enchanting XP Boost	Прискорення досвіду зачарування
+Combat Level	Рівень бою
+Bestiary Milestone	Віха бестіарію
+{0} Achievement Points	{0} очок досягнень
+Reach SkyBlock Level {0}	Досягни {0} рівня SkyBlock
+(Max {0} collection)	(Макс. {0} колекції)
+Increase your bid limit by achieving	Збільш свій ліміт ставок, досягнувши
+a higher SkyBlock Level!	вищого рівня SkyBlock!
+Enchanting Wisdom Boost	Прискорення мудрості зачарування
+when near or in water	коли поруч із водою або в ній
+books in Superpairs.	§7книги в §dСуперпарах§7.
+Taylor's Collection	Колекція Тейлор
+SkyBlock Achievements	Досягнення SkyBlock
+SkyBlock Challenge Achievements	Досягнення-виклики SkyBlock
+SkyBlock Tiered Achievements	Ступеневі досягнення SkyBlock
+Farming Collections	Колекції фермерства
+Combat Collections	Колекції бою
+Boss Collections	Колекції босів
+Collection progress and rewards!	§7прогрес і нагороди §aколекції§7!
+{0}h Alchemy Level	§a{0} год §7за §bрівень алхімії
+Grants {0} Tuning Point when applied	§7Дає §e{0} очко налаштування§7, якщо застосувати
+to a LEGENDARY or MYTHIC	§7до §6§lЛЕГЕНДАРНОГО §7чи §d§lМІФІЧНОГО
+Accessory. Can be applied once.	§7аксесуара. Можна застосувати один раз.
+To Your Skills	До твоїх умінь
+Max Skill level reached!	Досягнуто макс. рівня вміння!
+Show the rankings display for your	Показати рейтинг твоїх
+Skills.	умінь.
+Buffed by Echo of Sharpening	§8Посилено §6Відлунням заточування
+Experience X (Enchanting)	§6Досвід X §8(зачарування)
+Increase the potency of Midas'	§7Підсилює дію §6Меча
+Sword and Midas Staff's Greed Ability	§6Мідаса§7 і §5здібності «Жадібність» §6Посоха Мідаса
+Grants {0} Strength to your pet	§7Дає улюбленцю §c{0} сили
+for each digit in your Gold Collection.	§7за кожну цифру твоєї §6колекції золота§7.
+Adds {0} levels to intimidation	§7Додає §a{0} §7рівнів до аксесуарів
+Boosts potions duration by {0}.	§7Подовжує дію зілля на §a{0}§7.
+Teleport to your targeted block up	§7Телепортує до блоку, на який ти дивишся,
+View all of your SkyBlock progress,	§7Переглянь увесь свій прогрес у SkyBlock,
+including your Skills, Collections,	§7зокрема вміння, колекції,
+Recipes, and more!	§7рецепти та інше!
+Search through all of the mobs in	§7Пошук серед усіх мобів
+the Bestiary.	§7бестіарію.
+Reach new Milestones in your	§7Досягай нових §aвіх §7у своєму
+Bestiary by unlocking unique Family	§7бестіарії, відкриваючи унікальні рівні
+Milestone Bonus	§aБонус віхи
+Toggle the families completed display	§7Перемикає показ завершених родин
+for each Bestiary Family.	§7для кожної родини бестіарію.
+Kill a mob belonging to this Family to	§7Вбий моба з цієї родини, щоб
+unlock it in your Bestiary!	§7відкрити її в бестіарії!
+Toggle chat reminders of when you	§7Вмикає нагадування в чаті, коли в тебе
+have a pending Bestiary Milestone to	§7є неотримана §3віха бестіарію§7, яку можна
+claim.	§7забрати.
+View your equipment, stats,	§7Переглянь своє спорядження, характеристики,
+achievements, and more!	§7досягнення та інше!
+and more...	§8та інше...
+Some islands also have Quests for	§7На деяких островах є ще й §aквести§7,
+you to complete! Some items can only	§7які можна виконати! Деякі предмети можна
+be obtained through Quests.	§7отримати лише через квести.
+Click to open Bestiary Milestones!	§eНатисни, щоб відкрити віхи бестіарію!
+Optimize your build to your liking by using	§7Налаштовуй свій білд на свій смак за допомогою
+Tuning Points.	§eочок налаштування§7.
+Gain {0} Tuning Point for every:	§7Отримуєш §e{0} очко налаштування §7за кожні:
+• {0} Accessory Power	§8• §6{0} сили аксесуарів
+• {0} Accessory Enrichment	§8• §e{0} збагачення аксесуарів
+Your Tuning Points: {0}	§7Твої очки налаштування: §e{0}
+^ to open Bestiary Milestones!	§e^, щоб відкрити віхи бестіарію!
+This has been  Enriched and will	§7Цей предмет §e збагачено§7, і він
+grant an additional Tuning Point.	§7дає додаткове §eочко налаштування§7.
+Does not grant Carpentry XP!	§8Не дає досвіду теслярства!
+You can expand your Accessory Bag	§7Сумку аксесуарів можна розширити
+by doing any of the following:	§7будь-яким із цих способів:
+• Increasing your Redstone Collection.	§8 • §7Збільшуючи §bколекцію редстоуну§7.
+Find accessories by name!	§7Шукай аксесуари за назвою!
+Challenge achievements may be	§7Досягнення-виклики можна
+completed a single time.	§7виконати лише раз.
+Tiered achievements are completed	§7Ступеневі досягнення виконуються
+over multiple tiers.	§7в кілька ступенів.
+Achievement unlocked!	§aДосягнення відкрито!
+Achievement locked!	§cДосягнення закрите!
+Achievements.	§7досягнень.
+Reaching point brackets will earn	§7Досягнення §dпорогів очок §7приносить
+you even greater rewards!	§7ще кращі нагороди!
+- {0}x Masterful Critter Capsule	§8- §7{0}x §cмайстерна капсула для звірят
+- Random Quest Item	§8- §7Випадковий §cквестовий предмет
+Crafted by Taylor herself, these	§7Цю косметику §aТейлор §7зробила
+cosmetics will always be available in	§7власноруч, тож вона завжди буде в
+her collection.	§7її колекції.
+View your Combat Collections!	§7Переглянь свої §aбойові колекції§7!
+View all your Ice Collection progress	§7Переглянь увесь прогрес §aколекції льоду
+and rewards!	§7і нагороди!
+Stats that influence how much Skill	§7Характеристики, що впливають на те, скільки §3досвіду
+XP you gain.	§3навичок §7ти отримуєш.
+View the available Hypixel	§7Переглянь доступні досягнення §eHypixel
+achievements for SkyBlock.	§7для SkyBlock.
+These achievements reward	§7За ці досягнення дають
+Achievement Points, which let you	§eочки досягнень§7, за які можна
+unlock rewards on the Hypixel	§7відкривати нагороди §eHypixel §7у
+Treasure while fishing.	§6скарб §7під час риболовлі.
+Enchanting Wisdom.	§3мудрості зачарування§7.
+Starter Accessory Bag Powers	§7Сили сумки аксесуарів: початковий рівень
+Intermediate Accessory Bag Powers	§7Сили сумки аксесуарів: середній рівень
+Advanced Accessory Bag Powers	§7Сили сумки аксесуарів: просунутий рівень
+Click to cancel the quest!	§eНатисни, щоб скасувати квест!
+Increase your Bestiary Milestone	§8Підвищуй віху бестіарію,
+Tier to unlock statistic bonuses and	§8щоб відкривати бонуси до характеристик і
+more!	§8багато іншого!
+Earn x1.{0} Pelts from tracker quests.	§7Отримуєш §5x1.{0} шкур §7із квестів слідопита.
+Add {0}☯ Runecrafting Wisdom and	§7Додає §3{0}☯ мудрості рунотворення §7і
+increase this item's rarity per	§7підвищує рідкість цього предмета за кожну
+digit on the counter. (Max: {0}☯)	§7цифру лічильника. §8(Макс.: {0}☯)
+Take {0} less  Damage from 	§7Отримуєш на {0} менше §c шкоди §7від §4
+Take {0} less  Damage from 	§7Отримуєш на {0} менше §c шкоди §7від §4
+Stinks up your entire accessory bag	§8Смердить на всю сумку аксесуарів
+- somebody clearly didn't wash their	§8— хтось явно не помив
+hands after making a stew.	§8руки після приготування рагу.
+Grants {0} Accessory Power per {1}	§7Дає §6{0} сили аксесуарів §7за кожні {1}
+contacts in your Abiphone.	§7контакти в Абіфоні.
+Only ONE case will have an effect	§8Діятиме лише ОДИН чохол,
+while in accessory bag.	§8коли він у сумці аксесуарів.
+This item has {0}x Accessory Power.	§7Цей предмет має §6{0}x силу аксесуарів§7.
+Grants {0} Health and {1} True	§7Дає §c{0} здоров'я §7і §f{1} справжнього
+Defense per digit in your Accessory	§fзахисту §7за кожну цифру твоєї §6сили
+Power.	§6аксесуарів§7.
+Mobs drop {0} more collection items.	§7Моби скидають на {0} більше предметів колекцій.
+At {0} Accessory Power:	§7При {0} §6сили аксесуарів§7:
+Requires Combat Skill Level MCCXII!	§7Потрібен §aрівень навички бою MCCXII§7!
+All Skills	§8Усі навички
+Collections.	§7колекцій.
+{0} Accessory Bag Slots	{0} §7слотів §aсумки аксесуарів
+Click to view achievements!	§eНатисни, щоб переглянути досягнення!
+Combat Wisdom increases how much	§7Бойова мудрість збільшує, скільки
+Combat Skill XP that you gain.	§7досвіду навички бою ти отримуєш.
+Enchanting Wisdom increases how	§7Мудрість зачарування збільшує, скільки
+much Enchanting Skill XP that you	§7досвіду навички зачарування ти
+gain.	§7отримуєш.
+Alchemy Wisdom increases how much	§7Мудрість алхімії збільшує, скільки
+Alchemy Skill XP that you gain.	§7досвіду навички алхімії ти отримуєш.
+Carpentry Wisdom increases how	§7Мудрість теслярства збільшує, скільки
+much Carpentry Skill XP that you gain.	§7досвіду навички теслярства ти отримуєш.
+Runecrafting Wisdom increases how	§7Мудрість рунотворення збільшує, скільки
+much Runecrafting Skill XP that you	§7досвіду навички рунотворення ти
+Taming Wisdom increases how much	§7Мудрість приручення збільшує, скільки
+Taming Skill XP that you gain.	§7досвіду навички приручення ти отримуєш.
+Social Wisdom increases how much	§7Соціальна мудрість збільшує, скільки
+Social Skill XP that you gain.	§7досвіду соціальної навички ти отримуєш.
+These achievements do not count	§8Ці досягнення не зараховуються
+towards total game completion.	§8до загального проходження гри.
+Complete the Romero & Juliette	§7Пройди лінію квестів
+questline.	§7«Ромеро і Джульєтта».
+Complete Beth's Quest.	§7Виконай квест Бет.
+Complete the Villager Quest.	§7Виконай квест селянина.
+Click to view SkyBlock Challenge	§7Натисни, щоб переглянути досягнення-виклики
+Greater Accessory Bag upgrade.	§7«Велика сумка аксесуарів».
+Explore a dangerous nest, discover	§7Досліджуй небезпечне гніздо, відкривай
+the Bestiary, hunt for Relics, and fight	§7бестіарій, шукай реліквії й бийся з
+all kinds of Spiders!	§7усякими павуками!
+You can progress through the	§7Просуватися в
+Honeycomb Collection by looting the	§aколекції стільника §7можна, обшукуючи
+various Honeyhives found around	§7різні §6вулики §7в
+Torrhus Canyon that refill	§6каньйоні Торрус§7, які
+periodically.	§7періодично наповнюються.
+You gain {0}  Sweep for every	§7Отримуєш §2{0}  розмаху §7за кожні
+{0} Extra Helix Collection during her	{0} §7додаткової колекції гелікса під час її
+contest. (Max {0} collection).	§7конкурсу. §8(Макс. колекція — {0}).
+Allows virtual Runecrafting through	§7Дає змогу віртуально творити руни
+some magical witchcraft.	§7за допомогою магічного чаклунства.
+An additional {0} Floor Drops will	§7На §2Сафарі звірят §7з'являтиметься на {0}
+spawn in the Critter Safari.	§6предметів на землі §7більше.
+random Quest Item.	§7випадковим §cквестовим предметом§7.
+the Critter Safari.	§2Сафарі звірят§7.
+✓ Combat Skill {0}.	§a✓ Навичка бою {0}.
+^ to cancel the quest!	§eНатисни, щоб скасувати квест!
+^ to view achievements!	§eНатисни, щоб переглянути досягнення!
+^ to view SkyBlock Challenge	§7Натисни, щоб переглянути досягнення-виклики
+^ to pick amount!	§eНатисни, щоб вибрати кількість!
+☯ Alchemy Wisdom {0}	§3☯ Мудрість алхімії {0}
+☯ Carpentry Wisdom {0}	§3☯ Мудрість теслярства {0}
+☯ Combat Wisdom {0}	§3☯ Бойова мудрість {0}
+☯ Enchanting Wisdom {0}	§3☯ Мудрість зачарування {0}
+☯ Farming Wisdom {0}	§3☯ Мудрість фермерства {0}
+☯ Fishing Wisdom {0}	§3☯ Мудрість риболовлі {0}
+☯ Foraging Wisdom {0}	§3☯ Мудрість лісорубства {0}
+☯ Hunting Wisdom {0}	§3☯ Мудрість полювання {0}
+☯ Mining Wisdom {0}	§3☯ Мудрість копання {0}
+☯ Runecrafting Wisdom {0}	§3☯ Мудрість рунотворення {0}
+☯ Social Wisdom {0}	§3☯ Соціальна мудрість {0}
+☯ Taming Wisdom {0}	§3☯ Мудрість приручення {0}
+❣ Charm Chance {0}	§b❣ Шанс чарів {0}
+ Attack Speed {0}	§e Швидкість атаки {0}
+ Ability Damage {0}	§c Шкода здібностей {0}
+ Intelligence {0}	§b Інтелект {0}
+ Crit Damage {0}	§9 Шкода криту {0}
+ Defense {0}	§a Захист {0}
+ Double Hook Chance {0}	§9 Шанс подвійного улову {0}
+ Ferocity {0}	§c Лютість {0}
+ Fishing Speed {0}	§b Швидкість риболовлі {0}
+ Strength {0}	§c Сила {0}
+ Gemstone Spread {0}	§e Поширення самоцвітів {0}
+ Health {0}	§c Здоров'я {0}
+ Health Regen {0}	§c Відновлення здоров'я {0}
+ Mending {0}	§a Зцілення {0}
+ Mining Speed {0}	§6 Швидкість копання {0}
+ Mining Spread {0}	§e Поширення копання {0}
+ Pristine {0}	§5 Бездоганність {0}
+ Sea Creature Chance {0}	§3 Шанс морської істоти {0}
+ Sweep {0}	§2 Розмах {0}
+ Swing Range {0}	§e Дальність удару {0}
+ Treasure Chance {0}	§6 Шанс скарбу {0}
+ True Defense {0}	§f Справжній захист {0}
+ Vitality {0}	§4 Життєздатність {0}
+ Trophy Chance {0}	§6 Шанс трофея {0}
+ Crit Chance {0}	§9 Шанс криту {0}
+ Pull {0}	§b Тяга {0}
+ Timber {0}	§4 Лісоповал {0}
+ Mushroom Fortune {0}	§6 Фортуна грибів {0}
+ Nether Wart Fortune {0}	§6 Фортуна пекельного наросту {0}
+ Block Fortune {0}	§6 Фортуна блоків {0}
+ Dwarven Metal Fortune {0}	§6 Фортуна гномських металів {0}
+ Gemstone Fortune {0}	§6 Фортуна самоцвітів {0}
+ Mining Fortune {0}	§6 Фортуна копання {0}
+ Ore Fortune {0}	§6 Фортуна руд {0}
+ Fig Fortune {0}	§6 Фортуна інжиру {0}
+ Foraging Fortune {0}	§6 Фортуна лісорубства {0}
+ Helix Fortune {0}	§6 Фортуна гелікса {0}
+ Mangrove Fortune {0}	§6 Фортуна мангрового дерева {0}
+ Hunting Fortune {0}	§d Фортуна полювання {0}
+Accessories Galore	Аксесуарів досхочу
+Challenge Achievements	Досягнення-виклики
+Go to Challenge Achievements	До досягнень-викликів
+Go to Tiered Achievements	До ступеневих досягнень
+Quest complete!	Квест виконано!
+Seasonal Challenge Achievements	Сезонні досягнення-виклики
+Second Chance	Другий шанс
+Secret Achievement	Таємне досягнення
+Show Collection Rankings	Показати рейтинги колекцій
+Tiered Achievements	Ступеневі досягнення
+({0}/{1}) Enchanting	({0}/{1}) Зачарування
+({0}/{1}) Alchemy	({0}/{1}) Алхімія
+({0}/{1}) Carpentry	({0}/{1}) Теслярство
+Accessory Size	Розмір сумки аксесуарів
+Accessory Bag Shortcut	Ярлик сумки аксесуарів
+Accessories Breakdown	Розподіл аксесуарів
+Skill Average	Середній рівень навичок
+Accessory Bag Thaumaturgy	Тауматургія сумки аксесуарів
+Collections Unlocked: {0}	Відкрито колекцій: {0}
+❣ Requires Combat Skill {0}!	§4❣ §cПотрібен §6рівень бою {0}§c!
+Requires Enchanting {0} to apply.	Щоб застосувати, потрібен рівень зачарування {0}.
+Earned upon reaching Mutation	§7Отримується за досягнення в §6мутаціях
+Earned upon reaching Bestiary	§7Отримується за досягнення в §6бестіарії
+Milestone L and talking to Bramass	§6віхи L§7 і розмову з §cБрамасом
+Beastslayer.	§cЗвіробоєм§7.
+Earned upon reaching Raffle	§7Отримується за досягнення в §6розіграші
+{0} Accessories	Аксесуарів: {0}
+Requires Combat Skill {0}!	§cПотрібен §aрівень бою {0}§c!
+Some of your enchantments require	Деякі твої зачарування потребують
+a higher Enchanting level!	вищого рівня зачарування!
+Earned by progressing through	§7Отримується за проходження
+Romero's quest in  The Park.	§7квесту §eРомеро§7 у  §aПарку§7.
+The more you contribute towards the	Що більший твій внесок у досягнення
+goal, the more you will be rewarded!	мети, то більша нагорода!
+Complete Puzzler's quest	§7Виконай квест §6Загадника
+Reach a non-cosmetic Skill Average	Досягни середнього рівня некосметичних навичок
+of {0}.	{0}.
+Your Skill Average	Твій середній рівень навичок
+Gain {0} more collection items from	§7Отримуєш на {0} §7більше предметів колекцій
+any source!	§7з будь-якого джерела!
+✖ Win GOLD in {0} collection! ({1}/{2})	§c✖ §7Здобудь §6§lЗОЛОТО §7у колекціях: {0}§7! ({1}§7/{2}§7)
+Progress through your item	Розвивай свої колекції
+collections and explore the world to	предметів і досліджуй світ, щоб
+unlock new trades!	відкрити нові обміни!
++ All travel scrolls are unlocked	+ Усі сувої подорожі відкрито
++ Quick crafting is enabled for everyone	+ Швидкий крафт увімкнено для всіх
++ {0} Skill Experience	+ {0} досвіду навичок
+Requires SkyBlock Level {0}.	Потрібен рівень SkyBlock {0}.
+Recipe unlocked from Living Metal	§7Рецепт відкривається за: §5Серце з живого
+Heart Rift Collection IV.	§5металу§7, рівень колекції IV.
+Used for crafting furniture for	Використовується для крафту меблів для
+your world. View and craft all of	твого світу. Переглядай і крафти всі
+your unlocked furniture through the	відкриті меблі за допомогою
+Carpentry Table.	Теслярського столу.
+Quickly access your accessory bag	Швидкий доступ до сумки аксесуарів
+from right here!	просто звідси!
+Enrichments: {0} Tuning Points	§7Збагачення: §e{0} очок налаштування
+Combine {0}x identical Power Stones	§7Об'єднай {0} §7однакових §9каменів сили§7,
+that you may find across SkyBlock to	§7які трапляються по всьому §aSkyBlock§7, щоб
+permanently unlock their power.	§7назавжди відкрити їхню §aсилу§7.
+Click to view your Quest Log!	Натисни, щоб переглянути журнал квестів!
+Collection and unlock rewards!	колекцію й відкривати нагороди!
+Quest: A Helping Hand	§eКвест: §fРука допомоги
+Quest: Mole Problems	§eКвест: §fКротячі проблеми
+Collection Unlocked: {0}	Відкрито колекцій: {0}
+Recipe Book Unlocked: {0}	Відкрито рецептів: {0}
+SkyBlock Level: [{0}]	Рівень SkyBlock: [{0}]
+COLLECTION MAXED OUT!	КОЛЕКЦІЮ ЗАВЕРШЕНО!
+immunity and {0} Strength for	невразливість і {0} сили на
+{0}s and fully replenish your health.	{0}с, а також повністю відновлює здоров'я.
+Requires Combat Level XXV!	Потрібен рівень бою XXV!
+Click to start quest!	Натисни, щоб почати квест!
+Quest from: {0} min ago	Квест: {0} хв тому
+Cannot afford quest!	Не вистачає на квест!
+• Quests	• Квести
+Teleports you to your island on	Телепортує на твій острів в
+another profile and loads your	іншому профілі й завантажує твої
+inventory, skills, collections and	інвентар, навички, колекції та
+more...	інше...
+When held, points towards the	Коли тримаєш у руці, вказує на
+nearest unopened present while in	найближчий невідкритий подарунок у
+Requires Emerald Collection VI	Потрібна колекція смарагдів VI
+Unlock cool rewards every day	Відкривай класні нагороди щодня
+throughout the holidays! Each day is	протягом свят! Кожен день можна
+claimable once per account.	забрати один раз на акаунт.
+Stats on the accessories in your	§8Стати аксесуарів у твоїй
+{0} Thorny	 §e{0} §fКолючий
+You can mine the veins here to	Тут можна видобувати жили, щоб
+increase your Gold Collection.	§7розвивати §6колекцію золота§7.
+Wear a full set of Prospector Armor	Вдягни повний комплект броні старателя
+Reach Iron Ingot Collection II	Досягни колекції залізних злитків II
+Reach Gold Ingot Collection III	Досягни колекції золотих злитків III
+Talk to Banker John	Поговори з банкіром Джоном
+Contains accessories and talismans	Містить аксесуари й талісмани
+from all around SkyBlock.	з усього SkyBlock.
+There are two armor sets, a weapon,	Два комплекти броні, зброя
+and an accessory line to be found in	та лінійка аксесуарів — усе це є
+this collection.	у цій колекції.
+If it wasn't for the Recipe Book I would be so lost!	Якби не §aКнига рецептів§f, я б зовсім розгубилася!
+You do know where the Recipe Book is, right?	Ти ж знаєш, де §aКнига рецептів§f, правда?
+If you open the SkyBlock Menu, you should see a book, that is the Recipe Book.	Відкрий §aменю SkyBlock§f — там буде книга, це і є §aКнига рецептів§f.
+{0}-{1} Enchanting Exp	§3{0}{1} досвіду зачарування
+Opens the wand storage. Blocks will	§7Відкриває сховище палички. Блоки
+Their shimmering wings and bright	§8§oЇхні мерехтливі крила та яскраве
+color make them a rare and	§8§oзабарвлення роблять їх рідкісним і
+captivating sight, often sought after	§8§oзачаровуючим видовищем, яке часто шукають
+by collectors.	§8§oколекціонери.
+Farming Skill that you have donated	§7навичкою §aФермерство§7, що їх передано
+Mining Skill that you have donated to	§7навичкою §6Копання§7, що їх передано до
+the Museum!	§9музею§7!
+Fishing Skill that you have donated	§7навичкою §bРиболовля§7, що їх передано
+Foraging Skill that you have donated	§7навичкою §2Лісорубство§7, що їх передано
+Dungeoneering Skill that you have	§7навичкою §4Підземелля§7, що їх
+donated to the Museum!	§7передано до §9музею§7!
+Combat collection at Tier VII or	§7бойову колекцію рівня VII або
+Your Collections: {0}/{1}	§7Твої колекції: §e{0}§7/§e{1}
+Learn about the Enchanting skill.	§7Дізнайся про навичку §dЗачарування§7.
+Learn about Accessories and delve	§7Дізнайся про аксесуари й спустися
+deeper into the mines.	§7глибше в шахти.
+There are rumors of a cult who	§7Ходять чутки про культ, члени якого
+have dedicated their lives to	§7присвятили життя
+Enchanting towards the back of this	§dзачаруванню§7, — він десь у глибині цієї
+cavern.	§7печери.
+Earn Enchanting Exp and powerful	§7Заробляй §3досвід зачарування §7і §cпотужні
+enchanted books every day!	§7зачаровані книги щодня!
+Earn extra Enchanting Exp and	§7Заробляй додатковий §3досвід зачарування §7і
+extra clicks on your next	§7додаткові натискання в наступних
+Skill Exp Reward	§8Нагорода досвідом навички
+Co-ops do NOT pool their collection!	§bКооперативи НЕ об'єднують свою колекцію!
+Observe the thrilling process of	§7Спостерігай за захопливим процесом
+paint drying to gain ☯ Carpentry	§7висихання фарби, щоб отримати §3☯ мудрість
+Wisdom! Be careful not to look away,	§3теслярства§7! Тільки не відводь погляду —
+this paint demands your full attention.	§7ця фарба вимагає повної уваги.
+Dad said I'm not old enough to start Enchanting!	Тато сказав, що я ще замалий для §dзачарування§f!

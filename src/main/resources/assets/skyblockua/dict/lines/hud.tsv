@@ -1,0 +1,252 @@
+# Бокова панель (скорборд), таб і заголовки на екрані.
+
+READY	§aГОТОВО
+Objective	Завдання
+Slayer Quest	Квест вбивці
+Slay the boss!	Убий боса!
+Boss slain!	Боса вбито!
+({0}/{1}) Combat XP	({0}/{1}) бойового досвіду
+({0}/{1}) Kills	({0}/{1}) вбивств
+Combat XP	Бойовий досвід
+No Alive Dragons	Немає живих драконів
+Solo	Соло
+{0}:{1}am	{0}:{1} дп
+{0}:{1}pm	{0}:{1} пп
+Spooky Festival {0}:{1}	Моторошний фестиваль {0}:{1}
+New Year Celebration	Святкування Нового року
+New Year Event! {0}:{1}	Новорічна подія! {0}:{1}
+Jacob's Contest	Конкурс Джейкоба
+Collected {0}	Зібрано {0}
+Dormant	спить
+Soon	скоро
+Awakening	прокидається
+Imminent	ось-ось
+Alive!	жива!
+Slain	вбита
+Soon!	Скоро!
+Wave {0}	Хвиля {0}
+The boss is forming!	Бос формується!
+The boss is reforming!	Бос знову формується!
+Catch a Fish	Злови рибу
+Fruit Digging	Розкопки фруктів
+Zombie Shootout	Перестрілка із зомбі
+Year {0} Votes	Голоси року {0}
+Waiting for	Чекаємо на
+your vote...	твій голос...
+Find tickets on the	Шукай квитки на
+ground and bring them	землі й неси їх
+to the raffle box	до скриньки лотереї
+Give Tasty Mithril to Don!	Віддай смачний мітрил Дону!
+Remaining: {0} Tasty Mithril	Залишилось: {0} смачного мітрилу
+Remaining: FULL	Залишилось: ЗАПОВНЕНО
+Remaining: {0} goblins	Залишилось гоблінів: {0}
+Remaining: {0} goblin	Залишилось гоблінів: {0}
+Kill goblins!	Вбивай гоблінів!
+Wind Compass	Компас вітру
+Better Together	Разом краще
+{0}X POWDER	{0}X ПИЛ
+BETTER TOGETHER	РАЗОМ КРАЩЕ
+First Up	Перший на черзі
+Find and talk with Barry	Знайди Баррі й поговори з ним
+Hot Dog Contest	Конкурс хот-догів
+Time spent sitting	Час, проведений сидячи
+Aatrox	Аатрокс
+Cole	Коул
+Diana	Діана
+Diaz	Діас
+Finnegan	Фіннеган
+Foxy	Фоксі
+Marina	Марина
+Paul	Пол
+Derpy	Дерпі
+Scorpius	Скорпіус
+Aura	Аура
+Mayor Aatrox	Мер Аатрокс
+Mayor Cole	Мер Коул
+Mayor Diana	Мер Діана
+Mayor Finnegan	Мер Фіннеган
+Mayor Foxy	Мер Фоксі
+Mayor Marina	Мер Марина
+Mayor Paul	Мер Пол
+Mayor Jerry	Мер Джеррі
+Mayor Derpy	Мер Дерпі
+Mayor Scorpius	Мер Скорпіус
+Mayor Aura	Мер Аура
+Pet:	Улюбленець:
+{0}/{1} XP ({2})	{0}/{1} досвіду ({2})
+{0} XP ({1})	{0} досвіду ({1})
+Normal	Звичайний
+MAX	МАКС
+Powder	Пил
+Powder / Whispers	Пил / шепоти
+Unknown Name	Невідоме ім'я
+Cookie Buff: Expired	Бафф печива: закінчився
+God Potion: Expired	Божественне зілля: закінчилось
+Tunings: None!	Налаштування: немає!
+Click to open the warp menu.	§eНатисни, щоб відкрити меню варпів.
+Click to open the bank	§eНатисни, щоб відкрити банк
+Click to open the SkyBlock menu to resync your bits.	§eНатисни, щоб відкрити меню SkyBlock і оновити біти.
+Click to warp to the basecamp.	§eНатисни, щоб перенестися до базового табору.
+Click to open Booster Cookie Menu	§eНатисни, щоб відкрити меню печива-підсилювача
+Click to teleport to your barn.	§eНатисни, щоб телепортуватися до комори.
+Click to open the calendar.	Натисни, щоб відкрити календар.
+Click to view quest details	§eНатисни, щоб переглянути деталі квесту
+Click to view party info	§eНатисни, щоб переглянути інформацію про групу
+Click to open the profile switcher	§eНатисни, щоб змінити профіль
+Click to open the Pets Menu	§eНатисни, щоб відкрити меню улюбленців
+Click to open your Hotm.	§eНатисни, щоб відкрити Серце Гори.
+Click to open your Hotf.	§eНатисни, щоб відкрити Серце Лісу.
+Click to open the quiver	§eНатисни, щоб відкрити сагайдак
+Click to open SkyBlock Level Menu	§eНатисни, щоб відкрити меню рівня SkyBlock
+Click to open SkyCrypt.	§eНатисни, щоб відкрити SkyCrypt.
+Personal Bank Account	Особистий банківський рахунок
+Cannot be accurate enough,	§7Не може бути достатньо точним,
+so it uses whats in the tablist	§7тому береться значення з таб-листа
+Early Spring {0}st	Рання весна, {0}-й день
+Early Spring {0}nd	Рання весна, {0}-й день
+Early Spring {0}rd	Рання весна, {0}-й день
+Early Spring {0}th	Рання весна, {0}-й день
+Spring {0}st	Весна, {0}-й день
+Spring {0}nd	Весна, {0}-й день
+Spring {0}rd	Весна, {0}-й день
+Spring {0}th	Весна, {0}-й день
+Late Spring {0}st	Пізня весна, {0}-й день
+Late Spring {0}nd	Пізня весна, {0}-й день
+Late Spring {0}rd	Пізня весна, {0}-й день
+Late Spring {0}th	Пізня весна, {0}-й день
+Early Summer {0}st	Раннє літо, {0}-й день
+Early Summer {0}nd	Раннє літо, {0}-й день
+Early Summer {0}rd	Раннє літо, {0}-й день
+Early Summer {0}th	Раннє літо, {0}-й день
+Summer {0}st	Літо, {0}-й день
+Summer {0}nd	Літо, {0}-й день
+Summer {0}rd	Літо, {0}-й день
+Summer {0}th	Літо, {0}-й день
+Late Summer {0}st	Пізнє літо, {0}-й день
+Late Summer {0}nd	Пізнє літо, {0}-й день
+Late Summer {0}rd	Пізнє літо, {0}-й день
+Late Summer {0}th	Пізнє літо, {0}-й день
+Early Autumn {0}st	Рання осінь, {0}-й день
+Early Autumn {0}nd	Рання осінь, {0}-й день
+Early Autumn {0}rd	Рання осінь, {0}-й день
+Early Autumn {0}th	Рання осінь, {0}-й день
+Autumn {0}st	Осінь, {0}-й день
+Autumn {0}nd	Осінь, {0}-й день
+Autumn {0}rd	Осінь, {0}-й день
+Autumn {0}th	Осінь, {0}-й день
+Late Autumn {0}st	Пізня осінь, {0}-й день
+Late Autumn {0}nd	Пізня осінь, {0}-й день
+Late Autumn {0}rd	Пізня осінь, {0}-й день
+Late Autumn {0}th	Пізня осінь, {0}-й день
+Early Winter {0}st	Рання зима, {0}-й день
+Early Winter {0}nd	Рання зима, {0}-й день
+Early Winter {0}rd	Рання зима, {0}-й день
+Early Winter {0}th	Рання зима, {0}-й день
+Winter {0}st	Зима, {0}-й день
+Winter {0}nd	Зима, {0}-й день
+Winter {0}rd	Зима, {0}-й день
+Winter {0}th	Зима, {0}-й день
+Late Winter {0}st	Пізня зима, {0}-й день
+Late Winter {0}nd	Пізня зима, {0}-й день
+Late Winter {0}rd	Пізня зима, {0}-й день
+Late Winter {0}th	Пізня зима, {0}-й день
+Info	Інформація
+Player Stats	Стати гравця
+Account Info	Інформація про акаунт
+Dungeon Stats	Стати підземель
+Players ({0})	Гравці ({0})
+Party ({0})	Група ({0})
+Guests ({0})	Гості ({0})
+Active Effects: ({0})	Активні ефекти: ({0})
+Puzzles: ({0})	Головоломки: ({0})
+Visitors: ({0})	Відвідувачі: ({0})
+Stats:	Стати:
+Bestiary:	Бестіарій:
+Collection:	Колекція:
+Slayer:	Вбивця:
+Daily Quests:	Щоденні квести:
+Forges:	Кузні:
+Timers:	Таймери:
+Trapper:	Звіролов:
+Commissions:	Доручення:
+Powders:	Пил:
+Crystals:	Кристали:
+Dungeons:	Підземелля:
+Pests:	Шкідники:
+Composter:	Компостер:
+Crop Milestones:	Віхи врожаю:
+Trophy Fish:	Трофейна риба:
+Good to know:	Корисно знати:
+Advertisement:	Реклама:
+Faction Quests:	Квести фракції:
+Frozen Corpses:	Замерзлі трупи:
+Event Trackers:	Трекери подій:
+Salts:	Солі:
+Shard Traps	Пастки для осколків
+Starborn Temple:	Храм Зореродних:
+Pity:	Гарантія:
+Pickaxe Ability:	Здібність кайла:
+Pet Training:	Тренування улюбленця:
+Skills:	Навички:
+Essence:	Есенції:
+Dragon spawned!	Дракон з'явився!
+Egg respawning!	Яйце відновлюється!
+Jacob's Contest:	Конкурс Джейкоба:
+Ready	Готово
+Ready!	Готово!
+MAXED	МАКС
+No effects active.	Немає активних ефектів.
+Crop Milestones	Віхи культур
+({0}/{1}) Personal Farming Compactor	({0}/{1}) Особистий фермерський ущільнювач
+Jacob's Farming Contests	Фермерські конкурси Джейкоба
+SkyBlock Hub Selector	Вибір хабу SkyBlock
+Active Effects: {0}	Активні ефекти: {0}
+Pesthunter	Мисливець на шкідників
+Transfer to Profile	Передати в профіль
+Jerry The Assistant	Помічник Джеррі
+Show Jeff a Special Tool	Покажи Джеффу особливий інструмент
+Talk to the Carpenter	Поговори з Теслярем
+Talk to Susan	Поговори зі Сьюзен
+Talk to Enid	Поговори з Енід
+Arrow: {0}	Стріли: {0}
+{0}/{1} Kills	{0}/{1} убивств
+Updating ranking...	Оновлення рейтингу...
+Not Active	Неактивно
+Alive: {0}	Живих: {0}
+Plots: {0}	Ділянки: {0}
+Repellent: None	Репелент: немає
+Mushroom Upgrades	Покращення грибів
+Nether Wart Upgrades	Покращення пекельного наросту
+Confirm Instant Buy	Підтвердити миттєву купівлю
+Claim the Stone Pickaxe	§eЗабери §7кам'яне кайло
+Give items to Lazy Miner	Віддай предмети Лінивому шахтарю
+Open the Accessory Bag	§eВідкрий §aсумку аксесуарів
+ Pickaxes 'N More	§7 §cКайла й не тільки
+ Rusty's Closet	§7 §4Комірчина Расті
+ Poppy Garden	§7 §cМаковий сад
+({0}/{1}) Rusty ➜ Weapons & Gear	({0}/{1}) Расті ➜ Зброя та спорядження
+Rusty ➜ Pets & Pet Items	Расті ➜ Улюбленці й предмети для них
+Rusty ➜ Miscellaneous	Расті ➜ Різне
+({0}/{1}) Personal Mining Compactor	({0}/{1}) Персональний шахтарський ущільнювач
+({0}/{1}) Choose Pet	({0}/{1}) Вибір улюбленця
+Your Museum	Твій музей
+Are you sure?	Точно?
+Enchanting Shop	Крамниця зачарувань
+Experimentation Table	Стіл експериментів
+Ultrasequencer ➜ Stakes	Ультрасеквенсор ➜ Ставки
+Ultrasequencer (Metaphysical)	Ультрасеквенсор (метафізичний)
+Experiment Over	Експеримент завершено
+Chronomatron ➜ Stakes	Хрономатрон ➜ Ставки
+Chronomatron (Metaphysical)	Хрономатрон (метафізичний)
+Superpairs ➜ Stakes	Суперпари ➜ Ставки
+Superpairs (Metaphysical)	Суперпари (метафізичні)
+Superpairs Rewards	Нагороди Суперпар
+ The Mint	§7 §6Монетний двір
+- Mithril: {0} {1}	§7- Мітрил: §2{0} {1}
+- Gemstone: {0} {1}	§7- Самоцвіти: §d{0} {1}
+- Glacite: {0} {1}	§7- Крижаніт: §b{0} {1}
+No pet selected	§7Улюбленця не вибрано
+Dragon Essence: {0}	§fДраконяча есенція: §d{0}
+ Enchanting Shop	§7 §9Крамниця зачарувань
+ Cult Library	§7 §3Бібліотека культу
+ Hidden Cavern	§7 Прихована печера

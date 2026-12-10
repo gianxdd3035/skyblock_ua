@@ -1,0 +1,20 @@
+# Шаблони для бокової панелі (скорборду), табу й заголовків.
+
+The Catacombs ({any})	Катакомби ({any})
+Kuudra's Hollow ({any})	Порожнина Куудри ({any})
+Plot - {any}	Ділянка {any}
+{known} ({0}d, {1}h)	{known} ({0} д {1} год)
+{known} ({0}d, {1}min)	{known} ({0} д {1} хв)
+{known} ({0}h, {1}min)	{known} ({0} год {1} хв)
+{known} ({0}d)	{known} ({0} д)
+{known} ({0}h)	{known} ({0} год)
+{known} ({0}min)	{known} ({0} хв)
+{known} {0}: MAX	{known} {0}: МАКС
+{known} {0}: {1}	{known} {0}: {1}
+{known} {0}/{1} ({2})	{known} {0}/{1} ({2})
+{known} {0}/{1}	{known} {0}/{1}
+{known} MAX	{known} МАКС
+{known}: MAX	{known}: МАКС
+{known} {0}h	{known} {0} год
+- Forest: {any}	- Лісові: {any}
+- Desert: {any}	- Пустельні: {any}

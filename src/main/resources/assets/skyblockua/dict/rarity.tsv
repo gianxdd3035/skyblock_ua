@@ -83,8 +83,8 @@ FISHING NET	Рибальська сітка
 DUNGEON FISHING NET	Рибальська сітка підземель
 AXE	Сокира
 DUNGEON AXE	Сокира підземель
-PICKAXE	Кирка
-DUNGEON PICKAXE	Кирка підземель
+PICKAXE	Кайло
+DUNGEON PICKAXE	Кайло підземель
 DRILL	Бур
 DUNGEON DRILL	Бур підземель
 SHOVEL	Лопата
@@ -206,8 +206,8 @@ COMMON FISHING NET	ЗВИЧАЙНА РИБАЛЬСЬКА СІТКА
 COMMON DUNGEON FISHING NET	ЗВИЧАЙНА РИБАЛЬСЬКА СІТКА ПІДЗЕМЕЛЬ
 COMMON AXE	ЗВИЧАЙНА СОКИРА
 COMMON DUNGEON AXE	ЗВИЧАЙНА СОКИРА ПІДЗЕМЕЛЬ
-COMMON PICKAXE	ЗВИЧАЙНА КИРКА
-COMMON DUNGEON PICKAXE	ЗВИЧАЙНА КИРКА ПІДЗЕМЕЛЬ
+COMMON PICKAXE	ЗВИЧАЙНЕ КАЙЛО
+COMMON DUNGEON PICKAXE	ЗВИЧАЙНЕ КАЙЛО ПІДЗЕМЕЛЬ
 COMMON DRILL	ЗВИЧАЙНИЙ БУР
 COMMON DUNGEON DRILL	ЗВИЧАЙНИЙ БУР ПІДЗЕМЕЛЬ
 COMMON SHOVEL	ЗВИЧАЙНА ЛОПАТА
@@ -329,8 +329,8 @@ UNCOMMON FISHING NET	НЕЗВИЧАЙНА РИБАЛЬСЬКА СІТКА
 UNCOMMON DUNGEON FISHING NET	НЕЗВИЧАЙНА РИБАЛЬСЬКА СІТКА ПІДЗЕМЕЛЬ
 UNCOMMON AXE	НЕЗВИЧАЙНА СОКИРА
 UNCOMMON DUNGEON AXE	НЕЗВИЧАЙНА СОКИРА ПІДЗЕМЕЛЬ
-UNCOMMON PICKAXE	НЕЗВИЧАЙНА КИРКА
-UNCOMMON DUNGEON PICKAXE	НЕЗВИЧАЙНА КИРКА ПІДЗЕМЕЛЬ
+UNCOMMON PICKAXE	НЕЗВИЧАЙНЕ КАЙЛО
+UNCOMMON DUNGEON PICKAXE	НЕЗВИЧАЙНЕ КАЙЛО ПІДЗЕМЕЛЬ
 UNCOMMON DRILL	НЕЗВИЧАЙНИЙ БУР
 UNCOMMON DUNGEON DRILL	НЕЗВИЧАЙНИЙ БУР ПІДЗЕМЕЛЬ
 UNCOMMON SHOVEL	НЕЗВИЧАЙНА ЛОПАТА
@@ -452,8 +452,8 @@ RARE FISHING NET	РІДКІСНА РИБАЛЬСЬКА СІТКА
 RARE DUNGEON FISHING NET	РІДКІСНА РИБАЛЬСЬКА СІТКА ПІДЗЕМЕЛЬ
 RARE AXE	РІДКІСНА СОКИРА
 RARE DUNGEON AXE	РІДКІСНА СОКИРА ПІДЗЕМЕЛЬ
-RARE PICKAXE	РІДКІСНА КИРКА
-RARE DUNGEON PICKAXE	РІДКІСНА КИРКА ПІДЗЕМЕЛЬ
+RARE PICKAXE	РІДКІСНЕ КАЙЛО
+RARE DUNGEON PICKAXE	РІДКІСНЕ КАЙЛО ПІДЗЕМЕЛЬ
 RARE DRILL	РІДКІСНИЙ БУР
 RARE DUNGEON DRILL	РІДКІСНИЙ БУР ПІДЗЕМЕЛЬ
 RARE SHOVEL	РІДКІСНА ЛОПАТА
@@ -575,8 +575,8 @@ EPIC FISHING NET	ЕПІЧНА РИБАЛЬСЬКА СІТКА
 EPIC DUNGEON FISHING NET	ЕПІЧНА РИБАЛЬСЬКА СІТКА ПІДЗЕМЕЛЬ
 EPIC AXE	ЕПІЧНА СОКИРА
 EPIC DUNGEON AXE	ЕПІЧНА СОКИРА ПІДЗЕМЕЛЬ
-EPIC PICKAXE	ЕПІЧНА КИРКА
-EPIC DUNGEON PICKAXE	ЕПІЧНА КИРКА ПІДЗЕМЕЛЬ
+EPIC PICKAXE	ЕПІЧНЕ КАЙЛО
+EPIC DUNGEON PICKAXE	ЕПІЧНЕ КАЙЛО ПІДЗЕМЕЛЬ
 EPIC DRILL	ЕПІЧНИЙ БУР
 EPIC DUNGEON DRILL	ЕПІЧНИЙ БУР ПІДЗЕМЕЛЬ
 EPIC SHOVEL	ЕПІЧНА ЛОПАТА
@@ -698,8 +698,8 @@ LEGENDARY FISHING NET	ЛЕГЕНДАРНА РИБАЛЬСЬКА СІТКА
 LEGENDARY DUNGEON FISHING NET	ЛЕГЕНДАРНА РИБАЛЬСЬКА СІТКА ПІДЗЕМЕЛЬ
 LEGENDARY AXE	ЛЕГЕНДАРНА СОКИРА
 LEGENDARY DUNGEON AXE	ЛЕГЕНДАРНА СОКИРА ПІДЗЕМЕЛЬ
-LEGENDARY PICKAXE	ЛЕГЕНДАРНА КИРКА
-LEGENDARY DUNGEON PICKAXE	ЛЕГЕНДАРНА КИРКА ПІДЗЕМЕЛЬ
+LEGENDARY PICKAXE	ЛЕГЕНДАРНЕ КАЙЛО
+LEGENDARY DUNGEON PICKAXE	ЛЕГЕНДАРНЕ КАЙЛО ПІДЗЕМЕЛЬ
 LEGENDARY DRILL	ЛЕГЕНДАРНИЙ БУР
 LEGENDARY DUNGEON DRILL	ЛЕГЕНДАРНИЙ БУР ПІДЗЕМЕЛЬ
 LEGENDARY SHOVEL	ЛЕГЕНДАРНА ЛОПАТА
@@ -821,8 +821,8 @@ MYTHIC FISHING NET	МІФІЧНА РИБАЛЬСЬКА СІТКА
 MYTHIC DUNGEON FISHING NET	МІФІЧНА РИБАЛЬСЬКА СІТКА ПІДЗЕМЕЛЬ
 MYTHIC AXE	МІФІЧНА СОКИРА
 MYTHIC DUNGEON AXE	МІФІЧНА СОКИРА ПІДЗЕМЕЛЬ
-MYTHIC PICKAXE	МІФІЧНА КИРКА
-MYTHIC DUNGEON PICKAXE	МІФІЧНА КИРКА ПІДЗЕМЕЛЬ
+MYTHIC PICKAXE	МІФІЧНЕ КАЙЛО
+MYTHIC DUNGEON PICKAXE	МІФІЧНЕ КАЙЛО ПІДЗЕМЕЛЬ
 MYTHIC DRILL	МІФІЧНИЙ БУР
 MYTHIC DUNGEON DRILL	МІФІЧНИЙ БУР ПІДЗЕМЕЛЬ
 MYTHIC SHOVEL	МІФІЧНА ЛОПАТА
@@ -944,8 +944,8 @@ DIVINE FISHING NET	БОЖЕСТВЕННА РИБАЛЬСЬКА СІТКА
 DIVINE DUNGEON FISHING NET	БОЖЕСТВЕННА РИБАЛЬСЬКА СІТКА ПІДЗЕМЕЛЬ
 DIVINE AXE	БОЖЕСТВЕННА СОКИРА
 DIVINE DUNGEON AXE	БОЖЕСТВЕННА СОКИРА ПІДЗЕМЕЛЬ
-DIVINE PICKAXE	БОЖЕСТВЕННА КИРКА
-DIVINE DUNGEON PICKAXE	БОЖЕСТВЕННА КИРКА ПІДЗЕМЕЛЬ
+DIVINE PICKAXE	БОЖЕСТВЕННЕ КАЙЛО
+DIVINE DUNGEON PICKAXE	БОЖЕСТВЕННЕ КАЙЛО ПІДЗЕМЕЛЬ
 DIVINE DRILL	БОЖЕСТВЕННИЙ БУР
 DIVINE DUNGEON DRILL	БОЖЕСТВЕННИЙ БУР ПІДЗЕМЕЛЬ
 DIVINE SHOVEL	БОЖЕСТВЕННА ЛОПАТА
@@ -1067,8 +1067,8 @@ SUPREME FISHING NET	ВЕРХОВНА РИБАЛЬСЬКА СІТКА
 SUPREME DUNGEON FISHING NET	ВЕРХОВНА РИБАЛЬСЬКА СІТКА ПІДЗЕМЕЛЬ
 SUPREME AXE	ВЕРХОВНА СОКИРА
 SUPREME DUNGEON AXE	ВЕРХОВНА СОКИРА ПІДЗЕМЕЛЬ
-SUPREME PICKAXE	ВЕРХОВНА КИРКА
-SUPREME DUNGEON PICKAXE	ВЕРХОВНА КИРКА ПІДЗЕМЕЛЬ
+SUPREME PICKAXE	ВЕРХОВНЕ КАЙЛО
+SUPREME DUNGEON PICKAXE	ВЕРХОВНЕ КАЙЛО ПІДЗЕМЕЛЬ
 SUPREME DRILL	ВЕРХОВНИЙ БУР
 SUPREME DUNGEON DRILL	ВЕРХОВНИЙ БУР ПІДЗЕМЕЛЬ
 SUPREME SHOVEL	ВЕРХОВНА ЛОПАТА
@@ -1190,8 +1190,8 @@ SPECIAL FISHING NET	ОСОБЛИВА РИБАЛЬСЬКА СІТКА
 SPECIAL DUNGEON FISHING NET	ОСОБЛИВА РИБАЛЬСЬКА СІТКА ПІДЗЕМЕЛЬ
 SPECIAL AXE	ОСОБЛИВА СОКИРА
 SPECIAL DUNGEON AXE	ОСОБЛИВА СОКИРА ПІДЗЕМЕЛЬ
-SPECIAL PICKAXE	ОСОБЛИВА КИРКА
-SPECIAL DUNGEON PICKAXE	ОСОБЛИВА КИРКА ПІДЗЕМЕЛЬ
+SPECIAL PICKAXE	ОСОБЛИВЕ КАЙЛО
+SPECIAL DUNGEON PICKAXE	ОСОБЛИВЕ КАЙЛО ПІДЗЕМЕЛЬ
 SPECIAL DRILL	ОСОБЛИВИЙ БУР
 SPECIAL DUNGEON DRILL	ОСОБЛИВИЙ БУР ПІДЗЕМЕЛЬ
 SPECIAL SHOVEL	ОСОБЛИВА ЛОПАТА
@@ -1313,8 +1313,8 @@ VERY SPECIAL FISHING NET	ДУЖЕ ОСОБЛИВА РИБАЛЬСЬКА СІТК
 VERY SPECIAL DUNGEON FISHING NET	ДУЖЕ ОСОБЛИВА РИБАЛЬСЬКА СІТКА ПІДЗЕМЕЛЬ
 VERY SPECIAL AXE	ДУЖЕ ОСОБЛИВА СОКИРА
 VERY SPECIAL DUNGEON AXE	ДУЖЕ ОСОБЛИВА СОКИРА ПІДЗЕМЕЛЬ
-VERY SPECIAL PICKAXE	ДУЖЕ ОСОБЛИВА КИРКА
-VERY SPECIAL DUNGEON PICKAXE	ДУЖЕ ОСОБЛИВА КИРКА ПІДЗЕМЕЛЬ
+VERY SPECIAL PICKAXE	ДУЖЕ ОСОБЛИВЕ КАЙЛО
+VERY SPECIAL DUNGEON PICKAXE	ДУЖЕ ОСОБЛИВЕ КАЙЛО ПІДЗЕМЕЛЬ
 VERY SPECIAL DRILL	ДУЖЕ ОСОБЛИВИЙ БУР
 VERY SPECIAL DUNGEON DRILL	ДУЖЕ ОСОБЛИВИЙ БУР ПІДЗЕМЕЛЬ
 VERY SPECIAL SHOVEL	ДУЖЕ ОСОБЛИВА ЛОПАТА
@@ -1436,8 +1436,8 @@ ULTIMATE FISHING NET	УЛЬТИМАТИВНА РИБАЛЬСЬКА СІТКА
 ULTIMATE DUNGEON FISHING NET	УЛЬТИМАТИВНА РИБАЛЬСЬКА СІТКА ПІДЗЕМЕЛЬ
 ULTIMATE AXE	УЛЬТИМАТИВНА СОКИРА
 ULTIMATE DUNGEON AXE	УЛЬТИМАТИВНА СОКИРА ПІДЗЕМЕЛЬ
-ULTIMATE PICKAXE	УЛЬТИМАТИВНА КИРКА
-ULTIMATE DUNGEON PICKAXE	УЛЬТИМАТИВНА КИРКА ПІДЗЕМЕЛЬ
+ULTIMATE PICKAXE	УЛЬТИМАТИВНЕ КАЙЛО
+ULTIMATE DUNGEON PICKAXE	УЛЬТИМАТИВНЕ КАЙЛО ПІДЗЕМЕЛЬ
 ULTIMATE DRILL	УЛЬТИМАТИВНИЙ БУР
 ULTIMATE DUNGEON DRILL	УЛЬТИМАТИВНИЙ БУР ПІДЗЕМЕЛЬ
 ULTIMATE SHOVEL	УЛЬТИМАТИВНА ЛОПАТА
@@ -1559,8 +1559,8 @@ ADMIN FISHING NET	АДМІНСЬКА РИБАЛЬСЬКА СІТКА
 ADMIN DUNGEON FISHING NET	АДМІНСЬКА РИБАЛЬСЬКА СІТКА ПІДЗЕМЕЛЬ
 ADMIN AXE	АДМІНСЬКА СОКИРА
 ADMIN DUNGEON AXE	АДМІНСЬКА СОКИРА ПІДЗЕМЕЛЬ
-ADMIN PICKAXE	АДМІНСЬКА КИРКА
-ADMIN DUNGEON PICKAXE	АДМІНСЬКА КИРКА ПІДЗЕМЕЛЬ
+ADMIN PICKAXE	АДМІНСЬКЕ КАЙЛО
+ADMIN DUNGEON PICKAXE	АДМІНСЬКЕ КАЙЛО ПІДЗЕМЕЛЬ
 ADMIN DRILL	АДМІНСЬКИЙ БУР
 ADMIN DUNGEON DRILL	АДМІНСЬКИЙ БУР ПІДЗЕМЕЛЬ
 ADMIN SHOVEL	АДМІНСЬКА ЛОПАТА

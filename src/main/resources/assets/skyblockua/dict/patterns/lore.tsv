@@ -1,0 +1,462 @@
+# Шаблони для описів предметів і меню.
+
+You dropped {0}x {item}!	Тобі випало {0}x {item}!
+You dropped {item}!	Тобі випало: {item}!
+You found an {item}!	Знайдено: {item}!
+You found a {item}!	Знайдено: {item}!
+You found {item} x{0}!	Знайдено: {item} x{0}!
+You received {0}x {item} for killing a {any}!	Отримано {0}x {item} за вбивство: {any}!
+You received {0}x {item} for killing an {any}!	Отримано {0}x {item} за вбивство: {any}!
+{item} ({0} Magic Find)	{item} ({0} Магічної удачі)
+You dug out a {item}!	Відкопано: {item}!
+You received {0} {item} Shards for assisting {any}!	Отримано осколки ({item}): {0} за допомогу гравцю {any}!
+You received {0} {item} Shard for assisting {any}!	Отримано осколок ({item}): {0} за допомогу гравцю {any}!
+You received {0} {item} for assisting {any}!	Отримано {0} {item} за допомогу гравцю {any}!
+You received loot for assisting {any}!	Отримано здобич за допомогу гравцю {any}!
+You caught a {item} BRONZE!	Піймано: {item} §8§lБРОНЗА§b!
+You caught an {item} BRONZE!	Піймано: {item} §8§lБРОНЗА§b!
+You caught a {item} SILVER!	Піймано: {item} §7§lСРІБЛО§b!
+You caught an {item} SILVER!	Піймано: {item} §7§lСРІБЛО§b!
+You caught a {item} GOLD!	Піймано: {item} §6§lЗОЛОТО§b!
+You caught an {item} GOLD!	Піймано: {item} §6§lЗОЛОТО§b!
+You caught a {item} DIAMOND!	Піймано: {item} §b§lДІАМАНТ§b!
+You caught an {item} DIAMOND!	Піймано: {item} §b§lДІАМАНТ§b!
+You caught a {item} x{any}!	Піймано: {item} x{any}!
+You caught an {item} x{any}!	Піймано: {item} x{any}!
+You caught a {item}!	Піймано: {item}!
+You caught an {item}!	Піймано: {item}!
+You caught x{0} {item} Shards!	Піймано осколків: x{0} — {item}!
+You caught x{0} {item} Shard!	Піймано осколок: x{0} — {item}!
+A {item} has spawned!	З'явилася істота: {item}!
+An {item} has spawned!	З'явилася істота: {item}!
+A {any} fell from the Tree!	З дерева впала істота: {any}!
+An {any} fell from the Tree!	З дерева впала істота: {any}!
+- A wild {any} appeared!	- З'явилася дика істота: {any}!
+- A wild {any} appeared! ({0})	- З'явилася дика істота: {any}! ({0})
+Autopet equipped your [Lvl {0}] {any}! VIEW RULE	§cАвтопет §eекіпірував твого улюбленця §7[Рів. {0}] {any}§e! §a§lПЕРЕГЛЯНУТИ ПРАВИЛО
+You summoned your {any}!	Викликано улюбленця: {any}!
+You despawned your {any}!	Улюбленця прибрано: {any}!
+Your {any} leveled up to level {0}!	Твій улюбленець {any} досяг рівня {0}!
+{any} placed a bid of {0} Coins!	{any} робить ставку: {0} монет!
+{any} collected an auction for {0} coins!	{any} отримує {0} монет з аукціону!
+[Bazaar] Claimed {0} coins from selling {1}x {item} at {2} each!	[Базар] Отримано {0} монет за продаж {1}x {item} по {2} за штуку!
+[Bazaar] Your Sell Offer for {0}x {item} was filled!	§6[Базар] §eТвою §6пропозицію продажу §a{0}§7x {item} §eвиконано!
+[Bazaar] Your Buy Order for {0}x {item} was filled!	§6[Базар] §eТвоє §aзамовлення на купівлю §a{0}§7x {item} §eвиконано!
+{any} joined the lobby!	{any} заходить у лобі!
+{any} fainted from pressure.	{any} знепритомнює від тиску.
+Blaze Slayer LVL {0} - Next LVL in {1} XP!	Вбивця іфритів РІВ. {0} — наступний рівень через {1} досвіду!
+Zombie Slayer LVL {0} - Next LVL in {1} XP!	Вбивця зомбі РІВ. {0} — наступний рівень через {1} досвіду!
+Spider Slayer LVL {0} - Next LVL in {1} XP!	Вбивця павуків РІВ. {0} — наступний рівень через {1} досвіду!
+Wolf Slayer LVL {0} - Next LVL in {1} XP!	Вбивця вовків РІВ. {0} — наступний рівень через {1} досвіду!
+Enderman Slayer LVL {0} - Next LVL in {1} XP!	Вбивця ендерменів РІВ. {0} — наступний рівень через {1} досвіду!
+Vampire Slayer LVL {0} - Next LVL in {1} XP!	Вбивця вампірів РІВ. {0} — наступний рівень через {1} досвіду!
+Thanks for the {any}, {any2}!	Дякую за {any}, {any2}!
+What's up, {any}?	Як справи, {any}?
+{any} ago Claimed Sell Offer of {0}x {item}	§8{any} тому §7забрано §6пропозицію продажу §7{0}x {item}
+{any} ago Created Sell Offer for {0}x {item}	§8{any} тому §7створено §6пропозицію продажу §7{0}x {item}
+{any} ago Cancelled Sell Offer of {0}x {item}	§8{any} тому §7скасовано §cпропозицію продажу §7{0}x {item}
+{any} ago Claimed Buy Order of {0}x {item}	§8{any} тому §7забрано §aзамовлення на купівлю §7{0}x {item}
+{any} ago Created Buy Order for {0}x {item}	§8{any} тому §7створено §aзамовлення на купівлю §7{0}x {item}
+{any} ago Cancelled Buy Order of {0}x {item}	§8{any} тому §7скасовано §cзамовлення на купівлю §7{0}x {item}
+{any} ago Instant Sell of {0}x {item}	§8{any} тому §6миттєвий продаж §7{0}x {item}
+{any} ago Instant Buy of {0}x {item}	§8{any} тому §aмиттєва купівля §7{0}x {item}
+{item} {0} | {1}	{item} {0} | {1}
+worth {0} coins by {any}	§7на суму §6{0} монет§7 від {any}
+at {0} coins each (total {1}) by {any}	§7по §6{0} монет§7 за штуку §8(разом {1})§7 від {any}
+for {0} coins by {any}	§7за §6{0} монет§7 від {any}
+by [{any}	§7від [{any}
+Bazaar ➜ {item}	Базар ➜ {item}
+SELL {item}	ПРОДАТИ {item}
+BUY {item}	КУПИТИ {item}
+Also accessible via {any}.	Також доступно через {any}.
+Also accessible via {any}	Також доступно через {any}
+Level {any} Rewards:	Нагороди рівня {any}:
+Absorb {any}: {0}/{1} logs	Поглинання {any}: {0}/{1} колод
+- {0}x {any} {1}h ago	- {0}x {any} {1} год тому
+- {0}x {any} {1}m ago	- {0}x {any} {1} хв тому
+- {0}x {any} {1}d ago	- {0}x {any} {1} дн. тому
+- {0}x {any} {1}s ago	- {0}x {any} {1} с тому
+Friend > {any} left.	Друг > {any} виходить.
+Friend > {any} joined.	Друг > {any} заходить.
+☠ {any} fell into the void.	☠ {any} падає в порожнечу.
+Enchanted Book ({item})	Зачарована книга ({item})
+{known} Drops	Здобич: {known}
+{known} Recipes	Рецепти: {known}
+[Bazaar] Buy Order Setup! {0}x {item} for {1} coins.	[Базар] Замовлення на купівлю створено! {0}x {item} за {1} монет.
+[Bazaar] Sell Offer Setup! {0}x {item} for {1} coins.	[Базар] Пропозицію продажу створено! {0}x {item} за {1} монет.
+[Bazaar] Claimed {0}x {item} worth {1} coins bought for {2} each!	[Базар] Забрано {0}x {item} на суму {1} монет (по {2} за штуку)!
+[Bazaar] Cancelled! Refunded {0} coins from cancelling Buy Order!	[Базар] Скасовано! Повернуто {0} монет за скасоване замовлення!
+Tier {any} amount: {0}	Кількість ступеня {any}: {0}
+{0}x {item} for {1} coins	{0}x {item} за {1} монет
+Powder {any}/{any2} ({0})	Пил {any}/{any2} ({0})
+Whispers {any}/{any2} ({0})	Шепіт {any}/{any2} ({0})
+{any} ago Claimed Buy Offer of {0}x {item}	§8{any} тому §7забрано §6пропозицію купівлі §7{0}x {item}
+{item} Collection	Колекція: {item}
+Auctions: "{any}"	Аукціони: «{any}»
+■ {item} ({0})	■ {item} ({0})
+■ {item} ({0}/{1})	■ {item} ({0}/{1})
+{item} (Foraging)	{item} (лісорубство)
+{item} (Fishing)	{item} (риболовля)
+{item} (Combat)	{item} (бій)
+{item} (Farming)	{item} (фермерство)
+{item} (Mining)	{item} (копання)
+{item} (Hunting)	{item} (полювання)
+{known} Family	Родина: {known}
+Your {any} Ranking	Твій рейтинг: {any}
+Odds: Pray RNGesus ({0})	Шанс: молися РНГісусу ({0})
+Odds: RNGesus Incarnate ({0})	Шанс: втілений РНГісус ({0})
+{known} or higher!	{known} або вище!
+{known} Bonuses	Бонуси: {known}
+{known}: Tier {any}	{known}: ступінь {any}
+{known}: {0} (Top {1})	{known}: {0} (топ {1})
+View all your {known} Collection	Переглянь усю свою колекцію: {known}
+COMMON WATER SHARD (ID {any})	ЗВИЧАЙНИЙ ВОДЯНИЙ ОСКОЛОК (ID {any})
+COMMON FOREST SHARD (ID {any})	ЗВИЧАЙНИЙ ЛІСОВИЙ ОСКОЛОК (ID {any})
+COMMON COMBAT SHARD (ID {any})	ЗВИЧАЙНИЙ БОЙОВИЙ ОСКОЛОК (ID {any})
+UNCOMMON WATER SHARD (ID {any})	НЕЗВИЧАЙНИЙ ВОДЯНИЙ ОСКОЛОК (ID {any})
+UNCOMMON FOREST SHARD (ID {any})	НЕЗВИЧАЙНИЙ ЛІСОВИЙ ОСКОЛОК (ID {any})
+UNCOMMON COMBAT SHARD (ID {any})	НЕЗВИЧАЙНИЙ БОЙОВИЙ ОСКОЛОК (ID {any})
+RARE WATER SHARD (ID {any})	РІДКІСНИЙ ВОДЯНИЙ ОСКОЛОК (ID {any})
+RARE FOREST SHARD (ID {any})	РІДКІСНИЙ ЛІСОВИЙ ОСКОЛОК (ID {any})
+RARE COMBAT SHARD (ID {any})	РІДКІСНИЙ БОЙОВИЙ ОСКОЛОК (ID {any})
+EPIC WATER SHARD (ID {any})	ЕПІЧНИЙ ВОДЯНИЙ ОСКОЛОК (ID {any})
+EPIC FOREST SHARD (ID {any})	ЕПІЧНИЙ ЛІСОВИЙ ОСКОЛОК (ID {any})
+EPIC COMBAT SHARD (ID {any})	ЕПІЧНИЙ БОЙОВИЙ ОСКОЛОК (ID {any})
+LEGENDARY WATER SHARD (ID {any})	ЛЕГЕНДАРНИЙ ВОДЯНИЙ ОСКОЛОК (ID {any})
+LEGENDARY FOREST SHARD (ID {any})	ЛЕГЕНДАРНИЙ ЛІСОВИЙ ОСКОЛОК (ID {any})
+LEGENDARY COMBAT SHARD (ID {any})	ЛЕГЕНДАРНИЙ БОЙОВИЙ ОСКОЛОК (ID {any})
+MYTHIC WATER SHARD (ID {any})	МІФІЧНИЙ ВОДЯНИЙ ОСКОЛОК (ID {any})
+MYTHIC FOREST SHARD (ID {any})	МІФІЧНИЙ ЛІСОВИЙ ОСКОЛОК (ID {any})
+MYTHIC COMBAT SHARD (ID {any})	МІФІЧНИЙ БОЙОВИЙ ОСКОЛОК (ID {any})
+{known} (Global)	{known} (загальний)
+Buffed by {known} attribute.	Посилено атрибутом: {known}.
+{known} Backpack	Рюкзак: {known}
+Bestiary Milestone {any}	Віха бестіарію {any}
+{0}x {known}	{0}x {known}
+Milestone {any} Reward	Нагорода віхи {any}
+{any} Bonuses	Бонуси: {any}
+Your [Lv{0}] {known} Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {known}§7:
+Your [Lv{0}] {known} (Master) Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {known} §8(§cМайстер§8)§7:
+Your [Lv{0}] {any} Stats:	§7Твої характеристики §8[§7Рів.{0}§8] {any}§7:
+{0} {known}  Magic Find	{0} §b магічної удачі §7({known})
+{0} {known}  Strength	{0} §c сили §7({known})
+{0} {known} coins	{0} §7монет ({known})
+{0} {known}  Hunting Fortune	{0} §d фортуни полювання §7({known})
+{0} {known} Hunting XP	{0} §3досвіду полювання §7({known})
+[Bazaar] Cancelled! Refunded {0}x {item} from cancelling Sell Offer!	[Базар] Скасовано! Повернуто {0}x {item} після скасування пропозиції продажу!
+[Bazaar] Your Sell Offer for {0}x {item} was filled! [Go To Orders]	§6[Базар] §eТвою §6пропозицію продажу §a{0}§7x {item} §eвиконано! [До замовлень]
+BIN Auction started for {item}!	Аукціон «Купити зараз» для {item} розпочато!
+{any} created a BIN auction for {item} at {0} coins!	{any} створює аукціон «Купити зараз» для {item} за {0} монет!
+CAUGHT! You cocooned a {known}!	ПОПАВСЯ! Загорнуто в кокон: {known}!
+{known} got scared!	{known} злякався!
+{0} Kill Combo {1} coins per kill	{0} комбо вбивств {1} монет за вбивство
+{0} Kill Combo {1}☯ Combat Wisdom	{0} комбо вбивств {1}☯ бойової мудрості
+You have just received {0} coins as interest in your co-op bank account!	На рахунок кооперативу нараховано {0} монет відсотків!
+You have just received {0} coins as interest in your bank account!	На твій рахунок нараховано {0} монет відсотків!
+You equipped {any}!	Вдягнено комплект {any}!
+[Lv{0}] {known}	§8[§7Рів.{0}§8] {known}
+[Lv{0}] {known} (Master)	§8[§7Рів.{0}§8] {known} §8(§cМайстер§8)
+View all your {known}	§7Переглянь «{known}»:
+Progress to {item}: {0}	§7Прогрес до «{item}»: {0}
+{known} Exp Discount ({0})	§7Знижка на досвід «{known}» ({0})
+Trading with {any}.	§7Обмін з {any}§7.
+✖ {0}/{1} {known}	✖ {0}/{1} {known}
+✔ {0}/{1} ({2}x) {known}	✔ {0}/{1} ({2}x) {known}
+- {known}: {0}	- {known}: {0}
+Player: {any}	§7Гравець: {any}
+{known} ✖ Not Found	{known} §c✖ Не знайдено
+{known} ✔ Found	{known} §a✔ Знайдено
+{known} Power Stone	§7Камінь сили «{known}»
+{known} in Bartender Shop	{known}§7 у крамниці Бармена
+Combat Pet, {any} Skin	§8Бойовий улюбленець, скін «{any}»
+Mining Pet, {any} Skin	§8Шахтарський улюбленець, скін «{any}»
+Farming Pet, {any} Skin	§8Фермерський улюбленець, скін «{any}»
+Fishing Pet, {any} Skin	§8Рибальський улюбленець, скін «{any}»
+Foraging Pet, {any} Skin	§8Лісорубський улюбленець, скін «{any}»
+Alchemy Pet, {any} Skin	§8Алхімічний улюбленець, скін «{any}»
+Enchanting Pet, {any} Skin	§8Зачаровувальний улюбленець, скін «{any}»
+Mining Mount, {any} Skin	§8Шахтарський скакун, скін «{any}»
+{known} Trade	{known} §7(обмін)
+Achieve Farming Level {any}	§fДосягни {any} рівня фермерства
+Achieve Mining Level {any}	§fДосягни {any} рівня копання
+Achieve Combat Level {any}	§fДосягни {any} рівня бою
+Achieve Foraging Level {any}	§fДосягни {any} рівня лісорубства
+Achieve Fishing Level {any}	§fДосягни {any} рівня риболовлі
+Achieve Enchanting Level {any}	§fДосягни {any} рівня зачарування
+Achieve Alchemy Level {any}	§fДосягни {any} рівня алхімії
+Achieve Carpentry Level {any}	§fДосягни {any} рівня теслярства
+Achieve Runecrafting Level {any}	§fДосягни {any} рівня рунотворення
+Achieve Taming Level {any}	§fДосягни {any} рівня приручення
+Achieve Social Level {any}	§fДосягни {any} рівня соціальної навички
+Achieve Hunting Level {any}	§fДосягни {any} рівня полювання
+Achieve Catacombs Level {any}	§fДосягни {any} рівня Катакомб
+{known} BRONZE	{known} §8БРОНЗА
+{known} SILVER	{known} §7СРІБЛО
+{known} GOLD	{known} §6ЗОЛОТО
+{known} DIAMOND	{known} §bДІАМАНТ
+ {known}	 {known}
+✔ {0}/{1} {known}	✔ {0}/{1} {known}
+- {known} ✪: {0}	- {known} ✪: {0}
+- {known} ✪✪: {0}	- {known} ✪✪: {0}
+- {known} ✪✪✪: {0}	- {known} ✪✪✪: {0}
+- {known} ✪✪✪✪: {0}	- {known} ✪✪✪✪: {0}
+- {known} ✪✪✪✪✪: {0}	- {known} ✪✪✪✪✪: {0}
+"{any}" Recipes	Рецепти «{any}»
+{any} has sent you a trade request. Click here to accept!	{any} §aнадсилає тобі запит на обмін. Натисни тут, щоб прийняти!
+Trade completed with {any}!	§aОбмін із {any} §aзавершено!
+The /trade request from {any} expired!	§cЗапит /trade від {any} §cпрострочено!
+You lathered the {known} with Honeycomb!	§aНамащено стільником: §e{known}§a!
+HONEY TREE! A {known} has appeared by the {any}!	§6§lМЕДОВЕ ДЕРЕВО! §e{known} §7з'являється біля {any}§7!
+HIVE! You found Honeycomb x{any} and {0} Coins!	§6§lВУЛИК! §7Знайдено §6стільник x{any} §7і §6{0} монет§7!
+HIVE! You found Honeycomb x{any} and {known}!	§6§lВУЛИК! §7Знайдено §6стільник x{any} §7і {known}§7!
++ {0}x [Lvl {1}] {known}	§a+ {0}x §7[Рів. {1}] {known}
+- {0}x [Lvl {1}] {known}	§c- {0}x §7[Рів. {1}] {known}
+Successfully added {known} to your pet menu!	§aУлюбленця {known} §aдодано до меню улюбленців!
+☠ {any} suffocated.	☠ {any} задихається.
+☠ {any} burned to death.	☠ {any} згорає.
+☠ {any} drowned.	☠ {any} тоне.
+Item: {known}	§7Предмет: {known}
+Selling: {known}	§7Продається: {known}
+Reopen: {item}	Відкрити знову: {item}
+Max Level - {item}	Макс. рівень — {item}
+{rabbit} DUPLICATE	{rabbit} ДУБЛІКАТ
+You have already found {rabbit}, so	Кролик {rabbit} уже є в колекції, тож
+HOPPITY'S HUNT You found {rabbit} (COMMON)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено кролика: {rabbit} §7(§f§lЗВИЧАЙНИЙ§7)!
+HOPPITY'S HUNT You found {rabbit} (UNCOMMON)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено кролика: {rabbit} §7(§a§lНЕЗВИЧАЙНИЙ§7)!
+HOPPITY'S HUNT You found {rabbit} (RARE)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено кролика: {rabbit} §7(§9§lРІДКІСНИЙ§7)!
+HOPPITY'S HUNT You found {rabbit} (EPIC)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено кролика: {rabbit} §7(§5§lЕПІЧНИЙ§7)!
+HOPPITY'S HUNT You found {rabbit} (LEGENDARY)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено кролика: {rabbit} §7(§6§lЛЕГЕНДАРНИЙ§7)!
+HOPPITY'S HUNT You found {rabbit} (MYTHIC)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено кролика: {rabbit} §7(§d§lМІФІЧНИЙ§7)!
+HOPPITY'S HUNT You found {rabbit} (DIVINE)!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено кролика: {rabbit} §7(§b§lБОЖЕСТВЕННИЙ§7)!
+Sending to server {any}...	Переносимо на сервер {any}...
+Guild > {any} left.	Гільдія > {any} виходить.
+Guild > {any} joined.	Гільдія > {any} заходить.
+Hitman Rabbit! Duplicate {rabbit} ({0} Chocolate)	§cКролик-кілер! §7Дублікат: {rabbit} §7(§6{0} шоколаду§7)
+NAGA You charmed a {item} and captured {0} Shards from it.	НАГА Зачаровано: {item} — отримано {0} осколків.
+NAGA You charmed an {item} and captured {0} Shards from it.	НАГА Зачаровано: {item} — отримано {0} осколків.
+You claimed {item}!	Отримано: {item}!
+You claimed a {item}!	Отримано: {item}!
+You claimed an {item}!	Отримано: {item}!
+You enchanted your {item} with {item2}!	{item} отримує зачарування {item2}!
+You reforged your {item} into a {item2}!	Перековано: {item} → {item2}!
+You reforged your {item} into an {item2}!	Перековано: {item} → {item2}!
+You crafted a Tier {any} {known}! That's a new one!	Скрафчено нового міньйона: {known} {any}!
+☠ {any} fell to their death.	☠ {any} розбивається на смерть.
+COLLECTION UNLOCKED {item}	§6§lКОЛЕКЦІЮ ВІДКРИТО §e{item}
+{known} (Easy)	{known} (легко)
+{known} (Medium)	{known} (середньо)
+{known} (Hard)	{known} (важко)
+Garden Level {any}	Рівень Саду {any}
+Farming Level {any}	Рівень фермерства {any}
+Chapter {any}	Розділ {any}
+Agatha's Contest {any}	Конкурс Агати {any}
+{known} NEW SHARD	{known} НОВИЙ ОСКОЛОК
+{item} NEW!	{item} НОВИЙ!
+- {known}	- {known}
+{known}: {0}/{1}	{known}: {0}/{1}
+{known} {0}d	{known} {0} д
+{known} {0}h {1}	{known} {0} год {1}
+○ Carrot {any}	○ Морква {any}
+☘ Carrot {any}	☘ Морква {any}
+○ Wheat {any}	○ Пшениця {any}
+☘ Wheat {any}	☘ Пшениця {any}
+○ Potato {any}	○ Картопля {any}
+☘ Potato {any}	☘ Картопля {any}
+○ Pumpkin {any}	○ Гарбуз {any}
+☘ Pumpkin {any}	☘ Гарбуз {any}
+○ Melon Slice {any}	○ Скибка кавуна {any}
+☘ Melon Slice {any}	☘ Скибка кавуна {any}
+○ Melon {any}	○ Кавун {any}
+☘ Melon {any}	☘ Кавун {any}
+○ Sugar Cane {any}	○ Очерет {any}
+☘ Sugar Cane {any}	☘ Очерет {any}
+○ Cactus {any}	○ Кактус {any}
+☘ Cactus {any}	☘ Кактус {any}
+○ Cocoa Beans {any}	○ Какао-боби {any}
+☘ Cocoa Beans {any}	☘ Какао-боби {any}
+○ Mushroom {any}	○ Гриб {any}
+☘ Mushroom {any}	☘ Гриб {any}
+○ Nether Wart {any}	○ Пекельний наріст {any}
+☘ Nether Wart {any}	☘ Пекельний наріст {any}
+○ Sunflower {any}	○ Соняшник {any}
+☘ Sunflower {any}	☘ Соняшник {any}
+○ Moonflower {any}	○ Місячна квітка {any}
+☘ Moonflower {any}	☘ Місячна квітка {any}
+○ Wild Rose {any}	○ Дика троянда {any}
+☘ Wild Rose {any}	☘ Дика троянда {any}
+Recipe unlocked from {item}	Рецепт відкривається за: {item}
+Upgrade unlocked from {item}	Покращення відкривається за: {item}
+Veilshroom Collection {any}.	вуалегриб, рівень колекції {any}.
+{known} Collection {any}.	{known}, рівень колекції {any}.
+Collection {any}.	рівень колекції {any}.
+Slayer Level {any}.	вбивця, рівень {any}.
+Level {any}.	рівень {any}.
+Milestone {any}.	віха {any}.
+Tier {any}.	рівень {any}.
+- Floor {any}.	— поверх {any}.
+Floor {any} or above.	поверх {any} або вище.
+Catacombs - Floor {any} or above.	Катакомбах — поверх {any} або вище.
+Catacombs - Floor {any}.	Катакомбах — поверх {any}.
+Heart of the Mountain Tier {any}.	рівні {any} Серця гори.
+Flames {any}.	полум'ям {any}.
+Trial of Fire {any}	Випробування вогнем {any}
+Ⓑ Bingo Rank {any}	Ⓑ Ранг Бінго {any}
+✖ {0}/{1} ({2}) {item}	✖ {0}/{1} ({2}) {item}
+From Bazaar: {0}x {item}	З базару: {0}x {item}
+You need {0} more {known}.	Потрібно ще {0}: {known}.
+Reach {0} {known} Collection.	Досягни {0} у колекції «{known}».
+❣ Requires {known} Collection {any}!	§4❣ §cПотрібна колекція §6«{known}» {any}§c!
+❣ Requires {known} Collection {any}.	§4❣ §cПотрібна колекція §a«{known}» {any}§c.
+❣ Requires {known} Collection {0}.	§4❣ §cПотрібна колекція «{known}» {0}.
+Automatically compacts {0}x {known}	Автоматично стискає {0}x {known}
+{known} from your sacks into {0}x	{known} з мішків у {0}x
+{known} from your sacks into	{known} з мішків у
+{known} from your sacks	{known} з мішків
+{known} from your	{known} з
+{known} from	{known} з
+from your sacks into {0}x {known}.	з мішків у {0}x {known}.
+into {0}x {known}.	у {0}x {known}.
+sacks into {0}x {known}.	мішків у {0}x {known}.
+your sacks into {0}x {known}.	мішків у {0}x {known}.
+{0}x {known}.	{0}x {known}.
+{known}.	{known}.
+{0}x {item} worth {1} Organic Matter	{0}x {item} — {1} органіки
+{0}/{1} {known}	{0}/{1} {known}
+or {0}/{1} {known}	або {0}/{1} {known}
+Harvest {item} on your Garden to	Збирай урожай «{item}» у Саду, щоб
+increase your {item} tier!	підвищити свій рівень «{item}»!
+{known} Crop	Культура: {known}
+{known} Pest	Шкідник: {known}
+Click to view your {item} Collection!	Натисни, щоб переглянути колекцію «{item}»!
+Collect more {item} to progress through your	Збирай ще «{item}», щоб розвивати
+Click to view the {known} recipe!	Натисни, щоб переглянути рецепт: {known}!
+To {known} Recipes	До рецептів: {known}
+To "{any}" Recipes	До рецептів «{any}»
+matching the query '{any}'.	за запитом «{any}».
+You are pasting the {item} preset	Вставляється шаблон «{item}»
+Requires Crop Analyzer Milestone {any}.	Потрібна віха аналізатора врожаю {any}.
+Your cap: Farming {any}	Твоя межа: Фермерство {any}
+Farmhand {any}	Наймит {any}
+Reach Combat Level {any}	Досягни рівня бою {any}
+{known} I Rewards	Нагороди: {known} I
+To {known} I Rewards	До нагород: {known} I
+Requirement: {known} I	Вимога: {known} I
+{known} II Rewards	Нагороди: {known} II
+To {known} II Rewards	До нагород: {known} II
+Requirement: {known} II	Вимога: {known} II
+{known} III Rewards	Нагороди: {known} III
+To {known} III Rewards	До нагород: {known} III
+Requirement: {known} III	Вимога: {known} III
+{known} IV Rewards	Нагороди: {known} IV
+To {known} IV Rewards	До нагород: {known} IV
+Requirement: {known} IV	Вимога: {known} IV
+{known} V Rewards	Нагороди: {known} V
+To {known} V Rewards	До нагород: {known} V
+Requirement: {known} V	Вимога: {known} V
+{known} VI Rewards	Нагороди: {known} VI
+To {known} VI Rewards	До нагород: {known} VI
+Requirement: {known} VI	Вимога: {known} VI
+{known} VII Rewards	Нагороди: {known} VII
+To {known} VII Rewards	До нагород: {known} VII
+Requirement: {known} VII	Вимога: {known} VII
+{known} VIII Rewards	Нагороди: {known} VIII
+To {known} VIII Rewards	До нагород: {known} VIII
+Requirement: {known} VIII	Вимога: {known} VIII
+{known} IX Rewards	Нагороди: {known} IX
+To {known} IX Rewards	До нагород: {known} IX
+Requirement: {known} IX	Вимога: {known} IX
+{known} X Rewards	Нагороди: {known} X
+To {known} X Rewards	До нагород: {known} X
+Requirement: {known} X	Вимога: {known} X
+{known} XI Rewards	Нагороди: {known} XI
+To {known} XI Rewards	До нагород: {known} XI
+Requirement: {known} XI	Вимога: {known} XI
+{known} XII Rewards	Нагороди: {known} XII
+To {known} XII Rewards	До нагород: {known} XII
+Requirement: {known} XII	Вимога: {known} XII
+{known} XIII Rewards	Нагороди: {known} XIII
+To {known} XIII Rewards	До нагород: {known} XIII
+Requirement: {known} XIII	Вимога: {known} XIII
+{known} XIV Rewards	Нагороди: {known} XIV
+To {known} XIV Rewards	До нагород: {known} XIV
+Requirement: {known} XIV	Вимога: {known} XIV
+{known} XV Rewards	Нагороди: {known} XV
+To {known} XV Rewards	До нагород: {known} XV
+Requirement: {known} XV	Вимога: {known} XV
+{known} XVI Rewards	Нагороди: {known} XVI
+To {known} XVI Rewards	До нагород: {known} XVI
+Requirement: {known} XVI	Вимога: {known} XVI
+{known} XVII Rewards	Нагороди: {known} XVII
+To {known} XVII Rewards	До нагород: {known} XVII
+Requirement: {known} XVII	Вимога: {known} XVII
+{known} XVIII Rewards	Нагороди: {known} XVIII
+To {known} XVIII Rewards	До нагород: {known} XVIII
+Requirement: {known} XVIII	Вимога: {known} XVIII
+{known} XIX Rewards	Нагороди: {known} XIX
+To {known} XIX Rewards	До нагород: {known} XIX
+Requirement: {known} XIX	Вимога: {known} XIX
+{known} XX Rewards	Нагороди: {known} XX
+To {known} XX Rewards	До нагород: {known} XX
+Requirement: {known} XX	Вимога: {known} XX
+{known} XXI Rewards	Нагороди: {known} XXI
+To {known} XXI Rewards	До нагород: {known} XXI
+Requirement: {known} XXI	Вимога: {known} XXI
+{known} XXII Rewards	Нагороди: {known} XXII
+To {known} XXII Rewards	До нагород: {known} XXII
+Requirement: {known} XXII	Вимога: {known} XXII
+{known} XXIII Rewards	Нагороди: {known} XXIII
+To {known} XXIII Rewards	До нагород: {known} XXIII
+Requirement: {known} XXIII	Вимога: {known} XXIII
+{known} XXIV Rewards	Нагороди: {known} XXIV
+To {known} XXIV Rewards	До нагород: {known} XXIV
+Requirement: {known} XXIV	Вимога: {known} XXIV
+{known} XXV Rewards	Нагороди: {known} XXV
+To {known} XXV Rewards	До нагород: {known} XXV
+Requirement: {known} XXV	Вимога: {known} XXV
+You donated your {item} to the Mining section of the Museum! {0} SkyBlock XP	§aДо розділу §6«Копання» §aв §3музеї §aпередано: {item}§a! §b{0} досвіду SkyBlock
+You donated your {item} to the Mining section of the Museum!	§aДо розділу §6«Копання» §aв §3музеї §aпередано: {item}§a!
+You donated your {item} to the Special Items section of the Museum! {0} SkyBlock XP	§aДо розділу §d«Особливі предмети» §aв §3музеї §aпередано: {item}§a! §b{0} досвіду SkyBlock
+You donated your {item} to the Special Items section of the Museum!	§aДо розділу §d«Особливі предмети» §aв §3музеї §aпередано: {item}§a!
+You donated your {item} to the Combat section of the Museum! {0} SkyBlock XP	§aДо розділу §c«Бій» §aв §3музеї §aпередано: {item}§a! §b{0} досвіду SkyBlock
+You donated your {item} to the Combat section of the Museum!	§aДо розділу §c«Бій» §aв §3музеї §aпередано: {item}§a!
+You donated your {item} to the Farming section of the Museum! {0} SkyBlock XP	§aДо розділу §a«Фермерство» §aв §3музеї §aпередано: {item}§a! §b{0} досвіду SkyBlock
+You donated your {item} to the Farming section of the Museum!	§aДо розділу §a«Фермерство» §aв §3музеї §aпередано: {item}§a!
+You donated your {item} to the Foraging section of the Museum! {0} SkyBlock XP	§aДо розділу §2«Лісорубство» §aв §3музеї §aпередано: {item}§a! §b{0} досвіду SkyBlock
+You donated your {item} to the Foraging section of the Museum!	§aДо розділу §2«Лісорубство» §aв §3музеї §aпередано: {item}§a!
+You donated your {item} to the Fishing section of the Museum! {0} SkyBlock XP	§aДо розділу §b«Риболовля» §aв §3музеї §aпередано: {item}§a! §b{0} досвіду SkyBlock
+You donated your {item} to the Fishing section of the Museum!	§aДо розділу §b«Риболовля» §aв §3музеї §aпередано: {item}§a!
+You donated your {item} to the Dungeoneering section of the Museum! {0} SkyBlock XP	§aДо розділу §4«Підземелля» §aв §3музеї §aпередано: {item}§a! §b{0} досвіду SkyBlock
+You donated your {item} to the Dungeoneering section of the Museum!	§aДо розділу §4«Підземелля» §aв §3музеї §aпередано: {item}§a!
+You donated your {item} to the Hunting section of the Museum! {0} SkyBlock XP	§aДо розділу §e«Полювання» §aв §3музеї §aпередано: {item}§a! §b{0} досвіду SkyBlock
+You donated your {item} to the Hunting section of the Museum!	§aДо розділу §e«Полювання» §aв §3музеї §aпередано: {item}§a!
+You retrieved your {item} from the Museum!	§aІз §3музею §aзабрано: {item}§a!
+You are paying {any} this value.	§cТи платиш §6{any} §cвід цієї вартості.
+To {item} ➜ Instant Buy	§7До: {item} ➜ Миттєва купівля
+Grid size: {any}	§7Розмір поля: §d{any}
+Grid Size: {any}	§7Розмір поля: §d{any}
+Requires: Enchanting {roman}	§7Потрібно: §3Зачарування {roman}
+Feast Milestone {roman}	§aЕтап бенкету {roman}
+- Kernels {any}	§7- §eЗернята §8{any}
+- {item} ({0}/{1})	§7- {item} §8(§a{0}§8/§a{1}§8)
+progress due to your {any}	§7прогрес завдяки пожертві: {any}
+{any} donation.	{any}§7.
+ {any}'s Museum	§7 §3Музей {any}
+Discoverer: {any}	§7Першовідкривач: {any}
+SPECIAL UPGRADES! Your {item} has been recombobulated!	§a§lОСОБЛИВІ ПОКРАЩЕННЯ! §eПредмет {item} §eрекомбобульовано!
+{any} dealt the final blow.	{any} §7завдає останнього удару.
+[Harp] Selected song: {item}	§d[Арфа] §fОбрано пісню: {item}
+Harp - {item}	Арфа — {item}
+ANOMALY! You found {item} x{any} and {item2}!	§d§lАНОМАЛІЯ! §eЗнайдено: {item} §8x{any} §eі {item2}§e!
+ANOMALY! You found {item} x{any}!	§d§lАНОМАЛІЯ! §eЗнайдено: {item} §8x{any}§e!
+ANOMALY! You found {item} and {item2}!	§d§lАНОМАЛІЯ! §eЗнайдено: {item} §eі {item2}§e!
+ANOMALY! You found {item}!	§d§lАНОМАЛІЯ! §eЗнайдено: {item}§e!
+Finding a duplicate {rabbit} will grant	§8§oЗа дублікат кролика {rabbit} §8§oти
+Finding a duplicate {rabbit} will grant you	§8§oЗа дублікат кролика {rabbit} §8§oти отримаєш
+Finding a duplicate {rabbit} will	§8§oЗа дублікат кролика {rabbit}
+You have already found {rabbit},	Кролик {rabbit} уже є в колекції,
+You have already found {rabbit}, so you	Кролик {rabbit} уже є в колекції, тож ти
+You caught a stray {rabbit} and	§7Спіймано блукаючого кролика {rabbit}
+Current Hotspot: {known}	§7Поточна гаряча точка: {known}
+Reach Chocolate Factory {roman}.	§7Досягни рівня §6шоколадної фабрики {roman}§7.
+Defeat {known} Tier {roman}.	§7Переможи: §c{known}, рівень {roman}§7.
+Defeat {known} Tier	§7Переможи: §c{known}, рівень

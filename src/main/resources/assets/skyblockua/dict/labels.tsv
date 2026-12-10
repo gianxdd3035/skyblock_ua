@@ -1,7 +1,6 @@
-# Підписи перед двокрапкою. Перекладається тільки підпис, решта рядка (числа, кольори) лишається як є.
-# "Strength: +50 (+10)" -> "Сила: +50 (+10)"
+# Підписи перед двокрапкою ("Strength: 5" -> "Сила: 5").
 
-# --- Бойові стати ---
+# --- Загальні ---
 Damage	Шкода
 Strength	Сила
 Crit Chance	Шанс криту
@@ -29,8 +28,6 @@ Rift Damage	Шкода в Рифті
 Bonus Strength	Бонус сили
 Bonus Speed	Бонус швидкості
 Bonus HP	Бонус здоров'я
-
-# --- Збиральні стати ---
 Mining Speed	Швидкість копання
 Mining Fortune	Фортуна копання
 Ore Fortune	Фортуна руди
@@ -68,8 +65,6 @@ Trophy Chance	Шанс трофею
 Trophy Fish Chance	Шанс трофейної риби
 Double Hook Chance	Шанс подвійного улову
 Respiration	Дихання
-
-# --- Мудрість (бонус досвіду) ---
 Combat Wisdom	Бойова мудрість
 Mining Wisdom	Мудрість копання
 Farming Wisdom	Мудрість фермерства
@@ -82,8 +77,6 @@ Runecrafting Wisdom	Мудрість рунотворення
 Social Wisdom	Соціальна мудрість
 Taming Wisdom	Мудрість приборкання
 Hunting Wisdom	Мудрість полювання
-
-# --- Службові підписи в описах ---
 Accessory Power	Сила аксесуарів
 Gear Score	Рейтинг спорядження
 Applied To	Застосовується до
@@ -118,7 +111,6 @@ Obtained	Отримано
 Max Bonus	Макс. бонус
 Current Bonus	Поточний бонус
 Current Bonuses	Поточні бонуси
-Bonus	Бонус
 Next Upgrade	Наступне покращення
 Sweep	Розмах
 Island	Острів
@@ -143,7 +135,11 @@ Cost	Вартість
 Price	Ціна
 Note	Примітка
 Kills	Вбивства
+
+# --- Бокова панель ---
 Your Kills	Твої вбивства
+
+# --- Загальні ---
 Edition	Видання
 Date	Дата
 Score	Рахунок
@@ -160,15 +156,11 @@ Spirit Ability	Здібність духу
 Selected Material	Вибраний матеріал
 Selected Nozzle	Вибрана насадка
 Instructions	Інструкція
-
-# --- Класи підземель ---
 Berserk	Берсерк
 Healer	Цілитель
 Mage	Маг
 Tank	Танк
 Archer	Лучник
-
-# --- Меню (аукціон, базар, профіль) ---
 Seller	Продавець
 Owner	Власник
 Buyer	Покупець
@@ -177,7 +169,11 @@ Bids	Ставки
 Top bid	Найвища ставка
 Starting bid	Стартова ставка
 Buy it now	Купити зараз
+
+# --- Бокова панель ---
 Ends in	Закінчується через
+
+# --- Загальні ---
 Status	Статус
 Purse	Гаманець
 Bits	Біти
@@ -195,7 +191,11 @@ Unit price	Ціна за одиницю
 Stock	Запас
 Sell Price	Ціна продажу
 Buy Price	Ціна купівлі
+
+# --- Бокова панель ---
 Time left	Залишилося часу
+
+# --- Загальні ---
 Duration remaining	Залишилося
 Category	Категорія
 Rarity	Рідкість
@@ -214,13 +214,9 @@ Fairy Souls	Душі фей
 Collected	Зібрано
 Unlocked	Відкрито
 Completed	Виконано
-
-# --- Службові повідомлення в чаті ---
 You are playing on profile	Ти граєш у профілі
 Profile ID	ID профілю
 Sweep Details	Деталі розмаху
-
-# --- Рядки від модів (Skyblocker, SkyHanni, Feesh тощо) ---
 NPC Sell Price	Ціна продажу NPC
 Lowest BIN Price	Найнижча ціна BIN
 3 Day Avg. Price	Середня ціна за 3 дні
@@ -239,8 +235,6 @@ Museum (Weapons)	Музей (зброя)
 Museum (Armor)	Музей (броня)
 Museum (Rarities)	Музей (рідкості)
 Champion Combat XP	Бойовий досвід Чемпіона
-
-# --- Меню (зібрано в грі) ---
 Scroll Abilities	Здібності сувоїв
 Stored Weapon	Збережена зброя
 Orders	Замовлення
@@ -262,8 +256,6 @@ Half Set Bonus	Бонус половини комплекту
 Set Bonus	Бонус комплекту
 Unique Power Bonus	Унікальний бонус сили
 Items Required	Потрібні предмети
-
-# --- Стати з меню характеристик (27.11.2026) ---
 Mining Spread	Поширення копання
 Gemstone Spread	Поширення самоцвітів
 Dwarven Metal Fortune	Фортуна гномських металів
@@ -280,3 +272,326 @@ Cold	Холод
 Item	Предмет
 Selling	Продається
 Pet Growth	Зростання улюбленців
+
+# --- Меню ---
+Held Item	Тримає
+Flat	Фіксовано
+Collect to get	Забери, щоб отримати
+Helmet	Шолом
+Chestplate	Нагрудник
+Leggings	Поножі
+Boots	Чоботи
+Necklace	Намисто
+Cloak	Плащ
+Belt	Пояс
+Gloves/Bracelet	Рукавиці/браслет
+Boss	Бос
+Stat Cap	Ліміт стату
+Current color	Поточний колір
+Odds	Шанс
+Orb Buff	Бонус кулі
+Power Stone	Камінь сили
+Enabled	Увімкнено
+Next Charge	Наступний заряд
+Overall Progress	Загальний прогрес
+Currently	Зараз
+Minimum	Мінімум
+Perk	Перк
+Dungeon Size	Розмір підземелля
+Duplicates Found	Знайдено дублікатів
+
+# --- Бокова панель ---
+Starts in	Почнеться через
+
+# --- Меню ---
+Starting in	Починається через
+Owned	Маєш
+Boosters	Бустери
+Tuning Template Slot	Слот шаблону налаштування
+Inventory	Інвентар
+Filtered	Відфільтровано
+Selected	Вибрано
+Points	Очки
+Pet available	Доступний улюбленець
+Main skill	Основне вміння
+Island tier	Рівень острова
+Attribute Level	Рівень атрибута
+Flare Buff	Бонус сигнальної ракети
+Current	Поточне
+Applicable on	Застосовується до
+You have	У тебе є
+XP Orbs	Сфери досвіду
+Combat Exp	Досвід бою
+Fishing Exp	Досвід риболовлі
+Farming Exp	Досвід фермерства
+Hunting Exp	Досвід полювання
+Stored	Збережено
+You earn	Ти заробляєш
+Or	Або
+Compacted Blocks	Спресовано блоків
+Slayer XP	Досвід вбивці
+Families Completed	Завершено родин
+Families Found	Знайдено родин
+Total items	Усього предметів
+Progress to Tier	Прогрес до ступеня
+Progress to Level	Прогрес до рівня
+Progress to Milestone	Прогрес до віхи
+Stack price	Ціна стака
+Overbloom	Буйноцвіт
+Total Collection	Усього в колекції
+Total Collected	Усього зібрано
+Magic Resistance	Спротив магії
+Per unit	За одиницю
+Demon's damage	Шкода демона
+Demon's health	Здоров'я демона
+Escrow	На утриманні
+Books obtained	Отримано книг
+Bonus drops	Бонусна здобич
+Total Fortune	Загальна фортуна
+Highest buy price	Найвища ціна купівлі
+Lowest sell price	Найнижча ціна продажу
+Museum	Музей
+When equipped	Коли екіпіровано
+Top Orders	Найкращі замовлення
+Top Offers	Найкращі пропозиції
+Shards	Осколки
+Attributes Found	Знайдено атрибутів
+Attributes Maxed	Атрибутів на максимумі
+Total XP	Усього досвіду
+Toggled	Перемкнено
+Examples	Приклади
+Apply Cost	Вартість застосування
+Current LVL	Поточний рівень
+Your Pet Score	Твої бали улюбленців
+Pet name tags	Таблички імен улюбленців
+Current speed	Поточна швидкість
+Ordering	Замовлення
+Order amount	Кількість у замовленні
+Maximum Contacts	Максимум контактів
+Sold for	Продано за
+Fillet	Філе
+Attuned	Налаштовано
+Your channel	Твій канал
+Zombie Slayer	Вбивця зомбі
+Spider Slayer	Вбивця павуків
+Wolf Slayer	Вбивця вовків
+Enderman Slayer	Вбивця ендерменів
+Vampire Slayer	Вбивця вампірів
+Blaze Slayer	Вбивця іфритів
+Total buff	Загальний бонус
+Example monsters	Приклади монстрів
+Total Tiers Unlocked	Відкрито ступенів
+Mob Stats	Характеристики моба
+Reminders	Нагадування
+Rough	Необроблений
+Flawed	Тріснутий
+Fine	Хороший
+Flawless	Бездоганний
+Perfect	Ідеальний
+Selected Power	Вибрана сила
+Tuning	Налаштування
+Relics Found	Знайдено реліквій
+Current Accessory Bag Slots	Поточні слоти сумки аксесуарів
+While in the rift	У Рифті
+Unclaimed Rewards	Незабрані нагороди
+Available eggs	Доступні яйця
+Purchased slots	Куплено слотів
+Base Chocolate	Базовий шоколад
+Total Multiplier	Загальний множник
+Rabbits Found	Знайдено кроликів
+Currently selected	Зараз вибрано
+Current bundle	Поточний набір
+Your SkyBlock Level	Твій рівень SkyBlock
+Next Event	Наступна подія
+Interest in	Відсотки через
+Co-op Projection	Прогноз для кооперативу
+Last Co-op Interest	Останні відсотки кооперативу
+Bits Available	Доступно бітів
+Boss Collections Maxed Out	Колекцій босів на максимумі
+Crafted minions	Створено міньйонів
+Minion limit	Ліміт міньйонів
+Co-op Contributions	Внески кооперативу
+Currently Active	Зараз активно
+Legacy Unlocked	Спадщину відкрито
+Legacy Points	Очки спадщини
+Show all stats	Показати всі характеристики
+Next sort	Наступне сортування
+Query	Запит
+Bait Remaining	Залишилось наживки
+Current pitch	Поточна висота звуку
+Sound	Звук
+Your Milestone	Твоя віха
+Daily Bonus claimed	Щоденний бонус отримано
+Upgraded Relays	Покращено ретрансляторів
+Bonus Health	Бонус здоров'я
+Bonus Contacts	Бонусні контакти
+Your contacts	Твої контакти
+Basic Safari Tickets	Базові квитки сафарі
+Economy Safari Tickets	Економ-квитки сафарі
+Premium Safari Tickets	Преміум-квитки сафарі
+First-Class Safari Tickets	Першокласні квитки сафарі
+Error	Помилка
+Current tax	Поточний податок
+Your Undead Essence	Твоя есенція нежиті
+Your Wither Essence	Твоя есенція візера
+CAREFUL	ОБЕРЕЖНО
+Party size	Розмір групи
+Your party	Твоя група
+Favored Bait	Улюблена наживка
+Pet	Улюбленець
+Single vendor	Один продавець
+Queue	Черга
+Vendors	Продавці
+Order	Замовлення
+Players	Гравці
+Sorted by	Сортування
+Warp to	Телепорт до
+Reopen	Відкрити знову
+Additive	Додатково
+XP Multiplier	Множник досвіду
+Required LVL	Потрібний рівень
+All-time Chocolate	Шоколаду за весь час
+Chocolate this Prestige	Шоколаду за цей престиж
+Current Reduction	Поточне зменшення
+Stored Fuel	Збережено палива
+Times Visited	Відвідано разів
+Offers Accepted	Прийнято пропозицій
+Max Souls	Макс. душ
+Maximum Burrow Chain Length	Макс. довжина ланцюга нір
+True damage	Справжня шкода
+Handles obtained	Отримано руків'їв
+Cultivated Crops	Вирощено врожаю
+Chance for triple drops	Шанс потрійної здобичі
+Damage Multiplier	Множник шкоди
+Remaining	Залишилось
+Bulk Instasell	Масовий миттєвий продаж
+Elemental Attributes	Стихійні атрибути
+Puzzles Solved	Розв'язано головоломок
+Absorbed Souls	Поглинуто душ
+Hunter	Мисливець
+Highlight Chance	Шанс підсвічування
+Resets in	Скидається через
+Internalized	Засвоєно
+Counter	Лічильник
+Your Bonus	Твій бонус
+Current Max Pets	Поточний максимум улюбленців
+Expertise Kills	Убивств для Експертності
+Total Value	Загальна вартість
+Pity Counter	Шкала невдач
+
+# --- Бокова панель ---
+Piggy	Скарбничка
+Motes	Моти
+Copper	Мідь
+Gems	Геми
+Heat	Жар
+North Stars	Полярні зірки
+Sowdust	Посівний пил
+Kernels	Зернята
+Soulflow	Потік душ
+Mithril	Мітрил
+Gemstone	Самоцвіти
+Glacite	Крижаніт
+Whispers	Шепоти
+Fossil Dust	Пил скам'янілостей
+Pelts	Шкури
+Carnival Tokens	Жетони карнавалу
+Power	Сила
+Tunings	Налаштування
+Cookie Buff	Бафф печива
+God Potion	Божественне зілля
+Mayor	Мер
+Minister	Міністр
+Party	Група
+SB Level	Рівень SB
+SB Lvl	Рівень SB
+IRL Time	Реальний час
+Ends In	Закінчиться через
+Starts In	Почнеться через
+Keys	Ключі
+Time Elapsed	Минуло часу
+Cleared	Очищено
+Dungeon Cleared	Підземелля очищено
+Auto-closing in	Автозакриття через
+Wave	Хвиля
+Tokens	Жетони
+Submerges In	Пірнає через
+Instance Shutdown In	Закриття через
+Event	Подія
+Zone	Зона
+Event Bonus	Бонус події
+Event Start	Початок події
+Time Left	Залишилося часу
+Current Item	Поточний лот
+Server closing	Сервер закривається через
+Flight Duration	Час польоту
+Nearby Players	Гравці поруч
+Tickets	Квитки
+Pool	Фонд
+Your Tasty Mithril	Твій смачний мітрил
+Your kills	Твої вбивства
+Your Damage	Твоя шкода
+Protector HP	HP Захисника
+Dragon HP	HP дракона
+Boss Health	Здоров'я боса
+Damage Soaked	Поглинуто шкоди
+Kill the Magmas	Убий магмових
+Next Wave	Наступна хвиля
+Magma Cubes Left	Магмових кубів лишилося
+Your Total Damage	Твоя загальна шкода
+Your Cube Damage	Твоя шкода кубам
+Your Candy	Твої цукерки
+Broodmother	Матка виводку
+Challenge	Випробування
+Accuracy	Точність
+Catch Streak	Серія улову
+Fruits	Фрукти
+Clues	Підказки
+Effigies	Опудала
+Eaten	З'їдено
+Protestors handled	Протестувальників заспокоєно
+Queued	У черзі
+Position	Місце
+Captured Mobs	Спіймано мобів
+Cleanup	Прибирання
+Tracker Mob Location	Де звір
+Brass	Латунь
+
+# --- Таб ---
+Interest	Відсотки
+Election	Вибори
+Minions	Міньйони
+Island closes in	Острів закриється через
+Fire Sales	Розпродажі
+Garden Level	Рівень Саду
+Pests	Шкідники
+Pest Traps	Пастки на шкідників
+Full Traps	Повні пастки
+No Bait	Без приманки
+Visitors	Відвідувачі
+Next Visitor	Наступний відвідувач
+Organic Matter	Органіка
+Stored Compost	Компост у запасі
+Unclaimed chests	Незабрані скрині
+Opened Rooms	Відкрито кімнат
+Completed Rooms	Пройдено кімнат
+Secrets Found	Знайдено секретів
+Crypts	Склепи
+Deaths	Смерті
+Volcano	Вулкан
+Protector	Захисник
+Rain	Дощ
+Thunder	Гроза
+Spray	Обприскування
+Bonus	Бонус
+Skills	Навички
+Bestiary	Бестіарій
+Collection	Колекція
+Scrap	Брухт
+Personal Bank	Особистий банк
+Co-op Bank	Банк кооперативу
+Hunting Traps	Мисливські пастки
+Agatha's Contest	Конкурс Агати
+Miria's Contest	Конкурс Мірії
+Jacob's Contest	Конкурс Джейкоба
+Kat	Кет

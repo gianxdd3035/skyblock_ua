@@ -1,0 +1,65 @@
+# Музей, пожертви, Мадам Елеонора.
+
+# --- Чат ---
+It still counts towards your Museum progress, but not towards your total item value.	Він усе одно зараховується до прогресу Музею, але не до загальної вартості предметів.
+You cannot donate that item to your Museum!	§cЦей предмет не можна передати до музею!
+You have already donated that armor set. If you want to replace an armor set in your Museum, remove the existing one first!	§cЦей комплект броні вже передано. Щоб замінити комплект у музеї, спершу забери наявний!
+
+# --- Репліки NPC ---
+Thanks for the donation! I've added a Kernel to your purse.	Дякую за пожертву! Я додав Зернятко до твого гаманця.
+You've hit a new Feast Donation Tier!	Досягнуто нового рівня пожертв на Бенкет!
+Talk to me to claim your Donation Tier rewards!	Поговори зі мною, щоб забрати нагороди за рівень пожертв!
+You have unclaimed Donation Tier rewards!	У тебе є незабрані нагороди за рівень пожертв!
+
+# --- Описи й меню ---
+Museum	Музей
+Your Museum is the #{0} most	§7Твій музей — §6§l#{0} §7за
+Armor Set Slot #{0}	§9Слот комплекту броні #{0}
+It contains the bottom left section of	§7Тут нижня ліва частина
+It contains the middle center section	§7Тут центральна частина
+The Museum is a compendium of all of	§9Музей §7— це збірка всіх
+your items in SkyBlock. Donate items	§7твоїх предметів у SkyBlock. Передавай предмети
+to your Museum to unlock rewards.	§7до музею, щоб відкривати нагороди.
+Other players can visit your Museum	§7Інші гравці можуть відвідати твій музей
+at any time! Display your best items	§7будь-коли! Виставляй свої найкращі предмети
+proudly for all to see.	§7з гордістю, щоб усі бачили.
+View all of the items related to the	§7Переглянь усі предмети, пов'язані з
+Combat Skill that you have donated	§7навичкою §cБій§7, що їх передано
+to the Museum!	§7до §9музею§7!
+Hunting Skill that you have donated	§7навичкою §eПолювання§7, що їх передано
+View all of the Special Items that you	§7Переглянь усі §dособливі предмети§7, що їх
+have donated to the Museum!	§7передано до §9музею§7!
+These items don't count towards	§7Ці предмети не зараховуються до
+Museum progress and rewards, but	§7прогресу й нагород музею, але
+are cool nonetheless. Items that are	§7все одно круті. Сюди потрапляють
+rare and prestigious fit into this	§9рідкісні §7та §6престижні §7предмети,
+category, and can be displayed in	§7і їх можна виставляти в
+the Museum.	§7музеї.
+Every {0} SkyBlock XP obtained from	§7За кожні §b{0} досвіду SkyBlock§7 з
+your Museum, Eleanor will reward you.	§7музею §6Елеонора §7дає нагороду.
+Special Items do not reward SkyBlock	§dОсобливі предмети §7не дають досвіду
+XP.	§7SkyBlock.
+Search your entire Museum for a	§7Шукай у всьому музеї
+specific item or armor set!	§7конкретний предмет чи комплект броні!
+Madame Goldsworth offers an	§6Мадам Голдсворт §7пропонує
+appraisal service for Museums. She	§7послугу оцінювання музеїв. Вона
+will appraise the value of your	§7оцінюватиме вартість твого
+Museum each time you add or remove	§7музею щоразу, коли додаєш чи забираєш
+Your Museum Value	§7Вартість твого музею
+valued Museum in SkyBlock.	§7вартістю в SkyBlock.
+WARNING: Donating the above item to	§cУВАГА: передавши цей предмет до
+your Museum marks it as Soulbound.	§cмузею, ти прив'яжеш його до душі.
+This means you can no longer trade	§7Це означає, що ти більше не зможеш передати
+off the profile, auction, or sell any	§7за межі профілю, виставити на аукціон чи продати
+item that you donate to your Museum.	§7жоден предмет, переданий до музею.
+You have retrieved this from your	§7Цей предмет забрано з твого
+Museum but can add it back at any	§7музею, але його можна будь-коли
+time.	§7повернути.
+add it to your Museum!	§7додати його до свого §9музею§7!
+- Date of the donation	§8- §7Дата пожертви
+- Museum Display Slot	§8- §7Слот експозиції музею
+To Your Museum	§7До твого музею
+inventory that belongs to this armor	§7інвентарі, що належить до цього
+set to donate the full set to your	§7комплекту, щоб передати весь комплект до
+progress due to your	§7прогрес завдяки пожертві:
+You have already donated that item. If you want to replace an item in your Museum, remove the existing one first!	§cЦей предмет уже передано. Щоб замінити предмет у музеї, спершу забери наявний!

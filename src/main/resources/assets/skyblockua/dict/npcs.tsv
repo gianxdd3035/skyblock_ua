@@ -1,5 +1,5 @@
-# Імена NPC (підписи над головами, "[NPC] Ім'я:" у чаті, назви в меню). Перемикач: /ukr npc
-# Посади перекладено, власні імена транслітеровано, каламбури — з українським приколом.
+# Імена NPC (у префіксі "[NPC] Ім'я:" та для підстановки {npc}).
+
 "Hunter" Tobias	«Мисливець» Тобіас
 Adventurer Saul	Мандрівник Сол
 Agatha	Агата
@@ -517,3 +517,92 @@ Ziri	Зірі
 Zodd	Зодд
 Zog	Зоґ
 ttemme .rD	теммЕ р-Д
+Sam	Сем
+Juliette	Джульєтта
+Romero	Ромеро
+Molbert	Кротберт
+Jeff	Джефф
+Kelly	Келлі
+Worker Xavier	Робітник Ксав'єр
+Stranger	Незнайомець
+Melody ♫	Мелоді ♫
+Mining Merchant	Торговець шахтарським товаром
+Enid	Енід
+Banker	Банкір
+Mayor Diana	Мер Діана
+King Emkam	Король Емкам
+Mayor Aatrox	Мер Аатрокс
+Mayor Cole	Мер Коул
+Mayor Finnegan	Мер Фіннеган
+Mayor Foxy	Мер Фоксі
+Mayor Marina	Мер Марина
+Mayor Paul	Мер Пол
+Mayor Jerry	Мер Джеррі
+Mayor Derpy	Мер Дерпі
+Mayor Scorpius	Мер Скорпіус
+Mayor Aura	Мер Аура
+The Watcher	Спостерігач
+Scarf	Скарф
+Bonzo	Бонзо
+Bal	Бал
+Goblak	Гоблак
+King Yolkar	Король Йолкар
+Professor Robot	Професор Робот
+Keeper of Diamond	Хранитель Алмазу
+Keeper of Lapis	Хранитель Лазуриту
+Keeper of Gold	Хранитель Золота
+Keeper of Emerald	Хранитель Смарагду
+Kalhuiki Door Guardian	Вартовий дверей Калгуїкі
+Maddox	Меддокс
+Gingerbread Man	Пряниковий чоловічок
+Garry	Гаррі
+Golemsmith Gabriel	Големар Габріель
+Golemsmith Gertrude	Големарка Гертруда
+Copper Forger	Коваль міді
+Blacksmith Bill	Коваль Білл
+Blacksmith William	Коваль Вільям
+Master Librarian	Головний бібліотекар
+Elder Paige	Старійшина Пейдж
+Cultist Callum	Культист Каллум
+Smelter Sienna	Плавильниця Сієнна
+Thomas Pickson Jr.	Томас Піксон-молодший
+Piglin Chief	Вождь піглінів
+Emerald Miner	Шахтар смарагдів
+Diamond Miner	Шахтар алмазів
+Angler Marvin	Вудкар Марвін
+Ship Navigator	Штурман корабля
+Pete	Піт
+Xalx	Ксалкс
+Maeve	Мейв
+Pest Wrangler	Приборкувач шкідників
+Vinyl Collector	Колекціонер платівок
+Ravenous Rhino	Ненажерливий носоріг
+Pesthunter Pamela	Ловчиня шкідників Памела
+Old Man Duke	Старий Дюк
+Fisherman Felix	Рибалка Фелікс
+Shepherd Stella	Пастушка Стелла
+Scorpius	Скорпіус
+Toolsmith Tom	Інструментар Том
+Cole	Коул
+Aatrox	Аатрокс
+Diana	Діана
+Diaz	Діас
+Finnegan	Фіннеган
+Foxy	Фоксі
+Marina	Марина
+Paul	Пол
+Derpy	Дерпі
+Leatherworker Liam	Шкіряник Ліам
+Crafter Carrie	Майстриня Керрі
+Banker John	Банкір Джон
+Old Man Limestone	Старий Вапняк
+Waxin' Wally	Воскувальник Воллі
+Novice Normandy	Новачок Норманді
+Assistant Smith	Помічник коваля
+Spot	Плямко
+Mintress	Монетниця
+Scrapin' Sally	Шкрябуха Саллі
+Voidfisher Victor	Рибалка Порожнечі Віктор
+Cultist Steeyul	Культист Цупко
+Karl	Карл
+Byegone Elder	Давній старійшина

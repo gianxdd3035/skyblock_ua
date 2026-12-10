@@ -1,0 +1,1153 @@
+# Копання: Серце гори, Гномські шахти, Кришталеві печери, Глейсит, кузня, самоцвіти.
+
+# --- Чат ---
+New day! Your Sky Mall buff changed!	Новий день! Твій бонус Sky Mall змінився!
+You can disable this messaging by toggling Sky Mall in your /hotm!	Ці повідомлення можна вимкнути, перемкнувши Sky Mall у /hotm!
+Your Pickaxe ability is on cooldown for {0}s.	Здібність твого кайла перезаряджається ще {0} с.
+You used your Pickobulus Pickaxe Ability!	Використано здібність кайла «Пікобулус»!
+GOBLIN RAID	НАБІГ ГОБЛІНІВ
+MITHRIL GOURMAND	МІТРИЛОВИЙ ГУРМАН
+Sending to Mineshaft...	Переносимо в шахту...
+MINESHAFT!	ШАХТА!
+A Mineshaft portal spawned nearby!	Поблизу з'явився портал у шахту!
+MINESHAFT MODIFIERS!	МОДИФІКАТОРИ ШАХТИ!
+The mineshaft entrance has caved in... it doesn't look like anyone else will be able to get in here.	Вхід у шахту завалило... схоже, сюди більше ніхто не потрапить.
+You got a {0} Glacite Powder bonus for leaving a Mineshaft before you died!	Бонус {0} крижанітового пилу за вихід із шахти живим!
+Mining Event	Шахтарська подія
+The sound of pickaxes clashing against the rock has attracted the attention of the POWDER GHAST!	Стукіт кайл об камінь привернув увагу ПИЛОВОГО ГАСТА!
+MINING FIESTA is now underway! Equip your pickaxe and head to the mines!	ШАХТАРСЬКА ФІЄСТА почалася! Бери кайло й рушай у шахти!
+You don't have enough Gemstone Powder!	Тобі не вистачає самоцвітного пилу!
+You don't have enough Mithril Powder!	Тобі не вистачає мітрилового пилу!
+You don't have enough Glacite Powder!	Тобі не вистачає крижанітового пилу!
+The warmth of the campfire reduced your ❄ Cold to {0}!	Тепло багаття знизило твій ❄ холод до {0}!
+Talk to Dusk in the Mining District to learn about runes! [UNDERSTOOD]	Поговори зі Смерком у Шахтарському районі, щоб дізнатися про руни! [ЗРОЗУМІЛО]
+My specialites are ores, stone, and mining equipment!	Я спеціалізуюся на рудах, камені й шахтарському спорядженні!
+ Mining Fortune increases how many drops you get from mining. For every {0} Mining Fortune, you gain a {1} chance for an additional drop.	 Фортуна копання збільшує дроп під час копання. Кожні {0} фортуни копання дають {1} шансу на додатковий дроп.
+ Mining District	 Шахтарський район
+Find the Lazy Miner's pickaxe	Знайди кайло Лінивого шахтаря
+ Breaking Power allows you to mine tougher blocks. For example, Diamond Ore has a  Breaking Power of {0}, meaning you’ll need a tool with {1} Breaking Power or higher to mine it. You can find more information about blocks via /blockguide.	§2 Сила руйнування §7дає змогу копати міцніші блоки. Наприклад, §bалмазна руда §7має §2 силу руйнування §a{0}§7, тож для неї потрібен інструмент із §2{1} сили руйнування §7або більше. Більше про блоки — через §a/blockguide§7.
+You'll be needing some stronger pickaxes to mine down here!	Щоб копати тут, знадобиться міцніше кайло!
+For that you require Heart of the Mountain.	Для цього потрібне Серце гори.
+Talk to Rhys, the Dwarven Emissary.	Поговори з Рісом, гномським посланцем.
+Enjoy our little slice of mining heaven!	Насолоджуйся нашим маленьким шахтарським раєм!
+I'll get your Heart of the Mountain. It's time for a visit!	Я дістану тобі Серце гори. Час завітати!
+If you're looking for better hardware, maybe try checking out the Forge. You could also visit the Royal Palace to talk to the King about certain tasks!	Якщо шукаєш кращі інструменти, зазирни в Кузню. А ще можна сходити в Королівський палац і поговорити з королем про деякі завдання!
+Now that you have your Heart of the Mountain, you have access to all of the deeper areas of the mines!	Тепер, коли в тебе є Серце гори, відкрито всі глибші зони шахт!
+So you want to visit the Dwarven Mines?	То ти хочеш побувати в Гномських шахтах?
+We Dwarves inhabit this area. We love it! It is rich in Mithril and even some Titanium.	Тут живемо ми, гноми. Ми обожнюємо цей край! Тут повно мітрилу і трапляється навіть титан.
+You are no match for the Dwarves of the Dwarven Mines.	Тобі не тягатися з гномами Гномських шахт.
+You can access the Heart of the Mountain from the Mining Skill menu, and unlock loads of powerful upgrades as you continue your journey!	Серце гори відкривається з меню навички копання, а далі в пригоді можна відкрити купу потужних покращень!
+You must prove yourself worthy of Heart of the Mountain...	Спершу доведи, що заслуговуєш на Серце гори...
+You will need a good pickaxe to mine ores here. For Mithril, at least something with a Breaking Power of {0}. Bubu just down the street could help you with that!	Щоб копати тут руду, потрібне добре кайло. Для мітрилу — щонайменше із силою руйнування {0}. З цим допоможе Бубу трохи далі по вулиці!
+You found some Mithril Powder!	Знайдено трохи мітрилового пилу!
+You found some Gemstone Powder!	Знайдено трохи самоцвітного пилу!
+You found some Glacite Powder!	Знайдено трохи крижанітового пилу!
+{0} Mithril Powder	{0} §2мітрилового пилу
+{0} Glacite Powder	{0} §bкрижанітового пилу
+{0} {1} Mithril Powder	{0} {1} §2мітрилового пилу
+{0} {1} {2} Mithril Powder	{0} {1} {2} §2мітрилового пилу
+using Powder.	§7за §2пил§7.
+Puzzler gave you {0} Mithril Powder for solving the puzzle!	§dЗагадник §eдав тобі §2{0} мітрилового пилу §eза розв'язану головоломку!
+Powder is stored in your Heart of the Mountain, where	Пил зберігається в Серці гори, де
++Access to Dwarven Mines	§8+§aДоступ до §2Гномських шахт
++Access to Crystal Hollows	§8+§aДоступ до §5Кришталевих печер
++Access to Deep Caverns	§8+§aДоступ до §bГлибоких печер
+chance for multiple ore drops.	шанс отримати кілька одиниць руди.
+■ A fine village full of happy dwarves.	■ Гарне село, повне щасливих гномів.
+■ Be careful mining Redstone Ore around the Redstone Pigmen!	■ Обережно копай редстоунову руду біля редстоунових свинолюдів!
+■ Mine Coal, Iron, and Gold Ore.	■ Копай вугільну, залізну й золоту руду.
+■ Mine Diamond Ore.	■ Копай алмазну руду.
+■ Mine Emerald Ore.	■ Копай смарагдову руду.
+■ Mine Lapis Lazuli Ore.	■ Копай лазуритову руду.
+■ Mine Obsidian and Diamond Ore.	■ Копай обсидіан і алмазну руду.
+■ Mine Redstone Ore.	■ Копай редстоунову руду.
+■ Mine valuable ores.	■ Копай цінні руди.
+■ Talk to Redstone Miner.	■ Поговори з редстоуновим шахтарем.
+■ Talk to the Lapis Miner.	■ Поговори з лазуритовим шахтарем.
+■ The Lapis Quarry can now be traveled to via the Lift	■ До Лазуритового кар'єру тепер можна дістатися на ліфті —
+■ The Miner Zombies and Skeletons are highly dangerous!	■ Зомбі й скелети-шахтарі дуже небезпечні!
+■ The Miner Zombies and Skeletons here are even more	■ Тутешні зомбі й скелети-шахтарі ще
+The Redstone Pigmen are unhappy with you stealing their ores! Look out!	Редстоунові свинолюди не в захваті від того, що ти крадеш їхню руду! Стережися!
+2x Powder	2x пил
+Goblin Raid	Набіг гоблінів
+Mithril Gourmand	Мітриловий гурман
+This is a passive event! It's happening everywhere in the Crystal Hollows!	§eЦе пасивна подія! §bВона триває всюди в Кришталевих печерах!
+This is a passive event! It's happening everywhere in the Dwarven Mines!	§eЦе пасивна подія! §bВона триває всюди в Гномських шахтах!
+This is a passive event! It's happening everywhere in the Glacite Tunnels!	§eЦе пасивна подія! §bВона триває всюди в Крижанітових тунелях!
+GOBLIN RAID STARTED!	ПОДІЯ «НАБІГ ГОБЛІНІВ» ПОЧАЛАСЯ!
+GOBLIN RAID ENDED!	ПОДІЯ «НАБІГ ГОБЛІНІВ» ЗАВЕРШИЛАСЯ!
+MITHRIL GOURMAND STARTED!	ПОДІЯ «МІТРИЛОВИЙ ГУРМАН» ПОЧАЛАСЯ!
+MITHRIL GOURMAND ENDED!	ПОДІЯ «МІТРИЛОВИЙ ГУРМАН» ЗАВЕРШИЛАСЯ!
+Powder amount is back to normal, but there will be another	Пилу знову падає як зазвичай, але незабаром буде ще одна
+active, gain {0} Mining Speed and {1} Mining Fortune	триває, отримуєш {0} швидкості копання і {1} фортуни копання
+The festival has ended, but the Dwarven cooperative spirit	Свято скінчилося, але гномський дух співпраці
+The cavern is windy today! Mining in the direction of the wind	Сьогодні в печерах вітряно! Копання за напрямком вітру
+will give {0} Mining Speed.	дає {0} швидкості копання.
+The wind has died down leading to normal mining speeds.	Вітер ущух, швидкість копання знову звичайна.
+Kill all {0} goblins to win!	Убий усіх {0} гоблінів, щоб перемогти!
+Go to The Forge (or talk to Garry)	Іди до Кузні (або поговори з Гаррі)
+Go to Upper Mines (or talk to Garry)	Іди до Верхніх шахт (або поговори з Гаррі)
+Go to Goblin Burrows (or talk to Garry)	Іди до Гоблінських нір (або поговори з Гаррі)
+Go to Divan's Gateway (or talk to Garry)	Іди до Брами Дівана (або поговори з Гаррі)
+{0} HOTM Exp	{0} досвіду СГ
++Dwarven Treasure	+Гномський скарб
+Place this Crystal in the Crystal Nucleus and	Встанови цей кристал у Кристалічному ядрі й
+find all {0} Crystals in the Crystal Hollows to	знайди всі {0} кристалів у Кришталевих печерах, щоб
+Which of these is NOT a type of Gemstone?	Що з цього НЕ є видом самоцвіту?
+Find the Goblin Queen	Знайди Королеву гоблінів
+Obtain an Amber Crystal in the Crystal Hollows.	Здобудь бурштиновий кристал у Кришталевих печерах.
+The Goblin King's foul stench has dissipated!	Сморід Короля гоблінів вивітрився!
+Keep exploring the Crystal Hollows to find the rest!	Досліджуй Кришталеві печери далі, щоб знайти решту!
+Place all {0} crystals in the Nucleus in the Crystal Hollows.	Встанови всі {0} кристалів у Ядрі Кришталевих печер.
+Pick it up near the Nucleus Vault!	Забери його біля сховища Ядра!
+You cannot use pickaxe abilities on Private Islands!	На особистих островах уміння кайла не працюють!
+Your Heart of the Mountain tree was reset due to a recent balance update. Your Powders and Tokens of the Mountain have been refunded!	Дерево Серця гори скинуто через нещодавнє оновлення балансу. Пил і жетони Гори повернуто!
+CLICK HERE to view Heart of the Mountain!	НАТИСНИ ТУТ, щоб переглянути Серце гори!
+Which type of Gemstone has the lowest Breaking Power?	Який самоцвіт має найнижчу силу руйнування?
+■ Mine Amethyst Gemstones.	■ Видобувай аметистові самоцвіти.
+■ Home of Goblins.	■ Дім гоблінів.
+■ Rich with Amber Gemstones.	■ Багате на бурштинові самоцвіти.
+■ The mythic Goblin Queen lays in wait.	■ Міфічна Королева гоблінів чатує.
+■ Mine Sapphire Gemstones.	■ Видобувай сапфірові самоцвіти.
+■ A familiar-looking place rich with Jade Gemstones.	■ Знайоме на вигляд місце, багате на нефритові самоцвіти.
+■ Fear entering the mines.	■ Бійся входити в шахти.
+■ The dwarves delved too greedily and too deep.	■ Гноми копали надто жадібно й надто глибоко.
+One rather peculiar discovery is Automaton Prime - the giant robot towering above me. The exact purpose of it is unknown, although it appears to be	Одна доволі дивна знахідка — Автоматон Прайм, велетенський робот, що височіє наді мною. Його точне призначення невідоме, хоча, схоже, він
+You gained {0} Mining experience from minions!	Від міньйонів отримано {0} досвіду копання!
+Requires Heart of the Mountain Tier {0}	Потрібен рівень Серця гори {0}
+You received {0} ᠅ Mithril Powder from killing a Golden Goblin!	Отримано {0} ᠅ мітрилового пилу за вбивство Золотого гобліна!
+Mine {0} Amber	Видобудь {0} бурштину
+Mine {0} Amethyst	Видобудь {0} аметисту
+Requires Heart of the Mountain Tier {0}.	Потрібен рівень Серця гори {0}.
+Golemforge	Кузня големів
+Copper Mine	Мідна шахта
+Iron Mine	Залізна шахта
+Golemheart Mine	Шахта големових сердець
+Mining District	Шахтарський квартал
+Golemforge Bank	Банк Кузні големів
+Golemforge Chapters	Розділи Кузні големів
+Deep Caverns Chapters	Розділи Глибоких печер
+Access to the Iron Mine	Доступ до Залізної шахти
+Access to the Gold Mine	Доступ до Золотої шахти
+Access to the Deep Caverns	Доступ до Глибоких печер
+Begin your journey into the mines.	Почни свою подорож у шахти.
+Enter the Copper Mine	Увійди в Мідну шахту
+You can find a variety of useful mining items in this collection.	У цій колекції є багато корисних шахтарських предметів.
+Hold a Copper Pickaxe	Візьми в руку мідне кайло
+You can find the Golemheart Mine at the back of the village.	Шахта големових сердець — у глибині села.
+Forge a Copper Golem Pet	Викуй улюбленця «Мідний голем»
+Visit Golemsmith Gertrude in the village to learn how.	Як це зробити — підкаже Големарка Гертруда в селі.
+Reforge a Pickaxe	Перекуй кайло
+Blacksmith William can help you apply a basic Reforge to your Pickaxe.	Коваль Вільям допоможе накласти на кайло базову перековку.
+Forge an Iron Golem Pet	Викуй улюбленця «Залізний голем»
+You'll need to visit Golemsmith Gertrude again for help.	Знову доведеться звернутися по допомогу до Големарки Гертруди.
+Mining Fiesta	Шахтарська фієста
+Don Expresso wants some Tasty Mithril from the Rampart's	Дон Експресо хоче трохи смачного мітрилу з Кар'єру
+Peridot Gemstone Slot	слот перидотового самоцвіта
+ Peridot Gemstone Slot	§2 Слот перидотового самоцвіта
+Give x16 Cobblestone to Lazy Miner	§fВіддай §7x16 кругляка§f Лінивому шахтарю
+■ Unlock access to new mines.	§7■ §fВідкрий доступ до нових шахт.
+■ Mine Copper Ore.	§7■ §fВидобувай §6мідну руду§f.
+■ Mine Iron Ore.	§7■ §fВидобувай §6залізну руду§f.
+■ Mine Gold Ore.	§7■ §fВидобувай §6золоту руду§f.
+■ Connect magma to Golemhearts with your Pickaxe to heat	§7■ §fЗ'єднай магму з §6големовими серцями §fза допомогою §6кайла§f,
+Your Copper Golem is Ready to pick up! [call]	Твій §aмідний голем§f готовий, можна забирати! §b[дзвінок]
+Hold a Personal Mining Compactor {0}	§7Візьми в руку персональний шахтарський ущільнювач {0}
+
+# --- Репліки NPC ---
+Standing in that bank all day. Just me and the dwarves. But they are either all business, or drunk. Or both! I need better company!	Цілий день стою в тому банку. Тільки я та гноми. А вони або по вуха в справах, або п'яні. Або все разом! Мені потрібна краща компанія!
+Well, maybe I will be able to understand the burping dwarves if I try hard enough.	Що ж, може, я зрозумію гномів, що відригують, якщо дуже постараюся.
+Back to the mines I go...	Повертаюся в шахти...
+I paid for one of Treasure Hunter's tips today and again, it only led me to a dirty shoelace. His tips are just not worth it...	Сьогодні я знову заплатив Шукачеві скарбів за підказку, і вона знову привела мене лише до брудного шнурка. Його підказки того не варті...
+Do you have any pumpkins I can wear as a mask while down in the Glacite Tunnels?	Є в тебе гарбузи, які можна вдягнути як маску в Крижанітових тунелях?
+I saw some weird guy in a mask go into a tiny hole inside the Dwarven Mines, maybe he's part of the Cult of the Fallen Star?	Я бачив дивного типа в масці, що заліз у крихітну нору в Гномських шахтах. Може, він із Культу Впалої Зорі?
+I'm looking to make some Jack o' Lanterns to help light up the Crystal Hollows - maybe you can help me out?	Хочу зробити кілька ліхтарів-гарбузів, щоб освітити Кришталеві печери. Допоможеш?
+Hi, I'm the janitor of this mine.	Привіт, я прибиральник цієї шахти.
+Whoops! I lost my good pickaxe again in the mines. That's why I always come prepared with a backup!	Ой! Я знову загубив у шахті своє добре кайло. Тому я завжди маю запасне!
+It's probably down in the mine somewhere. Can you go find it?	Мабуть, воно десь унизу в шахті. Можеш його знайти?
+Find my pickaxe in the Gold Mine! I'm not going back down there...	Знайди моє кайло в Золотій шахті! Я туди більше не спущуся...
+Be careful not to fall down the shaft though, it's a long way down!	Тільки не впади в шахту — летіти довго!
+▶▶Nice!  ▲Here, ◀have ▼some◀ ▶Mithril Powder!▲	▶▶Чудово!  ▲Ось, ◀тримай ▼трохи◀ ▶мітрилового пилу!▲
+I've been so hungry since the Goblin Queen tossed me aside.	Відколи Королева гоблінів мене викинула, я страшенно голодний.
+Now let's hit the Queen where it hurts - by stealing her Amber Crystal!	А тепер ударимо Королеву по найболючішому — вкрадемо її бурштиновий кристал!
+Perhaps the long-lost Sapphire Crystal is in there!	Може, там давно загублений сапфіровий кристал!
+You found all of the items! Behold... the Jade Crystal!	Усі речі знайдено! Узри... нефритовий кристал!
+It helped me get this Copper Golem Pet super quickly!	Завдяки йому цей мідний голем у мене з'явився дуже швидко!
+Welcome to our humble forge!	Ласкаво просимо до нашої скромної кузні!
+
+# --- Описи й меню ---
+Drill Part	Деталь бура
+Mining Pet	Улюбленець копання
+Chestplates	Нагрудники
+Chestplate	Нагрудник
+Pickaxe	Кайло
+Drill	Бур
+❣ Requires Mining Skill {0}.	§4❣ §cПотрібна навичка §aКопання {0}§c.
+❣ Requires Heart of the Mountain Tier {0}.	§4❣ §cПотрібне §5Серце Гори, рівень {0}§c.
+Apply this rune to boots at the Runic	Застосуй цю руну до чобіт на Рунічному
+Apply this rune to chestplates at the	Застосуй цю руну до нагрудників на
+Apply this rune to weapons at the	Застосуй цю руну до зброї на
+Apply this rune to bows at the Runic	Застосуй цю руну до луків на Рунічному
+Runic Pedestal!	Рунічному постаменті!
+Mining	Копання
+Mining Skill	Навичка копання
+Gold Mine	Золота шахта
+Deep Caverns	Глибокі печери
+Dwarven Mines	Гномські шахти
+Crystal Hollows	Кришталеві печери
+Glacite Tunnels	Крижанітові тунелі
+Dive into deep caves and find rare	Спускайся в глибокі печери, шукай рідкісні
+ores and valuable materials to earn	руди й цінні матеріали та заробляй
+Mining EXP!	досвід Копання!
+Cold Thumb	Холодний палець
+Heat Shield	Тепловий щит
+True Dwarf	Справжній гном
+Gemstone Gatherer	Збирач самоцвітів
+Dwarf Wannabe	Майже гном
+Expert Miner	Досвідчений шахтар
+Smart Miner	Розумний шахтар
+Heat-Seeking Rose	Самонавідна троянда
+Bejeweled Blade	Самоцвітний клинок
+Mithril's Protection	Захист мітрилу
+Mining Speed Boost	Прискорення копання
+Pickobulus	Кайлобулус
+Maniac Miner	Шахтар-маніяк
+Gemstone Infusion	Насичення самоцвітами
+Hazardous Miner	Шахтар-ризикан
+Heart of the Mountain	Серце гори
+Fossils	Скам'янілості
+Forge	Кузня
+The legendary Divan explored where	Легендарний Діван дослідив місця, де
+no other man has set foot, and came	не ступала нога людини, і повернувся
+back with this incredibly rare alloy.	з цим неймовірно рідкісним сплавом.
+Mining Islands.	§6шахтарських островах§7.
+Titanoboa.	§dТитанобоа§7.
+Cold Resistance	Спротив холоду
+Fortunate Miner	Щасливий шахтар
+Titanoboa Tracker	Слідопит Титанобоа
+Pickaxe Cooldown	Перезарядка кайла
+Rotten Pickaxe	Гниле кайло
+Atomized Glacite	Атомізований крижаніт
+Goblin Killer	Вбивця гоблінів
+Hard Working Miner	Працьовитий шахтар
+Mining XP Boost	Прискорення досвіду копання
+Crystal Nucleus	Кристалічне ядро
+Divan's Treasures	Скарби Дівана
+Jasper Drill	Яшмовий бур
+Ruby Veilshroom	Рубіновий вуалегриб
+{0} Gemstone Powder	{0} самоцвітного пилу
+{0} {1} Gemstone Powder	{0} {1} самоцвітного пилу
+{0} {1} {2} Gemstone Powder	{0} {1} {2} самоцвітного пилу
+Gives {0} pet exp for Mining.	§7Дає улюбленцю §a{0} §7досвіду з §aкопання§7.
+{0} Pickaxe Ability Cooldown	{0} до перезарядки здібності кайла
+out of {0} possible drops from	з {0} можливих видів здобичі з
+There are {0} recipes related to the	Є {0} рецептів, пов'язаних із
+• Heal yourself for {0}❤ per second.	• Лікуєш себе на {0}❤ за секунду.
+Kill {0} Golden Goblins	Вбий {0} золотих гоблінів
+Earn {0} XP Orbs from mining.	Отримуєш {0} сфер досвіду з копання.
+Earn {0} Gemstone Powder from all	§7Отримуєш на §a{0} §dбільше самоцвітного пилу §7з усіх
+{0} logs to tier up!	{0} колод до наступного ступеня!
+A vial of particularly clear water,	Флакон особливо чистої води,
+gathered from Torrhus Spring by	набраної з джерела Торрусу
+Miria herself. It exudes a faint	самою Мірією. Від нього йде ледь помітне
+warmth when pressed against your	тепло, коли притискаєш його до
+chest, reminding you of fond	грудей, і воно нагадує про теплі
+memories.	спогади.
+Crystal Hollows Sack	Мішок Кришталевих печер
+Dwarven Mines Sack	Мішок Гномських шахт
+Mining Sack	Шахтарський мішок
+Enchanted Mining Sack	Зачарований шахтарський мішок
+Gemstones Sack	Мішок самоцвітів
+Mining Collections	Колекції копання
+Heal {0}❤ per hit.	Лікує на {0}❤ за удар.
+increases your chance to spawn	збільшує твій шанс викликати
+Gemstones.	§dсамоцвітів§7.
+treasure.	скарб.
+while on Mining Islands.	§7на §6шахтарських островах§7.
+Glacite Mineshaft.	§bКрижанітовій шахті§7.
+Increases fuel capacity with part	Збільшує місткість палива деталлю
+Applies a passive upgrade with part	Дає пасивне покращення деталлю
+Apply Drill Parts to this Drill by	Встановити деталі на цей бур можна,
+talking to a Drill Mechanic!	§7поговоривши з §2механіком бурів§7!
+Ancient Bonus	Стародавній бонус
+enchanted forms of items when mining	зачаровані форми предметів під час копання
+Ores.	§6руд§7.
+You gain a good chance to fish up	Маєш добрий шанс виловити
+You and other nearby fishers gain	Ти й рибалки поруч отримуєте
+Used to find lost Dwarven treasures	Допомагає шукати загублені скарби гномів
+in the Mines of Divan. The Metal	§7у §2Шахтах Дівана§7. Металошукач
+Detector beeps louder and faster	пищить гучніше й частіше,
+the closer you are to a buried	що ближче ти до закопаного
+Consecutive blocks broken grant	Блоки, зламані поспіль, дають
+Increases how quickly your tool	Пришвидшує ламання блоків
+breaks blocks.	твоїм інструментом.
+increases your chance for multiple	збільшує твій шанс на кілька
+drops.	предметів здобичі.
+Receive {0} less damage from	Отримуєш на {0} менше шкоди від
+Forge Timers by {0}.	§6таймери кузні §7на §a{0}§7.
+the next pest {0} faster.	наступного шкідника на {0} швидше.
+Intelligence every {0}s.	§bінтелекту §7кожні §a{0}с§7.
+mining Hard Stone.	копаєш твердий камінь.
+Holds items commonly dropped by	Містить предмети, що зазвичай випадають із
+Slayers! Items you pickup go directly	§cвбивць§7! Підібрані предмети йдуть просто
+into your sacks.	у твої мішки.
+your sacks.	твої мішки.
+go directly into your sacks.	йдуть просто у твої мішки.
+directly into your sacks	просто у твої мішки
+pickup go directly into your sacks.	предмети йдуть просто у твої мішки.
+you pickup go directly into your	тобою предмети йдуть просто у твої
+Holds Gemstones of all types and	§7Містить §dсамоцвіти §7усіх видів і
+tiers! Items you pickup go directly	рівнів! Підібрані предмети йдуть просто
+This sack is stitched {0}/{1}	Цей мішок прошито {0}/{1}
+times with a Pocket Sack-in-a-Sack.	§7разів §cкишеньковим мішком-у-мішку§7.
+Holds various enchanted items	Містить різні зачаровані предмети,
+obtained from Mining! Items you	§7отримані з §6копання§7! Підібрані тобою
+Mining! Items you pickup go directly	§6копання§7! Підібрані предмети йдуть просто
+Combat! Items you pickup go directly	§cбою§7! Підібрані предмети йдуть просто
+obtained from Combat! Items you	§7отримані з §cбою§7! Підібрані тобою
+and their tiers! Items you pickup go	і всі їхні рівні! Підібрані предмети йдуть
+Sacks sum their capacity.	Місткість мішків сумується.
+Mineshaft, regardless of distance.	§bшахті§7, незалежно від відстані.
+Mining Speed per {0}♨ Heat you have.	§6швидкості копання §7за кожен §c{0}♨ жару§7, що маєш.
+Rolling Miner	Невгамовний шахтар
+Experienced Burrower	Досвідчений копач
+Powder-powered	Працює на пилу
+Mithril Affinity	Спорідненість з мітрилом
+The Smell Of Powder	Запах пилу
+Gemstone Spread while inside the	§eпоширення самоцвітів §7у
+Glacite Mineshafts.	§bКрижанітових шахтах§7.
+the Glacite Mineshafts.	§bКрижанітових шахтах§7.
+An item treasured by the greatest	Річ, яку беріг найвеличніший
+Dwarf who ever lived. Why would he	гном усіх часів. Навіщо ж він
+leave it behind?	її покинув?
+Gemstone you mine gives {0} drops	§dсамоцвіт§7, який ти копаєш, дає §a{0} §7здобичі
+Consumes {0} less energy when	Витрачає на {0} менше енергії, коли
+tunneling.	прокладає тунель.
+permanent Haste III.	§7постійний §eПоспіх III§7.
+which increases your chance for	що збільшує твій шанс на
+multiple drops.	кілька предметів здобичі.
+mining Mithril.	§7копаєш §2мітрил§7.
+Gain {0} more Glacite Powder from	§7Отримуєш на §a{0} §7більше §bкрижанітового пилу §7з
+most sources.	більшості джерел.
+Killing a Ghost has a {0} chance to	§7Вбивство §fпривида §7має §a{0} §7шансу
+drop some Mithril Powder.	§7дати трохи §2мітрилового пилу§7.
+your pet for each Heart of the	твоєму улюбленцю за кожен рівень §5Серця
+Mountain level.	§5гори§7.
+for each Heart of the Mountain level	§7за кожен рівень §5Серця гори
+while in the Crystal Hollows.	§7у §5Кришталевих печерах§7.
+Each Mining and Fishing level grants	Кожен рівень копання й риболовлі дає
+on Public Islands.	§7на §bпублічних островах§7.
+Mining Deployable	Шахтарський розгортаний предмет
+Affects all players inside a Glacite	§7Діє на всіх гравців у §bкрижанітовій
+Secret Drops	Таємна здобич
+Can be placed in the Fossil	§7Можна покласти в §6розкопувач
+Erudite Bonus	Бонус ерудита
+Mines.	§2шахтах§7.
+Dwarven Metals.	§6гномських металів§7.
+Jade Scale	Нефритова луска
+Mining Mount	Шахтарський скакун
+brew by {0}.	зілля на {0}.
+Complete the Crystal Nucleus {0}	§fПройди Кристалічне ядро {0}
+Donate {0} items/sets to the	§fПожертвуй {0} предметів/сетів у
+Divan {0} times	§fДівана {0} разів
+• Heal {0}❤ per second while on the	§5• §7Відновлює §c{0}❤ §7щосекунди на
+Deals {0}/{1}/{2} True Damage at	§7Завдає §c{0}/{1}/{2} справжньої шкоди §7на
+{0}⸎ Soulflow into {1} Overflow	§3{0}⸎ потоку душ §7у §3{1} надлишкової
+Forge Timers by {0}s.	§7час §6кузні §7на §a{0}с§7.
+Gain {0} Mining Speed when mining	§7Отримуєш §6{0} швидкості копання§7 під час видобутку
+faster, healing you for {0} of your	§7швидше, відновлюючи тобі §c{0} §7твого
+multiply it by x0.{0}.	§7множить її на §cx0.{0}§7.
+Increases  Mining Speed with part	§7Додає §6 швидкості копання§7, якщо деталь
+every {0}❄ Cold you have.	§7кожен §b{0}❄ холоду§7, що в тебе є.
+{0} Mining Speed. Stops after {1}s	§6{0} швидкості копання§7. Зникає через §a{1}с
+of not mining and caps at {0} blocks.	§7без копання, максимум §a{0} §7блоків.
+Grants {0} Gemstone Powder, and	§7Дає §d{0} самоцвітного пилу§7 і
+{0} Mining Speed when mining	§6{0} швидкості копання§7 під час видобутку
+Mithril-Infused Fuel Tank	§aМітрилований паливний бак
+Spicy Goblin Omelette Module	§aМодуль «Гострий гоблінський омлет»
+Earn {0} Powder from all sources.	§7Отримуєш §9{0} пилу §7з усіх джерел.
+grants {0} Foraging Fortune for	§7дає §6{0} фортуни лісорубства §7за
+Gemstone you mine gives {0}x drops	§dсамоцвіт§7, який ти здобудеш, дає §a{0}x §7здобичі
+Gain more exp orbs for breaking end	§7Отримуєш більше сфер досвіду за ендерняк
+stone and gain a {0} chance to	§7і маєш §a{0} §7шансу,
+get an extra block dropped	§7що випаде додатковий блок
+Damage and  Intelligence and	§cшкоди §7і §b інтелекту §7та
+Cold Breeze	§6Холодний бриз
+Winter Sea Creatures.	§fзимових морських істот§7.
+the Dwarven Mines.	§7у §2Гномських шахтах§7.
+Gain a {0} chance to materialize	§7Маєш §a{0}§7 шансу створити
+Grants {0} Foraging Fortune for	§7Дає §6{0} фортуни лісорубства §7на
+Gain {0}  Mining Fortune while in	§7Отримуєш §a{0} §6 фортуни копання§7, коли ти в
+Gain {0}  Pristine for every Frozen	§7Отримуєш §a{0} §5 бездоганності §7за кожен §bзаморожений
+Let your pets gain Pet Exp without	§7Твої улюбленці отримують §aдосвід§7, навіть
+them being actively deployed!	§7не будучи викликаними!
+Grants {0} Fishing Speed for {1}s	§7Дає §b{0} швидкості риболовлі §7на §a{1}с
+Grants {0} Treasure Chance for	§7Дає §6{0} шансу скарбу §7на
+Grants {0} Mining Speed when	§7Дає §6{0} швидкості копання§7, коли
+Grants {0} ᠅ Mithril Powder from	§7Дає §2{0} ᠅ мітрилового пилу §7з
+One With The Spider	§6Єдиний з павуком
+Find treasures in the Mines of	§fЗнайди скарби в Шахтах
+players	§fгравців
+minions	§fміньйонів
+Killing mobs on Mining Islands reduces your	§7Вбивство мобів на §6шахтарських островах §7скорочує
+(+{0}s per Perfect Gemstone)	§8(+{0}с за кожен ідеальний самоцвіт)
+attracted to the Honeycomb!	§7приваблене до §6стільника§7!
+every unique visitor you've served	§7кожного унікального обслуженого відвідувача
+in The Garden.	§7у §aСаду§7.
+Grants {0} Mining Spread towards	§7Дає §e{0} поширення копання §7для
+{0} Tracking	§5 §d{0} вистежування
+Amber-Polished Drill Engine	§aДвигун бура з бурштиновим поліруванням
+Blue Cheese Goblin Omelette Part	§aДеталь «Гоблінський омлет із блакитним сиром»
+- Glacite Walker Lv24 ({0} Mana)	§8- §cКрижанітовий ходак §7Рів.24 §8(§3{0} мани§8)
+Powder {0} {1} {2}/{3} {4} {5} ({6},{7})	§7Пил {0} {1} {2}§8/{3} {4} {5} (§e{6},{7}§8)
+While in the Crystal Hollows, killing	§7У §5Кришталевих печерах §7вбивство
+mobs reduces your  Heat by {0}.	§7мобів зменшує твій §c жар §7на §c{0}§7.
+{0} Small Sack of Sacks Slots	§7{0} §7слотів §aМалого мішка мішків
+{0} Mining Experience	§3{0} §7досвіду копання
+Rare minerals found from mining that	§7Рідкісні мінерали з копання, що
+enhance your items.	§7покращують твої предмети.
+Upgrade your Lustrous Divan's Drill	§7Покращуй свій §bСяйливий бур Дівана
+with a variety of bells and whistles,	§7усілякими примочками —
+all in one place!	§7все в одному місці!
+Amber Power Scroll	§5    §6Бурштиновий сувій сили
+Apply Gemstones to improve your	§7Вставляй §dсамоцвіти§7, щоб покращити
+item's stats.	§7характеристики предмета.
+a DIVINE Mining Tool.	§b§lБОЖЕСТВЕННОМУ §6шахтарському інструменту§7.
+to a DIVINE Mining Tool.	§b§lБОЖЕСТВЕННОМУ §6шахтарському інструменту§7.
+DIVINE Mining Tool.	§b§lБОЖЕСТВЕННОМУ §6шахтарському інструменту§7.
+Put a bunch of Amber together and	§8Склади купу бурштину разом —
+it'll make more Amber - Throin the	§8і вийде ще більше бурштину. — Тройн
+Forger.	§8Коваль.
+Find Goblins from mining {0} more	§7Знаходиш §6гоблінів §7під час копання на §a{0}
+Magnetic Bonus	§9Магнітний бонус
+It takes a few hours of forging to	§8Щоб очистити мітрил, потрібно
+purify Mithril - the impurities extract	§8кілька годин кування — домішки виходять
+themselves while the Mithril coalesces.	§8самі, поки мітрил ущільнюється.
+Mithraic Bonus	§9Мітриловий бонус
+Grants {0} Mining Fortune towards	§7Дає §6{0} фортуни копання §7для
+Mithril and Titanium.	§aмітрилу §7і §aтитану§7.
+The lowest gemstone in the food	§8Найнижчий самоцвіт у харчовому
+chain.	§8ланцюгу.
+Earn {0} ᠅ Mithril Powder and	§7Отримуєш §2{0} ᠅ мітрилового пилу §7і
+near  Fallen Stars.	§7поблизу §5 впалих зірок§7.
+Pickaxe Abilities apply to all of your	§8Здібності кайла діють на всі твої
+Pickaxes. You can select a Pickaxe	§8кайла. Вибрати здібність кайла можна
+Ability from your Heart of the	§8у своєму Серці
+Mountain.	§8гори.
+Upgrade your Pickaxe Abilities by	§8Покращуй здібності кайла,
+unlocking Core of the Mountain in	§8відкривши §cЯдро гори §8у
+Selected Drop	§7Вибрана здобич
+Boosts the chance to find treasure	§7Підвищує шанс знайти скрині
+chests while mining in the Crystal	§7зі скарбами під час копання в §5Кришталевих
+Hollows by {0} and reduces the	§5печерах §7на §a{0} §7і зменшує
+amount of locks on the chests by {0}.	§7кількість замків на скринях на §a{0}§7.
+Grants {0} Breaking Power and a	§7Дає §2{0} сили руйнування§7 і
+stack of {0} Mining Fortune (caps	§7заряд §6{0} фортуни копання §8(макс.
+at {0}) per block broken for {1}s.	§8{0}) §7за кожен зламаний блок на §a{1}с§7.
+Glacite Mineshaft when mining in the	§bКрижанітову шахту §7під час копання в
+Glacite Tunnels by {0}.	§bКрижанітових тунелях §7на §a{0}§7.
+Increases the effectiveness of	§7Підвищує ефективність
+every Gemstone in your drill's	§6кожного самоцвіту §7у слотах
+Gemstone Slots by {0} for {1}s.	§7самоцвітів бура на §a{0} §7протягом §a{1}с§7.
+Glacite Mineshaft containing a	§bКрижанітову шахту§7, у якій є
+Gemstone Crystal by {0}.	§dсамоцвітний кристал§7, на §a{0}§7.
+Requires Gifts from the Departed	§cПотрібні «Дари від загиблих»
+Gain a {0} chance to get {1} item	§7Маєш §a{0} §7шансу отримати §a{1} §7предмет
+when looting a Frozen Corpse.	§7з §bзамороженого трупа§7.
+Requires Mining Master	§cПотрібен «Майстер копання»
+Gain a {0} chance to spawn {1}	§7Маєш §a{0} §7шансу створити §a{1}
+Frozen Corpse when entering a	§bзаморожений труп§7, коли входиш у
+Glacite Mineshaft you summoned.	§bКрижанітову шахту§7, викликану тобою.
+Garden Bonus	§aБонус Саду
+found and killed in the Spider's Den.	§7знайдених і вбитих тобою у §cПавуковому лігві§7.
+found and killed in The End.	§7знайдених і вбитих тобою у §dКраю§7.
+found and killed in the Crimson Isle.	§7знайдених і вбитих тобою на §cБагряному острові§7.
+found and killed in the Deep Caverns.	§7знайдених і вбитих тобою у §bГлибоких печерах§7.
+found and killed in the Dwarven Mines.	§7знайдених і вбитих тобою у §2Гномських шахтах§7.
+found and killed in the Crystal	§7знайдених і вбитих тобою у §5Кришталевих
+found and killed in The Park.	§7знайдених і вбитих тобою у §3Парку§7.
+found and killed in the Moonglade	§7знайдених і вбитих тобою на §2Місячногаєвому
+Marsh.	§2болоті§7.
+found and killed in the Torrhus	§7знайдених і вбитих тобою у §6каньйоні
+found and killed in the Critter Safari.	§7знайдених і вбитих тобою на §2Сафарі звірят§7.
+found and killed during the Spooky	§7знайдених і вбитих тобою під час §6Моторошного
+Festival.	§6фестивалю§7.
+found and killed in The Catacombs.	§7знайдених і вбитих тобою у §cКатакомбах§7.
+HOTM: None	§7СГ: §8Немає
+HOTM: mining	§7СГ: §amining
+Selecting this loadout applies a {0}	§cВибір цього комплекту накладає {0}
+cooldown to swapping HOTM slots!	§cперезарядку на зміну слотів СГ!
+For every {0}♨ Heat, you are {1}	§7За кожен §c{0}♨ жару§7 маєш на §a{1}
+more likely to find Worms.	§7більше шансів знайти §6черв'яків§7.
+Mining Fortune.	§6фортуни копання§7.
+Mine a Living Metal Snake in the	§7Видобудь Змію з живого металу в
+Find {0} fairy souls.	§7Знайди {0} душ фей.
+{0} hours on Dwarven Mines	§b{0} год §7у Гномських шахтах
+{0} hours on Mineshaft	§b{0} год §7у шахті
+{0} hours on Gold Mine	§b{0} год §7у Золотій шахті
+This skin can only be applied to Rock	§7Цей скін можна застосувати лише до §aкам'яних
+This skin can only be applied to Wolf	§7Цей скін можна застосувати лише до §aвовчих
+Golem pets.	§7улюбленців-§aголемів§7.
+Goblin pets.	§7улюбленців-§aгоблінів§7.
+View your Mining Collections!	§7Переглянь свої §aколекції копання§7!
+Stats that influence what you can	§7Характеристики, що впливають на те, що ти можеш
+break, how quickly you can break it,	§7зламати, як швидко це зламаєш
+and how many drops you receive	§7і скільки здобичі отримаєш
+when mining.	§7під час копання.
+Glacite Powder.	§bкрижанітового пилу§7.
+Gain a {0}→{1} chance to gain an	§7Отримуєш {0}→{1} шансу отримати
+additional Chisel charge upon	§7додатковий §eзаряд §7долота під час
+starting the Fossil Excavator.	§7запуску §6розкопувача скам'янілостей§7.
+Your Resistance Attributes are {0}	§7Робить кожен твій атрибут «Стійкість» на {0}
+Pickaxe Ability by {0}.	§eздібності кайла §7на {0}.
+Makes a huge explosion in the	§7Влаштовує величезний вибух у
+Crystal Hollows and Glacite	§5Кришталевих печерах §7і §bКрижанітових
+Mineshafts, breaking nearby blocks	§bшахтах§7, ламаючи блоки поблизу
+and dropping {0} of the items.	§7і скидаючи {0} предметів.
+Reach out to the King and open the	§7Звернися до Короля й відкрий
+Commissions menu.	§7меню доручень.
+A soggy journal that you retrieved	§7Розмоклий щоденник, виловлений
+from the Great Glacite Lake.	§7з §bВеликого крижанітового озера§7.
+Can be used to open backpacks with	§7Відмикає рюкзаки з
+a Tungsten lock held by Frozen	§7вольфрамовим замком, які тримають §bзамерзлі
+Corpses in the Glacite Mineshafts.	§bтрупи §7в §bкрижанітових шахтах§7.
+an Umber lock held by Frozen	§7умбровим замком, які тримають §bзамерзлі
+Automatically delete specific items on	§7Автоматично знищує вибрані предмети, щойно
+pickup.	§7їх підібрано.
+{0} Pickaxe Ability Level	{0} §cрівень здібності кайла
+{0} Forge Slot	{0} §aслот кузні
+{0} Commission Slot	{0} §aслот доручень
+- {0} Mithril Powder	§8- {0} §2мітрилового пилу
+- {0} Gemstone Powder	§8- {0} §dсамоцвітного пилу
+- {0} Glacite Powder	§8- {0} §bкрижанітового пилу
++Mining Helix Emblem ᛝ	§8+§aГірнича емблема-спіраль §7§lᛝ
++Golden Mining Helix Emblem ᛝ	§8+§aЗолота гірнича емблема-спіраль §6§lᛝ
+Your first daily commission on each	§7Твоє перше за день доручення на кожному
+Mining Island grants {0} Powder,	§6шахтарському острові §7дає §9{0} пилу§7,
+multiplied by your HOTM level.	§7помножені на твій рівень §5СГ§7.
+Dwarven Mines: {0} Mithril Powder	§2Гномські шахти§7: {0} §2мітрилового пилу
+Crystal Hollows: {0} Gemstone Powder	§5Кришталеві печери§7: {0} §dсамоцвітного пилу
+Glacite Tunnels: {0} Glacite Powder	§bКрижанітові тунелі§7: {0} §bкрижанітового пилу
+{0} Base Mithril Powder when mining	{0} §2базового мітрилового пилу §7під час копання
+Mithril	§2мітрилу
+{0} Base Gemstone Powder when	{0} §dбазового самоцвітного пилу §7під час
+mining Gemstones	§7копання §dсамоцвітів
+{0} Base Glacite Powder when mining	{0} §bбазового крижанітового пилу §7під час копання
+Glacite	§bкрижаніту
+{0} chance for Glacite Mineshafts	{0} §7шансу, що §bкрижанітові шахти
+to spawn.	§7з'являться.
+The first ore you mine each day	§7Перша руда, яку ти видобуваєш щодня,
+grants {0} Powder, multiplied by	§7дає §9{0} пилу§7, помножені на
+your HOTM level.	§7твій рівень §5СГ§7.
+Mithril: {0} Mithril Powder	§2Мітрил§7: {0} §2мітрилового пилу
+Gemstone: {0} Gemstone Powder	§dСамоцвіт§7: {0} §dсамоцвітного пилу
+Glacite: {0} Glacite Powder	§bКрижаніт§7: {0} §bкрижанітового пилу
+Access to the Crystal Hollows	§dДоступ до §5Кришталевих печер
+random buff while on any Mining	§7випадковий баф на будь-якому §6шахтарському
+■ Gain {0} more Powder while mining.	§8 ■ §7Отримуєш на {0} більше пилу під час копання.
+■ {0} Pickaxe Ability cooldowns.	§8 ■ {0} §7до перезарядки здібностей кайла.
+■ {0}x chance to find Golden and	§8 ■ §7У {0}x вищий шанс знайти золотих і
+Diamond Goblins.	§7діамантових гоблінів.
+■ Gain {0}x Titanium drops.	§8 ■ §7Отримуєш у {0}x більше §9титану§7.
+You don't have enough Gemstone	§cУ тебе замало самоцвітного
+Grants the following buffs for the	§7Дає такі бафи на
+first {0} Gemstones you mine each	§7перші {0} §dсамоцвітів§7, які видобуваєш
+day.	§7щодня.
+■ {0}x Gemstone Powder	§8■ §d{0}x самоцвітного пилу
+■ {0} Gemstone Fortune	§8■ §6{0} фортуни самоцвітів
+■ {0} Mining Speed	§8■ §6{0} швидкості копання
+Increases the chance for you to	§7Збільшує твій шанс
+trigger rare occurrences in the	§7викликати рідкісні події в
+Dwarven Mines by {0}.	§2Гномських шахтах §7на {0}.
+• Golden Goblins	§7 • §6Золоті гобліни
+• Powder Ghasts	§7 • §6Пилові гасти
+■ Golden Goblins	§8 ■ §6Золоті гобліни
+■ Powder Ghasts	§8 ■ §6Пилові гасти
+■ Glacite Mineshafts	§8 ■ §bКрижанітові шахти
+Decreases the time it takes to forge	§7Скорочує час кування
+Access to the Forge	§6Доступ до Кузні
+When Mining Ores or Dwarven Metals,	§7Коли копаєш §6руди §7чи §8гномські метали§7,
+a particle target appears on the	§7на блоці з'являється ціль із частинок,
+block that increases your  Mining	§7яка збільшує твою §6 швидкість
+Speed by {0} when aiming at it.	§6копання §7на {0}, коли цілишся в неї.
+When mining Mithril Ore, you have a	§7Коли копаєш §2мітрилову руду§7, маєш
+{0} chance to convert the block	{0} §7шансу перетворити блок
+into Titanium Ore.	§7на §fтитанову руду§7.
+Throw your pickaxe to create an	§7Кинь кайло, щоб влаштувати
+explosion mining all ores in a {0} block	§7вибух, що видобуває всі руди в радіусі {0}
+radius.	§7блоків.
+Mithril Powder: {0}	§7Мітриловий пил: {0}
+Gemstone Powder: {0}	§7Самоцвітний пил: {0}
+Glacite Powder: {0}	§7Крижанітовий пил: {0}
+Obtain Mithril Powder by mining and	§7Отримуй §2мітриловий пил§7, копаючи й
+taking part in events in the Dwarven	§7беручи участь у подіях у §2Гномських
+Obtain Gemstone Powder by mining	§7Отримуй §dсамоцвітний пил§7, копаючи
+Gemstones and opening Treasure	§dсамоцвіти §7й відкриваючи §6скрині
+Chests in the Crystal Hollows.	§6скарбів §7у §5Кришталевих печерах§7.
+Obtain Glacite Powder by mining	§7Отримуй §bкрижанітовий пил§7, копаючи
+Glacite and looting Frozen Corpses	§bкрижаніт §7і обшукуючи §bзамерзлі трупи
+in the Glacite Tunnels.	§7у §bКрижанітових тунелях§7.
+Increase your chance to gain extra	§8Збільшуй шанс отримати додатковий
+Powder by unlocking perks, equipping	§8пил: відкривай перки, бери
+the Mithril Golem Pet, and more!	§8улюбленця §2Мітриловий голем §8тощо!
+Crystals are used to forge Gems	§8Кристали потрібні, щоб кувати з самоцвітів
+into Perfect Gems. They can be	§dідеальні §8самоцвіти. Їх можна
+found hidden within the Crystal	§8знайти схованими в §5Кришталевих
+Find and place the full set of {0}	§8Знайди й постав повний набір із §5{0}
+Crystals in the Crystal Nucleus to	§8кристалів у §5Кристалічне ядро§8, щоб
+unlock rare loot chests!	§8відкрити §6рідкісні скрині зі здобиччю§8!
+Your Crystal Nucleus	§dТвоє §5Кристалічне ядро
+Your Crystal Nucleus RNG Meter fills	§7Твій §dлічильник удачі Кристалічного ядра §7наповнюється
+with {0} Nucleus XP every time you	§7на {0} §9досвіду ядра §7щоразу, коли ти
+complete the Crystal Nucleus!	§7проходиш §dКристалічне ядро§7!
+Your selected RNG Drop will be	§7Вибрана §dвипадкова здобич §7гарантовано
+guaranteed to appear in a Crystal	§7з'явиться в наборі
+Nucleus Bundle once your RNG Meter	§7Кристалічного ядра, щойно лічильник удачі
+is full!	§7заповниться!
+Divan's Alloy	§6Сплав Дівана
+your Heart of the Mountain, locking	§7твого §5Серця Гори§7, блокуючи
+You will keep any Tiers and Core of	§7Ти §aзбережеш §7усі рівні й §cЯдро
+the Mountain that you have unlocked.	§cГори§7, які вже відкрито.
+Gain {0} more Powder from any	§7Отримуєш на {0} більше пилу з будь-якого
+source.	§7джерела.
+Increases  Strength,  Crit	§7Збільшує §c силу§7, §9 шанс
+Chance,  Crit Damage,  Defense,	§9криту§7, §9 шкоду криту§7, §a захист§7,
+Grants {0} drop when completing the	§7Дає {0} здобич за проходження
+Crystal Nucleus.	§5Кристалічного ядра§7.
+Suspicious Scrap when mining in a	§9підозрілий уламок §7під час копання в
+Glacite Mineshaft by {0}.	§bкрижанітовій шахті §7на {0}.
+in the Glacite Mineshafts.	§7у §bкрижанітових шахтах§7.
+Every time you enter a Glacite	§7Щоразу, коли входиш у §bкрижанітову
+Mineshaft, you receive a random buff.	§bшахту§7, отримуєш випадковий баф.
+■ Reduce Pickaxe Ability cooldowns by {0}.	§8 ■ §7Перезарядка здібностей кайла скорочується на {0}.
++Diamond Mining Helix Emblem ᛝ	§8+§aДіамантова гірнича емблема-спіраль §b§lᛝ
+Vanguard Corpse by {0}.	§fтруп авангардиста §7на {0}.
+Grants {0} Mining Fortune while in a	§7Дає §6{0} фортуни копання§7, коли ти в
+Grants {0} Mining Speed while in a	§7Дає §6{0} швидкості копання§7, коли ти в
+Instantly sell all Cobblestone	§7Миттєво продає всі товари категорії «Бруківка»
+Instantly sell all Crystal Hollows	§7Миттєво продає всі товари категорії «Кришталеві печери»
+Instantly sell all Glacite Tunnels	§7Миттєво продає всі товари категорії «Крижанітові тунелі»
+Instantly sell all Fossils derivatives	§7Миттєво продає всі скам'янілості та похідні
+Instantly sell all Dwarven Mines	§7Миттєво продає всі товари категорії «Гномські шахти»
+Instantly sell all Gemstones	§7Миттєво продає всі товари категорії «Самоцвіти»
+Instantly sell all Backwater Bayou	§7Миттєво продає всі товари категорії «Тиха затока»
+Instantly sell all Moonglade Marsh	§7Миттєво продає всі товари категорії «Місячногаєве болото»
+Instantly sell all Torrhus Canyon	§7Миттєво продає всі товари категорії «Каньйон Торрус»
+Instantly sell all Lotus Atoll	§7Миттєво продає всі товари категорії «Лотосовий атол»
+Instantly sell all Chum Fishing	§7Миттєво продає всі товари категорії «Риболовля на прикормку»
+Instantly sell all Water Orbs	§7Миттєво продає всі товари категорії «Водяні сфери»
+Instantly sell all Magmafish	§7Миттєво продає всі товари категорії «Магмориби»
+Instantly sell all Mob Drops	§7Миттєво продає всі товари категорії «Здобич мобів»
+Instantly sell all Baits derivatives in	§7Миттєво продає всю наживку та похідні в
+Instantly sell all Crimson Isle	§7Миттєво продає всі товари категорії «Багряний острів»
+Instantly sell all Mutations	§7Миттєво продає всі товари категорії «Мутації»
+Instantly sell all Forge derivatives	§7Миттєво продає всі товари кузні та похідні
+Instantly sell all Revenant Horror	§7Миттєво продає всі товари категорії «Невпокоєний жах»
+Instantly sell all Tarantula	§7Миттєво продає всі товари категорії «Тарантул-праотець»
+Broodfather derivatives in your	§7та похідні з
+inventory.	§7інвентарю.
+Reaper Gem	§6Самоцвіт жнеця
+Sends out a Ding when within {0}	§7Видає §6«дзинь»§7, коли ти в межах {0}
+blocks of an unlooted Frozen Corpse!	§aблоків §7від необшуканого §bзамерзлого трупа§7!
+Earned by reaching Frozen Corpse	§7Отримано за §bвіху замерзлих трупів
+Milestone VII.	§bVII§7.
+Grants {0} Speed while on Mining	§7Дає §f{0} швидкості §7на §6шахтарських
+The holder of this badge is a	§8Власник цього значка —
+certified Safety Advocate!	§8сертифікований поборник безпеки!
+Commissions grant {0} HOTM Exp.	§7Доручення дають §5{0} досвіду СГ§7.
+Automatically compacts various Mining	§7Автоматично ущільнює різні §6шахтарські
+items that are in your Sacks.	§7предмети з твоїх мішків.
+Increases Mithril Powder, Gemstone	§7Збільшує здобуток §2мітрилового§7, §dсамоцвітного
+Powder, and Glacite Powder gain by	§7і §bкрижанітового пилу §7на
+on Public Islands that you can pick	§7на §fпублічних островах§7, які можна
+up. You may even pick up a Stock of	§7підібрати. Можна навіть підібрати §5Акцію
+Stonks!	§5Стонксів§7!
+Gemstone Slots on this item only give	§dСлоти самоцвітів §7цього предмета дають лише
+half the stats!	§7половину характеристик!
+Mining Pet, Albino Skin	§8Шахтарський улюбленець, скін «Альбінос»
+Mining Pet, Dark Skin	§8Шахтарський улюбленець, скін «Темний»
+Gemstone Fuel Tank	§aСамоцвітний паливний бак
+Titanium-Infused Fuel Tank	§aТитанізований паливний бак
+Ruby-Polished Drill Engine	§aРубіново-полірований двигун бура
+Sapphire-Polished Drill Engine	§aСапфірово-полірований двигун бура
+Titanium Drill Engine	§aТитановий двигун бура
+Pesto Goblin Omelette Module	§aМодуль «Гоблінський омлет із песто»
+Sunny Side Goblin Egg Part	§aДеталь «Гоблінська яєчня»
+Grants {0} Mining Fortune, but this Drill	§7Дає §6{0} фортуни копання§7, але цей бур
+consumes quadruple the Fuel.	§7витрачає вчетверо більше §2пального§7.
+When mining End Stone with this	§7Коли копаєш ендерняк цим
+pickaxe, Endermites won't spawn,	§7кайлом, ендерміти не з'являються,
+experience will be dropped!	§7випадає досвід!
+On Mining Islands, mobs hit by this Gauntlet will	§7На §6шахтарських островах §7моби, яких ударить ця рукавиця,
+drop the same Gemstones as your filled	§7скидають ті самі §dсамоцвіти§7, що й у твоїх заповнених
+Gemstone Slots.	§7слотах самоцвітів.
+Treasure Chests while mining.	§eскринь зі скарбами §7під час копання.
+Drill Infusion	§6Насичення бура
+Drills.	§7бурів.
+Bejeweled Eyes	§6Самоцвітні очі
+sources.	§7джерел.
+placed in your Storage Menu to	§7покласти в меню сховища, щоб
+store additional items.	§7зберігати додаткові предмети.
+Used in the Gemstone Grinder to	§7Використовується в §dшліфувальнику самоцвітів§7, щоб
+unlock Gemstone slots for Divan items.	§7відкривати слоти §dсамоцвітів §7у предметах §6Дівана§7.
+Its vibrant green glow perfectly	§8Його яскраве зелене сяйво ідеально
+matches the scales of the Jade	§8пасує до луски Нефритового
+Dragon. A symbol of new beginnings	§8Дракона. Символ нових починань
+and unimaginable power.	§8і неймовірної сили.
+ꨃ Titan Line	§9ꨃ §6Титанова волосінь
+Grants a {0} chance to get {1}x XP	§7Дає {0} шансу отримати {1}x §aсфер
+Orbs from killing mobs and mining.	§aдосвіду §7за вбивство мобів і копання.
+Put this item in the Drill Engine slot	§7Встав цей предмет у слот §6двигуна бура
+of a Drill at a Drill Mechanic!	§7в §2механіка бурів§7!
+Put this item in the Upgrade Module	§7Встав цей предмет у слот §6модуля покращення
+slot of a Drill at a Drill Mechanic!	§7бура в §2механіка бурів§7!
+Put this item in the Fuel Tank slot of	§7Встав цей предмет у слот §6паливного бака
+a Drill at a Drill Mechanic!	§7бура в §2механіка бурів§7!
+Adds {0} Level to all of your	§7Додає {0} рівень до всіх відкритих
+unlocked Heart of the Mountain perks.	§7перків §5Серця Гори§7.
+Mining Mount, Seafoam Skin	§8Шахтарський скакун, скін «Морська піна»
+Mining Mount, Enchanted Skin	§8Шахтарський скакун, скін «Зачарований»
+Combat Pet, Dark Skin	§8Бойовий улюбленець, скін «Темний»
+Mithril Drill Engine	§aМітриловий двигун бура
+Goblin Omelette Module	§aМодуль «Гоблінський омлет»
+Grants {0} Mithril Powder.	§7Дає §2{0} мітрилового пилу§7.
+This gives {0}x stats while on 	§7Дає {0}x характеристик на 
+Mining Pet, Radiant Skin	§8Шахтарський улюбленець, скін «Сяйний»
+Mining Pet, Fossilized Skin	§8Шахтарський улюбленець, скін «Скам'янілий»
+Every {0} pet levels, you gain {1}	§7Кожні {0} рівні улюбленця дають §6{1}
+Mining Speed and {0} Mining Fortune.	§6швидкості копання §7і §6{0} фортуни копання§7.
+The very first pickaxe model!	§8Найперша модель кайла!
+Skin stays until changed again.	§8Скін лишається, доки його не змінять.
+mining Titanium Ore.	§7копання §fтитанової руди§7.
+mining Amber.	§7копання §6бурштину§7.
+mining Jade.	§7копання §aнефриту§7.
+mining Amethyst.	§7копання §5аметисту§7.
+Loyal companions to the dwarves	§7Вірні супутники гномів
+since the beginning, wisps were once	§7від самого початку, Віспи колись
+famously used to light the way down	§7славилися тим, що освітлювали шлях
+in the darkest depths. This one	§7у найтемніших глибинах. Цей, схоже,
+seems to have been stuck in a	§7довго-довго просидів у
+broken lantern for a long, long time.	§7розбитому ліхтарі.
+Precursor Drones may possess up	§8Дрони Предтеч можуть мати до
+to {0} perks at a time, this one included.	§8{0} перків одночасно, включно з цим.
+Obtained from the Fruit Digging game	§7Отримано у грі §6Копання фруктів
+Rewards expire after {0} SkyBlock	§7Нагороди згорають через {0} §7років
+years!	§7SkyBlock!
+Deep Caverns Resident	§bМешканець Глибоких печер
+Dwarven Mines Resident	§2Мешканець Гномських шахт
+Every {0} Yogs killed grants the	§7Кожні §9{0} убитих Йогів §7дають
+wearer {0} Mining Speed. (Max {1}).	§7власнику §6{0} швидкості копання§7. §8(Макс. {1}).
+Earn {0} ᠅ Mithril Powder from	§7Отримуєш §2{0} ᠅ мітрилового пилу §7з
+Mining Events in the Dwarven Mines.	§bгірничих подій §7у §2Гномських шахтах§7.
+On teleport: Your next melee hit	§7Під час телепортації: твій наступний удар у ближньому бою
+within {0}s deals {1} more damage.	§7протягом §a{0}с §7завдає на {1} більше шкоди.
+mining Sapphire.	§7копання §bсапфіру§7.
+Mining Wisdom increases how much	§7Мудрість копання збільшує, скільки
+Mining Skill XP that you gain.	§7досвіду навички копання ти отримуєш.
+Mining Spread is the chance to	§7Поширення копання — це шанс
+automatically mine adjacent blocks	§7автоматично видобути сусідні блоки
+when mining Blocks, Ores, and	§7під час копання блоків, руд і
+Gemstone Spread is the chance to	§7Поширення самоцвітів — це шанс
+when mining Gemstones.	§7під час копання самоцвітів.
+Pristine is the chance to increase	§7Бездоганність — це шанс підвищити
+the quality of a Gemstone when it's	§7якість самоцвіту, коли він
+dropped.	§7випадає.
+Mining Fortune is the chance to get	§7Фортуна копання — це шанс отримати
+multiple drops from Blocks, Ores,	§7кілька одиниць здобичі з блоків, руд,
+Dwarven Metals, and Gemstones.	§7гномських металів і самоцвітів.
+Ore Fortune is the chance to get	§7Фортуна руд — це шанс отримати
+multiple drops from Ores. This	§7кілька одиниць здобичі з §6руд§7. Цей
+chance is added on top of your 	§7шанс додається до твоєї §6
+Block Fortune is the chance to get	§7Фортуна блоків — це шанс отримати
+multiple drops from Blocks. This	§7кілька одиниць здобичі з §9блоків§7. Цей
+Dwarven Metal Fortune is the chance	§7Фортуна гномських металів — це шанс
+to get multiple drops from Dwarven	§7отримати кілька одиниць здобичі з §8гномських
+Metals. This chance is added on top	§8металів§7. Цей шанс додається до
+of your  Mining Fortune.	§7твоєї §6 фортуни копання§7.
+Gemstone Fortune is the chance to	§7Фортуна самоцвітів — це шанс
+get multiple drops from Gemstones.	§7отримати кілька одиниць здобичі з §dсамоцвітів§7.
+- {0} Mining Fortune	§8- §6{0} фортуни копання
+Increases your mining speed by {0}.	§7Збільшує швидкість копання на {0}.
+Reach the obsidian sanctuary in	§7Дійди до обсидіанового святилища в
+the Deep Caverns.	§7Глибоких печерах.
+Wear the Guardian Chestplate.	§7Вдягни Нагрудник вартового.
+Forge a perfect Gemstone.	§7Викуй ідеальний самоцвіт.
+Craft a Titanic experience	§7Скрафти титанічну пляшку
+bottle.	§7досвіду.
+Obtain Seraphine's old face in	§7Отримай старе обличчя Серафіни в
+Feed Don Expresso some Tasty	§7Нагодуй Дона Експресо смачним
+Mithril.	§7мітрилом.
+Get {0} points during the Goblin	§7Набери {0} §7очок під час
+Raid event.	§7Гоблінського набігу.
+Place all {0} Gemstones into the	§7Встав усі {0} §7самоцвітів у
+Gemstone Gauntlet.	§7Самоцвітну рукавицю.
+Discover new ores and minerals and	§7Відкривай нові руди й мінерали та
+level up your Heart of the Mountain	§7прокачуй Серце Гори,
+whilst completing commissions from the	§7виконуючи доручення від
+Dwarven King himself.	§7самого Короля гномів.
+A vast series of caves and random	§7Величезна мережа печер і випадкових
+structures with tougher Stone and	§7споруд із міцнішим каменем і
+special gems!	§7особливими самоцвітами!
+Runs the Dwarven Tavern. Sells	§7Тримає §2Гномську таверну§7. Продає
+mining-related consumables.	§7витратні матеріали для копання.
+Sells Tier XII Mining Minions.	§7Продає §6шахтарських міньйонів §7XII рівня.
+Foreman of the Forge.	§7Майстер Кузні.
+Access Commissions remotely.	§7Дистанційний доступ до доручень.
+ Heat Resistance	§c Стійкість до жару
+If you ever lose your Safari Belt,	§7Якщо колись загубиш §fпояс сафарі§7,
+you can buy a new one from Rusty	§7можеш купити новий у §6Расті
+over at the Gold Mine.	§7в §6Золотій шахті§7.
+Successful hunts in the Icy Biome will	§7Вдале полювання в §9Крижаному біомі §7дає
+grant  Cold Resistance to your	§b стійкість до холоду §7твоєму
+Safari Belt.	§fпоясу сафарі§7.
+Crystal Hollows - Entrance	Кришталеві печери — вхід
+Deep Caverns - Spawn	Глибокі печери — точка появи
+Dwarven Mines - Spawn	Гномські шахти — точка появи
+Gemstone Chamber	Самоцвітна зала
+Goblin Slayer	Вбивця гоблінів
+Gold Mine - Spawn	Золота шахта — точка появи
+Mineshaft	Шахта
+Mining Exp Boost	Підсилення досвіду копання
+Mining Stats	Шахтарські характеристики
+Complete the Crystal Nucleus twice	§7Пройди §5Кристалічне ядро §7двічі
+within {0} minutes.	§7за §a{0} хв§7.
+Kill {0} Ghosts in the Dwarven Mines in	§7Убий §c{0} привидів§7 у §2Гномських шахтах §7менш
+under {0} minutes. ✔	§7ніж за §a{0} хв§7.§a ✔
+under {0} minutes.	§7ніж за §a{0} хв§7.
+View the various weather conditions	§7Переглянь, яка §bпогода §7буває
+that can affect the Dwarven Mines.	§7у §2Гномських шахтах§7.
+that can affect the Crystal Hollows.	§7у §5Кришталевих печерах§7.
+that can affect the Glacite Tunnels.	§7у §bКрижанітових тунелях§7.
+that can affect the Spider's Den.	§7у §cПавучому лігві§7.
+that can affect The End.	§7у §dКраю§7.
+that can affect the Crimson Isle.	§7на §cБагряному острові§7.
+that can affect the Moonglade Marsh.	§7на §2Місячногаєвому болоті§7.
+that can affect the Backwater Bayou.	§7у §2Тихій затоці§7.
+that can affect the Lotus Atoll.	§7на §3Лотосовому атолі§7.
+that can affect the Garden.	§7у §aСаду§7.
+that can affect Jerry's Workshop.	§7у §cМайстерні Джеррі§7.
+All players on Jerry's Workshop	§7Усі гравці в §cМайстерні Джеррі
+All players on the Garden receive	§7Усі гравці в §aСаду §7отримують
+All players on the Lotus Atoll	§7Усі гравці на §3Лотосовому атолі
+All players on the Backwater Bayou	§7Усі гравці в §2Тихій затоці
+All players on the Moonglade Marsh	§7Усі гравці на §2Місячногаєвому болоті
+All players on the Crimson Isle	§7Усі гравці на §cБагряному острові
+All players on The End receive the	§7Усі гравці в §dКраю §7отримують
+All players in the Crystal Hollows	§7Усі гравці в §5Кришталевих печерах
+All players in the Dwarven Mines	§7Усі гравці в §2Гномських шахтах
+All players on the Spider's Den	§7Усі гравці в §cПавучому лігві
+All players on the Glacite Tunnels	§7Усі гравці в §bКрижанітових тунелях
+receive the following stats during a	§7отримують такі стати під час
+receive the following stats during	§7отримують такі стати під час
+the following stats during Rain:	§7такі стати під час §bдощу§7:
+the following stats during a Blooming:	§7такі стати під час §dцвітіння§7:
+following stats during Wispfall:	§7такі стати під час вогникопаду:
+following stats during a Voidstorm:	§7такі стати під час §5бурі порожнечі§7:
+• Gain {0} more Gemstone Powder	§8• §7Отримуєш на §a{0} §7більше §dсамоцвітного пилу
+• Gain {0} more Mithril Powder	§8• §7Отримуєш на §a{0} §7більше §2мітрилового пилу
+• Gain {0} more Glacite Powder.	§8• §7Отримуєш на §a{0} §7більше §bкрижанітового пилу§7.
+({0}/{1}) Mining	({0}/{1}) Копання
+Once worn proudly, now covered in	Колись його носили з гордістю, тепер він
+filth and soot.	укритий брудом і кіптявою.
+New buff: Gain {0} more Powder while mining.	Новий бонус: отримуєш на {0} більше пилу під час копання.
+New buff: {0} Pickaxe Ability cooldowns.	Новий бонус: {0} до перезарядки здібностей кайла.
+New buff: Gain {0}x Titanium drops.	Новий бонус: отримуєш у {0}x більше титану.
+New buff: {0}x chance to find Golden and Diamond Goblins.	Новий бонус: у {0}x вищий шанс знайти золотих і діамантових гоблінів.
+New buff: Gain {0} Mining Speed.	Новий бонус: отримуєш {0} швидкості копання.
+New buff: Gain {0} ⸕ Mining Speed.	Новий бонус: отримуєш {0} ⸕ швидкості копання.
+New buff: Gain {0} Mining Fortune.	Новий бонус: отримуєш {0} фортуни копання.
+New buff: Gain {0} ☘ Mining Fortune.	Новий бонус: отримуєш {0} ☘ фортуни копання.
+Atomized Mithril	Атомізований мітрил
+Dwarven Serendipity	Гномський щасливий збіг
+Greedy Goblin	Жадібний гоблін
+Dwarven Training	Гномське тренування
+Slot {0} Chestplate	Слот {0}: нагрудник
+Miner	Шахтар
+Dirty Reforger	Брудний перековувач
+Commission Master	Майстер доручень
+Divan's Chance	Шанс Дівана
+Mining: {0}	Копання: {0}
+Blocks Mined: {0}	Видобуто блоків: {0}
+Crystal Hollows.	§5Кришталевих печерах§7.
+Crafted using Plasma and Sorrow	§7Крафтиться з §9плазми§7 і §9смутку§7,
+dropped from Ghosts in the 	§7що випадають із §fпривидів§7 у 
+Dwarven Mines.	§2Гномських шахтах§7.
+Place a chestplate here to add it to	Поклади сюди нагрудник, щоб додати його
+Place a pair of leggings here to add	Поклади сюди поножі, щоб додати їх
+Place a helmet here to add it to	Поклади сюди шолом, щоб додати його
+Place a pair of boots here to add	Поклади сюди чоботи, щоб додати їх
+this set.	до цього комплекту.
+it to this set.	до цього комплекту.
+Grants {0} Mining Speed for every	§7Дає {0} §6швидкості видобутку §7за кожні
+{0} blocks mined.	{0} видобутих блоків.
+(Max {0} Mining Speed)	(Максимум {0} швидкості видобутку)
+Purchased from Junker Joel in the	§7Купується в §2Барахольника Джоела§7 в
+Earned by speaking to all {0} Dwarven	§7Отримується за розмову з усіма {0} §6королями
+Kings in the Dwarven Mines.	§6гномів§7 у §2Гномських шахтах§7.
+Purchased from Malik for Wither	§7Купується в §cМаліка§7 за §dесенцію візера
+Purchased from Odawa in the 	§7Купується в §eОдави§7 в 
+Crafted using Refined Minerals found	§7Крафтиться з §9очищених мінералів§7, які
+rarely when mining Ores when Mayor	§7зрідка трапляються під час видобутку §6руд§7, коли діє
+Cole's Mining Fiesta perk is active.	§7перк §6Шахтарська фієста§7 мера §bКоула§7.
+Found in  The Forge at Heart of	§7Трапляється в  §bКузні§7, §5Серце
+the Mountain Tier II.	§5гори, рівень II§7.
+Kill {0} Goblins.	§7Убий {0} §aгоблінів§7.
+Obtain an Amber Crystal in the	§7Отримай §6Бурштиновий кристал §7у
+Obtain level {0} in the Mining Skill.	§7Досягни рівня {0}§7 у навичці §6копання§7.
+Complete {0} Commissions in the	§7Виконай §e{0} доручень§7 у
+Dwarven Mines, Crystal Hollows, or	§2Гномських шахтах§7, §5Кришталевих печерах§7 або
+Glacite Tunnels.	§bКрижанітових тунелях§7.
+{0}/{1} Commissions Completed	Виконано доручень: {0}/{1}
+Kill {0} Endermen.	§7Убий §a{0} ендерменів§7.
+Apply the Dirty reforge to an item.	§7Застосуй до предмета перекування §9Брудний§7.
+Place all {0} crystals in the Nucleus in	Встанови всі {0} кристалів у Ядро в
+the Crystal Hollows.	§dКришталевих печерах§7.
+Gain {0} more HOTM and HOTF XP.	§7Отримуєш на {0} §7більше досвіду §6СГ§7 і §aСЛ§7.
+Applies the Blooming reforge when	§7Накладає перекування §9Квітучий§7, коли
+Applies the Fruitful reforge when	§7Накладає перекування §9Плідний§7, коли
+combined with a Mining Tool.	§7поєднаний із §6інструментом для копання§7.
+be RARE or higher.	§7бувають §9§lРІДКІСНИМИ §7або вище.
+Style: Trunk → Branches ({0} ⧉)	§7Стиль: §fстовбур → гілки §7({0} ⧉)
+Style: Branches ({0} ⧉) → Trunk →	§7Стиль: §fгілки §7({0} ⧉)§f → стовбур →
+Roots	коріння
+Create a gem effect behind your	Створює ефект самоцвітів за твоїми
+arrows!	стрілами!
+Grants {0} Mining Spread on Ores	§7Дає {0} §eпоширення копання §7на §6рудах
+and Blocks.	§7і §9блоках§7.
+Earn {0} more Exp when mining.	§7Отримуєш на {0} §7більше досвіду під час копання.
+permanent Haste {0}.	§7постійний §eПоспіх {0}§7.
+Recipe unlocked from Ruby	§7Рецепт відкривається за: §2Рубіновий
+Shows the way towards the nearest Emissary	Вказує шлях до найближчого §6Посланця
+while in the Dwarven Mines.	у §2Гномських шахтах§7.
+Grants a {0} chance to gain double	Дає {0} шансу отримати подвійний
+experience when mining ores.	досвід за видобуток руди.
+Your Frozen Corpse RNG Meter fills	Лічильник удачі замерзлих трупів
+with varying amounts of XP every	наповнюється різною кількістю досвіду щоразу,
+time you loot a Frozen Corpse while	коли обшукуєш замерзлий труп
+in the Glacite Mineshafts!	у Крижанітових копальнях!
+Lapis Corpse: {0} XP	Лазуритовий труп: {0} досвіду
+Umber/Tungsten Corpse: {0} XP	Умбровий/вольфрамовий труп: {0} досвіду
+Vanguard Corpse: {0} XP	Труп авангарду: {0} досвіду
+guaranteed to appear in a viable	гарантовано з'явиться в придатному
+Frozen Corpse once your RNG Meter	замерзлому трупі, щойно лічильник удачі
+Stored Frozen Corpse XP: {0}	Накопичено досвіду замерзлих трупів: {0}
+Throughout SkyBlock, you are	У SkyBlock деякі події чи дропи
+guaranteed to trigger events or	гарантовано трапляються, якщо
+drops upon completing the same	повторити ту саму дію
+activity a certain number of times -	певну кількість разів —
+this is called pity.	це називається гарантією.
+Lv15 Miner Zombie: Kill {0}	Рів.15 Зомбі-шахтар: убий {0}
+Found in Deep Caverns!	Трапляється в Глибоких печерах!
+multiple ore drops.	кілька одиниць руди.
+multiple logs.	кілька колод.
+(Max {0} Mining Fortune)	(Макс. {0} фортуни копання)
+To Item Transfer ➜ Select Profile	До передачі предметів ➜ Вибір профілю
+Grants {0} Mining Speed per Mining	Дає {0} швидкості копання за кожен
+Skill level unlocked.	відкритий рівень копання.
+Converts your Intelligence into	Перетворює інтелект на
+Mining Speed. {0} Mining Speed for	швидкість копання: {0} швидкості копання
+every {0} Intelligence removed.	за кожні {0} забраного інтелекту.
+Click here to get gems!	Натисни тут, щоб отримати самоцвіти!
+It is said that there is a lost village	Кажуть, глибоко під землею є загублене
+made of Glacite, deep under the	село з крижаніту, під
+Straight from the spider's mouth.	Просто з павучої пащі.
+Applies the Royal reforge when	Накладає перековку «Королівський», якщо
+One of the greatest alloys naturally	Один із найкращих природних сплавів
+found in the Crystal Hollows, named	Кришталевих печер, названий
+after the first Dwarf to find them.	на честь першого гнома, що його знайшов.
+Mining Tools, Weapons	Шахтарські інструменти, зброя
+"The Man called it "true-silver" while	«Люди звали його "справжнім сріблом", а
+the Dwarves, who loved it above all	гноми, що любили його понад усе
+things, had their own, secret name	на світі, мали для нього власну
+for it."	таємну назву.»
+No one knows how and when the	Ніхто не знає, як і коли
+Starfall appeared. All we know is that	з'явився Зорепад. Відомо лише, що
+it was already there when the	він уже був там, коли
+Dwarves discovered the cavern.	гноми знайшли печеру.
+Grants {0} Mining Fortune, but this	Дає {0} фортуни копання, але цей
+Drill consumes quadruple the Fuel.	бур витрачає вчетверо більше §2палива§7.
+Complete Visitor Beth's quest to	Виконай квест відвідувачки §6Бет§7, щоб
+Compacted Crude Gabagool, use to	Спресований сирий габагул; з нього
+Decreases your ♨ Heat or ❄ Cold	Зменшує твій §c♨ жар §7або §b❄ холод
+by {0} for every {1} Fuel used.	на {0} за кожні {1} витраченого палива.
+Fuel when mining.	§2палива §7під час копання.
+This is a Side Product of unlocking	Це побічний результат відкриття
+the Dwarven Mines. You can also	Гномських шахт. Також можна
+go for this by mining sand in the Desert	видобувати пісок у Пустелі
+with an Efficiency {0} Gold Shovel.	золотою лопатою з Ефективністю {0}.
+▶ Dwarven O's Ore Oats	§a▶ §7Гномські рудні пластівці O's
+Edit the Gemstone that is applied in	§7Зміни самоцвіт, вставлений у
+Current Gemstone	§7Поточний самоцвіт
+This slot is locked! Purchasing this	§7Цей слот закритий! Купівля цього
+slot allows you to apply a  Peridot	§7слота дасть змогу вставити §2 перидотовий
+Gemstone to it!	§2самоцвіт§7!
+Apply Gemstones to the item to	§7Вставляй §dсамоцвіти§7 в предмет, щоб
+increase its stats!	§7покращити його стати!
+Mined from the cold depths of the 	§7Видобутий у холодних глибинах 
+Some say that when harnessed	§7Кажуть, якщо правильно §eприборкати
+properly, it can give its owner extra	§eйого§7, він дає власнику додаткову
+ Farming Fortune; others say it	§6 фортуну фермерства§7; інші кажуть, що він
+might give bonus Fossil Essence.	§7може давати бонусну §fесенцію скам'янілостей§7.
+applied.	§7вставлено.
+A slightly better version of Peridot,	§7Трохи краща версія §2перидоту§7,
+but it could still use some work.	§7але над ним ще варто попрацювати.
+A type of Peridot that has clearly	§7Різновид §2перидоту§7, з яким явно
+been treated with care.	§7поводилися дбайливо.
+A near perfect version of Peridot.	§7Майже ідеальна версія §2перидоту§7.
+A perfectly refined Peridot.	§7Ідеально §2огранений перидот§7.
+Apply a  Peridot Gemstone to the	§7Встав §2 перидотовий самоцвіт §7у
+item to increase its stats!	§7предмет, щоб покращити його стати!
+This slot currently has a  Fine	§cУ цьому слоті вже є §9 якісний
+Peridot Gemstone applied! You must	§9перидотовий самоцвіт§c! Спершу
+remove it before applying this	§cвийми його, а тоді вставляй цей
+Gemstone!	§cсамоцвіт!
+Gain {0}☯ Mining Wisdom, {1} 	§7Отримуєш §3{0}☯ мудрості копання§7, §6{1} 
+Mining Fortune, and collect	§6фортуни копання§7 і збираєш
+Gemstones from mining!	§5самоцвіти§7 під час копання!
++Access to the  Gold Mine	§8+§aДоступ до §7 §6Золотої шахти
+Buy a Better Pickaxe	Купи краще кайло
+Forge a Golemheart Lantern	Викуй ліхтар големового серця
+Progress through quests on the 	§7Проходь квести в 
+Golemforge to unlock the rest of the	§6Кузні големів§7, щоб відкрити решту
+Gear up by equipping some armor,	Спорядись: вдягни броню,
+summoning a Pet, and learning about	виклич улюбленця й дізнайся про
+Finish up with the rest of the 	§7Заверши решту справ у 
+Golemforge and prepare to head to	§6Кузні големів §7і готуйся вирушати до
+the  Deep Caverns.	§7 §6Глибоких печер§7.
+increase your Copper Collection.	§7розвивати §6колекцію міді§7.
+increase your Iron Collection.	§7розвивати §6колекцію заліза§7.
+You can find a variety of useful	У цій колекції є багато корисних
+mining items in this collection.	шахтарських предметів.
+A merchant in the  Golemforge	§7Торговець у селі  §6Кузні големів
+village sells one.	продає таке.
+Used to harvest Golemhearts if	§7Ним можна добувати §aголемові серця§7,
+handled carefully. The recipe to	якщо діяти обережно. Рецепт
+make one is found in Copper Ingot	§7відкривається в §6мідних злитках§7:
+make one is found in Gold Ingot	§7відкривається в §6золотих злитках§7:
+You can find the  Golemheart Mine	§7 §6Шахта големових сердець §7розташована
+at the back of the village.	у глибині села.
+Visit Golemsmith Gertrude in the	§7Завітай до §eГолемарки Гертруди §7в
+village to learn how.	село — вона підкаже, як це зробити.
++Access to the  Iron Mine	§8+§aДоступ до §7 §fЗалізної шахти
++Access to the  Deep Caverns	§8+§aДоступ до §7 §6Глибоких печер
+generating and slaying Copper	розводити й убивати мідних
+Golems!	големів!
+Rusty watches over the neatness of	Расті стежить за чистотою
+the  Golemforge, but really he	§7 §6Кузні големів§7, але насправді він
+watches over the whole of SkyBlock.	§7пильнує весь §aSkyBlock§7.
+Can be spent in the  Golemforge.	§7Можна витратити в  §6Кузні големів§7.
+Copper, Iron, and Gold Ore.	§6мідної§7, §6залізної §7та §6золотої руди§7.
+While in  Mining Zones, detects	§7У  §6шахтарських зонах §7кожні кілька
+anomalies every few minutes and	хвилин виявляє аномалії та
+points towards them.	вказує напрямок до них.
+Mining the anomalized block will drop	Якщо видобути аномальний блок, випаде
+lots of resources.	багато ресурсів.
+Each piece gives  Mining Fortune,	§7Кожна частина дає §6 фортуну копання§7,
+which helps you get more drops! The	а з нею падає більше здобичі! Рецепт
+recipe to make this set is found in	цього комплекту відкривається в
+Blacksmith William can help apply a	§eКоваль Вільям §7допоможе накласти
+basic reforge to your Pickaxe.	§7базову перековку на твоє §6кайло§7.
+You'll need to visit Golemsmith	§7Знову доведеться завітати до §eГолемарки
+Gertrude again for help.	§eГертруди §7по допомогу.
+The more  Mining Fortune you have,	§7Що більше в тебе §6 фортуни копання§7,
+the more mining drops you will	то більше здобичі з копання ти
+receive.	отримуватимеш.
+It'll be useful for your venture into	Знадобиться у вилазці до
+the  Deep Caverns. The recipe to	§7 §6Глибоких печер§7. Рецепт
+Great for extracting even more	Чудово підходить, щоб добувати ще більше
+Golemheart Chambers. The recipe to	§fкамер големових сердець§7. Рецепт
+It grants  Mining Speed when	§7Дає §6 швидкість копання§7, коли
+deployed near you. Talk to	стоїть поруч із тобою. Поговори з
+Golemsmith Gertrude to learn more.	§eГолемаркою Гертрудою§7, щоб дізнатися більше.
+safe!	у безпеці!
+Allows for  Mining Fortune to work	§7Дозволяє §6 фортуні копання §7діяти
+on Golemhearts at a {0} rate.	§7на §aголемові серця §7з ефективністю §a{0}§7.
+• In the  Crystal Hollows: the	§8• §7У  §5Кришталевих печерах§7: до
+entrance you spawned in.	§aвходу§7, біля якого ти з'являєшся.
+• In the  Glacite Tunnels or 	§8• §7У  §bКрижанітових тунелях §7або 
+Glacite Mineshafts: the  Dwarven	§bКрижанітових шахтах§7: до  §6Базового
+Base Camp.	§6табору гномів§7.
+Enter the Iron Mine	Увійди в Залізну шахту
+Starting cost: {0} XP Levels	§7Початкова ціна: §b{0} рівнів досвіду
+{0} while on  Mining Islands.	§a{0} §7на  §6шахтарських островах§7.
+Grants {0} Pet Growth from Mining.	§7Дає §d{0} зростання улюбленців§7 від §6копання§7.
+Grants {0}☯ Combat Wisdom towards	§7Дає §3{0}☯ бойової мудрості §7проти
+When mining Ender Nodes, grants a	§7Під час копання §5ендер-нод §7дає
+{0} chance to spawn an additional	§a{0} §7шансу появи додаткового
+Nest Endermite for every {0} Mining	§dгніздового ендерміта §7за кожну §6{0} фортуни
+Fortune you have.	§6копання§7, яка в тебе є.
+Dwarven Spirit	Гномський дух
+Grants {0} Speed during Mining	§7Дає §f{0} швидкості §7під час
+Decreases the Mana Cost of Spider's	§7Зменшує §bвитрати мани §7для §9Павучих
+Boots, Tarantula Boots, Primordial	§9чобіт§7, §5чобіт тарантула§7, §6Первісних
+Boots, and Spirit Boots by {0}.	§6чобіт §7і §5чобіт духу §7на §a{0}§7.
+while in the  Crystal Hollows.	§7у  §5Кришталевих печерах§7.
+Stats by {0} while on  Jerry's	§bхарактеристики §7на §a{0} §7у  §cМайстерні
+While in the  Crystal Hollows, killing	§7У  §5Кришталевих печерах§7 кожне вбивство
+a mob reduces your  Heat by {0}.	§7моба зменшує твій §c жар §7на §a{0}§7.
+Scavenged Items appear {0} more	§cЗнахідки §7трапляються на §a{0} §7частіше
+often while in the  Mines of Divan.	§7у  §2Шахтах Дівана§7.
+The Crystal Nucleus has a {0}	§5Кристалічне ядро §7має §a{0}
+chance to drop an additional item.	§7шансу дати додатковий предмет.
+While sitting on your rock, deal {0}x	§7Сидячи на своєму камені, завдаєш §c{0}x
+Treasure Chests while mining by {0}.	§eскарбів-скринь §7під час копання на §a{0}§7.
+Gain {0} Gemstone Powder from all	§7Отримуєш §a{0} §dсамоцвітного пилу §7з усіх
+Pest Friends	Друзі шкідників
+Wisdomforged	Кована мудрість
+on  Mining Islands.	§7на  §6шахтарських островах§7.
+You and {0} players within {1} blocks gain the	§7Ти та §e{0} §7гравців у радіусі §a{1} §7блоків отримуєте
+following for {0}s:	§7на §a{0} с§7:
+visited in {0} grants {1} Mining	§7протягом §a{0}§7, дає §6{1} швидкості
+Speed and {0} Mining Fortune for	§6копання §7і §6{0} фортуни копання §7на
+Snowballs: {0}/{1}	§7Сніжки: §f{0}§7/§f{1}
+Corpses in the  Glacite Mineshafts.	§bТрупи §7у  §bКрижанітових шахтах§7.
+Automatically smelts Ores that you	§7Автоматично переплавляє §6руду§7, яку ти
+mine unless your Mining Tool is	§7видобуваєш, якщо твій §6шахтарський інструмент
+enchanted with Silk Touch.	§7не зачаровано на §9Шовковий дотик§7.
+upgrade. This will automatically smelt	§7покращення. Воно автоматично переплавляє
+materials that a minion produces.	§7матеріали, які виробляє міньйон.
+Combine this blob in an anvil with any item	§7Поєднай цю грудку в ковадлі з будь-яким предметом-
+which is a skinned skull to turn it into a	§dчерепом зі скіном§7, щоб перетворити його на
+decoration block which you can place on	§7декоративний блок, який можна поставити на
+CAUTION! The item will blob away!	§c§lОБЕРЕЖНО! §cПредмет розпливеться!
+The most stylish Dwarven drinking	§7Найстильніше гномське знаряддя
+implement built to hold as much ale as	§7для пиття, що вміщує стільки елю,
+possible.	§7скільки взагалі можливо.
+from the  Great Glacite Lake.	§7з  §bВеликого крижанітового озера§7.
+Leads you to the nearest Fallen Star while in	§7Веде до найближчої §5Падучої зірки §7в
+the  Dwarven Mines.	§7 §2Гномських шахтах§7.
+Gives a chance to drop Sludge Juice	§7Дає шанс отримати §aсік мулу
+when mining in the  Jungle of the 	§7під час копання в  §2Джунглях §7у 
+Mining Fortune. Doubled when within	§6фортуни копання§7. Подвоюється в радіусі
+{0} blocks of a Fallen Star.	§a{0} §7блоків від §5Падучої зірки§7.
+Use the Harp furniture to complete	§7Використовуй меблі-арфу, щоб грати
+songs from the comfort of your	§7пісні, не виходячи зі свого
+It contains the middle left section of	§7Тут середня ліва частина
+It contains the top left section of	§7Тут верхня ліва частина
+A completed blueprint containing	§7Завершене креслення — тут усі частини
+Golemsmith Gertrude should know	§eГолемарка Гертруда §7має знати,
+what to do with this.	§7що з цим робити.
+Whenever you gain Mining Commission	§7Щоразу, коли просуваєшся в §6шахтарському
+progress, you have a {0} chance to	§6дорученні§7, маєш §a{0} §7шансу
+gain double instead.	§7отримати подвійний прогрес.
+Mining Events in the  Dwarven Mines.	§bшахтарських подій §7у  §2Гномських шахтах§7.
+Progress through quests in the 	§7Проходь квести в 
+Deep Caverns to unlock the 	§6Глибоких печерах§7, щоб відкрити 
+Dwarven Mines!	§2Гномські шахти§7!
+Take on the last and most dangerous	§7Здолай останній і найнебезпечніший
+layer of the  Deep Caverns	§7шар  §6Глибоких печер§7,
+before going even deeper.	§7перш ніж спуститися ще глибше.
+This collection contains many useful	§7У цій колекції багато корисних
+Mining and Enchanting items.	§6шахтарських §7і §dзачарувальних §7предметів.
+Donating a Pesto Goblin Omelette will	§7Пожертва §9гоблінського омлету з песто
+count as donating this item.	§7зараховується як пожертва цього предмета.
+Right click to search for this armor	§eПКМ, щоб знайти цей комплект
+set on the Auction House!	§eброні на аукціоні!
+increases the chance to improve the	§7збільшує шанс покращити
+quality of dropped Gemstones.	§7якість отриманих §dсамоцвітів§7.
+{0}-{1} Titanic Experience Bottles	§9{0}{1} титанічні пляшки досвіду
+Very rare chance to find VII books!	§dДуже рідкісний шанс знайти книги VII!
+Travel to the Deep Caverns	§fВирушай до Глибоких печер
+Enchant a Pickaxe	§fЗачаруй кайло
+I don't think he remembers just how slow an unenchanted Pickaxe is...	Здається, він забув, яке повільне незачароване §6кайло§f...
+Amethyst Crystals seem to sprout in areas with high levels of Enchanting activity.	Аметистові кристали, схоже, проростають там, де багато §dзачарувань§f.

@@ -1,0 +1,668 @@
+# Назви спорядження: зброя, броня, інструменти, аксесуари.
+
+Blaze Rod	Стрижень іфрита
+Enchanted Blaze Rod	Зачарований стрижень іфрита
+Enchanted Shears	Зачаровані ножиці
+Shears	Ножиці
+Wooden Sword	Дерев'яний меч
+Stone Sword	Кам'яний меч
+Iron Sword	Залізний меч
+Golden Sword	Золотий меч
+Diamond Sword	Алмазний меч
+Bow	Лук
+Wooden Pickaxe	Дерев'яне кайло
+Stone Pickaxe	Кам'яне кайло
+Iron Pickaxe	Залізне кайло
+Golden Pickaxe	Золоте кайло
+Diamond Pickaxe	Алмазне кайло
+Wooden Axe	Дерев'яна сокира
+Stone Axe	Кам'яна сокира
+Iron Axe	Залізна сокира
+Golden Axe	Золота сокира
+Diamond Axe	Алмазна сокира
+Wooden Shovel	Дерев'яна лопата
+Stone Shovel	Кам'яна лопата
+Iron Shovel	Залізна лопата
+Golden Shovel	Золота лопата
+Diamond Shovel	Алмазна лопата
+Wooden Hoe	Дерев'яна мотика
+Stone Hoe	Кам'яна мотика
+Iron Hoe	Залізна мотика
+Golden Hoe	Золота мотика
+Diamond Hoe	Алмазна мотика
+Fishing Rod	Вудка
+Hyperion	Гіперіон
+Valkyrie	Валькірія
+Scylla	Сцилла
+Astraea	Астрея
+Aspect of the End	Аспект Енду
+Aspect of the Void	Аспект Порожнечі
+Aspect of the Dragons	Аспект Драконів
+Aspect of the Jerry	Аспект Джеррі
+Midas' Sword	Меч Мідаса
+Giant's Sword	Меч Велетня
+Livid Dagger	Кинджал Лівіда
+Shadow Fury	Тіньова Лють
+Flower of Truth	Квітка Правди
+Wither Cloak Sword	Меч Плаща Візера
+Dark Claymore	Темний клеймор
+Emerald Blade	Смарагдовий клинок
+Prismarine Blade	Призмариновий клинок
+Reaper Falchion	Фальшіон Жнеця
+Revenant Falchion	Фальшіон Мерлеця
+Pooch Sword	Меч Песика
+Shaman Sword	Меч Шамана
+Atomsplit Katana	Катана Атомного Розщеплення
+Vorpal Katana	Ворпальна катана
+Voidedge Katana	Катана Краю Порожнечі
+Rogue Sword	Меч Шахрая
+Leaping Sword	Меч Стрибка
+Silk-Edge Sword	Шовкосічний меч
+Zombie Sword	Меч зомбі
+Ornate Zombie Sword	Оздоблений меч зомбі
+Florid Zombie Sword	Квітчастий меч зомбі
+Undead Sword	Меч Нежиті
+Tactician's Sword	Меч Тактика
+Golem Sword	Меч Голема
+End Sword	Меч Енду
+Cleaver	Тесак
+Hunter Knife	Мисливський ніж
+Spider Sword	Павучий меч
+Aspect of the Leech	Аспект П'явки
+Raider Sword	Меч рейдера
+Halberd of the Shredded	Алебарда Подрібненого
+Ragnarock	Рагнарок
+Daedalus Blade	Клинок Дедала
+Juju Shortbow	Короткий лук Джуджу
+Hurricane Bow	Ураганний лук
+Runaan's Bow	Лук Рунаана
+Mosquito Shortbow	Комариний короткий лук
+Magma Bow	Магмовий лук
+Spider Queen's Stinger	Жало Павучої Королеви
+Bonzo's Staff	Посох Бонзо
+Spirit Sceptre	Скіпетр Духу
+Aurora Staff	Посох Аврори
+Fire Veil Wand	Жезл Вогняної Завіси
+Hollow Wand	Жезл Порожнечі
+Gyrokinetic Wand	Гірокінетичний жезл
+Ice Spray Wand	Жезл Крижаного Бризу
+Rod of the Sea	Вудка Моря
+Rod of Legends	Вудка Легенд
+Rod of Champions	Вудка Чемпіонів
+Challenging Rod	Вудка Випробувань
+Giant Fishing Rod	Велетенська вудка
+Hellfire Rod	Вудка Пекельного Вогню
+Shredder	Подрібнювач
+Melon Dicer	Нарізач кавунів
+Pumpkin Dicer	Нарізач гарбузів
+Cactus Knife	Кактусовий ніж
+Fungi Cutter	Різак грибів
+Divan's Drill	Бур Дівана
+The Primordial	Первісний
+Flaming Flay	Палаючий бич
+Extremely Real Shuriken	Надзвичайно справжній сюрикен
+Everstretch Lasso	Вічнотягуче ласо
+Hotspot Radar	Радар рибних місць
+Moonglade Marsh	Місячногаєве болото	n
+Pesthunter Ring	Перстень ловця шкідників	m
+Pesthunter Artifact	Артефакт ловця шкідників	m
+Pesthunter Relic	Реліквія ловця шкідників	f
+Plasmaflux Power Orb	Плазмафлакс сфера сили	f
+Radiant Power Orb	Сяйна сфера сили	f
+Overflux Power Orb	Оверфлакс сфера сили	f
+Annihilation Cloak	Плащ знищення	m
+Destruction Cloak	Плащ руйнування	m
+Summoning Ring	Перстень призову	m
+Hunter Ring	Перстень мисливця	m
+Devour Ring	Перстень пожирання	m
+Grappling Hook	Гак-кішка	m
+Gold Bottle Cap	Золота кришечка	f
+Wand of Atonement	Жезл спокути	m
+Wand of Strength	Жезл сили	m
+Honeycomb Artifact	Артефакт стільників	m
+Sword of Bad Health	Меч поганого здоров'я	m
+Busted Belt Buckle	Зламана пряжка	f
+Water Orb	Водяна куля	f
+Lava Water Orb	Лавова водяна куля	f
+Spooky Water Orb	Моторошна водяна куля	f
+Shark Water Orb	Акуляча водяна куля	f
+Winter Water Orb	Зимова водяна куля	f
+Bayou Water Orb	Водяна куля затоки	f
+Hotspot Water Orb	Водяна куля гарячої точки	f
+Lotus Water Orb	Лотосова водяна куля	f
+Blue Ring	Синє кільце	n
+Dreadlord Sword	Меч володаря жаху	m
+End Stone Sword	Меч з ендерняку	m
+Pigman Sword	Меч свинолюда	m
+Jerry-chine Gun	Джеррі-кулемет	m
+Bonemerang	Кістемеранг	m
+Death Bow	Лук смерті	m
+Implosion Belt	Пояс імплозії	m
+Deific Spade	Божественна лопата	f
+Gemstone Gauntlet	Самоцвітна рукавиця	f
+Pendant of Divan	Кулон Дівана	m
+Amber Necklace	Бурштинове намисто	n
+Amethyst Gauntlet	Аметистова рукавиця	f
+Finwave Belt	Пояс хвилеплава	m
+Thunderbolt Necklace	Намисто блискавки	n
+Moonglade Belt	Пояс Місячногаю	m
+Adaptive Blade	Адаптивний клинок	m
+Terminator	Термінатор	m
+Fire Freeze Staff	Посох вогняного заморожування	m
+Deathripper Dagger	Кинджал смертодера	m
+Pyrochaos Dagger	Кинджал пірохаосу	m
+Amber-Polished Drill Engine	Двигун бура з бурштиновим поліруванням	m
+Drill Motor	Мотор бура	m
+Null Blade	Нуль-клинок	m
+Firedust Dagger	Кинджал вогняного пилу	m
+Twilight Dagger	Сутінковий кинджал	m
+Burststopper Talisman	Талісман стримування вибухів	m
+Burststopper Artifact	Артефакт стримування вибухів	m
+Kindlebane Dagger	Кинджал-гасило	m
+Mawdredge Dagger	Кинджал пащедера	m
+Demonslayer Gauntlet	Рукавиця демоноборця	f
+Ender Relic	Ендер-реліквія	f
+Sinseeker Scythe	Коса шукача гріхів	f
+Red Claw Talisman	Талісман червоного пазура	m
+Red Claw Ring	Перстень червоного пазура	m
+Red Claw Artifact	Артефакт червоного пазура	m
+Edible Mace	Їстівна булава	f
+Mana Flux Power Orb	Мана-флакс сфера сили	f
+Hunter Talisman	Талісман мисливця	m
+Tarantula Talisman	Талісман тарантула	m
+Scythe Blade	Лезо коси	n
+Wand of Healing	Жезл зцілення	m
+Wand of Mending	Жезл лікування	m
+Wand of Restoration	Жезл відновлення	m
+Zombie Ring	Перстень зомбі	m
+Reaper Scythe	Коса жнеця	f
+Reaper Orb	Сфера жнеця	f
+Warden Helmet	Шолом вартового	m
+Mithril Drill SX-R226	Мітриловий бур SX-R226	m
+Mithril Drill SX-R326	Мітриловий бур SX-R326	m
+Titanium Drill DR-X355	Титановий бур DR-X355	m
+Titanium Drill DR-X455	Титановий бур DR-X455	m
+Titanium Drill DR-X555	Титановий бур DR-X555	m
+Titanium Drill DR-X655	Титановий бур DR-X655	m
+Ruby Drill TX-{0}	Рубіновий бур TX-{0}	m
+Gemstone Drill LT-{0}	Самоцвітний бур LT-{0}	m
+Topaz Drill KGR-{0}	Топазовий бур KGR-{0}	m
+Jasper Drill X	Яшмовий бур X	m
+Helmet of the Pack	Шолом зграї	m
+Chestplate of the Pack	Нагрудник зграї	m
+Leggings of the Pack	Поножі зграї	p
+Boots of the Pack	Чоботи зграї	p
+Spring Boots	Пружинні чоботи	p
+Hyper Spring Boots	Гіперпружинні чоботи	p
+Dead Man's Chestplate	Нагрудник мерця	m
+Starter Lava Rod	Початкова лавова вудка	f
+Chomp Starter Lava Rod	Хрумка початкова лавова вудка	f
+Bonzo's Mask	Маска Бонзо	f
+Snowy Gillsplash Cloak	Сніжний плащ Зябробризку	m
+Snowy Gillsplash Gloves	Сніжні рукавиці Зябробризку	p
+Gillsplash Cloak	Плащ Зябробризку	m
+Gillsplash Gloves	Рукавиці Зябробризку	p
+Bat Ring	Перстень кажана	m
+Bat Artifact	Артефакт кажана	m
+Spook Helmet	Шолом переляку	m
+Spook Chestplate	Нагрудник переляку	m
+Spook Leggings	Поножі переляку	p
+Spook Boots	Чоботи переляку	p
+Great Spook Helmet	Шолом Великого переляку	m
+Great Spook Chestplate	Нагрудник Великого переляку	m
+Great Spook Leggings	Поножі Великого переляку	p
+Great Spook Boots	Чоботи Великого переляку	p
+Greater Spook Helmet	Шолом Ще більшого переляку	m
+Greater Spook Chestplate	Нагрудник Ще більшого переляку	m
+Greater Spook Leggings	Поножі Ще більшого переляку	p
+Greater Spook Boots	Чоботи Ще більшого переляку	p
+Helmet of Divan	Шолом Дівана	m
+Chestplate of Divan	Нагрудник Дівана	m
+Leggings of Divan	Поножі Дівана	p
+Boots of Divan	Чоботи Дівана	p
+Fishing Net	Рибальська сітка	f
+Gigantic Fishing Net	Велетенська рибальська сітка	f
+Ghast Cloak	Плащ гаста	m
+Vanquished Magma Necklace	Підкорене магмове намисто	n
+Vanquished Ghast Cloak	Підкорений плащ гаста	m
+Vanquished Blaze Belt	Підкорений пояс іфрита	m
+Vanquished Glowstone Gauntlet	Підкорена світлокаменева рукавиця	f
+Sorrow Helmet	Шолом скорботи	m
+Sorrow Chestplate	Нагрудник скорботи	m
+Sorrow Leggings	Поножі скорботи	p
+Sorrow Boots	Чоботи скорботи	p
+Dark Orb	Темна сфера	f
+Spider Ring	Павуче кільце	n
+Spider Shortbow	Павучий короткий лук	m
+Spider Artifact	Павучий артефакт	m
+Tarantula Ring	Кільце тарантула	n
+Shriveled Bracelet	Зморщений браслет	m
+Zombie Artifact	Артефакт зомбі	m
+Abysmal Lasso	Безоднє ласо	n
+Ancient Cloak	Стародавній плащ	m
+Blobfish Hat	Капелюх риби-краплі	m
+Blood Donor Artifact	Артефакт донора крові	m
+Blood Donor Ring	Кільце донора крові	n
+Blood Donor Talisman	Талісман донора крові	m
+Bluetooth Ring	Кільце Bluetooth	n
+Chicken Hat	Курячий капелюх	m
+Cow Hat	Коров'ячий капелюх	m
+Ender Bow	Ендер-лук	m
+Entangler Lasso	Ласо-заплутувач	n
+Vinerip Lasso	Ласо-ліанорив	n
+Experience Artifact	Артефакт досвіду	m
+Farmer Boots	Чоботи фермера	p
+Farmer Orb	Сфера фермера	f
+Gauntlet of Contagion	Рукавиця зарази	f
+Glowstone Gauntlet	Світлокаменева рукавиця	f
+Golem Hat	Капелюх голема	m
+Gravity Talisman	Талісман гравітації	m
+Healing Ring	Кільце зцілення	n
+Healing Talisman	Талісман зцілення	m
+Honeycomb Necklace	Стільникове намисто	n
+Honeycomb Ring	Стільникове кільце	n
+Honeycomb Talisman	Стільниковий талісман	m
+Lantern Helmet	Шолом-ліхтар	m
+Lapis Pickaxe	Лазуритове кайло	n
+Lava Talisman	Лавовий талісман	m
+Leaflet Hat	Листяний капелюх	m
+Leaflet Tunic	Листяна туніка	f
+Leaflet Pants	Листяні штани	p
+Leaflet Sandals	Листяні сандалі	p
+Magma Necklace	Магмове намисто	n
+Orange Chestplate	Помаранчевий нагрудник	m
+Perfect Helmet - Tier I	Ідеальний шолом — рівень I	m
+Perfect Chestplate - Tier I	Ідеальний нагрудник — рівень I	m
+Perfect Leggings - Tier I	Ідеальні поножі — рівень I	p
+Perfect Boots - Tier I	Ідеальні чоботи — рівень I	p
+Pufferfish Hat	Капелюх риби-фугу	m
+Rancher's Boots	Чоботи скотаря	p
+Savanna Bow	Лук савани	m
+Sculptor's Axe	Сокира скульптора	f
+Shimmering Light Hood	Каптур мерехтливого світла	m
+Shimmering Light Tunic	Туніка мерехтливого світла	f
+Shimmering Light Trousers	Штани мерехтливого світла	p
+Shimmering Light Slippers	Капці мерехтливого світла	p
+Slime Bow	Слизовий лук	m
+Slime Hat	Слизовий капелюх	m
+Spider's Boots	Павучі чоботи	p
+Tropical Cloak	Тропічний плащ	m
+Tropical Fish Hat	Капелюх тропічної риби	m
+Weather Wand	Жезл погоди	m
+Wood Affinity Talisman	Талісман спорідненості з деревом	m
+Zombie Pickaxe	Кайло зомбі	n
+Accretion Artifact	Артефакт акреції	m
+Advanced Gardening Axe	Покращена садова сокира	f
+Artifact of Control	Артефакт контролю	m
+Artifact of the Century	Артефакт століття	m
+Bat Person Artifact	Артефакт Людини-кажана	m
+Bingo Talisman	Талісман Бінго	m
+Bioanalysis Artifact	Артефакт біоаналізу	m
+Bits Talisman	Талісман бітів	m
+Blaze Rod Distillate	Дистилят стрижня іфрита	m
+Blaze Talisman	Талісман іфрита	m
+David's Cloak	Плащ Девіда	m
+Jade Belt	Нефритовий пояс	m
+Rift Necklace	Намисто Рифту	n
+Finwave Cloak	Плащ хвилеперки	m
+Copper Artifact	Мідний артефакт	m
+Dwarven Metal Talisman	Талісман гномських металів	m
+Emerald Artifact	Смарагдовий артефакт	m
+Farming Talisman	Фермерський талісман	m
+Feather Artifact	Пір'яний артефакт	m
+Fire Talisman	Вогняний талісман	m
+Fractured Mithril Pickaxe	Тріснуте мітрилове кайло	n
+Freshly Baked Relic	Щойно спечена реліквія	f
+Future Calories Talisman	Талісман майбутніх калорій	m
+Glacial Artifact	Льодовиковий артефакт	m
+Gratitude Artifact	Артефакт вдячності	m
+Great Spook Artifact	Артефакт Великого моторошжаху	m
+Hephaestus Relic	Реліквія Гефеста	f
+Hoe of No Tilling	Мотика без оранки	f
+Finwave Gloves	Рукавиці хвилеперки	p
+Hotspot Artifact	Артефакт рибного місця	m
+Junk Artifact	Артефакт мотлоху	m
+Legendary Rod	Легендарна вудка	f
+Lotus Crown	Лотосова корона	f
+Lumberjack Artifact	Артефакт дроворуба	m
+Magnetic Talisman	Магнітний талісман	m
+Safari Belt	Пояс сафарі	m
+Veilshroom Bracelet	Браслет вуалегриба	m
+Moonglade Artifact	Артефакт Місячногаєвого болота	m
+Night Vision Charm	Оберіг нічного бачення	m
+Orb of Energy	Сфера енергії	f
+Organ Donor Ring	Кільце донора органів	n
+Pioneer Pickaxe	Кайло першопрохідця	n
+Refined Pioneer Pickaxe	Вдосконалене кайло першопрохідця	n
+Inferno Rod	Пекельна вудка	f
+Potato Ring	Картопляне кільце	n
+Potion Affinity Artifact	Артефакт спорідненості із зіллями	m
+Pressure Artifact	Артефакт тиску	m
+Prince's Crown Jewel	Коштовність корони принца	f
+Red Belt	Червоний пояс	m
+Crown of Avarice	Корона жадібності	f
+Respiration Artifact	Артефакт дихання	m
+Sapphire Cloak	Сапфіровий плащ	m
+Scavenger Artifact	Артефакт падальника	m
+Sea Creature Artifact	Артефакт морської істоти	m
+Skeleton Talisman	Талісман скелета	m
+Gillsplash Belt	Пояс зябросплеску	m
+Soulweaver Gloves	Рукавиці душеткача	p
+Pest Vest	Жилет від шкідників	m
+Torrhus Artifact	Артефакт Торрусу	m
+Village Affinity Talisman	Талісман спорідненості із селом	m
+Witch's Artifact	Артефакт відьми	m
+Wizard Wand	Чарівна паличка	f
+Wolf Ring	Вовче кільце	n
+Shiny Orb	Блискуча сфера	f
+Anguish Artifact	Артефакт муки	m
+Catacombs Expert Ring	Кільце експерта Катакомб	n
+Cheetah Talisman	Талісман гепарда	m
+Draconic Artifact	Драконячий артефакт	m
+Glossy Mineral Talisman	Глянцевий мінеральний талісман	m
+Gold Gift Talisman	Талісман золотого подарунка	m
+Golden Jerry Artifact	Артефакт золотого Джеррі	m
+Haste Artifact	Артефакт поспіху	m
+Hegemony Artifact	Артефакт гегемонії	m
+Helianthus Relic	Реліквія геліантуса	f
+Intimidation Relic	Реліквія залякування	f
+Kuudra Follower Relic	Реліквія послідовника Куудри	f
+Legendary Ring of Love	Легендарне кільце кохання	n
+Lush Artifact	Буйний артефакт	m
+Bone Necklace	Кістяне намисто	n
+Nether Artifact	Артефакт Незеру	m
+Relic of Power	Реліквія сили	f
+Speed Relic	Реліквія швидкості	f
+Titanium Relic	Титанова реліквія	f
+Treasure Artifact	Артефакт скарбу	m
+Vampire Dentist Relic	Реліквія вампіра-стоматолога	f
+Wither Relic	Реліквія візера	f
+Magma Lord Helmet	Шолом Лорда магми	m
+Magma Lord Chestplate	Нагрудник Лорда магми	m
+Magma Lord Leggings	Поножі Лорда магми	p
+Magma Lord Boots	Чоботи Лорда магми	p
+Spirit Shortbow	Короткий лук духа	m
+Spirit Boots	Чоботи духа	p
+Bat Talisman	Талісман кажана	m
+Big Brain Talisman	Талісман великого мозку	m
+Carnival Mask Bag	Сумка карнавальних масок	f
+Chumming Talisman	Талісман прикормки	m
+Runeblade Artifact	Артефакт рунного клинка	m
+Vaccine Artifact	Артефакт вакцини	m
+Agarimoo Artifact	Артефакт Агарімуу	m
+Anita's Artifact	Артефакт Аніти	m
+Bluertooth Ring	Синьозубий перстень	m
+Candy Relic	Цукеркова реліквія	f
+Dante's Talisman	Талісман Данте	m
+Emperor's Artifact	Артефакт імператора	m
+Rookie Hoe	Мотика новачка	f
+Charlie's Trousers	Штани Чарлі	p
+Melody's Shoes	Черевики Мелоді	p
+Mole Hat	Кротячий капелюх	m
+Intimidation Talisman	Талісман залякування	m
+Potion Affinity Talisman	Талісман спорідненості із зіллями	m
+Scavenger Talisman	Талісман збирача	m
+Vaccine Talisman	Талісман вакцини	m
+Zombie Talisman	Талісман зомбі	m
+Anita's Talisman	Талісман Аніти	m
+Accretion Talisman	Талісман наростання	m
+Agarimoo Talisman	Талісман Агарімуу	m
+Bat Person Talisman	Талісман Людини-кажана	m
+Bioanalysis Talisman	Талісман біоаналізу	m
+Anguish Talisman	Талісман муки	m
+Green Jerry Talisman	Талісман зеленого Джеррі	m
+Hotspot Talisman	Талісман гарячої точки	m
+Junk Talisman	Талісман мотлоху	m
+Moonglade Talisman	Талісман Місячногаю	m
+Pressure Talisman	Талісман тиску	m
+Respiration Talisman	Талісман дихання	m
+Runeblade Talisman	Талісман рунного клинка	m
+Shark Tooth Talisman	Талісман акулячого зуба	m
+Speed Talisman	Талісман швидкості	m
+Spider Talisman	Павучий талісман	m
+Copper Talisman	Мідний талісман	m
+Freshly Baked Talisman	Талісман свіжої випічки	m
+Gratitude Talisman	Талісман вдячності	m
+Mineral Talisman	Мінеральний талісман	m
+Sea Creature Talisman	Талісман морських істот	m
+Talisman of Power	Талісман сили	m
+Titanium Talisman	Титановий талісман	m
+Treasure Talisman	Талісман скарбів	m
+Glacial Talisman	Льодовиковий талісман	m
+Lumberjack Talisman	Талісман лісоруба	m
+Lush Talisman	Буйний талісман	m
+Seal Talisman	Тюленячий талісман	m
+Witch's Talisman	Талісман відьми	m
+Wolf Talisman	Вовчий талісман	m
+Candy Talisman	Цукерковий талісман	m
+Cat Talisman	Котячий талісман	m
+Feather Talisman	Талісман пір'я	m
+Cropie Talisman	Талісман Кропі	m
+Emperor's Talisman	Талісман імператора	m
+Draconic Talisman	Драконячий талісман	m
+Potato Talisman	Картопляний талісман	m
+Great Spook Talisman	Талісман великого жаху	m
+White Gift Talisman	Талісман білого подарунка	m
+Organ Donor Talisman	Талісман донора органів	m
+Talisman of the Century	Талісман століття	m
+Bait Ring	Перстень наживки	m
+Haste Ring	Перстень поспіху	m
+Anita's Ring	Перстень Аніти	m
+Copper Ring	Мідний перстень	m
+Dante's Ring	Перстень Данте	m
+Emerald Ring	Смарагдовий перстень	m
+Pulse Ring	Перстень пульсу	m
+Shady Ring	Тіньовий перстень	m
+Kuudra Follower Artifact	Артефакт послідовника Куудри	m
+Wither Artifact	Артефакт візера	m
+Ender Artifact	Ендер-артефакт	m
+Rookie Farming Axe	Фермерська сокира новачка	f
+Sam's Scythe	Коса Сема	f
+Spruce Axe	Ялинова сокира	f
+Promising Pickaxe	Багатообіцяльне кайло	n
+Rookie Pickaxe	Кайло новачка	n
+InfiniDirt™ Wand	Жезл InfiniDirt™	m
+Hoe of Great Tilling	Мотика великої оранки	f
+Hoe of Greater Tilling	Мотика більшої оранки	f
+Hoe of Greatest Tilling	Мотика найбільшої оранки	f
+Garden Scythe	Садова коса	f
+Basic Gardening Hoe	Базова садова мотика	f
+Advanced Gardening Hoe	Покращена садова мотика	f
+Basic Gardening Axe	Базова садова сокира	f
+Seriously Damaged Axe	Серйозно пошкоджена сокира	f
+Basic Fishing Net	Базова рибальська сітка	f
+Artisanal Shortbow	Ремісничий короткий лук	m
+Squire Armor	Броня зброєносця	f
+Mercenary Armor	Броня найманця	f
+Iron Armor	Залізна броня	f
+Rosetta's Armor	Броня Розетти	f
+Basic Chicken Axe	Базова сокира для курей	f
+Basic Cow Axe	Базова сокира для корів	f
+Basic Mooshroom Axe	Базова сокира для грибних корів	f
+Basic Pig Axe	Базова сокира для свиней	f
+Basic Sheep Axe	Базова сокира для овець	f
+Basic Rabbit Axe	Базова сокира для кроликів	f
+Ancestral Spade	Лопата предків	f
+Ichthyic Cloak	Риб'ячий плащ	m
+Scourge Cloak	Плащ кари	m
+Dragonfade Cloak	Плащ згаслого дракона	m
+Euclid's Wheat Sickle Mk. I	Серп пшениці Евкліда Mk. I	m
+Euclid's Wheat Sickle Mk. II	Серп пшениці Евкліда Mk. II	m
+Euclid's Wheat Sickle Mk. III	Серп пшениці Евкліда Mk. III	m
+Gauss Carrot Shovel Mk. I	Морквяна лопата Гаусса Mk. I	f
+Gauss Carrot Shovel Mk. II	Морквяна лопата Гаусса Mk. II	f
+Gauss Carrot Shovel Mk. III	Морквяна лопата Гаусса Mk. III	f
+Pythagorean Potato Shovel Mk. I	Картопляна лопата Піфагора Mk. I	f
+Eclipse Sickle Mk. I	Серп затемнення Mk. I	m
+Pythagorean Potato Shovel Mk. II	Картопляна лопата Піфагора Mk. II	f
+Pythagorean Potato Shovel Mk. III	Картопляна лопата Піфагора Mk. III	f
+Eclipse Sickle Mk. II	Серп затемнення Mk. II	m
+Eclipse Sickle Mk. III	Серп затемнення Mk. III	m
+Feather Ring	Пір'яна каблучка	f
+Helmet of Growth	Шолом росту	m
+Chestplate of Growth	Нагрудник росту	m
+Leggings of Growth	Поножі росту	p
+Boots of Growth	Чоботи росту	p
+Potion Affinity Ring	Каблучка спорідненості із зіллями	f
+Copper Hoe	Мідна мотика	f
+Netherite Hoe	Незеритова мотика	f
+Snorkeling Shoes	Черевики для снорклінгу	p
+Diver's Boots	Чоботи нирця	p
+Ember Rod	Жаринний жезл	m
+Squire Sword	Меч зброєносця	m
+Mercenary Sword	Меч найманця	m
+Spirit Sword	Меч духів	m
+Wyld Sword	Дикий меч	m
+Crypt Witherlord Sword	Меч візерлорда склепу	m
+Scavenged Lapis Sword	Знайдений лазуритовий меч	m
+Sword of Revelations	Меч одкровень	m
+Frozen Scythe	Крижана коса	f
+Refined Mithril Pickaxe	Очищене мітрилове кайло	n
+Farmer's Rod	Фермерська вудка	f
+Lapis Armor Helmet	Шолом лазуритової броні	m
+Lapis Armor Chestplate	Нагрудник лазуритової броні	m
+Lapis Armor Leggings	Поножі лазуритової броні	p
+Lapis Armor Boots	Чоботи лазуритової броні	p
+Speed Ring	Каблучка швидкості	f
+Squire Helmet	Шолом зброєносця	m
+Squire Chestplate	Нагрудник зброєносця	m
+Squire Leggings	Поножі зброєносця	p
+Squire Boots	Чоботи зброєносця	p
+Mercenary Helmet	Шолом найманця	m
+Mercenary Chestplate	Нагрудник найманця	m
+Mercenary Leggings	Поножі найманця	p
+Mercenary Boots	Чоботи найманця	p
+Dungeon Orb	Сфера підземелля	f
+Stone Chestplate	Кам'яний нагрудник	m
+Super Cleaver	Супертесак	m
+Void Sword	Меч Порожнечі	m
+SkyMart Vacuum	Пилосос SkyMart	m
+Dragon Shortbow	Драконячий короткий лук	m
+Skeleton Hat	Капелюх скелета	m
+Creeper Hat	Капелюх кріпера	m
+Skeleton's Helmet	Шолом скелета	m
+Mender Helmet	Шолом цілителя	m
+Empty Vacuum Bag	Спорожнити мішок пилососа	n
+Mithril Pickaxe	Мітрилове кайло	n
+Sweet Axe	Солодка сокира	f
+Chum Rod	Вудка з принадою	f
+Necromancer's Brooch	Брошка некроманта	f
+Ring of Power	Перстень сили	m
+Squid Hat	Капелюх-кальмар	m
+Sea Lantern Hat	Капелюх-морський ліхтар	m
+Medium Fishing Net	Середня рибальська сітка	f
+Turbo Fishing Net	Турбо-рибальська сітка	f
+Diver's Mask	Маска нирця	f
+Speed Artifact	Артефакт швидкості	m
+Peony Bracelet	Браслет із півонією	m
+Lynx Talisman	Талісман рисі	m
+Scavenged Golden Hammer	Знайдений золотий молот	m
+Scavenged Emerald Hammer	Знайдений смарагдовий молот	m
+Scavenged Diamond Axe	Знайдена алмазна сокира	f
+Ender Gauntlet	Ендер-рукавиця	f
+Tater Helmet	Картопляний шолом	m
+Tater Chestplate	Картопляний нагрудник	m
+Tater Leggings	Картопляні поножі	p
+Tater Boots	Картопляні чоботи	p
+Spicy Void Sword	Пекучий меч Порожнечі	m
+Autostep Talisman	Талісман автокроку	m
+Pocket Lightning Rod	Кишеньковий громовідвід	m
+Exposed Pocket Lightning Rod	Злегка окиснений кишеньковий громовідвід	m
+Weathered Pocket Lightning Rod	Вивітрений кишеньковий громовідвід	m
+Oxidized Pocket Lightning Rod	Окиснений кишеньковий громовідвід	m
+Piglin Sword	Меч пігліна	m
+Blade Oil	Олія для клинків	f
+Copper Pickaxe	Мідне кайло	n
+Copper Axe	Мідна сокира	f
+Copper Shovel	Мідна лопата	f
+Copper Sword	Мідний меч	m
+Spare Wooden Pickaxe	Запасне дерев'яне кайло	n
+Ethologist Talisman	Талісман етолога	m
+Ethologist Ring	Перстень етолога	m
+Ethologist Artifact	Артефакт етолога	m
+Wolfhound Helmet	Шолом вовкодава	m
+Water Hydra Helmet	Шолом водяної гідри	m
+Pufferfish Mask	Маска риби-фугу	f
+Clover Helmet	Конюшиновий шолом	m
+Velvet Top Hat	Оксамитовий циліндр	m
+Satin Trousers	Атласні штани	p
+Salty Sprayonator	Солоний розпилювач	m
+Sprayonator	Розпилювач	m
+Wings of Harmony Vinyl	Вініл «Крила гармонії»	m
+Minos Relic	Реліквія Міноса	f
+Pumpkin Dicer Mk. I	Нарізач гарбузів Mk. I	m
+Pumpkin Dicer Mk. II	Нарізач гарбузів Mk. II	m
+Pumpkin Dicer Mk. III	Нарізач гарбузів Mk. III	m
+Melon Dicer Mk. I	Нарізач кавунів Mk. I	m
+Melon Dicer Mk. II	Нарізач кавунів Mk. II	m
+Melon Dicer Mk. III	Нарізач кавунів Mk. III	m
+Cactus Knife Mk. I	Кактусовий ніж Mk. I	m
+Cactus Knife Mk. II	Кактусовий ніж Mk. II	m
+Cactus Knife Mk. III	Кактусовий ніж Mk. III	m
+Smelting Talisman	Талісман плавлення	m
+Fancy Sword	Ошатний меч	m
+Prospector Armor	Броня старателя	f
+Wear a Full Set of Lapis Armor	Вдягни повний комплект лазуритової броні	n
+Enchant a Pickaxe	Зачаруй кайло	n
+Enderman Mask	Маска ендермена	f
+Fallen Star Helmet	Шолом Падучої зірки	m
+Promising Shovel	Багатообіцяльна лопата	f
+Seal Ring	Перстень-печатка	m
+Builder's Wand	Паличка будівельника	f
+Eleanor's Slippers	Капці Елеонори	p
+Eleanor's Cap	Шапочка Елеонори	f
+Eleanor's Tunic	Туніка Елеонори	f
+Eleanor's Trousers	Штани Елеонори	p
+The Alchemist's Staff	Посох алхіміка	m
+Black Belt	Чорний пояс	m
+White Belt	Білий пояс	m
+Green Belt	Зелений пояс	m
+Yellow Belt	Жовтий пояс	m
+Blue Belt	Синій пояс	m
+Crooked Artifact	Кривий артефакт	m
+Flint Shovel	Кремінна лопата	f
+Rusty Titanium Pickaxe	Іржаве титанове кайло	n
+Bandaged Mithril Pickaxe	Забинтоване мітрилове кайло	n
+Titanium Pickaxe	Титанове кайло	n
+Polished Titanium Pickaxe	Поліроване титанове кайло	n
+Jungle Pickaxe	Кайло з тропічного дерева	n
+Heat Armor	Броня жару	f
+Lapis Armor	Лазуритова броня	f
+Miner Armor	Броня шахтаря	f
+Goblin Armor	Броня гобліна	f
+Mineral Armor	Броня мінералу	f
+Glossy Mineral Armor	Броня глянцевого мінералу	f
+Glacite Armor	Крижанітова броня	f
+Sorrow Armor	Броня Скорботи	f
+Divan's Armor	Броня Дівана	f
+Celeste Armor	Броня Целести	f
+Fairy Armor	Броня феї	f
+Starlight Armor	Броня Зоряного Світла	f
+Golem Armor	Броня голема	f
+Armor of Growth	Броня росту	f
+Hardened Diamond Armor	Загартована алмазна броня	f
+Flamebreaker Armor	Броня Вогнелама	f
+Armor of Yog	Броня Йога	f
+Armadillo Mask	Маска броненосця	f
+Pelt Belt	Пояс зі шкури	m
+Mithril-Plated Drill Engine	Двигун бура з мітриловим покриттям	m
+Titanium-Plated Drill Engine	Двигун бура з титановим покриттям	m
+Magmafish Hat	Капелюх магмориби	m
+Spider Hat	Павучий капелюх	m
+Celeste Wand	Паличка Целести	f
+Starlight Wand	Паличка Зоряного Світла	f
+Frosty the Snow Cannon	Снігова гармата «Морозко»	f
+Prismarine Bow	Призмариновий лук	m
+Tribal Spear	Племінний спис	m
+Kalhuiki Mask	Маска Калгуїкі	f
+Flaming Sword	Палаючий меч	m
+Decent Bow	Пристойний лук	m
+Voidwalker Katana	Катана мандрівника Порожнечі	f
+Snowman Mask	Маска сніговика	f
+Uncommon Party Hat	Незвичайний святковий ковпак	m
+Pink 7th Anniversary Cake Hat	Рожевий капелюх-торт до 7-ї річниці	m
+Vampire Witch Mask	Маска відьми-вампірки	f
+Aspect of the Jerry, Signature Edition	Аспект Джеррі, іменне видання	m
+Derp 4th Anniversary Sloth Hat	Капелюх-лінивець Дерпа до 4-ї річниці	m
+Kuudra Relic	Реліквія Куудри	f
+Speedster Armor	Броня швидкохода	f

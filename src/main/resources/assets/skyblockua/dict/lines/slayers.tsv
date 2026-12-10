@@ -1,0 +1,241 @@
+# Вбивці (слеєри): квести на босів, Меддокс, RNG-лічильник.
+
+# --- Чат ---
+SLAYER QUEST STARTED!	КВЕСТ ВБИВЦІ РОЗПОЧАТО!
+SLAYER QUEST COMPLETE!	КВЕСТ ВБИВЦІ ВИКОНАНО!
+SLAYER QUEST FAILED!	КВЕСТ ВБИВЦІ ПРОВАЛЕНО!
+RNG Meter - {0} Stored XP	Лічильник РНГ — {0} накопиченого досвіду
+Your Slayer Kill gave you {0} HP healing for {1} seconds!	Вбивство боса вбивці лікує тебе на {0} HP протягом {1} с!
+You need to kill the Broodfather's hatchlings before it can be damaged again!	Спершу вбий виводок Праотця — лише тоді його знову можна поранити!
+SLAYER MINIBOSS!	МІНІБОС ВБИВЦІ!
+SLAYER BOSS!	БОС ВБИВЦІ!
+Spider Slayer LVL {0} - LVL MAXED OUT!	Вбивця павуків, РІВ. {0} — МАКСИМАЛЬНИЙ РІВЕНЬ!
+Zombie Slayer LVL {0} - LVL MAXED OUT!	Вбивця зомбі, РІВ. {0} — МАКСИМАЛЬНИЙ РІВЕНЬ!
+Wolf Slayer LVL {0} - LVL MAXED OUT!	Вбивця вовків, РІВ. {0} — МАКСИМАЛЬНИЙ РІВЕНЬ!
+Enderman Slayer LVL {0} - LVL MAXED OUT!	Вбивця ендерменів, РІВ. {0} — МАКСИМАЛЬНИЙ РІВЕНЬ!
+Blaze Slayer LVL {0} - LVL MAXED OUT!	Вбивця іфритів, РІВ. {0} — МАКСИМАЛЬНИЙ РІВЕНЬ!
+YOU COCOONED YOUR SLAYER BOSS	БОСА ВБИВЦІ ЗАМОТАНО В КОКОН
+You can only break these webs using the Recluse Fang, Tarantula Fang, Sting, or Scorpion Foil!	Цю павутину можна розірвати лише Іклом відлюдника, Іклом тарантула, Жалом або Скорпіоновою рапірою!
+✆ Maddox the Slayer has been added to your Abiphone's contacts!	✆ Меддокса-вбивцю додано до контактів твого Абіфона!
+Spider Slayer	Вбивця павуків
+Zombie Slayer	Вбивця зомбі
+Wolf Slayer	Вбивця вовків
+Enderman Slayer	Вбивця ендерменів
+Blaze Slayer	Вбивця іфритів
+Vampire Slayer	Вбивця вампірів
+NICE! SLAYER BOSS SLAIN!	ЧУДОВО! БОСА ВБИВЦІ ПОВАЛЕНО!
+» Talk to Maddox to claim your Zombie Slayer XP!	» Поговори з Меддоксом, щоб забрати досвід вбивці зомбі!
+SLAYER REWARDS CLAIMED!	НАГОРОДИ ВБИВЦІ ЗАБРАНО!
+You received kill credit for assisting on a slayer miniboss!	Тобі зараховано вбивство за допомогу проти мінібоса слеєра!
+Visit Maddox in the Hub's tavern to complete Slayer quests!	Завітай до Меддокса в таверну Хабу, щоб виконувати квести слеєра!
+
+# --- Описи й меню ---
+☠ Requires Zombie Slayer {0}.	§4☠ §cПотрібен §5Вбивця зомбі {0}§c.
+☠ Requires Spider Slayer {0}.	§4☠ §cПотрібен §5Вбивця павуків {0}§c.
+☠ Requires Wolf Slayer {0}.	§4☠ §cПотрібен §5Вбивця вовків {0}§c.
+☠ Requires Enderman Slayer {0}.	§4☠ §cПотрібен §5Вбивця ендерменів {0}§c.
+☠ Requires Blaze Slayer {0}.	§4☠ §cПотрібен §5Вбивця іфритів {0}§c.
+☠ Requires Vampire Slayer {0}.	§4☠ §cПотрібен §5Вбивця вампірів {0}§c.
+Slayer	Вбивця
+When killing a Slayer Boss or Slayer Miniboss,	§7Убиваючи §cбоса Вбивці§7 або §cмінібоса Вбивці§7,
+have a {0} chance to cocoon them!	§7маєш §a{0}§7 шанс загорнути їх у кокон!
+Slayers	Вбивці
+Zombie Slayer LVL Rewards	Нагороди рівнів вбивці зомбі
+Spider Slayer LVL Rewards	Нагороди рівнів вбивці павуків
+Wolf Slayer LVL Rewards	Нагороди рівнів вбивці вовків
+Enderman Slayer LVL Rewards	Нагороди рівнів вбивці ендерменів
+Blaze Slayer LVL Rewards	Нагороди рівнів вбивці іфритів
+Vampire Slayer LVL Rewards	Нагороди рівнів вбивці вампірів
+Zombie Slayer LVL {0}	Вбивця зомбі, рівень {0}
+Spider Slayer LVL {0}	Вбивця павуків, рівень {0}
+Wolf Slayer LVL {0}	Вбивця вовків, рівень {0}
+Enderman Slayer LVL {0}	Вбивця ендерменів, рівень {0}
+Blaze Slayer LVL {0}	Вбивця іфритів, рівень {0}
+Vampire Slayer LVL {0}	Вбивця вампірів, рівень {0}
+Your RNG Meter fills {0} faster.	§7Твій §dлічильник РНГ §7заповнюється на §a{0} §7швидше.
+Slayer Quests.	§4квестів вбивці§7.
+Slayer Discount	Знижка вбивці
+Slayer Progress	Прогрес вбивці
+Slayer Sack	Мішок вбивці
+Get {0} Slayer exp	Набери {0} досвіду вбивці
+Arrows travel through enemies. The	Стріли пролітають крізь ворогів.
+extra targets hit take {0} of the	Додаткові цілі отримують {0}
+Arrows fired from this weapon deal	Стріли з цієї зброї завдають
+{0} damage to Egg Sacs spawned by	§c{0} §7шкоди §aкоконам із яйцями§7, які створює
+the Tarantula Broodfather!	§cТарантул-праотець§7!
+This weapon can be used to clear	Цією зброєю можна прибирати
+webs left by the Tarantula	павутину, яку лишає §4Тарантул-
+Broodfather!	§4праотець§7!
+{0} Magic Find on Inferno Demonlord	§5 §b{0} магічної удачі§7 проти §6Пекельного демонолорда
+{0} Magic Find on Sven Packmaster	§5 §b{0} магічної удачі§7 проти §fСвена-ватажка
+{0} Magic Find on Tarantula Broodfather	§5 §b{0} магічної удачі§7 проти §cТарантула-праотця
+{0} Magic Find on Revenant Horror	§5 §b{0} магічної удачі§7 проти §2Невпокоєного жаху
+{0} Magic Find on Voidgloom Seraph	§5 §b{0} магічної удачі§7 проти §5Серафима Пустомороку
+{0} Magic Find on Riftstalker Bloodfiend	§5 §b{0} магічної удачі§7 проти §cКривавого слідопита
+Lets you break fire pillars {0}x	§7Дає ламати вогняні стовпи в §a{0}x
+max ❤ over {0}s.	§7макс. §c❤ §7за §a{0}с§7.
+Take {0} less  Damage from 	§7Отримуєш на §c{0} §7менше §c шкоди §7від §5
+Take {0} less  Damage from 	§7Отримуєш на §c{0} §7менше §c шкоди §7від §2
+Deal {0} Damage per Wolf Slayer level	§7Завдаєш §c{0} шкоди §7за кожен рівень §5вбивці вовків
+Deal {0}  Damage against Wolves	§7Завдаєш §c{0}  шкоди §7вовкам
+Gain {0}☯ Combat Wisdom against  Animal mobs	§7Отримуєш §3{0}☯ бойової мудрості §7проти §a тварин
+Gain {0} Defense against  Animal mobs.	§7Отримуєш §a{0} захисту §7проти §a тварин§7.
+Spider, Cave Spider and Tarantula	§7Міньйони павуків, печерних павуків і тарантулів
+minions work {0} faster while on	§7працюють на §a{0} §7швидше, коли ти на
+your island.	§7своєму острові.
+Tarantula Broodfather's  Vitality	§7Зменшення §4 життєздатності §7від §cТарантула-праотця
+reduction is {0} less effective	§7діє на §a{0} §7слабше
+against you.	§7проти тебе.
+Decreases the mana cost of Spider,	§7Зменшує вартість мани Павукових,
+Tarantula, Primordial and Spirit Boots	§7Тарантулових, Первісних і Духовних чобіт
+Arachnid Slayer	§6Вбивця павукоподібних
+Slayer Quests involve killing a large	§5Квести вбивці §7— це вбивство великої
+number of a certain mob before	§7кількості певних мобів перед тим,
+defeating a powerful boss. Each	§7як здолати могутнього §cбоса§7. Кожен
+type of boss has its own powerful	§7тип §cбоса §7має свої могутні
+abilities and rare drops.	§7здібності й рідкісну здобич.
+Take on a Slayer Quest by speaking	§7Візьми §5квест вбивці§7, поговоривши
+to Maddox the Slayer in the Hub!	§7з §5Меддоксом-вбивцею §7у §bХабі§7!
+Slayer Bonus	§8Бонус вбивці
+Earn extra Combat XP based on your	§7Отримуєш додатковий бойовий досвід за свої
+unique slayer boss kills.	§7унікальні вбивства босів вбивці.
+Slayers are {0} cheaper.	§7Квести вбивці на §6{0} §7дешевші.
+You have an active Slayer quest.	§7У тебе є активний квест вбивці.
+Lv201 Smoldering Blaze: Kill {0}	§7Тліючий іфрит рів.201: §cВбий {0}
+Your RNG Meter fills with Blaze	§7Твій §dлічильник РНГ §7заповнюється §dдосвідом
+Slayer XP every time you defeat	§dвбивці іфритів §7щоразу, як ти перемагаєш
+When your meter is full, your	§7Коли лічильник заповниться,
+selected drop will be guaranteed to	§7вибрана здобич гарантовано
+drop the next time you defeat the	§7випаде, коли ти наступного разу здолаєш
+boss!	§7боса!
+You already have a Slayer Quest active!	§cУ тебе вже є активний квест вбивці!
+Blaze Slayer LVL	§8Рівень вбивці іфритів
+Blaze Slayer XP to LVL {0}:	§7Досвід вбивці іфритів до рівня {0}:
+Usually, the boss will drop Flame	§7Зазвичай бос скидає §6вогняний
+Dye which are used for slayer	§6барвник§7, з якого крафтять предмети
+crafts.	§7вбивці.
+Receives {0}  Ferocity while NOT	§7Отримує §c{0}  лютості§7, поки НЕ
+Enderman Slayer LVL	§8Рівень вбивці ендерменів
+Byzantium Dye which are used	§5візантійський барвник§7, з якого
+for slayer crafts.	§7крафтять предмети вбивці.
+Zombie Slayer LVL	§8Рівень вбивці зомбі
+Spider Slayer LVL	§8Рівень вбивці павуків
+Wolf Slayer LVL	§8Рівень вбивці вовків
+Vampire Slayer LVL	§8Рівень вбивці вампірів
+Your RNG Meter fills with Enderman	§7Твій §dлічильник РНГ §7заповнюється §dдосвідом
+Your RNG Meter fills with Wolf Slayer	§7Твій §dлічильник РНГ §7заповнюється §dдосвідом вбивці
+XP every time you defeat Sven	§dвовків §7щоразу, як ти перемагаєш §aСвена-
+Packmaster III or higher!	§aватажка III §7або вище!
+Your RNG Meter fills with Spider	§7Твій §dлічильник РНГ §7заповнюється §dдосвідом
+Your RNG Meter fills with Zombie	§7Твій §dлічильник РНГ §7заповнюється §dдосвідом
+Judgement Core	§6Ядро Судження
+Celeste Dye which are used for	§bнебесно-блакитний барвник§7, з якого крафтять
+slayer crafts.	§7предмети вбивці.
+ℏ Deal {0} damage against Slayer Bosses	§8ℏ §7Завдаєш §c{0} шкоди §7босам вбивці
+with Slayer Weapons.	§7зброєю вбивці.
+ℏ Gain {0}☯ Combat Wisdom with Slayer	§8ℏ §7Отримуєш §3{0}☯ бойової мудрості §7зі зброєю
+Weapons.	§4вбивці§7.
+ℏ Gain {0} Magic Find while killing Slayer	§8ℏ §7Отримуєш §b{0} магічної удачі§7, вбиваючи §4босів
+Bosses with Slayer Weapons if Smoldering	§4вбивці §7зброєю вбивці, якщо діє §aТліюча
+Polarization is active.	§aполяризація§7.
+Slayer Quests start {0}→{1}	§4Квести вбивці §7стартують із {0}→{1}
+complete.	§7виконання.
+Grants {0} more  Damage against	§7Дає на {0} більше §c шкоди §7проти
+Minibosses, Bosses, Slayer	§cмінібосів§7, §cбосів§7, §4мінібосів
+Minibosses, and Slayer Bosses.	§4вбивці §7і §4босів вбивці§7.
+Primordial cocooning Slayer Bosses	§7замотає в кокон §cбосів вбивці
+and Slayer Minibosses by {0}.	§7і §cмінібосів вбивці§7, на {0}.
+while on Fishing Islands.	§7на §bрибальських островах§7.
+Instantly sell all Sven Packmaster	§7Миттєво продає всі товари категорії «Свен-ватажок»
+Instantly sell all Voidgloom Seraph	§7Миттєво продає всі товари категорії «Серафим Пустомороку»
+"Fragranced" Brown Mushroom "Paste"	§8«Ароматизована» «паста» з бурих грибів
+Resets the selected drop for this	§7Скидає вибрану здобич для цього
+RNG Meter. You still earn progress	§dлічильника удачі§7. Прогрес усе одно накопичується
+without a drop selected.	§7і без вибраної здобичі.
+Maddox Batphone	§aБетфон Меддокса
+Lets you call Maddox, when he's not busy.	§7Дає змогу дзвонити §5Меддоксу§7, коли він не зайнятий.
+Tarantula Minion I	§9Міньйон тарантулів I
+Tarantula Exterminator	§8Винищувач тарантулів
+Calls out to the Primordial Broodmother,	§7Кличе Первісну Праматір,
+who will awaken and fuse with the	§7яка пробуджується й зливається з
+Broodfather, creating the Conjoined	§7Праотцем, утворюючи Злитий
+Brood. The Brood has {0}x  Health and 	§7Виводок. Виводок має в {0}x більше §c здоров'я §7і §c
+Damage but only uses passive abilities.	§cшкоди§7, але використовує лише §6пасивні §7здібності.
+Revenant Catalyst	§5Каталізатор мерлеців
+Demonlord.	§7демонолорда.
+Broodfather. Though expressionless,	§7праотця. Хоч воно й без виразу,
+you can sense the rage that	§7відчувається лють, що
+permeates throughout.	§7просякає його наскрізь.
+Highlights Trapper Animals within {0}	§7Підсвічує §5тварин Звіролова §7в радіусі {0}
+Pack Slayer	§6Винищувач зграй
+The heart of a powerful creature,	§7Серце могутньої істоти,
+dropped by the Atoned Horror.	§7що випадає зі §cСпокутуваного жаху§7.
+Giant Slayer	§6Вбивця велетнів
+Undead Slayer	§6Вбивця нежиті
+Kill a Tier {0} Revenant Boss.	§7Убий боса-мерлеця {0} §7рівня.
+Dragon Slayer	Вбивця драконів
+Enderman Slayer I	Вбивця ендерменів I
+Visit Maxwell in the Hub to learn	Відвідай Максвелла в Хабі, щоб дізнатися
+about the magic of your Accessory	про магію аксесуарів у своїй
+Purchased from Agatha on the 	§7Купується в §bАгати§7 на 
+Recipe unlocked from Wolf Slayer	§7Рецепт відкривається за: §fВбивця вовків
+Recipe unlocked from Zombie Slayer	§7Рецепт відкривається за: §2Вбивця зомбі
+Recipe unlocked from Spider Slayer	§7Рецепт відкривається за: §cВбивця павуків
+Recipe unlocked from Enderman Slayer	§7Рецепт відкривається за: §5Вбивця ендерменів
+Recipe unlocked from Vampire Slayer	§7Рецепт відкривається за: §4Вбивця вампірів
+Recipe unlocked from Blaze Slayer	§7Рецепт відкривається за: §6Вбивця іфритів
+Gain {0} more Skill Experience and	§7Отримуєш на {0} §7більше досвіду навичок і
+Slayer Experience	досвіду вбивць
+Dropped from the Tarantula	§7Випадає з §cТарантула-
+Broodfather Tier III.	§cпраотця, рівень III§7.
+Access your Slayer Quests from	§7Доступ до §5квестів вбивці §7звідусіль!
+anywhere! And it wouldn't kill you to	І тобі не завадило б часом
+ask him how he's doing every now	питати в нього, як справи.
+and then.	Хоч іноді.
+Recipe unlocked from Enderman	§7Рецепт відкривається за: §5Ендермен —
+Upgrade unlocked from Zombie	§7Покращення відкривається за: §2Зомбі —
+Earned upon reaching Spider Slayer	§7Отримується за досягнення §cВбивці павуків
+I.	рівня I.
+Dropped from the Voidgloom Seraph	§7Випадає з §cСерафима Пустомороку
+Requires Zombie Slayer {0}!	Потрібен рівень вбивці зомбі {0}!
+Contribution: {0} contributions	Внесок: {0} внесків
+Zombie Slayer XP to LVL {0}:	Досвід вбивці зомбі до рівня {0}:
+Slay Revenant Horror II!	Вбий Невпокоєного жаха II!
+Slay Tarantula Broodfather II!	Вбий Тарантула-праотця II!
+Slay Sven Packmaster IV!	Вбий Свена-ватажка IV!
+Slay Voidgloom Seraph III!	Вбий Серафима Пустомороку III!
+Tarantula Broodfather: No kills	Тарантул-праотець: ще не вбито
+Sven Packmaster: No kills	Свен-ватажок: ще не вбито
+Voidgloom Seraph: No kills	Серафим Пустомороку: ще не вбито
+Riftstalker Bloodfiend: No kills	Кривавий слідопит: ще не вбито
+Inferno Demonlord: No kills	Пекельний демонолорд: ще не вбито
+Your Experimentation Table RNG	Лічильник удачі столу експериментів
+Meter fills with Enchanting XP every	наповнюється досвідом зачарування щоразу,
+time you complete your Superpairs!	коли проходиш Суперпари!
+guaranteed to appear in your next	гарантовано з'явиться в наступних
+Superpairs once your RNG Meter is	Суперпарах, щойно лічильник удачі
+full!	заповниться!
+Your Slayer RNG Meters fill with	Лічильники удачі вбивць наповнюються
+Slayer XP every time you defeat a	досвідом вбивці щоразу, коли переможено
+Tier III Boss or higher!	боса рівня III або вище!
+Kill a Tier III Revenant Horror or	Вбий Невпокоєного жаха рівня III або
+higher to unlock this RNG meter.	вище, щоб відкрити цей лічильник удачі.
+Kill a Tier III Tarantula Broodfather	Вбий Тарантула-праотця рівня III
+or higher to unlock this RNG meter.	або вище, щоб відкрити цей лічильник удачі.
+Kill a Tier III Sven Packmaster or	Вбий Свена-ватажка рівня III або
+Kill a Tier III Voidgloom Seraph or	Вбий Серафима Пустомороку рівня III або
+Kill a Tier III Riftstalker Bloodfiend	Вбий Кривавого слідопита рівня III
+Kill a Tier III Inferno Demonlord or	Вбий Пекельного демонолорда рівня III або
+To RNG Meter	До лічильника удачі
+To Slayer RNG Meters	До лічильників удачі вбивць
+You didn't succeed in killing the	Не вдалося вбити
+boss on your last Slayer quest.	боса в останньому квесті вбивці.
+Stored Slayer XP: {0}	Накопичено досвіду вбивці: {0}
+Drops rarely from Revenant Horror	Зрідка випадає з Невпокоєного жаха,
+when you are at least Zombie Slayer	якщо в тебе щонайменше рівень вбивці зомбі
+LVL {0}.	{0}.
+A large, inflamed maggot, having	Великий запалений опариш, що
+gorged itself on the flesh of the	так об'ївся плоттю
+Revenant Horror to such an extent	Невпокоєного жаха,
+that it no longer possesses the	що вже не має
+strength to drag itself along.	сил повзти далі.

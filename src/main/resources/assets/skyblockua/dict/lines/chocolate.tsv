@@ -1,0 +1,382 @@
+# Шоколадна фабрика, кролики й полювання Хоппіті.
+
+# --- Чат ---
+DUPLICATE RABBIT!	ДУБЛІКАТ КРОЛИКА!
+NEW RABBIT!	НОВИЙ КРОЛИК!
+{0} Chocolate	{0} шоколаду
+Hoppity's Hunt has begun! Help Hoppity find his Chocolate Rabbit Eggs across SkyBlock each day during the Spring!	Полювання Хоппіті почалося! Навесні щодня допомагай Хоппіті шукати шоколадні кролячі яйця по всьому SkyBlock!
+There are no hidden Chocolate Rabbit Eggs nearby! Try again later!	Поблизу немає схованих шоколадних кролячих яєць! Спробуй пізніше!
+You don't have enough Chocolate!	Тобі не вистачає шоколаду!
+Your Chocolate Factory production has increased by {0}x for {1}h!	Виробництво шоколадної фабрики ×{0} на {1} год!
+✆ Hoppity ✆	✆ Хоппіті ✆
+Your Rabbit Barn capacity has been increased to {0} Rabbits!	Місткість кролячої комори збільшено до {0} кроликів!
+You already found this egg!	Це яйце вже знайдено!
+Who runs the Chocolate Factory?	Хто керує Шоколадною фабрикою?
+NEW RABBIT! {0} Chocolate and {1}x Chocolate per	НОВИЙ КРОЛИК! {0} шоколаду і {1}x шоколаду за
+You have already collected this Chocolate Dinner Egg! Try again when it respawns!	Це шоколадне яйце до вечері вже зібрано! Спробуй знову, коли воно з'явиться!
+You have already collected this Chocolate Lunch Egg! Try again when it respawns!	Це шоколадне яйце до обіду вже зібрано! Спробуй знову, коли воно з'явиться!
+You have already collected this Chocolate Breakfast Egg! Try again when it respawns!	Це шоколадне яйце до сніданку вже зібрано! Спробуй знову, коли воно з'явиться!
+This only works during Hoppity's Hunt!	Це працює лише під час Полювання Хоппіті!
+
+# --- Репліки NPC ---
+✆ I just got a new Chocolate Rabbit and was wondering if you wanted to buy it.	✆ У мене щойно з'явився новий Шоколадний кролик, може, хочеш його купити?
+Bring me back a Goblin Egg of any type and we can teach her a lesson!	Принеси мені гоблінове яйце будь-якого виду, і ми її провчимо!
+This egg will help me stomach my pain.	Це яйце допоможе мені перетравити біль.
+
+# --- Описи й меню ---
+Grants {0} Chocolate and {1}x	§7Дає §6{0} шоколаду §7і §6{1}x
+Chocolate per second to your	§6шоколаду §7за секунду для твоєї
+Chocolate Factory.	§6Шоколадної фабрики§7.
+This is a Mountain Faction Rabbit!	Це кролик фракції Гір!
+This is a Country Faction Rabbit!	Це кролик фракції Села!
+This is a City Faction Rabbit!	Це кролик фракції Міста!
+This is a Beach Faction Rabbit!	Це кролик фракції Пляжу!
+Eggsecute	Яйцестрата
+Egglocator	Яйцелокатор
+Goblin Eggs	Яйця гоблінів
+Hoppity's Collection	Колекція Хоппіті
+Chocolate Fortune	Шоколадна фортуна
+Hitman Cooldown	Перезарядка кілера
+Legendary Rabbit Luck	Удача легендарного кролика
+Rabbit Crew	Кроляча команда
+Chocolate Speed	Шоколадна швидкість
+Chocolate Factory	Шоколадна фабрика
+Hand-Baked Chocolate	Шоколад ручної роботи
+Time Tower	Вежа часу
+Rabbit Shrine	Святилище кроликів
+Coach Jackrabbit	Тренер Заєць
+Rabbit Youth	Кроляча юність
+Also grants {0} Chocolate per	§7Також дає §6{0} шоколаду §7за
+each second for {0} seconds	щосекунди протягом {0} секунд
+Rabbit Hitman	Кролик-кілер
+Mountain Rabbits	Гірські кролики
+Chocolate Shop	Шоколадна крамниця
+{0} Chocolate per second	§6{0} шоколаду §8за секунду
+Speed by {0}.	§fшвидкість§7 на §c{0}§7.
+Chickens always drop an Egg when	§7Кури завжди кидають §fяйце§7, коли
+killed. Grants a {0} chance for	їх убивають. Дає {0} шансу, що
+animals to drop an additional item.	тварини кинуть ще один предмет.
+The cooldown of the Rabbit Hitman is	§7Перезарядка §cкролика-кілера
+in the Lotus Atoll.	§7на §3Лотосовому атолі§7.
+Chocolate Injections	Шоколадні ін'єкції
+production by {0}. Duplicate	§7виробництво на §a{0}§7. Дублікати
+grant {0} Chocolate.	§7дають §6{0} шоколаду§7.
+Reduces your  Vitality by {0} and 	§7Зменшує твою §4 життєздатність§7 на §c{0} §7і §f
+cleared, and spawns {0} egg sacs in the	§7не приберуть, і створює §a{0}§7 кокони з яйцями в
+▸ {0} Cosmetic Levels	§8▸ §6{0}§8 косметичних рівнів
+Take {0} less damage from  Ender	§7Отримуєш на §a{0} §7менше шкоди від §5 ендер
+Buffs the Yeti Sword by {0} 	§7Посилює §6Меч єті §7на §a{0} §c
+of Wish is reduced by {0}s, up to	§7§aБажання §7скорочується на §a{0}с§7, до
+and produce {0} Chocolate per	§7і виробляє §6{0} шоколаду §7за
+After {0}, a unique  Critter will be	§7Через §a{0}§7 унікальне §a звірятко §7буде
+➤ Click to open Skyblock.bz	➤ Натисни, щоб відкрити §6Skyblock.bz
+LEGENDARY Rabbits during	§6§lЛЕГЕНДАРНИХ §7кроликів під час
+damage that you inflict on enemies by	§7шкоди, яку ти завдаєш ворогам, на
+Gain {0}→{1} {2}→{3} more	§7Отримуєш на {0}→{1} {2}→{3} §7більше
+Targets hit take {0}x fire damage	§7Уражені цілі отримують §c{0}x §7шкоди від вогню
+Increases damage dealt to  Cubic	§7Збільшує шкоду §a кубічним
+{0}x damage to Egg Sacs spawned by	§c{0}x §7шкоди §aкоконам із яйцями§7, які створює
+Deal {0}  Damage to and gain	§7Завдаєш §c{0}  шкоди§7 і отримуєш
+{0}☯ Combat Wisdom against 	§3{0}☯ бойової мудрості §7проти §4
+Arthropod mobs!	§4членистоногих§7!
+Your Chocolate Factory gains {0}	§7Твоя §6шоколадна фабрика §7отримує на §6{0}
+more Chocolate per second.	§7більше шоколаду щосекунди.
+webbing along the ground, disabling	§7павутину на землі, блокуючи
+Airborne mobs.	§fлітаючих мобів§7.
+{0} faster while on your island	§a{0} §7швидше, коли ти на своєму острові
+produce {0} Chocolate per second!	§7виробляють §6{0} шоколаду §7щосекунди!
+produce {0} Chocolate per	§7виробляє §6{0} шоколаду §7за
+amount of upgrades!	§aкількості покращень!
+arrows by {0}.	§7стрілами на §c{0}§7.
+Uses the magic of Hoppity to	§7Використовує магію §aХоппіті§7, щоб
+uncover hidden Chocolate Rabbit	§7знаходити приховані §aяйця шоколадних
+Eggs.	§aкроликів§7.
+Points towards the nearest unclaimed	§7Вказує на найближче незібране
+Chocolate Rabbit Egg!	§aяйце шоколадного кролика§7!
+Only works during Hoppity's Hunt.	§7Працює лише під час §dПолювання Хоппіті§7.
+Impacts your Minions, Chocolate	§7Впливає на міньйонів, шоколадну
+Factory, Aging Items, Kat, Fann,	§7фабрику, предмети, що старіють, Кет, Фенна,
+Greenhouse, and The Forge.	§7теплицю і Кузню.
+▶ Hoppity's Hunt	§d▶ §7Полювання Хоппіті
+Hoppity the Rabbit needs help finding	§aКролик Хоппіті §7потребує допомоги в пошуках
+all of his chocolate friends during	§7усіх своїх шоколадних друзів
+the Spring season.	§7навесні.
+Meanwhile, he has granted you	§7А тим часом він дав тобі
+access to his Chocolate Factory all	§7доступ до своєї §6шоколадної фабрики §7цілий
+year round!	§7рік!
+Hire this private rabbit to hunt eggs	§7Найми цього приватного кролика шукати яйця
+for you, they will collect eggs you	§7замість тебе — він збере яйця, які ти
+missed!	§7проґавиш!
+Open the eggs collected by the	§7Відкрий яйця, зібрані
+Rabbit Hitman.	§cКроликом-кілером§7.
+Rabbits are waiting for you to	§7кролики чекають, поки ти
+choose a faction before they will eat	§7обереш фракцію, і лише тоді їстимуть
+your Chocolate.	§7твій шоколад.
+{0} (Hoppity's Collection)	§5  §6{0} §8(колекція Хоппіті)
+{0} (Prestige Chocolate Realm)	§5  §6{0} §8(§6Престижне шоколадне царство§8)
+{0} (Rabbit Employees)	§5  §6{0} §8(кролики-працівники)
+{0} (Rabbit Crew)	§5  §6{0} §8(§6Кроляча команда§8)
+{0}x (Hoppity's Collection)	§5  §6{0}x §8(колекція Хоппіті)
+{0}x (Chocolate Factory VI)	§5  §6{0}x §8(Шоколадна фабрика VI)
+{0}x (Time Tower)	§5  §6{0}x §8(§dВежа часу§8)
+{0}x (Coach Jackrabbit)	§5  §6{0}x §8(тренер Джекребіт)
+{0}x (Hot Chocolate Mixin)	§5  §6{0}x §8(міксин гарячого шоколаду)
+{0}x (Chocolate Speed Attribute)	§5  §6{0}x §8(§6атрибут швидкості шоколаду§8)
+Spend your Chocolate on the world's	§7Витрачай свій §6шоколад §7на
+most delectable treats in the	§7найсмачніші ласощі світу в
+Chocolate Shop.	§6Шоколадній крамниці§7.
+Help Hoppity find all of his Chocolate	§7Допоможи §aХоппіті §7знайти всіх його §aшоколадних
+Rabbits during the Hoppity's Hunt	§aкроликів §7під час §dПолювання Хоппіті§7, великої
+event!	§7події!
+The more unique Chocolate Rabbits	§7Що більше унікальних §aшоколадних кроликів
+that you find, the more your	§7ти знайдеш, то більше вироблятиме
+Chocolate Factory will produce!	§7твоя §6шоколадна фабрика§7!
+Finding duplicate Rabbits grants	§7Кожен знайдений дублікат кролика дає
+{0} extra Chocolate per duplicate,	§a{0} §7додаткового §6шоколаду§7,
+up to {0}!	§7аж до §a{0}§7!
+Total Chocolate Production Boosts	§7Загальні прискорення виробництва шоколаду
+{0}x Chocolate Multiplier	§6{0}x множник шоколаду
+You are #{0} in all-time Chocolate.	§7Ти §8#§b{0} §7за шоколадом за весь час.
+Unlock special Chocolate Rabbits by	§7Відкривай особливих §aшоколадних кроликів§7,
+reaching all-time Chocolate	§7досягаючи віх §6шоколаду
+milestones!	§7за весь час!
+You have not found this rabbit yet!	§8Цього кролика ще не знайдено!
+Each Spring, most rabbits hop to	§7Щовесни більшість кроликів скачуть
+another island, just for fun.	§7на інший острів — просто для розваги.
+The Hotspot of a Rabbit means that	§7§9Гаряча точка §7кролика означає, що
+this season they have a {0} higher	§7цього сезону в нього на §a{0} §7вищий
+chance to be found on this specific	§7шанс трапитися на цьому
+Resident rabbits however, can ONLY	§6Кролики-мешканці §7трапляються §cЛИШЕ
+be found on their respective islands.	§7на своїх островах.
+Rabbits Found	Знайдені кролики
+Rabbits Not Found	Незнайдені кролики
+Grants {0}x Chocolate per second	§7Дає §6{0}x шоколаду §7щосекунди
+to your Chocolate Factory.	§7твоїй §6шоколадній фабриці§7.
+Grants {0}x Chocolate per	§7Дає §6{0}x шоколаду §7за
+second to your Chocolate Factory.	§7секунду твоїй §6шоколадній фабриці§7.
+Each Starborn Rabbit increases	§7Кожен §bЗірконароджений кролик §7підвищує
+your max Employee level by {0}.	§7макс. рівень працівників на §a{0}§7.
+Chocolate	§6шоколаду
+Rabbit Bro, Cousin, and Sis can have	§7Кролики-брат, кузен і сестра можуть мати
+{0}→{1} extra levels.	§7на {0}→{1} більше рівнів.
+while on Torrhus Canyon.	§7у §6каньйоні Торрус§7.
+Increases your Chocolate Factory	§7Збільшує швидкість твоєї §6шоколадної фабрики
+speed by {0}.	§7на {0}.
+Hoppity's Hunt by {0}→{1}.	§dПолювання Хоппіті §7на {0}→{1}.
+{0}s→{1}s during Hoppity's Hunt.	§8{0}с→{1}с §7під час §dПолювання Хоппіті§7.
+DIVINE Rabbits during	§dБОЖЕСТВЕННИХ §7кроликів під час
+MYTHIC Rabbits during	§dМІФІЧНИХ §7кроликів під час
+Hoppity's Hunt by {0}.	§dПолювання Хоппіті §7на {0}.
+Chocolate Rabbits you haven't found	§aшоколадних кроликів§7, яких ще не знайдено,
+yet during Hoppity's Hunt.	§7під час §dПолювання Хоппіті§7.
+- Chocolate Dye	§8 - §6Шоколадний барвник
+Help Hoppity find his Chocolate	§7Допоможи §aХоппіті §7знайти його §6шоколадних
+Rabbits across SkyBlock.	§6кроликів §7по всьому SkyBlock.
+Once you miss your next egg, your	§7Щойно пропустиш наступне яйце, твій
+Rabbit Hitman will snipe it for you.	§cКролик-кілер §7перехопить його для тебе.
+Chocolate, of course, is not a valid	§6Шоколад§7, звісно, не повноцінне
+source of nutrition. This, however,	§7джерело §aхарчування§7. Проте це
+does not stop it from being awesome.	§7не заважає йому бути §dчудовим§7.
+Chocolate Production	§7Виробництво шоколаду
+Chocolate Production Multiplier: {0}x	§7Множник виробництва шоколаду: {0}x
+Max Rabbit Rarity: SPECIAL	§7Макс. рідкість кроликів: §c§lОСОБЛИВИЙ
+Max Chocolate: {0}	§7Макс. шоколаду: {0}
+Max Employee: [{0}] Board Member	§7Макс. працівник: [{0}] §bчлен правління
+Max Rabbit Hitman Slots: {0}	§7Макс. слотів §cкроликів-кілерів§7: {0}
+Time Tower: UNLOCKED	§7Вежа часу: §a§lВІДКРИТО
+Rabbit Bro is a Board Member. They	§bКролик-брат §7— §bчлен правління§7. Він
+are on the Board of Rabbits and	§7входить до Ради кроликів і
+Rabbit Bro has climbed as far as the	§bКролик-брат §aпіднявся так високо, як
+corporate ladder will allow!	§aлише дозволяє кар'єрна драбина!
+Rabbit Cousin is a Board Member.	§bКролик-кузен §7— §bчлен правління§7.
+They are on the Board of Rabbits	§7Він входить до Ради кроликів
+second!	§7секунду!
+Rabbit Cousin has climbed as far as	§bКролик-кузен §aпіднявся так високо, як
+the corporate ladder will allow!	§aлише дозволяє кар'єрна драбина!
+Rabbit Sis is a Board Member. They	§bКролиця-сестра §7— §bчлен правління§7. Вона
+Rabbit Sis has climbed as far as the	§bКролиця-сестра §aпіднялася так високо, як
+CFO with nerves of steel!	§8Фінансовий директор зі сталевими нервами!
+Rabbit Daddy is a Board Member.	§bКролик-татко §7— §bчлен правління§7.
+Rabbit Daddy has climbed as far as	§bКролик-татко §aпіднявся так високо, як
+Storyteller supreme!	§8Неперевершена оповідачка!
+Rabbit Granny is a Board Member.	§bКролиця-бабуся §7— §bчлен правління§7.
+Rabbit Granny has climbed as far as	§bКролиця-бабуся §aпіднялася так високо, як
+Stuck in a highlight reel!	§8Застряг у нарізці найкращих моментів!
+Rabbit Uncle is a Board Member. They	§bКролик-дядько §7— §bчлен правління§7. Він
+Rabbit Uncle has climbed as far as	§bКролик-дядько §aпіднявся так високо, як
+Making chocolate, not eating it!	§8Робить шоколад, а не їсть його!
+Rabbit Dog is a Board Member. They	§bКролик-пес §7— §bчлен правління§7. Він
+Rabbit Dog has climbed as far as the	§bКролик-пес §aпіднявся так високо, як
+Your Rabbit Barn can only hold so	§7Твоя §aкролятня §7вміщує лише обмежену
+many Chocolate Rabbits.	§7кількість §aшоколадних кроликів§7.
+If you try collecting more unique	§7Якщо спробуєш зібрати більше унікальних
+rabbits than your barn can hold,	§7кроликів, ніж вміщує кролятня,
+they will be crushed.	§7їх буде §cрозчавлено§7.
+Your Barn: {0}/{1} Rabbits	§7Твоя кролятня: {0}/{1} §aкроликів
+Your Rabbit Barn is at its maximum	§aТвоя кролятня вже досягла максимальної
+capacity!	§aмісткості!
+A good boss can get down in the	§7Хороший бос уміє спуститися в
+trenches and help out their	§7окопи й допомогти своїм
+workforce. In exchange for some	§7працівникам. В обмін на трохи
+Chocolate, you can increase the	§6шоколаду §7можна збільшити
+amount of Chocolate that you	§7кількість §6шоколаду§7, яку ти
+produce each time you click!	§7виробляєш за кожне натискання!
+Chocolate Per Click: {0} Chocolate	§7Шоколаду за натискання: {0} §6шоколаду
+You have reached the maximum	§aДосягнуто максимального
+When active, this ancient building	§7Коли активна, ця стародавня будівля
+increases the production of your	§7збільшує виробництво твоєї
+Chocolate Factory by {0}x for {1}h.	§6шоколадної фабрики §7на {0}x на {1} год.
+The Time Tower is maxed out!	§aВежу часу прокачано до максимуму!
+The Time Tower is active!	§dВежа часу активна!
+The Rabbit Shrine increases the	§dСвятилище кроликів §7збільшує
+odds of finding Chocolate Rabbits of	§dшанси §7знайти §aшоколадних кроликів
+higher rarity during Hoppity's Hunt	§7вищої рідкості під час §dПолювання Хоппіті
+Your Rabbit Shrine is at its maximum	§aТвоє Святилище кроликів уже на максимальному
+level!	§aрівні!
+Coach Jackrabbit is a motivational	§dТренер Заєць §7— мотиваційний
+speaker that is helping you reach	§7спікер, що допомагає тобі розкрити
+your full potential by granting {0}x	§7свій потенціал, даючи {0}x
+Chocolate per second!	§6шоколаду §7за секунду!
+Coach Jackrabbit has already taught	§aТренер Заєць уже навчив
+you all that he can teach!	§aтебе всього, що міг!
+You can now collect rare Chocobit	§7Тепер можна збирати рідкісних
+Rabbits!	§7кроликів-шокобітів!
+There are exactly {0} Chocobit	§7Існує рівно {0} §7кроликів-шокобітів,
+Rabbits, each one labeled #{0} to	§7кожен із номером від #{0} до
+If you find a Chocobit, you are the	§7Якщо знайдеш шокобіта, ти будеш
+only one to obtain this UNIQUE	§7єдиним власником цього §c§lУНІКАЛЬНОГО
+Rabbit!	§7кролика!
+You are part of the Mountain Rabbits!	§7Ти належиш до §6Гірських кроликів§7!
+LEGENDARY Mountain Rabbits can	§6§lЛЕГЕНДАРНІ §7Гірські кролики можуть
+appear in your eggs.	§7траплятися в твоїх яйцях.
+Nibble Chocolate Stick	§fШоколадна паличка-гризунець
+Smooth Chocolate Bar	§aНіжна шоколадна плитка
+Rich Chocolate Chunk	§9Насичений шматок шоколаду
+Ganache Chocolate Slab	§5Плитка шоколаду з ганашем
+Mythic Rabbit Luck I	§6Удача міфічних кроликів I
+Divine Rabbit Luck I	§6Удача божественних кроликів I
+MYTHIC Rabbits during Hoppity's	§d§lМІФІЧНИХ §7кроликів під час §dПолювання
+DIVINE Rabbits during Hoppity's	§b§lБОЖЕСТВЕННИХ §7кроликів під час §dПолювання
+Hunt by {0}.	§dХоппіті §7на {0}.
+Chocolate Factory Barn Skin on The	§6скін комори «Шоколадна фабрика» §7у
+Use at Kat to upgrade Rabbit Pets to	§7Використай у §bКет§7, щоб покращити §eулюбленців-кроликів §7до
+minion's appearance to a Choco	§7міньйона на §eшоколадного
+Rabbit.	§eкролика§7.
+minion's appearance to a Zombie Eye.	§7міньйона на §eоко зомбі§7.
+Additionally, you have a {0} chance	§7Крім того, маєш {0} шансу
+to obtain an extra medal from	§7отримати додаткову медаль із
+Not all Rabbits wear capes.	§8Не всі кролики носять плащі.
+Give this dish to Hoppity to obtain his	§7Віддай цю страву §aХоппіті§7, щоб отримати його
+Abiphone Contact.	§3контакт в Абіфоні§7.
+Savory fish with a chocolate twist.	§8Пікантна риба із шоколадною ноткою.
+Rabbit the Fish	§cКролик Риба
+Chocolate per second.	§6шоколаду §7за секунду.
+You have purchased the maximum	§cУже куплено максимальну
+spending Chocolate in the Chocolate	§7витрачаючи §6шоколад §7у §6Шоколадній
+Shop.	§6крамниці§7.
+Chocolate Spent: {0}	§7Витрачено шоколаду: {0}
+✿ Chocolate Dyed	§6✿ Пофарбовано шоколадом
+Give Rhys the materials to enter	§7Дай Рісу матеріали, щоб потрапити в
+Have your rabbit get squashed in	§7Дай свого кролика розчавити в
+the Half-Eaten Cave.	§7Напівз'їденій печері.
+Chocolate Factory Milestones	Віхи шоколадної фабрики
+Chocolate Factory Ranking	Рейтинг шоколадних фабрик
+Chocolate Shop Milestones	Віхи шоколадної крамниці
+Egg Slot	Слот для яйця
+Forgotten Shrine	Забуте святилище
+Higher Than a Rabbit	Вище за кролика
+Prestige Chocolate Realm	Престижне шоколадне царство
+Rabbit Barn CCLXXX	Кролятня CCLXXX
+Rabbit Bro - [{0}] Board Member	Кролик-брат — [{0}] член правління
+Rabbit Cousin - [{0}] Board Member	Кролик-кузен — [{0}] член правління
+Rabbit Daddy - [{0}] Board Member	Кролик-татко — [{0}] член правління
+Rabbit Dog - [{0}] Board Member	Кролик-пес — [{0}] член правління
+Rabbit Granny - [{0}] Board Member	Кролиця-бабуся — [{0}] член правління
+Rabbit Sis - [{0}] Board Member	Кролиця-сестра — [{0}] член правління
+Rabbit Uncle - [{0}] Board Member	Кролик-дядько — [{0}] член правління
+Rabbit Factions	Кролячі фракції
+Rabbit Locations	Розташування кроликів
+{0}st Hoppity's Hunt	{0}-е Полювання Хоппіті
+{0}nd Hoppity's Hunt	{0}-е Полювання Хоппіті
+{0}rd Hoppity's Hunt	{0}-є Полювання Хоппіті
+{0}th Hoppity's Hunt	{0}-е Полювання Хоппіті
+{0}th Chocolate Milestone	{0}-та шоколадна віха
+{0}st Chocolate Milestone	{0}-ша шоколадна віха
+{0}nd Chocolate Milestone	{0}-га шоколадна віха
+{0}rd Chocolate Milestone	{0}-тя шоколадна віха
+Chocolate.	§6шоколаду.
+Reach {0} Chocolate all-time to	§7Збери §6{0} шоколаду §7за весь час, щоб
+unlock this special Chocolate Rabbit!	§7відкрити цього особливого шоколадного кролика!
+- Purchased in Chocolate Shop.	§7- Куплено в §6Шоколадній крамниці§7.
+DUPLICATE RABBIT! {0} Chocolate	ДУБЛІКАТ КРОЛИКА! {0} шоколаду
+Click to view your Chocolate Factory!	§eНатисни, щоб переглянути свою Шоколадну фабрику!
+Like a Rabbit's Foot, but more	Як кроляча лапка, але ще
+useless.	марніша.
+HOPPITY'S HUNT You found Chocobit #{0}!	§d§lПОЛЮВАННЯ ХОППІТІ §7Знайдено §cшокобіта #{0}§7!
+Added to your Chocobit Menu! ({0})	Додано до твого меню шокобітів! ({0})
+you received {0} Chocolate!	§7натомість отримано §6{0} шоколаду§7!
+Thank you for bringing me this rabbit!	Дякую за цього кролика!
+NEW RABBIT! {0}x Production Multiplier!	§d§lНОВИЙ КРОЛИК! §6{0}x §7до множника виробництва!
+NEW RABBIT! {0} Chocolate and {1}x Chocolate per second!	§d§lНОВИЙ КРОЛИК! §6{0} шоколаду §7і §6{1}x шоколаду §7за секунду!
+Divine Rabbit Luck	Удача божественних кроликів
+Mythic Rabbit Luck	Удача міфічних кроликів
+Purchased from the Chocolate Shop	§7Купується в §6Шоколадній крамниці
+for {0} Chocolate.	§7за {0} §6шоколаду§7.
+Sheep killed with this drop {0}	§bВівці§7, вбиті цим, дають ще {0}
+Rabbits killed with this drop {0}	§bКролики§7, вбиті цим, дають ще {0}
+additional Raw Rabbit, Rabbit Hide, and	§fсиру крольчатину§7, §fкролячу шкурку§7 і
+Rabbit's Foot.	кролячу лапку.
+Free-range Eggs	Яйця вільного вигулу
+Increases the chance of finding	Підвищує шанс знайти
+rare goblin eggs by {0}.	§7рідкісні гоблінові яйця на {0}§7.
+Creatures by {0}.	істотам на {0}.
+received {0} Chocolate!	отримано {0} шоколаду!
+so you received {0}	тож отримано {0}
+Active Event: {0}th Hoppity's Hunt	Активна подія: {0}-те Полювання Хоппіті
+{0}th Hoppity's Hunt {1}h {2} {3}s	{0}-те Полювання Хоппіті {1}год {2} {3}с
+Boss Collections Unlocked: {0}	Відкрито колекцій босів: {0}
+Find this item to add it to your	Знайди цей предмет, щоб додати його до
+collection and unlock collection	колекції й відкрити нагороди
+You haven't found this item yet!	Цей предмет ще не знайдено!
+What came first the goblin or the	Що було першим: гоблін чи
+egg?	яйце?
+Lay eggs when you sneak! Has a	Несеш яйця, коли присідаєш! Перезарядка
+cooldown of {0} seconds. Also	{0} секунд. А ще
+View recently added item reclaims.	Переглянь нещодавно додані повернення предметів.
+Rabbit Hitman collected an egg you	Кролик-кілер зібрав яйце, яке ти
+All slots in: {0} {1}s	Усі слоти через: {0} {1}с
+Chocolate!	шоколаду!
+Smells like chocolate.	§8§oПахне шоколадом.
+❣ You have already found {0} of	§4❣ §cТобі вже трапилося §a{0} §cтаких
+this rabbit! Purchasing it will grant	§cкроликів! Купівля натомість дасть
+you {0} Chocolate instead!	§cтобі §6{0} шоколаду§c!
+you {0} Chocolate!	§8§oотримаєш §6{0} шоколаду§8§o!
+grant you {0} Chocolate!	§8§oти отримаєш §6{0} шоколаду§8§o!
+{0} Chocolate!	§6{0} шоколаду§8§o!
+gained {0} Chocolate!	§7і отримано §6{0} шоколаду§7!
+On cooldown: {0} {1}s	Перезарядка: {0} {1}s
+Find {0} unique egg locations in The	§7Знайди §a{0} §7унікальних місць з яйцями на
+Find {0} unique egg locations in the	§7Знайди §a{0} §7унікальних місць з яйцями на
+Farming Islands.	§aФермерських островах§7.
+Find {0} duplicate Rabbits.	§7Знайди §a{0} §7дублікатів кроликів.
+Rabbits.	§7кроликів.
+Kill a Carrot King.	§7Убий Морквяного короля.
+Kill a Golden Jerry.	§7Убий §6Золотого Джеррі§7.
+Golemforge Resident	Мешканець Кузні големів
+Crimson Isle Resident	Мешканець Багряного острова
+Decreases the time it takes to	§7Скорочує час заряджання
+charge your Time Tower to {0}h.	§dВежі часу §7до §a{0} год§7.
+Collect {0} unique COMMON Rabbits.	§7Збери §a{0} §7унікальних §f§lЗВИЧАЙНИХ §7кроликів.
+Collect {0} unique COMMON	§7Збери §a{0} §7унікальних §f§lЗВИЧАЙНИХ
+Collect {0} unique UNCOMMON Rabbits.	§7Збери §a{0} §7унікальних §a§lНЕЗВИЧАЙНИХ §7кроликів.
+Collect {0} unique UNCOMMON	§7Збери §a{0} §7унікальних §a§lНЕЗВИЧАЙНИХ
+Collect {0} unique RARE Rabbits.	§7Збери §a{0} §7унікальних §9§lРІДКІСНИХ §7кроликів.
+Collect {0} unique RARE	§7Збери §a{0} §7унікальних §9§lРІДКІСНИХ
+Collect {0} unique EPIC Rabbits.	§7Збери §a{0} §7унікальних §5§lЕПІЧНИХ §7кроликів.
+Collect {0} unique EPIC	§7Збери §a{0} §7унікальних §5§lЕПІЧНИХ
+Collect {0} unique LEGENDARY Rabbits.	§7Збери §a{0} §7унікальних §6§lЛЕГЕНДАРНИХ §7кроликів.
+Collect {0} unique LEGENDARY	§7Збери §a{0} §7унікальних §6§lЛЕГЕНДАРНИХ
+Collect {0} unique MYTHIC Rabbits.	§7Збери §a{0} §7унікальних §d§lМІФІЧНИХ §7кроликів.
+Collect {0} unique MYTHIC	§7Збери §a{0} §7унікальних §d§lМІФІЧНИХ
+Collect {0} unique DIVINE Rabbits.	§7Збери §a{0} §7унікальних §b§lБОЖЕСТВЕННИХ §7кроликів.
+Collect {0} unique DIVINE	§7Збери §a{0} §7унікальних §b§lБОЖЕСТВЕННИХ
